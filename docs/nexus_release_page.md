@@ -47,10 +47,10 @@
 
 | 上传顺序 | 本地文件 | 设为封面？ | 建议 Caption |
 | :--- | :--- | :--- | :--- |
-| 1 | `dist/nexus/images/01_cover_credits.png` | **设为 Main Image（主封面图）** | `Credits & Update Channels (Bilibili / Douyin: 吃不瘦的大霖)`（备选原比例黑底版：`01_cover_credits_raw_clean.png`） |
+| 1 | `dist/nexus/images/01_cover_credits.png` | **设为 Main Image（主封面图）** | `Credits & Update Channels (Bilibili / Douyin: 吃不瘦的大霖)`（备选原生 1:1 零缩放超锐版：`01_cover_credits_1to1_sharp.png`） |
 | 2 | `dist/nexus/images/02_notice_free.png` | 否 | `100% Free Community Translation - Do Not Pay For This Mod` |
-| 3 | `dist/nexus/images/03_screenshot_lestania_news.jpg` | 否 | `In-game Preview: Lestania News & Area Quests (Traditional Chinese)` |
-| 4 | `dist/nexus/images/04_screenshot_adventure_guide.jpg` | 否 | `In-game Preview: Adventure Guide & Quest Descriptions` |
+| 3 | `dist/nexus/images/03_screenshot_lestania_news.png` | 否 | `In-game Preview: Lestania News & Area Quests (Traditional Chinese)` |
+| 4 | `dist/nexus/images/04_screenshot_adventure_guide.png` | 否 | `In-game Preview: Adventure Guide & Quest Descriptions` |
 
 ---
 
