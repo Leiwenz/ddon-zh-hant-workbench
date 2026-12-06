@@ -24,6 +24,125 @@
 
 > **注意（互斥组机制）**：Revival 启动器会自动将修改相同 `.arc`（例如 `ui/gui_cmn.arc`）的 Mod 归入同一个互斥单选组，因此请勿同时启用多个修改 `gui_cmn.arc` 的繁体中文 Mod，也不要把纯字库包和文本补全包拆开同时安装。
 
+### Mod 界面变化说明与 PS4 / Xbox 手柄按键图标加装教程
+
+#### 1. 为什么加入繁中包后启动器 Mod 页面排版变了？
+这属于启动器的正常机制，**不是破坏性修改，且 100% 可逆**：
+- Revival 启动器在 `%LOCALAPPDATA%\DdonRevival\base\` 中保存了完整原版文件备份，每次「应用并重建」都会基于原版重新生成。随时把繁中 Mod 移出 `mods\` 目录或取消勾选并重建，界面与游戏文件就会恢复原状。
+- 启动器自带的 `PS4/Xbox 按键图标` Mod 修改了 `ui/gui_cmn.arc`，`英文菜单` Mod 修改了 `ui/uGUIDogmaOrb.arc`、`ui/uGUIJobOrbTree.arc`、`ui/uGUIRetrySelect.arc`；而繁中完整包也修改了这些 `.arc` 里的字库或文本。虽然双方改动的是 `.arc` 内部完全不同的文件，但启动器目前按外层 `.arc` 文件名做冲突归组，因此会把原先分开的卡片合并成一个大互斥单选组，导致启用繁中包时无法同时单独勾选官方内置的 PS4/Xbox 图标包。
+
+#### 2. 将 PS4 / Xbox 手柄按键图标合并进繁中包
+
+如果你需要使用手柄按键图标，可以从你本机 Revival 启动器自带的 `ps4-button-layout.zip` 或 `xbox-button-layout.zip`（作者 Genolka）中提取 4 个贴图配置文件，直接合并进繁中完整包中。
+
+**方式 A：在 PowerShell 中一键合并（推荐）**
+
+先将 `DDON_Traditional_Chinese_Revival_launcher_mod.zip`（或 `zh-hant-pack.zip`）放到 `%LOCALAPPDATA%\DdonRevival\mods\`，关闭 `ddo_launcher.exe` 后，在 PowerShell 中运行以下命令（将第一行 `$layout` 设为 `"ps4"` 或 `"xbox"`）：
+
+```powershell
+$layout = "ps4"  # 按需改为 "ps4" 或 "xbox"
+@"
+import json, os, pathlib, zipfile
+
+layout = "$layout".strip().lower()
+assert layout in {"ps4", "xbox"}, f"不支持的布局: {layout}"
+mods_dir = pathlib.Path(os.environ["LOCALAPPDATA"]) / "DdonRevival" / "mods"
+btn_zip = mods_dir / f"{layout}-button-layout.zip"
+assert btn_zip.is_file(), f"未找到 {btn_zip}，请先运行过一次 Revival 启动器"
+
+target_zip = next(
+    (mods_dir / n for n in ("zh-hant-pack.zip", "DDON_Traditional_Chinese_Revival_launcher_mod.zip") if (mods_dir / n).is_file()),
+    None,
+)
+assert target_zip is not None, f"在 {mods_dir} 中未找到繁中完整包 ZIP"
+
+btn_files = [
+    "button_hud_win_00_ID_HQ.dds",
+    "button_hud_win_00_ID_HQ.txt",
+    "button_win_00_ID_HQ.dds",
+    "button_win_00_ID_HQ.txt",
+]
+with zipfile.ZipFile(btn_zip, "r") as zbtn:
+    payloads = {name: zbtn.read(name) for name in btn_files}
+
+tmp_zip = target_zip.with_suffix(".zip.tmp")
+with zipfile.ZipFile(target_zip, "r") as zin:
+    manifest = json.loads(zin.read("manifest.json").decode("utf-8-sig"))
+    arcs = manifest.setdefault("arcs", [])
+    hud_action = {
+        "action": "convert",
+        "src": "button_hud_win_00_ID_HQ.dds",
+        "txt": "button_hud_win_00_ID_HQ.txt",
+        "dst": "ui\\00_font\\button_hud_win_00_ID_HQ",
+    }
+    win_action = {
+        "action": "convert",
+        "src": "button_win_00_ID_HQ.dds",
+        "txt": "button_win_00_ID_HQ.txt",
+        "dst": "ui\\00_font\\button_win_00_ID_HQ",
+    }
+
+    gui_cmn = next((a for a in arcs if (a.get("arc") or "").replace("\\", "/").lower() == "ui/gui_cmn.arc"), None)
+    assert gui_cmn is not None, "manifest.json 中缺少 ui/gui_cmn.arc"
+    gui_cmn_actions = [x for x in gui_cmn.get("actions", []) if x.get("dst") != hud_action["dst"]]
+    gui_cmn_actions.append(hud_action)
+    gui_cmn["actions"] = gui_cmn_actions
+
+    arcs = [a for a in arcs if (a.get("arc") or "").replace("\\", "/").lower() != "ui/gui_cmn_win.arc"]
+    arcs.append({"arc": "ui/gui_cmn_win.arc", "actions": [win_action]})
+    manifest["arcs"] = arcs
+
+    skip = set(btn_files) | {"manifest.json"}
+    with zipfile.ZipFile(tmp_zip, "w", compression=zipfile.ZIP_DEFLATED) as zout:
+        for info in zin.infolist():
+            if info.filename not in skip:
+                zout.writestr(info, zin.read(info.filename))
+        for name, data in payloads.items():
+            zout.writestr(name, data)
+        zout.writestr("manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+
+tmp_zip.replace(target_zip)
+print(f"已将 {layout.upper()} 按键贴图合并写入: {target_zip}")
+"@ | python -
+```
+
+完成后重新打开 `ddo_launcher.exe`，勾选 **「繁中完整包」** 并点击 **「应用并重建」** 即可同时生效繁中汉化与对应手柄按键图标。
+
+**方式 B：手动编辑步骤**
+
+1. 从 `%LOCALAPPDATA%\DdonRevival\mods\ps4-button-layout.zip`（或 `xbox-button-layout.zip`）中解压出以下 4 个文件，放入繁中包 ZIP 根目录：
+   - `button_hud_win_00_ID_HQ.dds`
+   - `button_hud_win_00_ID_HQ.txt`
+   - `button_win_00_ID_HQ.dds`
+   - `button_win_00_ID_HQ.txt`
+2. 打开繁中包 ZIP 内的 `manifest.json`，在 `arcs` 数组中做两处补充：
+   - 在已有的 `"arc": "ui/gui_cmn.arc"` 的 `actions` 列表末尾追加一条：
+     ```json
+     {
+       "action": "convert",
+       "src": "button_hud_win_00_ID_HQ.dds",
+       "txt": "button_hud_win_00_ID_HQ.txt",
+       "dst": "ui\\00_font\\button_hud_win_00_ID_HQ"
+     }
+     ```
+   - 在 `arcs` 数组末尾新增一项 `"arc": "ui/gui_cmn_win.arc"`：
+     ```json
+     {
+       "arc": "ui/gui_cmn_win.arc",
+       "actions": [
+         {
+           "action": "convert",
+           "src": "button_win_00_ID_HQ.dds",
+           "txt": "button_win_00_ID_HQ.txt",
+           "dst": "ui\\00_font\\button_win_00_ID_HQ"
+         }
+       ]
+     }
+     ```
+3. 保存压缩回 `%LOCALAPPDATA%\DdonRevival\mods\`，在启动器点击 **「应用并重建」**。
+
+> **提示**：日后重新运行 `更新汉化.cmd` 或 `sync_zh_translation.py` 会重新生成 `zh-hant-pack.zip`，如有需要请在同步完成后重新执行一次上述合并步骤。
+
 ---
 
 ## 仓库目录结构
