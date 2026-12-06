@@ -16,6 +16,21 @@
 | `dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip` | **DDON Revival 启动器（推荐）** | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–G 全量补充译文（覆盖 1,310 个唯一 ARC，7,269 基础码点 0 缺字） |
 | `dist/DDON_Traditional_Chinese_fonts_mod.zip` | **其他服务器 / 纯字库需求** | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
 
+### Dogma Rising / LegacyDDON 独立客户端
+
+1. 使用 Dogma Rising 时，在启动器 **Settings → Translation → Custom link** 填入以下地址，然后点击 **INSTALL TRANSLATION** 应用文本。
+
+   ```text
+   https://raw.githubusercontent.com/Leiwenz/DDON-translation/refs/heads/zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv
+   ```
+
+2. **无需安装 Python**（Windows 10/11 开箱即用）：直接双击 `R服注入三套字库.cmd`，选择 `[1]`，再拖入包含 `nativePC/rom` 的独立客户端目录即可注入三套繁中字库。若本地没有字库 ZIP，脚本会自动从本仓库 GitHub 下载并缓存；菜单同样提供预演、SHA256 校验和一键还原。
+
+- **PowerShell 命令行**：`powershell -NoProfile -ExecutionPolicy Bypass -File tools\apply_fonts_for_rising.ps1 -GameDir "D:\Dogma Rising" -DryRun`（去掉 `-DryRun` 即可注入，支持 `-Verify` / `-Restore` / `-ZipPath` / `-Download`）。
+- **Python 命令行（跨平台备选）**：`python tools/apply_fonts_for_rising.py --game-dir "D:\Dogma Rising" --dry-run`（支持 `--verify` / `--restore` / `--zip` / `--download`）。
+
+工具处理清单中客户端实际存在的 ARC/ARCC v7 归档，并列出缺失项。首次写入前的完整归档保存在客户端的 `_zh_font_backup/rom`，后续注入沿用首次备份。还原会核对备份 SHA256，再写回原始归档。检测到 Revival 的目录默认禁止写入。
+
 ### Revival 启动器安装步骤
 
 1. 下载 `DDON_Traditional_Chinese_Revival_launcher_mod.zip`，放到 `%LOCALAPPDATA%\DdonRevival\mods\` 目录中（或通过启动器导入）。
