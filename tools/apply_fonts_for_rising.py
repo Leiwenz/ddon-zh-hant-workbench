@@ -676,8 +676,11 @@ def client_fingerprint(game: Path) -> tuple[str, str]:
     ddo_exe = game / "DDO.exe"
     if ddo_exe.is_file():
         try:
-            raw = ddo_exe.read_bytes()
-            ddo_info = f"存在 ({len(raw)} 字节, SHA256={sha256(raw).hexdigest()})"
+            digest = sha256()
+            with ddo_exe.open("rb") as stream:
+                for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                    digest.update(chunk)
+                ddo_info = f"存在 ({stream.tell()} 字节, SHA256={digest.hexdigest()})"
         except OSError as exc:
             ddo_info = f"存在 (读取失败: {exc})"
     else:
@@ -711,7 +714,6 @@ def write_compat_report(
         candidates.append(preferred_path)
     else:
         candidates.append(SCRIPT_DIR.parent / "rising_font_compat_report.txt")
-    candidates.append(game / "rising_font_compat_report.txt")
     candidates.append(Path(tempfile.gettempdir()) / "rising_font_compat_report.txt")
 
     ddo_info, marker_info = client_fingerprint(game)
@@ -757,9 +759,10 @@ def write_compat_report(
     for candidate in candidates:
         try:
             full = candidate.expanduser().resolve()
+            full.parent.mkdir(parents=True, exist_ok=True)
             atomic_write(full, payload)
             return full
-        except OSError:
+        except (OSError, RuntimeError, ValueError):
             continue
     return None
 
@@ -768,7 +771,7 @@ def process_pack(game: Path, rom: Path, packs: dict[str, list[Font]], args) -> i
     checked = mismatches = members = changes = 0
     arcc_count = plain_count = 0
     missing: list[str] = []
-    plans: list[PlannedArchive] = []
+    pending: dict[str, tuple[str, dict[int, bytes]]] = {}
     compat_issues: list[str] = []
     archive_summaries: list[dict] = []
 
@@ -937,12 +940,11 @@ def process_pack(game: Path, rom: Path, packs: dict[str, list[Font]], args) -> i
 
             if replacements and (not arc_issues or args.force_incompatible):
                 changes += len(replacements)
-                rebuilt = archive.rebuild(replacements)
                 if args.dry_run:
+                    archive.rebuild(replacements)
                     print(f"[预演] {relative}  可替换 {len(replacements)} 个字体成员")
                 else:
-                    staged = stack.enter_context(staged_file(path, rebuilt))
-                    plans.append(PlannedArchive(relative, path, sha256(before).hexdigest(), staged))
+                    pending[relative] = (sha256(before).hexdigest(), replacements)
             elif not arc_issues:
                 print(f"[已匹配] {relative}")
 
@@ -981,6 +983,8 @@ def process_pack(game: Path, rom: Path, packs: dict[str, list[Font]], args) -> i
                 archive_summaries,
                 blocked_by_compat,
             )
+            if written_report is None:
+                print("无法写入兼容性诊断报告，请检查输出目录权限。", file=sys.stderr)
 
         if blocked_by_compat:
             print(
@@ -1004,7 +1008,18 @@ def process_pack(game: Path, rom: Path, packs: dict[str, list[Font]], args) -> i
                 print(f"诊断报告：{written_report}")
         elif args.dry_run and written_report is not None:
             print(f"兼容性检查通过，诊断报告已生成：{written_report}")
+        if args.dry_run and written_report is None:
+            return 1
 
+        plans: list[PlannedArchive] = []
+        for relative, (before_digest, replacements) in pending.items():
+            path = confined(rom, relative)
+            before = path.read_bytes()
+            if sha256(before).hexdigest() != before_digest:
+                raise ValueError(f"预演后归档已被其他进程修改，请重试：{path}")
+            rebuilt = ArcArchive(before).rebuild(replacements)
+            staged = stack.enter_context(staged_file(path, rebuilt))
+            plans.append(PlannedArchive(relative, path, before_digest, staged))
         if plans:
             apply_plans(rom, game, plans)
 

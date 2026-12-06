@@ -14,7 +14,8 @@ param(
     [switch]$AllowMissingArchives,
     [switch]$ForceIncompatible,
     [string]$ReportPath = "",
-    [switch]$Help
+    [switch]$Help,
+    [switch]$Interactive
 )
 
 $ErrorActionPreference = "Stop"
@@ -39,22 +40,13 @@ function Show-Usage {
     Write-Host "  -AllowMissingArchives 允许客户端缺少部分清单归档（默认严格拦截）"
     Write-Host "  -ForceIncompatible    忽略兼容性报错强行写入（危险，仅限排查）"
     Write-Host "  -ReportPath <路径>    指定兼容性诊断报告输出文件"
+    Write-Host "  -Interactive          打开中文菜单选择操作"
     Write-Host "  -Help                 显示本帮助信息"
 }
 
 if ($Help) {
     Show-Usage
     exit 0
-}
-
-$activeModes = @($DryRun, $Verify, $Restore) | Where-Object { $_ }
-if ($activeModes.Count -gt 1) {
-    [Console]::Error.WriteLine("错误：-DryRun、-Verify、-Restore 不可同时指定。")
-    exit 1
-}
-if ($ZipPath -and $Download) {
-    [Console]::Error.WriteLine("错误：-ZipPath 与 -Download 不可同时指定。")
-    exit 1
 }
 
 $csharpSource = @'
@@ -620,9 +612,6 @@ namespace DdonRisingFontTool
 }
 '@
 
-Add-Type -TypeDefinition $csharpSource -ReferencedAssemblies @("System.IO.Compression") -Language CSharp
-Add-Type -AssemblyName System.IO.Compression.FileSystem
-
 $FONT_HASHES = @{
     ".gfd" = [uint32]0x2D462600
     ".tex" = [uint32]0x241F5DEB
@@ -684,7 +673,7 @@ function Get-RelativeParts {
 
 function Get-ArcRelative {
     param([string]$Value)
-    $parts = Get-RelativeParts $Value
+    $parts = @(Get-RelativeParts $Value)
     $last = $parts[$parts.Length - 1]
     if ([System.IO.Path]::GetExtension($last).ToLowerInvariant() -ne ".arc") {
         throw "预期 .arc 路径：$Value"
@@ -1246,12 +1235,18 @@ function Get-ClientFingerprint {
     $ddoExe = Join-Path $GameRoot "DDO.exe"
     $ddoInfo = "未找到"
     if ([System.IO.File]::Exists($ddoExe)) {
+        $fs = $null
+        $sha = $null
         try {
-            $fi = New-Object System.IO.FileInfo($ddoExe)
-            $sha = Get-Sha256Hex ([System.IO.File]::ReadAllBytes($ddoExe))
-            $ddoInfo = ("存在 ({0} 字节, SHA256={1})" -f $fi.Length, $sha)
+            $fs = [System.IO.File]::OpenRead($ddoExe)
+            $sha = [System.Security.Cryptography.SHA256]::Create()
+            $hash = ([System.BitConverter]::ToString($sha.ComputeHash($fs))).Replace("-", "").ToLowerInvariant()
+            $ddoInfo = ("存在 ({0} 字节, SHA256={1})" -f $fs.Length, $hash)
         } catch {
             $ddoInfo = ("存在 (读取失败: {0})" -f $_.Exception.Message)
+        } finally {
+            if ($null -ne $sha) { $sha.Dispose() }
+            if ($null -ne $fs) { $fs.Dispose() }
         }
     }
 
@@ -1294,10 +1289,7 @@ function Write-CompatReport {
         $repoRoot = Split-Path -Parent $PSScriptRoot
         $candidates.Add((Join-Path $repoRoot "rising_font_compat_report.txt"))
     }
-    $candidates.Add((Join-Path $GameRoot "rising_font_compat_report.txt"))
-    if (-not [string]::IsNullOrWhiteSpace($env:TEMP)) {
-        $candidates.Add((Join-Path $env:TEMP "rising_font_compat_report.txt"))
-    }
+    $candidates.Add([System.IO.Path]::Combine([System.IO.Path]::GetTempPath(), "rising_font_compat_report.txt"))
 
     $fp = Get-ClientFingerprint $GameRoot
     $sb = New-Object System.Text.StringBuilder
@@ -1342,8 +1334,7 @@ function Write-CompatReport {
     }
 
     $utf8Bom = New-Object System.Text.UTF8Encoding($true)
-    $content = $sb.ToString()
-    $bytes = $utf8Bom.GetBytes($content)
+    [byte[]]$bytes = $utf8Bom.GetPreamble() + $utf8Bom.GetBytes($sb.ToString())
     foreach ($candidate in $candidates) {
         try {
             $full = [System.IO.Path]::GetFullPath($candidate)
@@ -1550,18 +1541,16 @@ function Invoke-ProcessPack {
 
             if ($replacements.Count -gt 0 -and ($arcIssues.Count -eq 0 -or $ForceIncompatible)) {
                 $changes += $replacements.Count
-                $rebuilt = $archive.Rebuild($replacements)
                 if ($DryRun) {
+                    [void]$archive.Rebuild($replacements)
                     Write-Host ("[预演] {0}  可替换 {1} 个字体成员" -f $relative, $replacements.Count)
                 } else {
-                    $parentDir = [System.IO.Path]::GetDirectoryName($arcPath)
-                    $tmpPath = [System.IO.Path]::Combine($parentDir, (".{0}.{1}.tmp" -f [System.IO.Path]::GetFileName($arcPath), [System.Guid]::NewGuid().ToString("N")))
-                    [System.IO.File]::WriteAllBytes($tmpPath, $rebuilt)
                     $plans.Add(@{
                         Relative     = $relative
                         Path         = $arcPath
                         BeforeSha256 = (Get-Sha256Hex $beforeBytes)
-                        StagedPath   = $tmpPath
+                        Replacements = $replacements
+                        StagedPath   = $null
                     })
                 }
             } elseif ($arcIssues.Count -eq 0) {
@@ -1605,6 +1594,9 @@ function Invoke-ProcessPack {
                 -CompatIssues ($compatIssues.ToArray()) `
                 -ArchiveSummaries ($archiveSummaries.ToArray()) `
                 -Blocked $blockedByCompat
+            if (-not $writtenReport) {
+                [Console]::Error.WriteLine("无法写入兼容性诊断报告，请检查输出目录权限。")
+            }
         }
 
         if ($blockedByCompat) {
@@ -1635,8 +1627,23 @@ function Invoke-ProcessPack {
         } elseif ($DryRun -and $writtenReport) {
             Write-Host ("兼容性检查通过，诊断报告已生成：{0}" -f $writtenReport)
         }
+        if ($DryRun -and -not $writtenReport) {
+            return 1
+        }
 
         if ($plans.Count -gt 0) {
+            foreach ($plan in $plans) {
+                $arcPath = Resolve-ConfinedPath $RomRoot $plan.Relative
+                $beforeBytes = [System.IO.File]::ReadAllBytes($arcPath)
+                if ((Get-Sha256Hex $beforeBytes) -ne $plan.BeforeSha256) {
+                    throw "预演后归档已被其他进程修改，请重试：$arcPath"
+                }
+                $archive = New-Object DdonRisingFontTool.ArcArchive(, $beforeBytes)
+                $rebuilt = $archive.Rebuild($plan.Replacements)
+                $parentDir = [System.IO.Path]::GetDirectoryName($arcPath)
+                $plan.StagedPath = [System.IO.Path]::Combine($parentDir, (".{0}.{1}.tmp" -f [System.IO.Path]::GetFileName($arcPath), [System.Guid]::NewGuid().ToString("N")))
+                [System.IO.File]::WriteAllBytes($plan.StagedPath, $rebuilt)
+            }
             Invoke-ApplyPlans -RomRoot $RomRoot -GameRoot $GameRoot -Plans $plans
         }
     } finally {
@@ -1664,21 +1671,93 @@ function Show-RisingOrder {
     Write-Host "2. 文本应用完成后，运行本工具注入三套繁中字库。"
 }
 
+function Read-InteractiveMode {
+    Write-Host ""
+    Write-Host "Dogma Rising / LegacyDDON 繁中字库（免装 Python）"
+    Write-Host "[1] 兼容性检查 + 注入三套繁中字库（不兼容自动拦截，不改文件）"
+    Write-Host "[2] 仅做 R 服字库兼容性检测（只读预演，不改文件，生成诊断报告）"
+    Write-Host "[3] 校验当前字库 (-Verify)"
+    Write-Host "[4] 一键还原原版 (-Restore)"
+    Write-Host "[Q] 退出"
+    do {
+        $selection = Read-Host "请选择 [1-4/Q]"
+        if ([string]::IsNullOrWhiteSpace($selection)) { return "Q" }
+        $selection = $selection.Trim().ToUpperInvariant()
+        if ($selection -in @("1", "2", "3", "4", "Q")) { return $selection }
+        Write-Host "无效选项，请输入 1、2、3、4 或 Q。"
+    } while ($true)
+}
+
+function Show-InteractiveOutcome {
+    param([int]$ExitCode, [string]$Mode)
+    Write-Host ""
+    if ($ExitCode -eq 0 -and $Mode -eq "2") {
+        Write-Host "兼容性检测通过！请将 rising_font_compat_report.txt 发给汉化作者，或重新运行并选择 [1] 注入。"
+    } elseif ($ExitCode -eq 0) {
+        Write-Host "操作完成。"
+    } elseif ($ExitCode -eq 2) {
+        Write-Host "============================================================================"
+        Write-Host "检测到字库不兼容，已拦截注入，未修改任何游戏文件！"
+        Write-Host "请将生成的 rising_font_compat_report.txt 发给汉化作者排查。"
+        Write-Host "============================================================================"
+    } else {
+        Write-Host ("操作未完成，退出码 {0}。" -f $ExitCode)
+    }
+}
+
 $exitCode = 0
+$mode = ""
+if ($Interactive) {
+    try { [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding($false) } catch {}
+    try {
+        if (-not [Console]::IsInputRedirected) {
+            [Console]::InputEncoding = New-Object System.Text.UTF8Encoding($false)
+        }
+    } catch {}
+}
+
 try {
+    $activeModes = @($DryRun, $Verify, $Restore) | Where-Object { $_ }
+    if ($activeModes.Count -gt 1) {
+        throw "-DryRun、-Verify、-Restore 不可同时指定。"
+    }
+    if ($ZipPath -and $Download) {
+        throw "-ZipPath 与 -Download 不可同时指定。"
+    }
+    if ($Interactive) {
+        if ($activeModes.Count -gt 0 -or $ForceIncompatible) {
+            throw "-Interactive 不可与 -DryRun、-Verify、-Restore 或 -ForceIncompatible 同时指定。"
+        }
+        $mode = Read-InteractiveMode
+        if ($mode -eq "Q") { exit 0 }
+        $DryRun = $mode -eq "2"
+        $Verify = $mode -eq "3"
+        $Restore = $mode -eq "4"
+    }
+
     $rawPath = $GameDir
     if ([string]::IsNullOrWhiteSpace($rawPath)) {
         $rawPath = Read-Host "请拖入或输入 R 服独立客户端目录，然后按回车"
     }
-    $rawPath = ([string]$rawPath).Trim().Trim('"').TrimEnd('\', '/')
+    if ([string]::IsNullOrWhiteSpace($rawPath)) {
+        throw "未输入客户端目录。"
+    }
+    $rawPath = $rawPath.Trim().Trim('"').TrimEnd('\', '/')
     if ($rawPath -match '^[A-Za-z]:$') {
         $rawPath += '\'
     }
-    if ([string]::IsNullOrWhiteSpace($rawPath) -or -not (Test-Path -LiteralPath $rawPath -PathType Container)) {
+    if ([string]::IsNullOrWhiteSpace($rawPath)) {
+        throw "未输入客户端目录。"
+    }
+    if (-not (Test-Path -LiteralPath $rawPath -PathType Container)) {
         throw "找不到客户端目录：$rawPath"
     }
 
-    $gameRoot = [System.IO.Path]::GetFullPath((Resolve-Path -LiteralPath $rawPath).Path)
+    $resolvedGameDir = Resolve-Path -LiteralPath $rawPath
+    if ($resolvedGameDir.Provider.Name -ne "FileSystem") {
+        throw "客户端目录必须是文件系统路径：$rawPath"
+    }
+    $gameRoot = [System.IO.Path]::GetFullPath($resolvedGameDir.ProviderPath)
     if (-not ($DryRun -or $Verify -or $AllowRevivalDir) -and (Test-IsRevivalDir $gameRoot)) {
         throw "检测到 Revival 目录，已拒绝写入：$gameRoot。请使用独立客户端目录，或明确指定 -AllowRevivalDir。"
     }
@@ -1690,8 +1769,9 @@ try {
 
     if ($Restore) {
         Invoke-RestoreBackups -GameRoot $gameRoot -RomRoot $romRoot
-        $exitCode = 0
     } else {
+        Add-Type -TypeDefinition $csharpSource -ReferencedAssemblies @("System.IO.Compression") -Language CSharp
+        Add-Type -AssemblyName System.IO.Compression.FileSystem
         $packs = Load-FontPacks
         $exitCode = Invoke-ProcessPack -GameRoot $gameRoot -RomRoot $romRoot -Packs $packs
     }
@@ -1699,7 +1779,13 @@ try {
     [Console]::Error.WriteLine("错误：$($_.Exception.Message)")
     $exitCode = 1
 } finally {
-    Show-RisingOrder
+    if ($mode -ne "Q") {
+        if ($Interactive) { Show-InteractiveOutcome -ExitCode $exitCode -Mode $mode }
+        Show-RisingOrder
+        if ($Interactive) {
+            try { [void](Read-Host "按回车键退出") } catch {}
+        }
+    }
 }
 
 exit $exitCode
