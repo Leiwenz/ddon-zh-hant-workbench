@@ -243,6 +243,10 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g
   ```powershell
   python tools\export_upstream_pr.py --repo <DDON-translation路径>
   ```
+- **打包 Nexus Mods 发布件**（输出 4 个纯 ASCII ZIP 及 `SHA256SUMS.txt` 至 `dist/nexus/`，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
+  ```powershell
+  python tools\build_nexus_release.py --version 1.0.0
+  ```
 
 ---
 

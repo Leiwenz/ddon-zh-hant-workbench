@@ -8,3 +8,4 @@ zh-hant-supplement.zip
 Thumbs.db
 *.tmp
 *.bak
+dist/nexus/
