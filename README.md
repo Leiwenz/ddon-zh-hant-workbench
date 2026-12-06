@@ -24,12 +24,13 @@
    https://raw.githubusercontent.com/Leiwenz/DDON-translation/refs/heads/zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv
    ```
 
-2. **无需安装 Python**（Windows 10/11 开箱即用）：直接双击 `R服注入三套字库.cmd`，选择 `[1]`，再拖入包含 `nativePC/rom` 的独立客户端目录即可注入三套繁中字库。若本地没有字库 ZIP，脚本会自动从本仓库 GitHub 下载并缓存；菜单同样提供预演、SHA256 校验和一键还原。
+2. **无需安装 Python**（Windows 10/11 开箱即用）：直接双击 `R服注入三套字库.cmd`（支持单文件单独发给纯 R 服测试者：缺失 `tools\apply_fonts_for_rising.ps1` 或字库 ZIP 时会自动从本仓库 GitHub 下载）。菜单提供 `[1] 兼容性检查 + 注入`、`[2] 仅做 R 服字库兼容性检测（只读）`、`[3] 校验` 与 `[4] 一键还原`。
 
-- **PowerShell 命令行**：`powershell -NoProfile -ExecutionPolicy Bypass -File tools\apply_fonts_for_rising.ps1 -GameDir "D:\Dogma Rising" -DryRun`（去掉 `-DryRun` 即可注入，支持 `-Verify` / `-Restore` / `-ZipPath` / `-Download`）。
-- **Python 命令行（跨平台备选）**：`python tools/apply_fonts_for_rising.py --game-dir "D:\Dogma Rising" --dry-run`（支持 `--verify` / `--restore` / `--zip` / `--download`）。
+- **跨服兼容性拦截与诊断报告**：在修改任何游戏文件前，工具会全量检查清单内 32 个归档的完整性、ARC/ARCC v7 容器格式、目标字体成员、GFD/TEX 头文件参数及 13 张原版伴随字库贴图指纹；如发现任一不兼容项，会立即**零写入拦截**（退出码 `2`）并在同目录生成 `rising_font_compat_report.txt` 供排查。纯 R 服玩家可先选 `[2]` 做只读兼容性测试并回传报告。
+- **PowerShell 命令行**：`powershell -NoProfile -ExecutionPolicy Bypass -File tools\apply_fonts_for_rising.ps1 -GameDir "D:\Dogma Rising" -DryRun`（去掉 `-DryRun` 即可注入，支持 `-Verify` / `-Restore` / `-ZipPath` / `-Download` / `-AllowMissingArchives` / `-ForceIncompatible` / `-ReportPath`）。
+- **Python 命令行（跨平台备选）**：`python tools/apply_fonts_for_rising.py --game-dir "D:\Dogma Rising" --dry-run`（支持 `--verify` / `--restore` / `--zip` / `--download` / `--allow-missing-archives` / `--force-incompatible` / `--report`）。
 
-工具处理清单中客户端实际存在的 ARC/ARCC v7 归档，并列出缺失项。首次写入前的完整归档保存在客户端的 `_zh_font_backup/rom`，后续注入沿用首次备份。还原会核对备份 SHA256，再写回原始归档。检测到 Revival 的目录默认禁止写入。
+工具默认严格校对清单全部 32 个归档并拦截异常（如仅测试部分归档可加 `-AllowMissingArchives` / `--allow-missing-archives`）。首次写入前的完整归档保存在客户端的 `_zh_font_backup/rom`，后续注入沿用首次备份。还原会核对备份 SHA256，再写回原始归档。检测到 Revival 的目录默认禁止写入。
 
 ### Revival 启动器安装步骤
 

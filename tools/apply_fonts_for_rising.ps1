@@ -11,6 +11,9 @@ param(
     [switch]$Verify,
     [switch]$Restore,
     [switch]$AllowRevivalDir,
+    [switch]$AllowMissingArchives,
+    [switch]$ForceIncompatible,
+    [string]$ReportPath = "",
     [switch]$Help
 )
 
@@ -19,20 +22,24 @@ $ErrorActionPreference = "Stop"
 $ZIP_NAME = "DDON_Traditional_Chinese_fonts_mod.zip"
 $ZIP_URL = "https://raw.githubusercontent.com/Leiwenz/ddon-zh-hant-workbench/main/dist/$ZIP_NAME"
 $GMD_URL = "https://raw.githubusercontent.com/Leiwenz/DDON-translation/refs/heads/zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv"
+$script:ResolvedZipSource = ""
 
 function Show-Usage {
     Write-Host "用法："
     Write-Host "  powershell -NoProfile -ExecutionPolicy Bypass -File tools\apply_fonts_for_rising.ps1 [选项]"
     Write-Host ""
     Write-Host "选项："
-    Write-Host "  -GameDir <路径>     独立客户端目录（未指定时交互式提示输入）"
-    Write-Host "  -ZipPath <路径>     指定本地字库 ZIP（也支持 zh-hant-pack.zip）"
-    Write-Host "  -Download           从 GitHub 自动下载最新发布字库 ZIP"
-    Write-Host "  -DryRun             只读预演检查，不改写游戏文件"
-    Write-Host "  -Verify             只读逐个校验字体成员 SHA256"
-    Write-Host "  -Restore            从首次原版备份还原所有已改归档"
-    Write-Host "  -AllowRevivalDir    显式允许向检测到的 Revival 目录写入"
-    Write-Host "  -Help               显示本帮助信息"
+    Write-Host "  -GameDir <路径>       独立客户端目录（未指定时交互式提示输入）"
+    Write-Host "  -ZipPath <路径>       指定本地字库 ZIP（也支持 zh-hant-pack.zip）"
+    Write-Host "  -Download             从 GitHub 自动下载最新发布字库 ZIP"
+    Write-Host "  -DryRun               只读兼容性检测与预演，不改写游戏文件并生成诊断报告"
+    Write-Host "  -Verify               只读逐个校验字体成员 SHA256"
+    Write-Host "  -Restore              从首次原版备份还原所有已改归档"
+    Write-Host "  -AllowRevivalDir      显式允许向检测到的 Revival 目录写入"
+    Write-Host "  -AllowMissingArchives 允许客户端缺少部分清单归档（默认严格拦截）"
+    Write-Host "  -ForceIncompatible    忽略兼容性报错强行写入（危险，仅限排查）"
+    Write-Host "  -ReportPath <路径>    指定兼容性诊断报告输出文件"
+    Write-Host "  -Help                 显示本帮助信息"
 }
 
 if ($Help) {
@@ -228,6 +235,7 @@ namespace DdonRisingFontTool
         public string Magic { get { return _magic; } }
         public ushort Version { get { return _version; } }
         public bool Encrypted { get { return _encrypted; } }
+        public bool IsEncrypted { get { return _encrypted; } }
         public int EntryCount { get { return _entries.Length; } }
 
         private static BlowfishCompat GetCipher()
@@ -309,6 +317,44 @@ namespace DdonRisingFontTool
                 }
                 end = e.End;
             }
+        }
+
+        public int TryFind(string name, uint extHash)
+        {
+            string lookup = name.Replace('/', '\\').ToLowerInvariant();
+            int found = -1;
+            int hits = 0;
+            for (int i = 0; i < _entries.Length; i++)
+            {
+                if (_entries[i].ExtHash == extHash && _entries[i].Name.Replace('/', '\\').ToLowerInvariant() == lookup)
+                {
+                    found = i;
+                    hits++;
+                }
+            }
+            if (hits == 0)
+            {
+                return -1;
+            }
+            if (hits > 1)
+            {
+                return -2;
+            }
+            return found;
+        }
+
+        public string[] ListFontEntries()
+        {
+            List<string> items = new List<string>();
+            for (int i = 0; i < _entries.Length; i++)
+            {
+                ArcEntry e = _entries[i];
+                if (!string.IsNullOrEmpty(e.Name) && e.Name.ToLowerInvariant().Contains("font"))
+                {
+                    items.Add(string.Format("{0} (0x{1:X8}, {2}B)", e.Name, e.ExtHash, e.RawSize));
+                }
+            }
+            return items.ToArray();
         }
 
         public int Find(string name, uint extHash)
@@ -585,6 +631,21 @@ $FONT_SIGNATURES = @{
     [uint32]0x2D462600 = "47464400" # "GFD\0"
     [uint32]0x241F5DEB = "54455800" # "TEX\0"
 }
+$COMPANION_TEX_SHA256 = @{
+    "ui\00_font\ddo_font_jpn_win_01_id_hq" = "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6"
+    "ui\00_font\ddo_font_jpn_win_02_id_hq" = "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb"
+    "ui\00_font\ddo_font_jpn_win_03_id_hq" = "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f"
+    "ui\00_font\ddo_font_jpn_win_04_id_hq" = "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66"
+    "ui\00_font\ddo_font_jpn_win_05_id_hq" = "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900"
+    "ui\00_font\ddo_font_jpn_win_06_id_hq" = "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299"
+    "ui\00_font\ddo_font_jpn_win_07_id_hq" = "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f"
+    "ui\00_font\ddo_font_jpn_win_08_id_hq" = "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac"
+    "ui\00_font\ddo_font_jpn_win_09_id_hq" = "ea300f8170e5420612a87cc85ebf8b07b3ec75867d11c1a1d78aed2a4dd84bb8"
+    "ui\00_font\ddo_font_jpn_01_id_hq"     = "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+    "ui\00_font\ddo_font_jpn_02_id_hq"     = "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+    "ui\00_font\ddo_font_jpn_03_id_hq"     = "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+    "ui\00_font\ddo_font_jpn_04_id_hq"     = "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+}
 $RESERVED_NAMES = [System.Collections.Generic.HashSet[string]]::new(
     [string[]]@("CON","PRN","AUX","NUL","COM1","COM2","COM3","COM4","COM5","COM6","COM7","COM8","COM9","LPT1","LPT2","LPT3","LPT4","LPT5","LPT6","LPT7","LPT8","LPT9"),
     [System.StringComparer]::OrdinalIgnoreCase
@@ -840,6 +901,7 @@ function Load-FontPacks {
             throw "找不到指定的字库 ZIP：$ZipPath"
         }
         $resolvedZip = (Resolve-Path -LiteralPath $ZipPath).Path
+        $script:ResolvedZipSource = $resolvedZip
         Write-Host "字库 ZIP：$resolvedZip"
         return Read-ManifestFromZipFile $resolvedZip
     }
@@ -863,6 +925,7 @@ function Load-FontPacks {
     }
 
     if ($null -ne $foundZip) {
+        $script:ResolvedZipSource = $foundZip
         Write-Host "字库 ZIP：$foundZip"
         return Read-ManifestFromZipFile $foundZip
     }
@@ -883,6 +946,7 @@ function Load-FontPacks {
     }
 
     $packs = Read-ManifestFromZipBytes $zipBytes
+    $script:ResolvedZipSource = $ZIP_URL
     if (-not ($DryRun -or $Verify)) {
         $cachePath = Resolve-ConfinedPath $PSScriptRoot "cache/$ZIP_NAME"
         Write-AtomicBytes -TargetPath $cachePath -Bytes $zipBytes
@@ -1103,14 +1167,207 @@ function Invoke-RestoreBackups {
     }
 }
 
+function Parse-GfdHeader {
+    param([byte[]]$Data)
+    if ($null -eq $Data -or $Data.Length -lt 84) {
+        return @{ Ok = $false; Error = ("GFD 文件长度不足（{0} 字节）" -f $(if ($null -eq $Data) { 0 } else { $Data.Length })) }
+    }
+    $magic = [System.Text.Encoding]::ASCII.GetString($Data, 0, 4)
+    if ($magic -ne "GFD`0") {
+        return @{ Ok = $false; Error = ("GFD 魔数无效：{0}" -f (([System.BitConverter]::ToString($Data, 0, 4)).Replace("-", "").ToLowerInvariant())) }
+    }
+    $ver = [System.BitConverter]::ToUInt32($Data, 4)
+    $unk1 = [System.BitConverter]::ToUInt32($Data, 8)
+    $typ = [System.BitConverter]::ToUInt32($Data, 12)
+    $unk2 = [System.BitConverter]::ToUInt32($Data, 16)
+    $fontSize = [System.BitConverter]::ToUInt32($Data, 20)
+    $pageCount = [System.BitConverter]::ToUInt32($Data, 24)
+    $glyphCount = [System.BitConverter]::ToUInt32($Data, 28)
+    [int64]$prefixLen = [int64]$Data.Length - ([int64]$glyphCount * 16)
+    if ($glyphCount -eq 0 -or $prefixLen -lt 60 -or $prefixLen -gt $Data.Length) {
+        return @{ Ok = $false; Error = ("GFD 字形表范围无效：GlyphCount={0}, Len={1}" -f $glyphCount, $Data.Length) }
+    }
+
+    $texPrefix = ""
+    $pathLen = [System.BitConverter]::ToUInt32($Data, 56)
+    if ($pathLen -gt 0 -and $pathLen -le 260 -and (60 + [int64]$pathLen) -lt $prefixLen -and $Data[60 + [int]$pathLen] -eq 0) {
+        $validAscii = $true
+        for ($i = 0; $i -lt [int]$pathLen; $i++) {
+            $b = $Data[60 + $i]
+            if ($b -lt 0x20 -or $b -gt 0x7E) {
+                $validAscii = $false
+                break
+            }
+        }
+        if ($validAscii) {
+            $texPrefix = [System.Text.Encoding]::ASCII.GetString($Data, 60, [int]$pathLen)
+        }
+    }
+    if (-not $texPrefix) {
+        $tailText = [System.Text.Encoding]::ASCII.GetString($Data, 32, [int]($prefixLen - 32))
+        $m = [regex]::Matches($tailText, '(?i)ui\\00_font\\[^\x00]+')
+        if ($m.Count -gt 0) {
+            $texPrefix = $m[$m.Count - 1].Value
+        }
+    }
+
+    return @{
+        Ok            = $true
+        Ver           = $ver
+        Unk1          = $unk1
+        Type          = $typ
+        Unk2          = $unk2
+        FontSize      = $fontSize
+        PageCount     = $pageCount
+        GlyphCount    = $glyphCount
+        TexturePrefix = $texPrefix
+    }
+}
+
+function Parse-TexHeader {
+    param([byte[]]$Data)
+    if ($null -eq $Data -or $Data.Length -lt 20) {
+        return @{ Ok = $false; Error = ("TEX 文件长度不足（{0} 字节）" -f $(if ($null -eq $Data) { 0 } else { $Data.Length })) }
+    }
+    $magic = [System.Text.Encoding]::ASCII.GetString($Data, 0, 4)
+    if ($magic -ne "TEX`0") {
+        return @{ Ok = $false; Error = ("TEX 魔数无效：{0}" -f (([System.BitConverter]::ToString($Data, 0, 4)).Replace("-", "").ToLowerInvariant())) }
+    }
+    $hdrHex = ([System.BitConverter]::ToString($Data, 0, 20)).Replace("-", "").ToLowerInvariant()
+    return @{
+        Ok       = $true
+        Length   = $Data.Length
+        Hdr20Hex = $hdrHex
+    }
+}
+
+function Get-ClientFingerprint {
+    param([string]$GameRoot)
+    $ddoExe = Join-Path $GameRoot "DDO.exe"
+    $ddoInfo = "未找到"
+    if ([System.IO.File]::Exists($ddoExe)) {
+        try {
+            $fi = New-Object System.IO.FileInfo($ddoExe)
+            $sha = Get-Sha256Hex ([System.IO.File]::ReadAllBytes($ddoExe))
+            $ddoInfo = ("存在 ({0} 字节, SHA256={1})" -f $fi.Length, $sha)
+        } catch {
+            $ddoInfo = ("存在 (读取失败: {0})" -f $_.Exception.Message)
+        }
+    }
+
+    $markers = New-Object "System.Collections.Generic.List[string]"
+    foreach ($name in @("DogmaRIsing_Launcher.exe", "DogmaRising_Launcher.exe", "ddo_launcher.exe")) {
+        $p = Join-Path $GameRoot $name
+        if ([System.IO.File]::Exists($p)) { $markers.Add($name) }
+    }
+    foreach ($dirName in @("DogmaRising-TextBackup", "_zh_font_backup")) {
+        $dp = Join-Path $GameRoot $dirName
+        if ([System.IO.Directory]::Exists($dp)) { $markers.Add(($dirName + "/")) }
+    }
+    $markerSummary = if ($markers.Count -gt 0) { $markers -join ", " } else { "无" }
+
+    return @{
+        DdoExe  = $ddoInfo
+        Markers = $markerSummary
+    }
+}
+
+function Write-CompatReport {
+    param(
+        [string]$PreferredPath,
+        [string]$GameRoot,
+        [string]$ModeLabel,
+        [int]$TotalManifestArcs,
+        [int]$CheckedArcs,
+        [int]$MissingArcs,
+        [int]$ArccCount,
+        [int]$PlainArcCount,
+        [string[]]$CompatIssues,
+        [object[]]$ArchiveSummaries,
+        [bool]$Blocked
+    )
+
+    $candidates = New-Object "System.Collections.Generic.List[string]"
+    if (-not [string]::IsNullOrWhiteSpace($PreferredPath)) {
+        $candidates.Add($PreferredPath)
+    } else {
+        $repoRoot = Split-Path -Parent $PSScriptRoot
+        $candidates.Add((Join-Path $repoRoot "rising_font_compat_report.txt"))
+    }
+    $candidates.Add((Join-Path $GameRoot "rising_font_compat_report.txt"))
+    if (-not [string]::IsNullOrWhiteSpace($env:TEMP)) {
+        $candidates.Add((Join-Path $env:TEMP "rising_font_compat_report.txt"))
+    }
+
+    $fp = Get-ClientFingerprint $GameRoot
+    $sb = New-Object System.Text.StringBuilder
+    [void]$sb.AppendLine("============================================================")
+    [void]$sb.AppendLine("DDON 跨服繁中字库兼容性诊断报告")
+    [void]$sb.AppendLine("============================================================")
+    [void]$sb.AppendLine(("检测时间：{0}" -f (Get-Date -Format "yyyy-MM-dd HH:mm:ss")))
+    [void]$sb.AppendLine(("运行模式：{0}" -f $ModeLabel))
+    [void]$sb.AppendLine(("客户端目录：{0}" -f $GameRoot))
+    [void]$sb.AppendLine(("字库 ZIP 来源：{0}" -f $script:ResolvedZipSource))
+    [void]$sb.AppendLine(("DDO.exe 指纹：{0}" -f $fp.DdoExe))
+    [void]$sb.AppendLine(("启动器/目录特征：{0}" -f $fp.Markers))
+    [void]$sb.AppendLine("")
+    [void]$sb.AppendLine("--- 检查汇总 ---")
+    [void]$sb.AppendLine(("清单归档总数：{0}" -f $TotalManifestArcs))
+    [void]$sb.AppendLine(("客户端实际存在：{0}" -f $CheckedArcs))
+    [void]$sb.AppendLine(("客户端缺失：{0}" -f $MissingArcs))
+    [void]$sb.AppendLine(("加密 ARCC 归档数：{0}" -f $ArccCount))
+    [void]$sb.AppendLine(("未加密 ARC\0 归档数：{0}" -f $PlainArcCount))
+    [void]$sb.AppendLine(("发现兼容问题数：{0}" -f $CompatIssues.Count))
+    $conclusion = if ($CompatIssues.Count -eq 0) {
+        "PASS 兼容（客户端字体结构与繁中字库包完全一致）"
+    } elseif ($Blocked) {
+        "FAIL 不兼容（已拦截写入，未修改任何游戏文件）"
+    } else {
+        "WARN 不兼容（已使用 -ForceIncompatible 强行继续）"
+    }
+    [void]$sb.AppendLine(("最终结论：{0}" -f $conclusion))
+    [void]$sb.AppendLine("")
+
+    if ($CompatIssues.Count -gt 0) {
+        [void]$sb.AppendLine("--- 不兼容详情 ---")
+        for ($i = 0; $i -lt $CompatIssues.Count; $i++) {
+            [void]$sb.AppendLine(("[{0}] {1}" -f ($i + 1), $CompatIssues[$i]))
+        }
+        [void]$sb.AppendLine("")
+    }
+
+    [void]$sb.AppendLine("--- 逐归档检查明细 ---")
+    foreach ($item in $ArchiveSummaries) {
+        [void]$sb.AppendLine(("- {0} | 状态={1} | 容器={2} | 成员={3} | 详情={4}" -f $item.Relative, $item.Status, $item.Container, $item.EntryCount, $item.Detail))
+    }
+
+    $utf8Bom = New-Object System.Text.UTF8Encoding($true)
+    $content = $sb.ToString()
+    $bytes = $utf8Bom.GetBytes($content)
+    foreach ($candidate in $candidates) {
+        try {
+            $full = [System.IO.Path]::GetFullPath($candidate)
+            Write-AtomicBytes -TargetPath $full -Bytes $bytes
+            return $full
+        } catch {
+            continue
+        }
+    }
+    return $null
+}
+
 function Invoke-ProcessPack {
     param([string]$GameRoot, [string]$RomRoot, $Packs)
     $checked = 0
     $mismatches = 0
     $members = 0
     $changes = 0
+    $arccCount = 0
+    $plainArcCount = 0
     $missing = New-Object "System.Collections.Generic.List[string]"
     $plans = New-Object "System.Collections.Generic.List[object]"
+    $compatIssues = New-Object "System.Collections.Generic.List[string]"
+    $archiveSummaries = New-Object "System.Collections.Generic.List[object]"
 
     try {
         foreach ($kv in $Packs.GetEnumerator()) {
@@ -1119,6 +1376,13 @@ function Invoke-ProcessPack {
             $arcPath = Resolve-ConfinedPath $RomRoot $relative
             if (-not [System.IO.File]::Exists($arcPath)) {
                 $missing.Add($relative)
+                $archiveSummaries.Add(@{
+                    Relative   = $relative
+                    Status     = "MISSING"
+                    Container  = "-"
+                    EntryCount = "-"
+                    Detail     = "客户端不存在此归档"
+                })
                 continue
             }
 
@@ -1126,45 +1390,189 @@ function Invoke-ProcessPack {
             $checked++
             $members += $fonts.Count
 
-            try {
-                $archive = New-Object DdonRisingFontTool.ArcArchive(, $beforeBytes)
-                $replacements = New-Object "System.Collections.Generic.Dictionary[int, byte[]]"
-                foreach ($font in $fonts) {
-                    $num = $archive.Find($font.Name, $font.ExtHash)
-                    $currentSha = Get-Sha256Hex ($archive.Read($num))
-                    if ($Verify) {
+            if ($Verify) {
+                try {
+                    $archive = New-Object DdonRisingFontTool.ArcArchive(, $beforeBytes)
+                    foreach ($font in $fonts) {
+                        $num = $archive.Find($font.Name, $font.ExtHash)
+                        $currentSha = Get-Sha256Hex ($archive.Read($num))
                         $matched = ($currentSha -eq $font.Digest)
                         if (-not $matched) { $mismatches++ }
                         $extra = if ($matched) { "" } else { "，ZIP $($font.Digest)" }
                         $status = if ($matched) { "匹配" } else { "不匹配" }
                         Write-Host ("[{0}] {1} / {2}  {3}{4}" -f $status, $relative, $font.Destination, $currentSha, $extra)
-                    } elseif ($currentSha -ne $font.Digest) {
-                        $replacements[$num] = [byte[]]$font.Data
+                    }
+                } catch {
+                    throw ("{0}：{1}" -f $relative, $_.Exception.Message)
+                }
+                continue
+            }
+
+            $archive = $null
+            try {
+                $archive = New-Object DdonRisingFontTool.ArcArchive(, $beforeBytes)
+            } catch {
+                $msg = "{0}：归档解包失败：{1}" -f $relative, $_.Exception.Message
+                $compatIssues.Add($msg)
+                $archiveSummaries.Add(@{
+                    Relative   = $relative
+                    Status     = "FAIL"
+                    Container  = "INVALID"
+                    EntryCount = "-"
+                    Detail     = $_.Exception.Message
+                })
+                continue
+            }
+
+            $containerLabel = if ($archive.IsEncrypted) { "ARCC v{0}" -f $archive.Version } else { "ARC\0 v{0}" -f $archive.Version }
+            if ($archive.IsEncrypted) { $arccCount++ } else { $plainArcCount++ }
+
+            $arcIssues = New-Object "System.Collections.Generic.List[string]"
+            $arcDetails = New-Object "System.Collections.Generic.List[string]"
+            $replacements = New-Object "System.Collections.Generic.Dictionary[int, byte[]]"
+            $listedFontEntries = $false
+
+            foreach ($font in $fonts) {
+                $num = $archive.TryFind($font.Name, $font.ExtHash)
+                if ($num -lt 0) {
+                    $reason = if ($num -eq -2) { "存在重名成员" } else { "缺失目标字体成员" }
+                    $issue = "{0}：{1} {2}.{3:X8}" -f $relative, $reason, $font.Name, $font.ExtHash
+                    if (-not $listedFontEntries) {
+                        $fontList = $archive.ListFontEntries()
+                        $listText = if ($fontList.Length -gt 0) { $fontList -join "; " } else { "(无含 font 成员)" }
+                        $issue = "{0}；归档内含 font 成员：{1}" -f $issue, $listText
+                        $listedFontEntries = $true
+                    }
+                    $arcIssues.Add($issue)
+                    continue
+                }
+
+                $currentBytes = $null
+                try {
+                    $currentBytes = $archive.Read($num)
+                } catch {
+                    $arcIssues.Add(("{0}：读取成员失败 {1}：{2}" -f $relative, $font.Destination, $_.Exception.Message))
+                    continue
+                }
+
+                $currentSha = Get-Sha256Hex $currentBytes
+                if ($font.ExtHash -eq [uint32]0x2D462600) {
+                    $patchGfd = Parse-GfdHeader $font.Data
+                    $curGfd = Parse-GfdHeader $currentBytes
+                    if (-not $patchGfd.Ok) {
+                        $arcIssues.Add(("{0}：补丁自身 GFD 头异常 ({1})：{2}" -f $relative, $font.Destination, $patchGfd.Error))
+                    } elseif (-not $curGfd.Ok) {
+                        $arcIssues.Add(("{0}：客户端 GFD 解析失败 ({1})：{2}" -f $relative, $font.Destination, $curGfd.Error))
+                    } else {
+                        $diffs = New-Object "System.Collections.Generic.List[string]"
+                        if ($curGfd.Ver -ne $patchGfd.Ver) { $diffs.Add(("ver=0x{0:X8}(预期0x{1:X8})" -f $curGfd.Ver, $patchGfd.Ver)) }
+                        if ($curGfd.Unk1 -ne $patchGfd.Unk1) { $diffs.Add(("unk1={0}(预期{1})" -f $curGfd.Unk1, $patchGfd.Unk1)) }
+                        if ($curGfd.Type -ne $patchGfd.Type) { $diffs.Add(("type={0}(预期{1})" -f $curGfd.Type, $patchGfd.Type)) }
+                        if ($curGfd.Unk2 -ne $patchGfd.Unk2) { $diffs.Add(("unk2={0}(预期{1})" -f $curGfd.Unk2, $patchGfd.Unk2)) }
+                        if ($curGfd.FontSize -ne $patchGfd.FontSize) { $diffs.Add(("font_size={0}(预期{1})" -f $curGfd.FontSize, $patchGfd.FontSize)) }
+                        if ($curGfd.PageCount -ne $patchGfd.PageCount) { $diffs.Add(("page_count={0}(预期{1})" -f $curGfd.PageCount, $patchGfd.PageCount)) }
+                        if ($curGfd.TexturePrefix.ToLowerInvariant() -ne $patchGfd.TexturePrefix.ToLowerInvariant()) {
+                            $diffs.Add(("tex_prefix={0}(预期{1})" -f $curGfd.TexturePrefix, $patchGfd.TexturePrefix))
+                        }
+                        if ($diffs.Count -gt 0) {
+                            $arcIssues.Add(("{0}：GFD 头参数不兼容 ({1})：{2}" -f $relative, $font.Destination, ($diffs -join ", ")))
+                        }
+                        $arcDetails.Add(("GFD(size={0},pages={1},glyphs={2})" -f $curGfd.FontSize, $curGfd.PageCount, $curGfd.GlyphCount))
+
+                        # Check companion texture pages 01 .. PageCount-1
+                        for ($pg = 1; $pg -lt [int]$patchGfd.PageCount; $pg++) {
+                            $compName = "{0}_{1:D2}_ID_HQ" -f $font.Name, $pg
+                            $compIdx = $archive.TryFind($compName, [uint32]0x241F5DEB)
+                            if ($compIdx -lt 0) {
+                                $compReason = if ($compIdx -eq -2) { "重名" } else { "缺失" }
+                                $arcIssues.Add(("{0}：伴随字库贴图页 {1} {2}" -f $relative, $compName, $compReason))
+                                continue
+                            }
+                            try {
+                                $compBytes = $archive.Read($compIdx)
+                                $compSha = Get-Sha256Hex $compBytes
+                                $expectedCompSha = $COMPANION_TEX_SHA256[$compName.ToLowerInvariant()]
+                                if (-not $expectedCompSha) {
+                                    $arcIssues.Add(("{0}：缺少伴随贴图基线记录 {1}" -f $relative, $compName))
+                                } elseif ($compSha -ne $expectedCompSha) {
+                                    $compTex = Parse-TexHeader $compBytes
+                                    $compHdr = if ($compTex.Ok) { "len=$($compTex.Length),hdr20=$($compTex.Hdr20Hex)" } else { "err=$($compTex.Error)" }
+                                    $arcIssues.Add(("{0}：伴随贴图 {1} 与基线不一致（实际 SHA256={2} [{3}]，预期={4}）" -f $relative, $compName, $compSha, $compHdr, $expectedCompSha))
+                                }
+                            } catch {
+                                $arcIssues.Add(("{0}：读取伴随贴图 {1} 失败：{2}" -f $relative, $compName, $_.Exception.Message))
+                            }
+                        }
+                    }
+                } elseif ($font.ExtHash -eq [uint32]0x241F5DEB) {
+                    $patchTex = Parse-TexHeader $font.Data
+                    $curTex = Parse-TexHeader $currentBytes
+                    if (-not $patchTex.Ok) {
+                        $arcIssues.Add(("{0}：补丁自身 TEX 头异常 ({1})：{2}" -f $relative, $font.Destination, $patchTex.Error))
+                    } elseif (-not $curTex.Ok) {
+                        $arcIssues.Add(("{0}：客户端 TEX 解析失败 ({1})：{2}" -f $relative, $font.Destination, $curTex.Error))
+                    } else {
+                        $texDiffs = New-Object "System.Collections.Generic.List[string]"
+                        if ($curTex.Hdr20Hex -ne $patchTex.Hdr20Hex) {
+                            $texDiffs.Add(("hdr20={0}(预期{1})" -f $curTex.Hdr20Hex, $patchTex.Hdr20Hex))
+                        }
+                        if ($curTex.Length -ne $patchTex.Length) {
+                            $texDiffs.Add(("len={0}(预期{1})" -f $curTex.Length, $patchTex.Length))
+                        }
+                        if ($texDiffs.Count -gt 0) {
+                            $arcIssues.Add(("{0}：TEX 头或长度不兼容 ({1})：{2}" -f $relative, $font.Destination, ($texDiffs -join ", ")))
+                        }
+                        $arcDetails.Add(("TEX(len={0})" -f $curTex.Length))
                     }
                 }
 
-                if ($replacements.Count -gt 0) {
-                    $changes += $replacements.Count
-                    $rebuilt = $archive.Rebuild($replacements)
-                    if ($DryRun) {
-                        Write-Host ("[预演] {0}  可替换 {1} 个字体成员" -f $relative, $replacements.Count)
-                    } else {
-                        $parentDir = [System.IO.Path]::GetDirectoryName($arcPath)
-                        $tmpPath = [System.IO.Path]::Combine($parentDir, (".{0}.{1}.tmp" -f [System.IO.Path]::GetFileName($arcPath), [System.Guid]::NewGuid().ToString("N")))
-                        [System.IO.File]::WriteAllBytes($tmpPath, $rebuilt)
-                        $plans.Add(@{
-                            Relative     = $relative
-                            Path         = $arcPath
-                            BeforeSha256 = (Get-Sha256Hex $beforeBytes)
-                            StagedPath   = $tmpPath
-                        })
-                    }
-                } elseif (-not $Verify) {
-                    Write-Host ("[已匹配] {0}" -f $relative)
+                if ($currentSha -ne $font.Digest) {
+                    $replacements[$num] = [byte[]]$font.Data
                 }
-            } catch {
-                throw ("{0}：{1}" -f $relative, $_.Exception.Message)
             }
+
+            foreach ($iss in $arcIssues) {
+                $compatIssues.Add($iss)
+            }
+            $arcStatus = if ($arcIssues.Count -gt 0) { "FAIL" } else { "PASS" }
+            $detailStr = if ($arcIssues.Count -gt 0) {
+                ("{0} 项异常：{1}" -f $arcIssues.Count, ($arcIssues -join " | "))
+            } else {
+                if ($replacements.Count -gt 0) { "{0}; 待替换 {1} 项" -f ($arcDetails -join ", "), $replacements.Count } else { "{0}; 已是最新字库" -f ($arcDetails -join ", ") }
+            }
+            $archiveSummaries.Add(@{
+                Relative   = $relative
+                Status     = $arcStatus
+                Container  = $containerLabel
+                EntryCount = $archive.EntryCount
+                Detail     = $detailStr
+            })
+
+            if ($replacements.Count -gt 0 -and ($arcIssues.Count -eq 0 -or $ForceIncompatible)) {
+                $changes += $replacements.Count
+                $rebuilt = $archive.Rebuild($replacements)
+                if ($DryRun) {
+                    Write-Host ("[预演] {0}  可替换 {1} 个字体成员" -f $relative, $replacements.Count)
+                } else {
+                    $parentDir = [System.IO.Path]::GetDirectoryName($arcPath)
+                    $tmpPath = [System.IO.Path]::Combine($parentDir, (".{0}.{1}.tmp" -f [System.IO.Path]::GetFileName($arcPath), [System.Guid]::NewGuid().ToString("N")))
+                    [System.IO.File]::WriteAllBytes($tmpPath, $rebuilt)
+                    $plans.Add(@{
+                        Relative     = $relative
+                        Path         = $arcPath
+                        BeforeSha256 = (Get-Sha256Hex $beforeBytes)
+                        StagedPath   = $tmpPath
+                    })
+                }
+            } elseif ($arcIssues.Count -eq 0) {
+                Write-Host ("[已匹配] {0}" -f $relative)
+            }
+        }
+
+        if ($Verify) {
+            $summary = "{0}/{1} 个清单归档，{2} 个字体成员" -f $checked, $Packs.Count, $members
+            Write-Host ("校验 {0}，匹配 {1} 个，不匹配 {2} 个。" -f $summary, ($members - $mismatches), $mismatches)
+            return $(if ($mismatches -gt 0) { 1 } else { 0 })
         }
 
         if ($missing.Count -gt 0) {
@@ -1172,10 +1580,62 @@ function Invoke-ProcessPack {
             foreach ($m in $missing) {
                 Write-Host ("  {0}" -f $m)
             }
+            if (-not $AllowMissingArchives) {
+                $compatIssues.Add(("客户端缺失 {0}/{1} 个清单归档（{2}）；请确认完整客户端或传入 -AllowMissingArchives" -f $missing.Count, $Packs.Count, ($missing -join ", ")))
+            }
         }
+
+        if ($checked -eq 0) {
+            $compatIssues.Add("客户端没有任何清单归档，请检查游戏目录")
+        }
+
+        $blockedByCompat = ($compatIssues.Count -gt 0 -and -not $ForceIncompatible)
+        $modeLabel = if ($DryRun) { "仅检测预演 (-DryRun)" } else { "兼容性检查 + 注入" }
+        $writtenReport = $null
+        if ($DryRun -or $compatIssues.Count -gt 0) {
+            $writtenReport = Write-CompatReport `
+                -PreferredPath $ReportPath `
+                -GameRoot $GameRoot `
+                -ModeLabel $modeLabel `
+                -TotalManifestArcs $Packs.Count `
+                -CheckedArcs $checked `
+                -MissingArcs $missing.Count `
+                -ArccCount $arccCount `
+                -PlainArcCount $plainArcCount `
+                -CompatIssues ($compatIssues.ToArray()) `
+                -ArchiveSummaries ($archiveSummaries.ToArray()) `
+                -Blocked $blockedByCompat
+        }
+
+        if ($blockedByCompat) {
+            Write-Host ""
+            Write-Host ("兼容性检查未通过：已检查 {0}/{1} 个归档，发现 {2} 项不兼容问题，已拦截写入，未修改任何游戏文件！" -f $checked, $Packs.Count, $compatIssues.Count)
+            $limit = [Math]::Min(15, $compatIssues.Count)
+            for ($i = 0; $i -lt $limit; $i++) {
+                Write-Host ("  [不兼容 {0}] {1}" -f ($i + 1), $compatIssues[$i])
+            }
+            if ($compatIssues.Count -gt $limit) {
+                Write-Host ("  ... 其余 {0} 项请查看诊断报告" -f ($compatIssues.Count - $limit))
+            }
+            if ($writtenReport) {
+                Write-Host ("诊断报告：{0}" -f $writtenReport)
+            }
+            return 2
+        }
+
         if ($checked -eq 0) {
             throw "客户端没有任何清单归档，请检查游戏目录"
         }
+
+        if ($compatIssues.Count -gt 0 -and $ForceIncompatible) {
+            Write-Host ("警告：已指定 -ForceIncompatible，忽略 {0} 项兼容性报错继续处理可安全写入的归档。" -f $compatIssues.Count)
+            if ($writtenReport) {
+                Write-Host ("诊断报告：{0}" -f $writtenReport)
+            }
+        } elseif ($DryRun -and $writtenReport) {
+            Write-Host ("兼容性检查通过，诊断报告已生成：{0}" -f $writtenReport)
+        }
+
         if ($plans.Count -gt 0) {
             Invoke-ApplyPlans -RomRoot $RomRoot -GameRoot $GameRoot -Plans $plans
         }
@@ -1188,14 +1648,12 @@ function Invoke-ProcessPack {
     }
 
     $summary = "{0}/{1} 个清单归档，{2} 个字体成员" -f $checked, $Packs.Count, $members
-    if ($Verify) {
-        Write-Host ("校验 {0}，匹配 {1} 个，不匹配 {2} 个。" -f $summary, ($members - $mismatches), $mismatches)
-    } elseif ($DryRun) {
+    if ($DryRun) {
         Write-Host ("预演 {0}，可替换 {1} 个。" -f $summary, $changes)
     } else {
         Write-Host ("处理 {0}，已替换 {1} 个。" -f $summary, $changes)
     }
-    return $(if ($mismatches -gt 0) { 1 } else { 0 })
+    return 0
 }
 
 function Show-RisingOrder {

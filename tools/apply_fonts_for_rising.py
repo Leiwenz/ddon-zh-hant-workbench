@@ -37,6 +37,22 @@ GMD_URL = (
     "zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv"
 )
 SCRIPT_DIR = Path(__file__).resolve().parent
+COMPANION_TEX_SHA256 = {
+    r"ui\00_font\ddo_font_jpn_win_01_id_hq": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6",
+    r"ui\00_font\ddo_font_jpn_win_02_id_hq": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb",
+    r"ui\00_font\ddo_font_jpn_win_03_id_hq": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f",
+    r"ui\00_font\ddo_font_jpn_win_04_id_hq": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66",
+    r"ui\00_font\ddo_font_jpn_win_05_id_hq": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900",
+    r"ui\00_font\ddo_font_jpn_win_06_id_hq": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299",
+    r"ui\00_font\ddo_font_jpn_win_07_id_hq": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f",
+    r"ui\00_font\ddo_font_jpn_win_08_id_hq": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac",
+    r"ui\00_font\ddo_font_jpn_win_09_id_hq": "ea300f8170e5420612a87cc85ebf8b07b3ec75867d11c1a1d78aed2a4dd84bb8",
+    r"ui\00_font\ddo_font_jpn_01_id_hq": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0",
+    r"ui\00_font\ddo_font_jpn_02_id_hq": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4",
+    r"ui\00_font\ddo_font_jpn_03_id_hq": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2",
+    r"ui\00_font\ddo_font_jpn_04_id_hq": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315",
+}
+_RESOLVED_ZIP_SOURCE = ""
 
 # Blowfish's initial P-array and four S-boxes, from the hexadecimal digits of pi.
 # https://www.schneier.com/academic/blowfish/
@@ -264,6 +280,26 @@ class ArcArchive:
                 raise ValueError(f"ARCC 成员长度未按 8 字节对齐：{entry.name}")
             end = entry.end
 
+    def try_find(self, name: str, ext_hash: int) -> int:
+        lookup_name = name.replace("/", "\\").casefold()
+        matches = [
+            number for number, entry in enumerate(self.entries)
+            if entry.ext_hash == ext_hash
+            and entry.name.replace("/", "\\").casefold() == lookup_name
+        ]
+        if not matches:
+            return -1
+        if len(matches) > 1:
+            return -2
+        return matches[0]
+
+    def list_font_entries(self) -> list[str]:
+        return [
+            f"{entry.name} (0x{entry.ext_hash:08X}, {entry.raw_size}B)"
+            for entry in self.entries
+            if "font" in entry.name.lower()
+        ]
+
     def find(self, name: str, ext_hash: int) -> int:
         lookup_name = name.replace("/", "\\").casefold()
         matches = [
@@ -447,10 +483,12 @@ def atomic_write(target: Path, data: bytes) -> None:
 
 
 def load_pack(args) -> dict[str, list[Font]]:
+    global _RESOLVED_ZIP_SOURCE
     if args.download:
         with urlopen(ZIP_URL, timeout=60) as response:
             data = response.read()
         packs = read_manifest(BytesIO(data))
+        _RESOLVED_ZIP_SOURCE = ZIP_URL
         if not (args.dry_run or args.verify):
             cache = confined(SCRIPT_DIR, f"cache/{ZIP_NAME}")
             cache.parent.mkdir(parents=True, exist_ok=True)
@@ -472,6 +510,7 @@ def load_pack(args) -> dict[str, list[Font]]:
         path = next((candidate for candidate in candidates if candidate.is_file()), None)
         if path is None:
             raise ValueError(f"未找到 {ZIP_NAME}，请使用 --zip 指定文件或传入 --download")
+    _RESOLVED_ZIP_SOURCE = str(path.resolve())
     print(f"字库 ZIP：{path}")
     return read_manifest(path)
 
@@ -591,10 +630,148 @@ def restore(game: Path, rom: Path) -> None:
         print(f"已还原 {len(staged)} 个归档。")
 
 
+def parse_gfd_header(data: bytes) -> dict:
+    if len(data) < 84:
+        return {"ok": False, "error": f"GFD 文件长度不足（{len(data)} 字节）"}
+    if data[:4] != b"GFD\x00":
+        return {"ok": False, "error": f"GFD 魔数无效：{data[:4].hex()}"}
+    ver, unk1, typ, unk2, font_size, page_count, glyph_count = struct.unpack_from("<7I", data, 4)
+    prefix_len = len(data) - glyph_count * 16
+    if glyph_count == 0 or prefix_len < 60 or prefix_len > len(data):
+        return {"ok": False, "error": f"GFD 字形表范围无效：GlyphCount={glyph_count}, Len={len(data)}"}
+
+    tex_prefix = ""
+    path_len = struct.unpack_from("<I", data, 56)[0]
+    if 0 < path_len <= 260 and 60 + path_len < prefix_len and data[60 + path_len] == 0:
+        raw_path = data[60:60 + path_len]
+        if all(0x20 <= b <= 0x7E for b in raw_path):
+            tex_prefix = raw_path.decode("ascii")
+    if not tex_prefix:
+        tail = data[32:prefix_len].decode("ascii", errors="ignore")
+        matches = re.findall(r"ui\\00_font\\[^\x00]+", tail, flags=re.IGNORECASE)
+        if matches:
+            tex_prefix = matches[-1]
+    return {
+        "ok": True,
+        "ver": ver,
+        "unk1": unk1,
+        "type": typ,
+        "unk2": unk2,
+        "font_size": font_size,
+        "page_count": page_count,
+        "glyph_count": glyph_count,
+        "texture_prefix": tex_prefix,
+    }
+
+
+def parse_tex_header(data: bytes) -> dict:
+    if len(data) < 20:
+        return {"ok": False, "error": f"TEX 文件长度不足（{len(data)} 字节）"}
+    if data[:4] != b"TEX\x00":
+        return {"ok": False, "error": f"TEX 魔数无效：{data[:4].hex()}"}
+    return {"ok": True, "length": len(data), "hdr20_hex": data[:20].hex()}
+
+
+def client_fingerprint(game: Path) -> tuple[str, str]:
+    ddo_exe = game / "DDO.exe"
+    if ddo_exe.is_file():
+        try:
+            raw = ddo_exe.read_bytes()
+            ddo_info = f"存在 ({len(raw)} 字节, SHA256={sha256(raw).hexdigest()})"
+        except OSError as exc:
+            ddo_info = f"存在 (读取失败: {exc})"
+    else:
+        ddo_info = "未找到"
+
+    markers = []
+    for name in ("DogmaRIsing_Launcher.exe", "DogmaRising_Launcher.exe", "ddo_launcher.exe"):
+        if (game / name).is_file():
+            markers.append(name)
+    for dname in ("DogmaRising-TextBackup", "_zh_font_backup"):
+        if (game / dname).is_dir():
+            markers.append(dname + "/")
+    return ddo_info, (", ".join(markers) if markers else "无")
+
+
+def write_compat_report(
+    preferred_path: Path | None,
+    game: Path,
+    mode_label: str,
+    total_arcs: int,
+    checked_arcs: int,
+    missing_arcs: int,
+    arcc_count: int,
+    plain_count: int,
+    compat_issues: list[str],
+    archive_summaries: list[dict],
+    blocked: bool,
+) -> Path | None:
+    candidates: list[Path] = []
+    if preferred_path is not None:
+        candidates.append(preferred_path)
+    else:
+        candidates.append(SCRIPT_DIR.parent / "rising_font_compat_report.txt")
+    candidates.append(game / "rising_font_compat_report.txt")
+    candidates.append(Path(tempfile.gettempdir()) / "rising_font_compat_report.txt")
+
+    ddo_info, marker_info = client_fingerprint(game)
+    conclusion = (
+        "PASS 兼容（客户端字体结构与繁中字库包完全一致）"
+        if not compat_issues
+        else ("FAIL 不兼容（已拦截写入，未修改任何游戏文件）" if blocked else "WARN 不兼容（已使用 --force-incompatible 强行继续）")
+    )
+    lines = [
+        "============================================================",
+        "DDON 跨服繁中字库兼容性诊断报告",
+        "============================================================",
+        f"检测时间：{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
+        f"运行模式：{mode_label}",
+        f"客户端目录：{game}",
+        f"字库 ZIP 来源：{_RESOLVED_ZIP_SOURCE}",
+        f"DDO.exe 指纹：{ddo_info}",
+        f"启动器/目录特征：{marker_info}",
+        "",
+        "--- 检查汇总 ---",
+        f"清单归档总数：{total_arcs}",
+        f"客户端实际存在：{checked_arcs}",
+        f"客户端缺失：{missing_arcs}",
+        f"加密 ARCC 归档数：{arcc_count}",
+        f"未加密 ARC\\0 归档数：{plain_count}",
+        f"发现兼容问题数：{len(compat_issues)}",
+        f"最终结论：{conclusion}",
+        "",
+    ]
+    if compat_issues:
+        lines.append("--- 不兼容详情 ---")
+        for idx, issue in enumerate(compat_issues, 1):
+            lines.append(f"[{idx}] {issue}")
+        lines.append("")
+    lines.append("--- 逐归档检查明细 ---")
+    for item in archive_summaries:
+        lines.append(
+            f"- {item['relative']} | 状态={item['status']} | 容器={item['container']} "
+            f"| 成员={item['entry_count']} | 详情={item['detail']}"
+        )
+
+    payload = ("\n".join(lines) + "\n").encode("utf-8-sig")
+    for candidate in candidates:
+        try:
+            full = candidate.expanduser().resolve()
+            atomic_write(full, payload)
+            return full
+        except OSError:
+            continue
+    return None
+
+
 def process_pack(game: Path, rom: Path, packs: dict[str, list[Font]], args) -> int:
     checked = mismatches = members = changes = 0
-    missing = []
-    plans = []
+    arcc_count = plain_count = 0
+    missing: list[str] = []
+    plans: list[PlannedArchive] = []
+    compat_issues: list[str] = []
+    archive_summaries: list[dict] = []
+
     with ExitStack() as stack:
         for relative, fonts in packs.items():
             path = confined(rom, relative)
@@ -602,53 +779,241 @@ def process_pack(game: Path, rom: Path, packs: dict[str, list[Font]], args) -> i
                 before = path.read_bytes()
             except FileNotFoundError:
                 missing.append(relative)
+                archive_summaries.append({
+                    "relative": relative,
+                    "status": "MISSING",
+                    "container": "-",
+                    "entry_count": "-",
+                    "detail": "客户端不存在此归档",
+                })
                 continue
             checked += 1
             members += len(fonts)
-            try:
-                archive = ArcArchive(before)
-                replacements = {}
-                for font in fonts:
-                    number = archive.find(font.name, font.ext_hash)
-                    current = sha256(archive.read(number)).hexdigest()
-                    if args.verify:
+
+            if args.verify:
+                try:
+                    archive = ArcArchive(before)
+                    for font in fonts:
+                        number = archive.find(font.name, font.ext_hash)
+                        current = sha256(archive.read(number)).hexdigest()
                         matched = current == font.digest
                         mismatches += not matched
                         extra = "" if matched else f"，ZIP {font.digest}"
                         status = "匹配" if matched else "不匹配"
                         print(f"[{status}] {relative} / {font.destination}  {current}{extra}")
-                    elif current != font.digest:
-                        replacements[number] = font.data
-                if replacements:
-                    changes += len(replacements)
-                    rebuilt = archive.rebuild(replacements)
-                    if args.dry_run:
-                        print(f"[预演] {relative}  可替换 {len(replacements)} 个字体成员")
-                    else:
-                        staged = stack.enter_context(staged_file(path, rebuilt))
-                        plans.append(PlannedArchive(relative, path, sha256(before).hexdigest(), staged))
-                elif not args.verify:
-                    print(f"[已匹配] {relative}")
+                except ValueError as exc:
+                    raise ValueError(f"{relative}：{exc}") from exc
+                continue
+
+            try:
+                archive = ArcArchive(before)
             except ValueError as exc:
-                raise ValueError(f"{relative}：{exc}") from exc
+                compat_issues.append(f"{relative}：归档解包失败：{exc}")
+                archive_summaries.append({
+                    "relative": relative,
+                    "status": "FAIL",
+                    "container": "INVALID",
+                    "entry_count": "-",
+                    "detail": str(exc),
+                })
+                continue
+
+            container_label = f"ARCC v{archive.version}" if archive.encrypted else f"ARC\\0 v{archive.version}"
+            if archive.encrypted:
+                arcc_count += 1
+            else:
+                plain_count += 1
+
+            arc_issues: list[str] = []
+            arc_details: list[str] = []
+            replacements: dict[int, bytes] = {}
+            listed_fonts = False
+
+            for font in fonts:
+                number = archive.try_find(font.name, font.ext_hash)
+                if number < 0:
+                    reason = "存在重名成员" if number == -2 else "缺失目标字体成员"
+                    issue = f"{relative}：{reason} {font.name}.{font.ext_hash:08X}"
+                    if not listed_fonts:
+                        font_list = archive.list_font_entries()
+                        list_text = "; ".join(font_list) if font_list else "(无含 font 成员)"
+                        issue = f"{issue}；归档内含 font 成员：{list_text}"
+                        listed_fonts = True
+                    arc_issues.append(issue)
+                    continue
+
+                try:
+                    current_bytes = archive.read(number)
+                except ValueError as exc:
+                    arc_issues.append(f"{relative}：读取成员失败 {font.destination}：{exc}")
+                    continue
+
+                current_sha = sha256(current_bytes).hexdigest()
+                if font.ext_hash == 0x2D462600:
+                    patch_gfd = parse_gfd_header(font.data)
+                    cur_gfd = parse_gfd_header(current_bytes)
+                    if not patch_gfd["ok"]:
+                        arc_issues.append(f"{relative}：补丁自身 GFD 头异常 ({font.destination})：{patch_gfd['error']}")
+                    elif not cur_gfd["ok"]:
+                        arc_issues.append(f"{relative}：客户端 GFD 解析失败 ({font.destination})：{cur_gfd['error']}")
+                    else:
+                        diffs = []
+                        if cur_gfd["ver"] != patch_gfd["ver"]:
+                            diffs.append(f"ver=0x{cur_gfd['ver']:08X}(预期0x{patch_gfd['ver']:08X})")
+                        if cur_gfd["unk1"] != patch_gfd["unk1"]:
+                            diffs.append(f"unk1={cur_gfd['unk1']}(预期{patch_gfd['unk1']})")
+                        if cur_gfd["type"] != patch_gfd["type"]:
+                            diffs.append(f"type={cur_gfd['type']}(预期{patch_gfd['type']})")
+                        if cur_gfd["unk2"] != patch_gfd["unk2"]:
+                            diffs.append(f"unk2={cur_gfd['unk2']}(预期{patch_gfd['unk2']})")
+                        if cur_gfd["font_size"] != patch_gfd["font_size"]:
+                            diffs.append(f"font_size={cur_gfd['font_size']}(预期{patch_gfd['font_size']})")
+                        if cur_gfd["page_count"] != patch_gfd["page_count"]:
+                            diffs.append(f"page_count={cur_gfd['page_count']}(预期{patch_gfd['page_count']})")
+                        if cur_gfd["texture_prefix"].casefold() != patch_gfd["texture_prefix"].casefold():
+                            diffs.append(f"tex_prefix={cur_gfd['texture_prefix']}(预期{patch_gfd['texture_prefix']})")
+                        if diffs:
+                            arc_issues.append(f"{relative}：GFD 头参数不兼容 ({font.destination})：{', '.join(diffs)}")
+                        arc_details.append(f"GFD(size={cur_gfd['font_size']},pages={cur_gfd['page_count']},glyphs={cur_gfd['glyph_count']})")
+
+                        for pg in range(1, patch_gfd["page_count"]):
+                            comp_name = f"{font.name}_{pg:02d}_ID_HQ"
+                            comp_idx = archive.try_find(comp_name, 0x241F5DEB)
+                            if comp_idx < 0:
+                                comp_reason = "重名" if comp_idx == -2 else "缺失"
+                                arc_issues.append(f"{relative}：伴随字库贴图页 {comp_name} {comp_reason}")
+                                continue
+                            try:
+                                comp_bytes = archive.read(comp_idx)
+                                comp_sha = sha256(comp_bytes).hexdigest()
+                                expected_comp = COMPANION_TEX_SHA256.get(comp_name.casefold())
+                                if not expected_comp:
+                                    arc_issues.append(f"{relative}：缺少伴随贴图基线记录 {comp_name}")
+                                elif comp_sha != expected_comp:
+                                    comp_tex = parse_tex_header(comp_bytes)
+                                    comp_hdr = (
+                                        f"len={comp_tex['length']},hdr20={comp_tex['hdr20_hex']}"
+                                        if comp_tex["ok"]
+                                        else f"err={comp_tex['error']}"
+                                    )
+                                    arc_issues.append(
+                                        f"{relative}：伴随贴图 {comp_name} 与基线不一致（实际 SHA256={comp_sha} [{comp_hdr}]，预期={expected_comp}）"
+                                    )
+                            except ValueError as exc:
+                                arc_issues.append(f"{relative}：读取伴随贴图 {comp_name} 失败：{exc}")
+                elif font.ext_hash == 0x241F5DEB:
+                    patch_tex = parse_tex_header(font.data)
+                    cur_tex = parse_tex_header(current_bytes)
+                    if not patch_tex["ok"]:
+                        arc_issues.append(f"{relative}：补丁自身 TEX 头异常 ({font.destination})：{patch_tex['error']}")
+                    elif not cur_tex["ok"]:
+                        arc_issues.append(f"{relative}：客户端 TEX 解析失败 ({font.destination})：{cur_tex['error']}")
+                    else:
+                        tex_diffs = []
+                        if cur_tex["hdr20_hex"] != patch_tex["hdr20_hex"]:
+                            tex_diffs.append(f"hdr20={cur_tex['hdr20_hex']}(预期{patch_tex['hdr20_hex']})")
+                        if cur_tex["length"] != patch_tex["length"]:
+                            tex_diffs.append(f"len={cur_tex['length']}(预期{patch_tex['length']})")
+                        if tex_diffs:
+                            arc_issues.append(f"{relative}：TEX 头或长度不兼容 ({font.destination})：{', '.join(tex_diffs)}")
+                        arc_details.append(f"TEX(len={cur_tex['length']})")
+
+                if current_sha != font.digest:
+                    replacements[number] = font.data
+
+            compat_issues.extend(arc_issues)
+            detail_str = (
+                f"{len(arc_issues)} 项异常：{' | '.join(arc_issues)}"
+                if arc_issues
+                else (f"{', '.join(arc_details)}; 待替换 {len(replacements)} 项" if replacements else f"{', '.join(arc_details)}; 已是最新字库")
+            )
+            archive_summaries.append({
+                "relative": relative,
+                "status": "FAIL" if arc_issues else "PASS",
+                "container": container_label,
+                "entry_count": len(archive.entries),
+                "detail": detail_str,
+            })
+
+            if replacements and (not arc_issues or args.force_incompatible):
+                changes += len(replacements)
+                rebuilt = archive.rebuild(replacements)
+                if args.dry_run:
+                    print(f"[预演] {relative}  可替换 {len(replacements)} 个字体成员")
+                else:
+                    staged = stack.enter_context(staged_file(path, rebuilt))
+                    plans.append(PlannedArchive(relative, path, sha256(before).hexdigest(), staged))
+            elif not arc_issues:
+                print(f"[已匹配] {relative}")
+
+        if args.verify:
+            summary = f"{checked}/{len(packs)} 个清单归档，{members} 个字体成员"
+            print(f"校验 {summary}，匹配 {members - mismatches} 个，不匹配 {mismatches} 个。")
+            return int(bool(mismatches))
 
         if missing:
             print(f"客户端未包含以下 {len(missing)} 个清单归档：")
             for relative in missing:
                 print(f"  {relative}")
+            if not args.allow_missing_archives:
+                compat_issues.append(
+                    f"客户端缺失 {len(missing)}/{len(packs)} 个清单归档（{', '.join(missing)}）；"
+                    "请确认完整客户端或传入 --allow-missing-archives"
+                )
+
+        if not checked:
+            compat_issues.append("客户端没有任何清单归档，请检查游戏目录")
+
+        blocked_by_compat = bool(compat_issues and not args.force_incompatible)
+        mode_label = "仅检测预演 (--dry-run)" if args.dry_run else "兼容性检查 + 注入"
+        written_report = None
+        if args.dry_run or compat_issues:
+            written_report = write_compat_report(
+                args.report,
+                game,
+                mode_label,
+                len(packs),
+                checked,
+                len(missing),
+                arcc_count,
+                plain_count,
+                compat_issues,
+                archive_summaries,
+                blocked_by_compat,
+            )
+
+        if blocked_by_compat:
+            print(
+                f"\n兼容性检查未通过：已检查 {checked}/{len(packs)} 个归档，"
+                f"发现 {len(compat_issues)} 项不兼容问题，已拦截写入，未修改任何游戏文件！"
+            )
+            for idx, issue in enumerate(compat_issues[:15], 1):
+                print(f"  [不兼容 {idx}] {issue}")
+            if len(compat_issues) > 15:
+                print(f"  ... 其余 {len(compat_issues) - 15} 项请查看诊断报告")
+            if written_report is not None:
+                print(f"诊断报告：{written_report}")
+            return 2
+
         if not checked:
             raise ValueError("客户端没有任何清单归档，请检查游戏目录")
+
+        if compat_issues and args.force_incompatible:
+            print(f"警告：已指定 --force-incompatible，忽略 {len(compat_issues)} 项兼容性报错继续处理可安全写入的归档。")
+            if written_report is not None:
+                print(f"诊断报告：{written_report}")
+        elif args.dry_run and written_report is not None:
+            print(f"兼容性检查通过，诊断报告已生成：{written_report}")
+
         if plans:
             apply_plans(rom, game, plans)
 
     summary = f"{checked}/{len(packs)} 个清单归档，{members} 个字体成员"
-    if args.verify:
-        print(f"校验 {summary}，匹配 {members - mismatches} 个，不匹配 {mismatches} 个。")
-    elif args.dry_run:
+    if args.dry_run:
         print(f"预演 {summary}，可替换 {changes} 个。")
     else:
         print(f"处理 {summary}，已替换 {changes} 个。")
-    return int(bool(mismatches))
+    return 0
 
 
 def is_revival(game: Path) -> bool:
@@ -679,6 +1044,9 @@ def main(argv=None) -> int:
     mode.add_argument("--verify", action="store_true", help="只读校验字体 SHA256")
     mode.add_argument("--restore", action="store_true", help="从首次备份还原全部归档")
     parser.add_argument("--allow-revival-dir", action="store_true", help="显式允许向检测到的 Revival 目录写入")
+    parser.add_argument("--allow-missing-archives", action="store_true", help="允许客户端缺少部分清单归档（默认严格拦截）")
+    parser.add_argument("--force-incompatible", action="store_true", help="忽略兼容性报错强行写入（危险，仅限排查）")
+    parser.add_argument("--report", type=Path, help="指定兼容性诊断报告输出路径")
     args = parser.parse_args(argv)
 
     try:
