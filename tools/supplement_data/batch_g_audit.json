@@ -1,0 +1,8073 @@
+{
+  "effective_cache_rows": 130119,
+  "effective_cache_identities": 129118,
+  "font_gap_cache_rows_after_prior_batches": 609,
+  "font_gap_identities_after_prior_batches": 602,
+  "font_gap_codepoints_after_prior_batches": 148,
+  "batch_f_groups": 415,
+  "batch_f_identities": 590,
+  "batch_g_groups": 2132,
+  "batch_g_identities": 2954,
+  "batch_g_categories": {
+    "gear_and_names": 850,
+    "mixed_terms": 741,
+    "fragments": 878,
+    "runtime_tokens": 422,
+    "shop_ui": 63
+  },
+  "batch_g_also_fixes_font_gaps": 12,
+  "prior_batch_cleanup": {
+    "batch_b_cleaned_ids": [
+      "B-0110",
+      "B-0156",
+      "B-0188",
+      "B-0336",
+      "B-0338",
+      "B-0341",
+      "B-0378",
+      "B-0414",
+      "B-0421",
+      "B-0436",
+      "B-0706",
+      "B-0716",
+      "B-0881",
+      "B-0948",
+      "B-0973",
+      "B-1136",
+      "B-1167",
+      "B-1175",
+      "B-1179",
+      "B-1181",
+      "B-1186",
+      "B-1187",
+      "B-1188",
+      "B-1203"
+    ],
+    "batch_c_duplicate_reference_ids": [
+      "C-0025",
+      "C-0026",
+      "C-0027",
+      "C-0028",
+      "C-0029"
+    ]
+  },
+  "runtime_and_decorative_repairs": [
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm001.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 18,
+          "before": "〈VALEMNAME〉",
+          "after": "<VAL EMNAME>"
+        },
+        {
+          "offset": 5,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        },
+        {
+          "offset": 31,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm002.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm003.gmd",
+        0,
+        "",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 13,
+          "before": "〈VALEMNAME〉",
+          "after": "<VAL EMNAME>"
+        },
+        {
+          "offset": 2,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        },
+        {
+          "offset": 26,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm003.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm003.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm003.gmd",
+        0,
+        "",
+        12
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm004.gmd",
+        0,
+        "",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 16,
+          "before": "〈VALEMNAME〉",
+          "after": "<VAL EMNAME>"
+        },
+        {
+          "offset": 2,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        },
+        {
+          "offset": 29,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm004.gmd",
+        0,
+        "",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 17,
+          "before": "〈VALEMNAME〉",
+          "after": "<VAL EMNAME>"
+        },
+        {
+          "offset": 0,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        },
+        {
+          "offset": 30,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm004.gmd",
+        0,
+        "",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 10,
+          "before": "〈VAL SPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm004.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm006.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 28,
+          "before": "<VALE MNAME>",
+          "after": "<VAL EMNAME>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm006.gmd",
+        0,
+        "",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "〈VALEMNAME〉",
+          "after": "<VAL EMNAME>"
+        },
+        {
+          "offset": 5,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        },
+        {
+          "offset": 27,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm006.gmd",
+        0,
+        "",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm006.gmd",
+        0,
+        "",
+        12
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm007.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 27,
+          "before": "<VALE MNAME>",
+          "after": "<VAL EMNAME>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm007.gmd",
+        0,
+        "",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "〈VALEMNAME〉",
+          "after": "<VAL EMNAME>"
+        },
+        {
+          "offset": 3,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        },
+        {
+          "offset": 33,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm007.gmd",
+        0,
+        "",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 10,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm008.gmd",
+        0,
+        "",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm008.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 13,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\clankyoten.arc",
+        "ui\\00_message\\pawn\\clan\\ppm008.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 7,
+          "before": "〈VALSPOT〉",
+          "after": "<VAL SPOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n0004.arc",
+        "ui\\00_message\\npc\\base\\n0004.gmd",
+        0,
+        "",
+        192
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n0004.arc",
+        "ui\\00_message\\npc\\base\\n0004.gmd",
+        0,
+        "",
+        201
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n1004.arc",
+        "ui\\00_message\\npc\\base\\n1004.gmd",
+        0,
+        "",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 52,
+          "before": "<VALPRICE_PARLOR_GP>",
+          "after": "<VAL PRICE_PARLOR_GP>"
+        },
+        {
+          "offset": 38,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n1004.arc",
+        "ui\\00_message\\npc\\base\\n1004.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 49,
+          "before": "<VALPRICE_PARLOR_GP>",
+          "after": "<VAL PRICE_PARLOR_GP>"
+        },
+        {
+          "offset": 100,
+          "before": "<VALPRICE_PAROLOR_TK>",
+          "after": "<VAL PRICE_PARLOR_TK>"
+        },
+        {
+          "offset": 35,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        },
+        {
+          "offset": 87,
+          "before": "<UNTNTK>",
+          "after": "<UNTN TK>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n1004.arc",
+        "ui\\00_message\\npc\\base\\n1004.gmd",
+        0,
+        "",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 40,
+          "before": "<VALPRICE_REBORN_GP>",
+          "after": "<VAL PRICE_REBORN_GP>"
+        },
+        {
+          "offset": 26,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n1004.arc",
+        "ui\\00_message\\npc\\base\\n1004.gmd",
+        0,
+        "",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 58,
+          "before": "<VALPRICE_REBORN_GP>",
+          "after": "<VAL PRICE_REBORN_GP>"
+        },
+        {
+          "offset": 109,
+          "before": "<VALPRICE_REBRN_TK>",
+          "after": "<VAL PRICE_REBORN_TK>"
+        },
+        {
+          "offset": 44,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        },
+        {
+          "offset": 96,
+          "before": "<UNTNTK>",
+          "after": "<UNTN TK>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n1402.arc",
+        "ui\\00_message\\npc\\base\\n1402.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 17,
+          "before": "〈VALPRICE_INN〉",
+          "after": "<VAL PRICE_INN>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n1901.arc",
+        "ui\\00_message\\npc\\base\\n1901.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 26,
+          "before": "〈VALPRICE_INN〉",
+          "after": "<VAL PRICE_INN>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n2801.arc",
+        "ui\\00_message\\npc\\base\\n2801.gmd",
+        0,
+        "",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "〈VALPRICE_INN〉",
+          "after": "<VAL PRICE_INN>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n3201.arc",
+        "ui\\00_message\\npc\\base\\n3201.gmd",
+        0,
+        "",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 23,
+          "before": "〈VALPRICE_WEAK〉",
+          "after": "<VAL PRICE_WEAK>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n3270.arc",
+        "ui\\00_message\\npc\\base\\n3270.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 50,
+          "before": "<VALPRICE_PARLOR_GP>",
+          "after": "<VAL PRICE_PARLOR_GP>"
+        },
+        {
+          "offset": 36,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n3270.arc",
+        "ui\\00_message\\npc\\base\\n3270.gmd",
+        0,
+        "",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 50,
+          "before": "<VALPRICE_PARLOR_GP>",
+          "after": "<VAL PRICE_PARLOR_GP>"
+        },
+        {
+          "offset": 108,
+          "before": "<VALPRICE_PARLOR_TK>",
+          "after": "<VAL PRICE_PARLOR_TK>"
+        },
+        {
+          "offset": 36,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        },
+        {
+          "offset": 94,
+          "before": "<UNITNTK>",
+          "after": "<UNTN TK>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n3270.arc",
+        "ui\\00_message\\npc\\base\\n3270.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 43,
+          "before": "<VALPRICE_REBORN_GP>",
+          "after": "<VAL PRICE_REBORN_GP>"
+        },
+        {
+          "offset": 29,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n3270.arc",
+        "ui\\00_message\\npc\\base\\n3270.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 49,
+          "before": "<VALPRICE_REBORN_GP>",
+          "after": "<VAL PRICE_REBORN_GP>"
+        },
+        {
+          "offset": 104,
+          "before": "<VALPRICE_REBRN_TK>",
+          "after": "<VAL PRICE_REBORN_TK>"
+        },
+        {
+          "offset": 35,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        },
+        {
+          "offset": 91,
+          "before": "<UNTNTK>",
+          "after": "<UNTN TK>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\npc\\n4509.arc",
+        "ui\\00_message\\npc\\base\\n4509.gmd",
+        0,
+        "",
+        52
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 21,
+          "before": "“SPOT890”",
+          "after": "<SPOT 890>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\pw_talk\\pt_feature9001_persona03.arc",
+        "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona03.gmd",
+        0,
+        "",
+        69
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\pw_talk\\pt_feature9001_persona04.arc",
+        "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona04.gmd",
+        0,
+        "",
+        77
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 9,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\pw_talk\\pt_feature9001_persona04.arc",
+        "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona04.gmd",
+        0,
+        "",
+        78
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        },
+        {
+          "offset": 4,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\pw_talk\\pt_feature9001_persona05.arc",
+        "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona05.gmd",
+        0,
+        "",
+        69
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\pw_talk\\pt_feature9001_persona06.arc",
+        "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona06.gmd",
+        0,
+        "",
+        70
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 19,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        },
+        {
+          "offset": 12,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\pw_talk\\pt_feature9001_persona07.arc",
+        "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona07.gmd",
+        0,
+        "",
+        78
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 21,
+          "before": "〈\nVAL〉",
+          "after": "<VAL>"
+        },
+        {
+          "offset": 12,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\pw_talk\\pt_feature9001_persona08.arc",
+        "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona08.gmd",
+        0,
+        "",
+        69
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\pw_talk\\pt_feature9001_persona08.arc",
+        "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona08.gmd",
+        0,
+        "",
+        77
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10300200.arc",
+        "ui\\00_message\\quest\\q10300200.gmd",
+        0,
+        "",
+        12
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 88,
+          "before": "<COL ff2600〉",
+          "after": "<COL ff2600>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10300201.arc",
+        "ui\\00_message\\quest_info\\q10300201_00.gmd",
+        3,
+        "q10300201_00_3517",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "NPC580",
+          "after": "<NPC 580>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10300202.arc",
+        "ui\\00_message\\quest_info\\q10300202_00.gmd",
+        3,
+        "q10300202_00_3518",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "NPC580",
+          "after": "<NPC 580>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10300203.arc",
+        "ui\\00_message\\quest_info\\q10300203_00.gmd",
+        3,
+        "q10300203_00_3519",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "NPC580",
+          "after": "<NPC 580>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10300300.arc",
+        "ui\\00_message\\quest_info\\q10300300_00.gmd",
+        9,
+        "q10300300_00_3482",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NPC2802",
+          "after": "<NPC 2802>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10300301.arc",
+        "ui\\00_message\\quest_info\\q10300301_00.gmd",
+        7,
+        "q10300301_00_3473",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NPC580",
+          "after": "<NPC 580>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10300500.arc",
+        "ui\\00_message\\quest_info\\q10300500_00.gmd",
+        11,
+        "q10300500_00_3534",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "NPC580",
+          "after": "<NPC 580>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320202.arc",
+        "ui\\00_message\\quest\\q10320202.gmd",
+        0,
+        "",
+        83
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "NPC681",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320300.arc",
+        "ui\\00_message\\quest\\q10320300.gmd",
+        0,
+        "",
+        76
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "【NPC698】",
+          "after": "<NPC 698>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320301.arc",
+        "ui\\00_message\\quest\\q10320301.gmd",
+        0,
+        "",
+        87
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "NPC3273",
+          "after": "<NPC 3273>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320301.arc",
+        "ui\\00_message\\quest\\q10320301.gmd",
+        0,
+        "",
+        122
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈NPC3259〉",
+          "after": "<NPC 3259>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320502.arc",
+        "ui\\00_message\\quest_info\\q10320502_00.gmd",
+        4,
+        "q10320502_00_4499",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "NPC681",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320502.arc",
+        "ui\\00_message\\quest_info\\q10320502_00.gmd",
+        5,
+        "q10320502_00_4500",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "NPC681",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320502.arc",
+        "ui\\00_message\\quest_info\\q10320502_00.gmd",
+        6,
+        "q10320502_00_4501",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "NPC681",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320502.arc",
+        "ui\\00_message\\quest_info\\q10320502_00.gmd",
+        7,
+        "q10320502_00_4502",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "NPC681",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320502.arc",
+        "ui\\00_message\\quest_info\\q10320502_00.gmd",
+        8,
+        "q10320502_00_4503",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "NPC681",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320601.arc",
+        "ui\\00_message\\quest\\q10320601.gmd",
+        0,
+        "",
+        208
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 13,
+          "before": "〈STG473〉",
+          "after": "<STG 473>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320700.arc",
+        "ui\\00_message\\quest\\q10320700.gmd",
+        0,
+        "",
+        34
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "〈NPC691〉",
+          "after": "<NPC 691>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320700.arc",
+        "ui\\00_message\\quest\\q10320700.gmd",
+        0,
+        "",
+        65
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "〈NPC681〉",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320701.arc",
+        "ui\\00_message\\quest\\q10320701.gmd",
+        0,
+        "",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 9,
+          "before": "〈NPC681〉",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320701.arc",
+        "ui\\00_message\\quest_info\\q10320701_00.gmd",
+        1,
+        "q10320701_00_62",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈STG473〉",
+          "after": "<STG 473>"
+        },
+        {
+          "offset": 13,
+          "before": "〈NPC681〉",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320701.arc",
+        "ui\\00_message\\quest_info\\q10320701_00.gmd",
+        13,
+        "q10320701_00_4383",
+        13
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NPC681",
+          "after": "<NPC 681>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10320702.arc",
+        "ui\\00_message\\quest_info\\q10320702_00.gmd",
+        1,
+        "q10320702_00_70",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈STG474〉",
+          "after": "<STG 474>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20005001.arc",
+        "ui\\00_message\\quest_info\\q20005001_00.gmd",
+        2,
+        "q20005001_00_62",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20005006.arc",
+        "ui\\00_message\\quest_info\\q20005006_00.gmd",
+        2,
+        "q20005006_00_229",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20010007.arc",
+        "ui\\00_message\\quest_info\\q20010007_00.gmd",
+        2,
+        "q20010007_00_293",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NAMEAREA",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20025001.arc",
+        "ui\\00_message\\quest_info\\q20025001_00.gmd",
+        2,
+        "q20025001_00_86",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NAMEAREA",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20035004.arc",
+        "ui\\00_message\\quest_info\\q20035004_00.gmd",
+        2,
+        "q20035004_00_104",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20045003.arc",
+        "ui\\00_message\\quest_info\\q20045003_00.gmd",
+        2,
+        "q20045003_00_115",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NAMEAREA",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20055003.arc",
+        "ui\\00_message\\quest_info\\q20055003_00.gmd",
+        2,
+        "q20055003_00_133",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NAMEAREA",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20055005.arc",
+        "ui\\00_message\\quest_info\\q20055005_00.gmd",
+        2,
+        "q20055005_00_255",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20055009.arc",
+        "ui\\00_message\\quest_info\\q20055009_00.gmd",
+        2,
+        "q20055009_00_684",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20065003.arc",
+        "ui\\00_message\\quest_info\\q20065003_00.gmd",
+        2,
+        "q20065003_00_142",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NAMEAREA",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20075005.arc",
+        "ui\\00_message\\quest_info\\q20075005_00.gmd",
+        2,
+        "q20075005_00_163",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20095002.arc",
+        "ui\\00_message\\quest_info\\q20095002_00.gmd",
+        2,
+        "q20095002_00_201",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20095010.arc",
+        "ui\\00_message\\quest_info\\q20095010_00.gmd",
+        2,
+        "q20095010_00_209",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20105000.arc",
+        "ui\\00_message\\quest_info\\q20105000_00.gmd",
+        2,
+        "q20105000_00_152",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NAMEAREA",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q20995002.arc",
+        "ui\\00_message\\quest_info\\q20995002_00.gmd",
+        2,
+        "q20995002_00_273",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NAMEAREA",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21014002.arc",
+        "ui\\00_message\\quest\\q21014002.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 28,
+          "before": "〈STG815〉",
+          "after": "<STG 815>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21014002.arc",
+        "ui\\00_message\\quest\\q21014002.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 38,
+          "before": "〈\nSTG815〉",
+          "after": "<STG 815>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21014008.arc",
+        "ui\\00_message\\quest\\q21014008.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 26,
+          "before": "〈STG814〉",
+          "after": "<STG 814>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21014010.arc",
+        "ui\\00_message\\quest\\q21014010.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "〈STG814〉",
+          "after": "<STG 814>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21014016.arc",
+        "ui\\00_message\\quest_info\\q21014016_00.gmd",
+        2,
+        "q21014016_00_603",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21014017.arc",
+        "ui\\00_message\\quest\\q21014017.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "〈STG818〉",
+          "after": "<STG 818>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21014017.arc",
+        "ui\\00_message\\quest\\q21014017.gmd",
+        0,
+        "",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 10,
+          "before": "〈STG818〉",
+          "after": "<STG 818>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21014018.arc",
+        "ui\\00_message\\quest_info\\q21014018_00.gmd",
+        2,
+        "q21014018_00_605",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21014019.arc",
+        "ui\\00_message\\quest_info\\q21014019_00.gmd",
+        2,
+        "q21014019_00_606",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21015002.arc",
+        "ui\\00_message\\quest\\q21015002.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "〈STG827〉",
+          "after": "<STG 827>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21015002.arc",
+        "ui\\00_message\\quest\\q21015002.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "〈STG827〉",
+          "after": "<STG 827>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21015008.arc",
+        "ui\\00_message\\quest\\q21015008.gmd",
+        0,
+        "",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 46,
+          "before": "〈STG812〉",
+          "after": "<STG 812>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21015008.arc",
+        "ui\\00_message\\quest\\q21015008.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "〈STG812〉",
+          "after": "<STG 812>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21015012.arc",
+        "ui\\00_message\\quest\\q21015012.gmd",
+        0,
+        "",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 13,
+          "before": "〈STG812〉",
+          "after": "<STG 812>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21015014.arc",
+        "ui\\00_message\\quest\\q21015014.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 58,
+          "before": "“\nSTG827”",
+          "after": "<STG 827>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21015016.arc",
+        "ui\\00_message\\quest_info\\q21015016_00.gmd",
+        2,
+        "q21015016_00_631",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21015018.arc",
+        "ui\\00_message\\quest_info\\q21015018_00.gmd",
+        2,
+        "q21015018_00_633",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21015019.arc",
+        "ui\\00_message\\quest_info\\q21015019_00.gmd",
+        2,
+        "q21015019_00_634",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21016002.arc",
+        "ui\\00_message\\quest\\q21016002.gmd",
+        0,
+        "",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 26,
+          "before": "〈STG950〉",
+          "after": "<STG 950>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21016002.arc",
+        "ui\\00_message\\quest\\q21016002.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 21,
+          "before": "〈STG950〉",
+          "after": "<STG 950>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21016005.arc",
+        "ui\\00_message\\quest\\q21016005.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 28,
+          "before": "“ITEM15950”",
+          "after": "<ITEM 15950>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21016009.arc",
+        "ui\\00_message\\quest\\q21016009.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "〈STG951〉",
+          "after": "<STG 951>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21016009.arc",
+        "ui\\00_message\\quest\\q21016009.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "〈STG951〉",
+          "after": "<STG 951>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21016015.arc",
+        "ui\\00_message\\quest\\q21016015.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "〈SPOT936〉",
+          "after": "<SPOT 936>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21016016.arc",
+        "ui\\00_message\\quest_info\\q21016016_00.gmd",
+        2,
+        "q21016016_00_622",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21016017.arc",
+        "ui\\00_message\\quest\\q21016017.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "〈STG952〉",
+          "after": "<STG 952>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017003.arc",
+        "ui\\00_message\\quest\\q21017003.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 10,
+          "before": "〈STG865〉",
+          "after": "<STG 865>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017004.arc",
+        "ui\\00_message\\quest\\q21017004.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 10,
+          "before": "〈STG863〉",
+          "after": "<STG 863>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017004.arc",
+        "ui\\00_message\\quest\\q21017004.gmd",
+        0,
+        "",
+        12
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 9,
+          "before": "〈STG863〉",
+          "after": "<STG 863>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017006.arc",
+        "ui\\00_message\\quest\\q21017006.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 27,
+          "before": "“ITEM15955”",
+          "after": "<ITEM 15955>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017006.arc",
+        "ui\\00_message\\quest\\q21017006.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 27,
+          "before": "“ITEM15955”",
+          "after": "<ITEM 15955>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017010.arc",
+        "ui\\00_message\\quest\\q21017010.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 28,
+          "before": "“STG439”",
+          "after": "<STG 439>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017010.arc",
+        "ui\\00_message\\quest\\q21017010.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 17,
+          "before": "〈STG439〉",
+          "after": "<STG 439>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017015.arc",
+        "ui\\00_message\\quest\\q21017015.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "“STG862”",
+          "after": "<STG 862>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017016.arc",
+        "ui\\00_message\\quest_info\\q21017016_00.gmd",
+        2,
+        "q21017016_00_612",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017018.arc",
+        "ui\\00_message\\quest_info\\q21017018_00.gmd",
+        2,
+        "q21017018_00_614",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017019.arc",
+        "ui\\00_message\\quest_info\\q21017019_00.gmd",
+        2,
+        "q21017019_00_615",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017020.arc",
+        "ui\\00_message\\quest\\q21017020.gmd",
+        0,
+        "",
+        15
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "“STG866”",
+          "after": "<STG 866>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q21017021.arc",
+        "ui\\00_message\\quest\\q21017021.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "〈STG829〉",
+          "after": "<STG 829>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018010.arc",
+        "ui\\00_message\\quest_info\\q22018010_00.gmd",
+        2,
+        "q22018010_00_650",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018012.arc",
+        "ui\\00_message\\quest\\q22018012.gmd",
+        0,
+        "",
+        13
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 45,
+          "before": "<COL ＞",
+          "after": "</COL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018012.arc",
+        "ui\\00_message\\quest\\q22018012.gmd",
+        0,
+        "",
+        23
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 16,
+          "before": "NPC2800",
+          "after": "<NPC 2800>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018012.arc",
+        "ui\\00_message\\quest\\q22018012.gmd",
+        0,
+        "",
+        26
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 16,
+          "before": "NPC2800",
+          "after": "<NPC 2800>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018012.arc",
+        "ui\\00_message\\quest\\q22018012.gmd",
+        0,
+        "",
+        42
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NPC2800",
+          "after": "<NPC 2800>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018012.arc",
+        "ui\\00_message\\quest\\q22018012.gmd",
+        0,
+        "",
+        44
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 16,
+          "before": "NPC2800",
+          "after": "<NPC 2800>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018013.arc",
+        "ui\\00_message\\quest\\q22018013.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 23,
+          "before": "《QDELNAME03》",
+          "after": "<QDEL NAME 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018013.arc",
+        "ui\\00_message\\quest\\q22018013.gmd",
+        0,
+        "",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "<QDELNUM03>",
+          "after": "<QDEL NUM 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018013.arc",
+        "ui\\00_message\\quest\\q22018013.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 23,
+          "before": "《QDELNAME03》",
+          "after": "<QDEL NAME 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018013.arc",
+        "ui\\00_message\\quest\\q22018013.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 20,
+          "before": "<QDELNUM03>",
+          "after": "<QDEL NUM 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018022.arc",
+        "ui\\00_message\\quest\\q22018022.gmd",
+        0,
+        "",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 26,
+          "before": "<QDELNUM07>",
+          "after": "<QDEL NUM 0 7>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018022.arc",
+        "ui\\00_message\\quest\\q22018022.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 17,
+          "before": "<QDELNUM07>",
+          "after": "<QDEL NUM 0 7>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018024.arc",
+        "ui\\00_message\\quest\\q22018024.gmd",
+        0,
+        "",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "〈STG1093〉",
+          "after": "<STG 1093>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018025.arc",
+        "ui\\00_message\\quest_info\\q22018025_00.gmd",
+        2,
+        "q22018025_00_665",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018026.arc",
+        "ui\\00_message\\quest\\q22018026.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "〈QDELNAME03〉",
+          "after": "<QDEL NAME 0 3>"
+        },
+        {
+          "offset": 17,
+          "before": "〈QDELNUM03〉",
+          "after": "<QDEL NUM 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018026.arc",
+        "ui\\00_message\\quest\\q22018026.gmd",
+        0,
+        "",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 19,
+          "before": "<QDELNUM03>",
+          "after": "<QDEL NUM 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018027.arc",
+        "ui\\00_message\\quest\\q22018027.gmd",
+        0,
+        "",
+        23
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018027.arc",
+        "ui\\00_message\\quest\\q22018027.gmd",
+        0,
+        "",
+        29
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018027.arc",
+        "ui\\00_message\\quest\\q22018027.gmd",
+        0,
+        "",
+        33
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018027.arc",
+        "ui\\00_message\\quest\\q22018027.gmd",
+        0,
+        "",
+        35
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "《QDELNAME06>",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018027.arc",
+        "ui\\00_message\\quest\\q22018027.gmd",
+        0,
+        "",
+        41
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "NPC3050",
+          "after": "<NPC 3050>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018027.arc",
+        "ui\\00_message\\quest\\q22018027.gmd",
+        0,
+        "",
+        42
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 35,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018027.arc",
+        "ui\\00_message\\quest\\q22018027.gmd",
+        0,
+        "",
+        44
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 37,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018036.arc",
+        "ui\\00_message\\quest\\q22018036.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 7,
+          "before": "《QDELNAME03》",
+          "after": "<QDEL NAME 0 3>"
+        },
+        {
+          "offset": 46,
+          "before": "<QDELNUM03>",
+          "after": "<QDEL NUM 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018036.arc",
+        "ui\\00_message\\quest\\q22018036.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 21,
+          "before": "<QDELNUM03>",
+          "after": "<QDEL NUM 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018036.arc",
+        "ui\\00_message\\quest\\q22018036.gmd",
+        0,
+        "",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 25,
+          "before": "《QDELNAME03》",
+          "after": "<QDEL NAME 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018036.arc",
+        "ui\\00_message\\quest\\q22018036.gmd",
+        0,
+        "",
+        13
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 13,
+          "before": "《QDELNAME03》",
+          "after": "<QDEL NAME 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018036.arc",
+        "ui\\00_message\\quest\\q22018036.gmd",
+        0,
+        "",
+        14
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "《QDELNAME03》",
+          "after": "<QDEL NAME 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018036.arc",
+        "ui\\00_message\\quest\\q22018036.gmd",
+        0,
+        "",
+        16
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "《QDELNAME03》",
+          "after": "<QDEL NAME 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018036.arc",
+        "ui\\00_message\\quest\\q22018036.gmd",
+        0,
+        "",
+        17
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "〈STG1006〉",
+          "after": "<STG 1006>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018036.arc",
+        "ui\\00_message\\quest\\q22018036.gmd",
+        0,
+        "",
+        18
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "《QDELNAME03》",
+          "after": "<QDEL NAME 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018037.arc",
+        "ui\\00_message\\quest\\q22018037.gmd",
+        0,
+        "",
+        13
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "〈STG1025〉",
+          "after": "<STG 1025>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018039.arc",
+        "ui\\00_message\\quest\\q22018039.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 20,
+          "before": "〈STG1006〉",
+          "after": "<STG 1006>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018040.arc",
+        "ui\\00_message\\quest\\q22018040.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "《QDELNAME03》",
+          "after": "<QDEL NAME 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018041.arc",
+        "ui\\00_message\\quest_info\\q22018041_00.gmd",
+        2,
+        "q22018041_00_693",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018042.arc",
+        "ui\\00_message\\quest_info\\q22018042_00.gmd",
+        2,
+        "q22018042_00_694",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018044.arc",
+        "ui\\00_message\\quest\\q22018044.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "〈STG462〉",
+          "after": "<STG 462>"
+        },
+        {
+          "offset": 19,
+          "before": "〈STG463〉",
+          "after": "<STG 463>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018045.arc",
+        "ui\\00_message\\quest\\q22018045.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 63,
+          "before": "<QDELNUM03>",
+          "after": "<QDEL NUM 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018045.arc",
+        "ui\\00_message\\quest\\q22018045.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 27,
+          "before": "<QDELNUM03>",
+          "after": "<QDEL NUM 0 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018045.arc",
+        "ui\\00_message\\quest\\q22018045.gmd",
+        0,
+        "",
+        12
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 24,
+          "before": "“STG463”",
+          "after": "<STG 463>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018046.arc",
+        "ui\\00_message\\quest\\q22018046.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "《QDELNAME05》",
+          "after": "<QDEL NAME 0 5>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018046.arc",
+        "ui\\00_message\\quest\\q22018046.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "《QDELNAME05》",
+          "after": "<QDEL NAME 0 5>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018046.arc",
+        "ui\\00_message\\quest\\q22018046.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "《QDELNAME05》",
+          "after": "<QDEL NAME 0 5>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018046.arc",
+        "ui\\00_message\\quest\\q22018046.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 17,
+          "before": "<QDELNUM05>",
+          "after": "<QDEL NUM 0 5>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018046.arc",
+        "ui\\00_message\\quest\\q22018046.gmd",
+        0,
+        "",
+        15
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 21,
+          "before": "<QDELNUM05>",
+          "after": "<QDEL NUM 0 5>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 50,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        13
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        14
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "<QDELNUM06>",
+          "after": "<QDEL NUM 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        16
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "<QDELNUM06>",
+          "after": "<QDEL NUM 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        17
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        19
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        24
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 21,
+          "before": "<QDELNUM06>",
+          "after": "<QDEL NUM 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        25
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 57,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        26
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 18,
+          "before": "<QDELNUM06>",
+          "after": "<QDEL NUM 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        30
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 51,
+          "before": "<QDELNUM06>",
+          "after": "<QDEL NUM 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        38
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        39
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 33,
+          "before": "<QDELNUM06>",
+          "after": "<QDEL NUM 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        40
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018047.arc",
+        "ui\\00_message\\quest\\q22018047.gmd",
+        0,
+        "",
+        41
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 33,
+          "before": "<QDELNUM06>",
+          "after": "<QDEL NUM 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q22018055.arc",
+        "ui\\00_message\\quest_info\\q22018055_00.gmd",
+        2,
+        "q22018055_00_708",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "〈NAMEAREA〉",
+          "after": "<NAME AREA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q29300003.arc",
+        "ui\\00_message\\quest_info\\q29300003_00.gmd",
+        4,
+        "q29300003_00_1337",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "〈AREA21〉",
+          "after": "<AREA 21>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000021.arc",
+        "ui\\00_message\\quest_info\\q40000021_00.gmd",
+        1,
+        "q40000021_00_21",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 31,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 39,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000047.arc",
+        "ui\\00_message\\quest_info\\q40000047_00.gmd",
+        1,
+        "q40000047_00_47",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 33,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 78,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000060.arc",
+        "ui\\00_message\\quest_info\\q40000060_00.gmd",
+        0,
+        "q40000060_00_60",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000074.arc",
+        "ui\\00_message\\quest_info\\q40000074_00.gmd",
+        1,
+        "q40000074_00_74",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 55,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000080.arc",
+        "ui\\00_message\\quest_info\\q40000080_00.gmd",
+        0,
+        "q40000080_00_80",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000105.arc",
+        "ui\\00_message\\quest_info\\q40000105_00.gmd",
+        1,
+        "q40000105_00_105",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 18,
+          "before": "〈\nLQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 53,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000112.arc",
+        "ui\\00_message\\quest_info\\q40000112_00.gmd",
+        1,
+        "q40000112_00_112",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000117.arc",
+        "ui\\00_message\\quest_info\\q40000117_00.gmd",
+        1,
+        "q40000117_00_117",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 21,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        },
+        {
+          "offset": 56,
+          "before": "LQVA",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000126.arc",
+        "ui\\00_message\\quest_info\\q40000126_00.gmd",
+        1,
+        "q40000126_00_126",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 24,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000162.arc",
+        "ui\\00_message\\quest_info\\q40000162_00.gmd",
+        1,
+        "q40000162_00_162",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 10,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 34,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000163.arc",
+        "ui\\00_message\\quest_info\\q40000163_00.gmd",
+        1,
+        "q40000163_00_163",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 24,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 31,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000190.arc",
+        "ui\\00_message\\quest_info\\q40000190_00.gmd",
+        1,
+        "q40000190_00_190",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 17,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 52,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000195.arc",
+        "ui\\00_message\\quest_info\\q40000195_00.gmd",
+        1,
+        "q40000195_00_195",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "〈LQIM〉",
+          "after": "<LQIM>"
+        },
+        {
+          "offset": 42,
+          "before": "〈\nLQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000206.arc",
+        "ui\\00_message\\quest_info\\q40000206_00.gmd",
+        1,
+        "q40000206_00_206",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 13,
+          "before": "“LQEM”",
+          "after": "<LQEM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000207.arc",
+        "ui\\00_message\\quest_info\\q40000207_00.gmd",
+        1,
+        "q40000207_00_207",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 16,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 80,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000240.arc",
+        "ui\\00_message\\quest_info\\q40000240_00.gmd",
+        0,
+        "q40000240_00_240",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000249.arc",
+        "ui\\00_message\\quest_info\\q40000249_00.gmd",
+        1,
+        "q40000249_00_249",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 39,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000260.arc",
+        "ui\\00_message\\quest_info\\q40000260_00.gmd",
+        0,
+        "q40000260_00_260",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000264.arc",
+        "ui\\00_message\\quest_info\\q40000264_00.gmd",
+        1,
+        "q40000264_00_264",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 13,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000265.arc",
+        "ui\\00_message\\quest_info\\q40000265_00.gmd",
+        1,
+        "q40000265_00_265",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 42,
+          "before": "〈\nLQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000280.arc",
+        "ui\\00_message\\quest_info\\q40000280_00.gmd",
+        0,
+        "q40000280_00_280",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40000300.arc",
+        "ui\\00_message\\quest_info\\q40000300_00.gmd",
+        0,
+        "q40000300_00_300",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200010.arc",
+        "ui\\00_message\\quest_info\\q40200010_00.gmd",
+        0,
+        "q40200010_00_310",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200012.arc",
+        "ui\\00_message\\quest_info\\q40200012_00.gmd",
+        1,
+        "q40200012_00_312",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200030.arc",
+        "ui\\00_message\\quest_info\\q40200030_00.gmd",
+        0,
+        "q40200030_00_331",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200035.arc",
+        "ui\\00_message\\quest_info\\q40200035_00.gmd",
+        1,
+        "q40200035_00_336",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 32,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        },
+        {
+          "offset": 54,
+          "before": "LQVA",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200047.arc",
+        "ui\\00_message\\quest_info\\q40200047_00.gmd",
+        1,
+        "q40200047_00_385",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 17,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 35,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200050.arc",
+        "ui\\00_message\\quest_info\\q40200050_00.gmd",
+        0,
+        "q40200050_00_388",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200057.arc",
+        "ui\\00_message\\quest_info\\q40200057_00.gmd",
+        1,
+        "q40200057_00_395",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        },
+        {
+          "offset": 57,
+          "before": "LQVA",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200060.arc",
+        "ui\\00_message\\quest_info\\q40200060_00.gmd",
+        0,
+        "q40200060_00_398",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200066.arc",
+        "ui\\00_message\\quest_info\\q40200066_00.gmd",
+        1,
+        "q40200066_00_404",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 19,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200075.arc",
+        "ui\\00_message\\quest_info\\q40200075_00.gmd",
+        1,
+        "q40200075_00_413",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 7,
+          "before": "〈LQIM〉",
+          "after": "<LQIM>"
+        },
+        {
+          "offset": 18,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200080.arc",
+        "ui\\00_message\\quest_info\\q40200080_00.gmd",
+        0,
+        "q40200080_00_418",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200090.arc",
+        "ui\\00_message\\quest_info\\q40200090_00.gmd",
+        0,
+        "q40200090_00_428",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200100.arc",
+        "ui\\00_message\\quest_info\\q40200100_00.gmd",
+        0,
+        "q40200100_00_438",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200103.arc",
+        "ui\\00_message\\quest_info\\q40200103_00.gmd",
+        1,
+        "q40200103_00_441",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 29,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200108.arc",
+        "ui\\00_message\\quest_info\\q40200108_00.gmd",
+        1,
+        "q40200108_00_446",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 43,
+          "before": "LQVA",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200114.arc",
+        "ui\\00_message\\quest_info\\q40200114_00.gmd",
+        1,
+        "q40200114_00_452",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        },
+        {
+          "offset": 42,
+          "before": "LQVA",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200117.arc",
+        "ui\\00_message\\quest_info\\q40200117_00.gmd",
+        1,
+        "q40200117_00_455",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 56,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200120.arc",
+        "ui\\00_message\\quest_info\\q40200120_00.gmd",
+        0,
+        "q40200120_00_458",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200122.arc",
+        "ui\\00_message\\quest_info\\q40200122_00.gmd",
+        1,
+        "q40200122_00_460",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 13,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200123.arc",
+        "ui\\00_message\\quest_info\\q40200123_00.gmd",
+        1,
+        "q40200123_00_461",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 9,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 27,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200130.arc",
+        "ui\\00_message\\quest_info\\q40200130_00.gmd",
+        0,
+        "q40200130_00_468",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200134.arc",
+        "ui\\00_message\\quest_info\\q40200134_00.gmd",
+        1,
+        "q40200134_00_472",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 22,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200140.arc",
+        "ui\\00_message\\quest_info\\q40200140_00.gmd",
+        0,
+        "q40200140_00_478",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40200147.arc",
+        "ui\\00_message\\quest_info\\q40200147_00.gmd",
+        1,
+        "q40200147_00_485",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 58,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300001.arc",
+        "ui\\00_message\\quest_info\\q40300001_00.gmd",
+        1,
+        "q40300001_00_539",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 10,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 31,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300009.arc",
+        "ui\\00_message\\quest_info\\q40300009_00.gmd",
+        1,
+        "q40300009_00_547",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        },
+        {
+          "offset": 22,
+          "before": "〈\nLQEM〉",
+          "after": "<LQEM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300020.arc",
+        "ui\\00_message\\quest_info\\q40300020_00.gmd",
+        1,
+        "q40300020_00_558",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 48,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300023.arc",
+        "ui\\00_message\\quest_info\\q40300023_00.gmd",
+        1,
+        "q40300023_00_562",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 52,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300030.arc",
+        "ui\\00_message\\quest_info\\q40300030_00.gmd",
+        0,
+        "q40300030_00_569",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300035.arc",
+        "ui\\00_message\\quest_info\\q40300035_00.gmd",
+        1,
+        "q40300035_00_574",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 20,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        },
+        {
+          "offset": 44,
+          "before": "LQVA",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300053.arc",
+        "ui\\00_message\\quest_info\\q40300053_00.gmd",
+        1,
+        "q40300053_00_601",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300061.arc",
+        "ui\\00_message\\quest_info\\q40300061_00.gmd",
+        1,
+        "q40300061_00_609",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 18,
+          "before": "〈\nLQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 58,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300065.arc",
+        "ui\\00_message\\quest_info\\q40300065_00.gmd",
+        1,
+        "q40300065_00_613",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 63,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        },
+        {
+          "offset": 74,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300080.arc",
+        "ui\\00_message\\quest_info\\q40300080_00.gmd",
+        0,
+        "q40300080_00_628",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300100.arc",
+        "ui\\00_message\\quest_info\\q40300100_00.gmd",
+        1,
+        "q40300100_00_629",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 7,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 26,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300104.arc",
+        "ui\\00_message\\quest_info\\q40300104_00.gmd",
+        1,
+        "q40300104_00_633",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 34,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300109.arc",
+        "ui\\00_message\\quest_info\\q40300109_00.gmd",
+        0,
+        "q40300109_00_638",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<AreaOrder>",
+          "after": "〈區域委託〉"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300109.arc",
+        "ui\\00_message\\quest_info\\q40300109_00.gmd",
+        1,
+        "q40300109_00_638",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 56,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 64,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300113.arc",
+        "ui\\00_message\\quest_info\\q40300113_00.gmd",
+        1,
+        "q40300113_00_642",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 26,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300116.arc",
+        "ui\\00_message\\quest_info\\q40300116_00.gmd",
+        1,
+        "q40300116_00_645",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 42,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        },
+        {
+          "offset": 49,
+          "before": "LQVA",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300128.arc",
+        "ui\\00_message\\quest_info\\q40300128_00.gmd",
+        1,
+        "q40300128_00_657",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 47,
+          "before": "〈LQEM〉",
+          "after": "<LQEM>"
+        },
+        {
+          "offset": 65,
+          "before": "〈LQVA〉",
+          "after": "<LQVA>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q40300139.arc",
+        "ui\\00_message\\quest_info\\q40300139_00.gmd",
+        1,
+        "q40300139_00_668",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 46,
+          "before": "LQIM",
+          "after": "<LQIM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000001.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000001.gmd",
+        0,
+        "",
+        14
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 44,
+          "before": "<ICONUI_DECIDE>",
+          "after": "<ICON UI_DECIDE>"
+        },
+        {
+          "offset": 61,
+          "before": "<ICONUI_CANCEL>",
+          "after": "<ICON UI_CANCEL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000005.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000005.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 25,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000005.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000005.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 26,
+          "before": "<ICONSTG_JUMP>",
+          "after": "<ICON STG_JUMP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000007.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000007.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 36,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        },
+        {
+          "offset": 23,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000007.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000007.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 37,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        },
+        {
+          "offset": 24,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000007.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000007.gmd",
+        0,
+        "",
+        14
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 63,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        },
+        {
+          "offset": 51,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000008.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000008.gmd",
+        0,
+        "",
+        12
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 24,
+          "before": "<ICONPAD_L3>",
+          "after": "<ICON PAD_L3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000008.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000008.gmd",
+        0,
+        "",
+        15
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 36,
+          "before": "<ICONPAD_L3>",
+          "after": "<ICON PAD_L3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000008.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000008.gmd",
+        0,
+        "",
+        19
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 33,
+          "before": "<ICONPAD_R3>",
+          "after": "<ICON PAD_R3>"
+        },
+        {
+          "offset": 4,
+          "before": "<ICONPAD_R3>",
+          "after": "<ICON PAD_R3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000009.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000009.gmd",
+        0,
+        "",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 36,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        },
+        {
+          "offset": 23,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000009.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000009.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 37,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        },
+        {
+          "offset": 24,
+          "before": "<STG _SHOT>",
+          "after": "<STG_SHOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000010.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000010.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 46,
+          "before": "<ICONSTG_JUMP>",
+          "after": "<ICON STG_JUMP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000010.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000010.gmd",
+        0,
+        "",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 45,
+          "before": "<ICONSTG_JUMP>",
+          "after": "<ICON STG_JUMP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000017.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000017.gmd",
+        0,
+        "",
+        14
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 44,
+          "before": "<ICONUI_DECIDE>",
+          "after": "<ICON UI_DECIDE>"
+        },
+        {
+          "offset": 61,
+          "before": "<ICONUI_CANCEL>",
+          "after": "<ICON UI_CANCEL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000018.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000018.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 44,
+          "before": "<ICONUI_DECIDE>",
+          "after": "<ICON UI_DECIDE>"
+        },
+        {
+          "offset": 61,
+          "before": "<ICONUI_CANCEL>",
+          "after": "<ICON UI_CANCEL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60000019.arc",
+        "ui\\00_message\\examine_message\\quest\\quest_examine_q60000019.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 44,
+          "before": "<ICONUI_DECIDE>",
+          "after": "<ICON UI_DECIDE>"
+        },
+        {
+          "offset": 61,
+          "before": "<ICONUI_CANCEL>",
+          "after": "<ICON UI_CANCEL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60200021.arc",
+        "ui\\00_message\\quest\\q60200021.gmd",
+        0,
+        "",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 13,
+          "before": "<LittleFrost>",
+          "after": "《小霜》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60200021.arc",
+        "ui\\00_message\\quest\\q60200021.gmd",
+        0,
+        "",
+        19
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "<LittleFrost>",
+          "after": "《小霜》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60214002.arc",
+        "ui\\00_message\\quest\\q60214002.gmd",
+        0,
+        "",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 16,
+          "before": "〈STG815〉",
+          "after": "<STG 815>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60214002.arc",
+        "ui\\00_message\\quest\\q60214002.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "〈STG815〉",
+          "after": "<STG 815>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60215003.arc",
+        "ui\\00_message\\quest\\q60215003.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 44,
+          "before": "【NPC2556】",
+          "after": "<NPC 2556>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60215003.arc",
+        "ui\\00_message\\quest\\q60215003.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 44,
+          "before": "【NPC2556】",
+          "after": "<NPC 2556>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60215005.arc",
+        "ui\\00_message\\quest\\q60215005.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "〈SPOT923〉",
+          "after": "<SPOT 923>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60215006.arc",
+        "ui\\00_message\\quest_info\\q60215006_00.gmd",
+        5,
+        "q60215006_00_2537",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NPC531",
+          "after": "<NPC 531>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60217000.arc",
+        "ui\\00_message\\quest\\q60217000.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "“SPOT946”",
+          "after": "<SPOT 946>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60217003.arc",
+        "ui\\00_message\\quest\\q60217003.gmd",
+        0,
+        "",
+        18
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 13,
+          "before": "〈SPOT914〉",
+          "after": "<SPOT 914>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300000.arc",
+        "ui\\00_message\\quest\\q60300000.gmd",
+        0,
+        "",
+        21
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 32,
+          "before": "NPC1024",
+          "after": "<NPC 1024>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300001.arc",
+        "ui\\00_message\\quest_info\\q60300001_00.gmd",
+        2,
+        "q60300001_00_3343",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "〈NPC1024〉",
+          "after": "<NPC 1024>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300002.arc",
+        "ui\\00_message\\quest_info\\q60300002_00.gmd",
+        7,
+        "q60300002_00_3453",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈NPC1047〉",
+          "after": "<NPC 1047>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300010.arc",
+        "ui\\00_message\\quest_info\\q60300010_00.gmd",
+        3,
+        "q60300010_00_3367",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "STG211",
+          "after": "<STG 211>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300022.arc",
+        "ui\\00_message\\quest_info\\q60300022_00.gmd",
+        5,
+        "q60300022_00_4316",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "〈STG1150〉",
+          "after": "<STG 1150>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300050.arc",
+        "ui\\00_message\\quest\\q60300050.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "〈STG448〉",
+          "after": "<STG 448>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300060.arc",
+        "ui\\00_message\\quest_info\\q60300060_00.gmd",
+        8,
+        "q60300060_00_3549",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "STG451",
+          "after": "<STG 451>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300062.arc",
+        "ui\\00_message\\quest_info\\q60300062_00.gmd",
+        5,
+        "q60300062_00_3555",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "NPC600",
+          "after": "<NPC 600>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300402.arc",
+        "ui\\00_message\\quest_info\\q60300402_00.gmd",
+        5,
+        "q60300402_00_3262",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300403.arc",
+        "ui\\00_message\\quest_info\\q60300403_00.gmd",
+        5,
+        "q60300403_00_3264",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300404.arc",
+        "ui\\00_message\\quest_info\\q60300404_00.gmd",
+        5,
+        "q60300404_00_3268",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300405.arc",
+        "ui\\00_message\\quest_info\\q60300405_00.gmd",
+        5,
+        "q60300405_00_3270",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300406.arc",
+        "ui\\00_message\\quest_info\\q60300406_00.gmd",
+        5,
+        "q60300406_00_3273",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300407.arc",
+        "ui\\00_message\\quest_info\\q60300407_00.gmd",
+        5,
+        "q60300407_00_3276",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300408.arc",
+        "ui\\00_message\\quest_info\\q60300408_00.gmd",
+        5,
+        "q60300408_00_3280",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300409.arc",
+        "ui\\00_message\\quest_info\\q60300409_00.gmd",
+        5,
+        "q60300409_00_3282",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300410.arc",
+        "ui\\00_message\\quest_info\\q60300410_00.gmd",
+        5,
+        "q60300410_00_3285",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300411.arc",
+        "ui\\00_message\\quest_info\\q60300411_00.gmd",
+        5,
+        "q60300411_00_3288",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60300412.arc",
+        "ui\\00_message\\quest_info\\q60300412_00.gmd",
+        5,
+        "q60300412_00_4175",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "NPC2004",
+          "after": "<NPC 2004>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60318010.arc",
+        "ui\\00_message\\quest\\q60318010.gmd",
+        0,
+        "",
+        14
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "《QDELNAME06》",
+          "after": "<QDEL NAME 0 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60318010.arc",
+        "ui\\00_message\\quest_info\\q60318010_00.gmd",
+        11,
+        "q60318010_00_3241",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NPC2900",
+          "after": "<NPC 2900>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60319004.arc",
+        "ui\\00_message\\quest\\q60319004.gmd",
+        0,
+        "",
+        26
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "〈STG132〉",
+          "after": "<STG 132>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60319004.arc",
+        "ui\\00_message\\quest\\q60319004.gmd",
+        0,
+        "",
+        28
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "〈STG132〉",
+          "after": "<STG 132>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60319011.arc",
+        "ui\\00_message\\quest_info\\q60319011_00.gmd",
+        9,
+        "q60319011_00_3352",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NPC3050",
+          "after": "<NPC 3050>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60320011.arc",
+        "ui\\00_message\\quest_info\\q60320011_00.gmd",
+        4,
+        "q60320011_00_4327",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "NPC3200",
+          "after": "<NPC 3200>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q60321011.arc",
+        "ui\\00_message\\quest_info\\q60321011_00.gmd",
+        4,
+        "q60321011_00_4708",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "NPC4512",
+          "after": "<NPC 4512>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201002.arc",
+        "ui\\00_message\\quest\\q80201002.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 10,
+          "before": "〈STG111〉",
+          "after": "<STG 111>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201003.arc",
+        "ui\\00_message\\quest\\q80201003.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "“SPOT931”",
+          "after": "<SPOT 931>"
+        },
+        {
+          "offset": 5,
+          "before": "“AREA14”",
+          "after": "<AREA 14>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201015.arc",
+        "ui\\00_message\\quest\\q80201015.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "〈SPOT486〉",
+          "after": "<SPOT 486>"
+        },
+        {
+          "offset": 0,
+          "before": "〈AREA1〉",
+          "after": "<AREA 1>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201021.arc",
+        "ui\\00_message\\quest\\q80201021.gmd",
+        0,
+        "",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "“STG401”",
+          "after": "<STG 401>"
+        },
+        {
+          "offset": 7,
+          "before": "“AREA3”",
+          "after": "<AREA 3>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201025.arc",
+        "ui\\00_message\\quest\\q80201025.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 20,
+          "before": "〈SPOT627〉",
+          "after": "<SPOT 627>"
+        },
+        {
+          "offset": 12,
+          "before": "〈AREA4〉",
+          "after": "<AREA 4>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201030.arc",
+        "ui\\00_message\\quest\\q80201030.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 9,
+          "before": "SPOT631",
+          "after": "<SPOT 631>"
+        },
+        {
+          "offset": 1,
+          "before": "AREA6",
+          "after": "<AREA 6>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201032.arc",
+        "ui\\00_message\\quest\\q80201032.gmd",
+        0,
+        "",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 9,
+          "before": "SPOT636",
+          "after": "<SPOT 636>"
+        },
+        {
+          "offset": 1,
+          "before": "AREA7",
+          "after": "<AREA 7>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201033.arc",
+        "ui\\00_message\\quest\\q80201033.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 40,
+          "before": "“SPOT475”",
+          "after": "<SPOT 475>"
+        },
+        {
+          "offset": 24,
+          "before": "“AREA7”",
+          "after": "<AREA 7>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201033.arc",
+        "ui\\00_message\\quest\\q80201033.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 37,
+          "before": "“SPOT475”",
+          "after": "<SPOT 475>"
+        },
+        {
+          "offset": 29,
+          "before": "“AREA7”",
+          "after": "<AREA 7>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201033.arc",
+        "ui\\00_message\\quest\\q80201033.gmd",
+        0,
+        "",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 55,
+          "before": "“SPOT475”",
+          "after": "<SPOT 475>"
+        },
+        {
+          "offset": 17,
+          "before": "“AREA7”",
+          "after": "<AREA 7>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201033.arc",
+        "ui\\00_message\\quest\\q80201033.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 49,
+          "before": "“SPOT475”",
+          "after": "<SPOT 475>"
+        },
+        {
+          "offset": 20,
+          "before": "“AREA7”",
+          "after": "<AREA 7>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201045.arc",
+        "ui\\00_message\\quest\\q80201045.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 23,
+          "before": "“SPOT533”",
+          "after": "<SPOT 533>"
+        },
+        {
+          "offset": 4,
+          "before": "“AREA10”",
+          "after": "<AREA 10>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201047.arc",
+        "ui\\00_message\\quest\\q80201047.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "〈STG418〉",
+          "after": "<STG 418>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201047.arc",
+        "ui\\00_message\\quest\\q80201047.gmd",
+        0,
+        "",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "〈STG418〉",
+          "after": "<STG 418>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201050.arc",
+        "ui\\00_message\\quest\\q80201050.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "STG120",
+          "after": "<STG 120>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201050.arc",
+        "ui\\00_message\\quest\\q80201050.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "〈STG120〉",
+          "after": "<STG 120>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80201050.arc",
+        "ui\\00_message\\quest\\q80201050.gmd",
+        0,
+        "",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈STG120〉",
+          "after": "<STG 120>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301001.arc",
+        "ui\\00_message\\quest\\q80301001.gmd",
+        0,
+        "",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈STG131〉",
+          "after": "<STG 131>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301006.arc",
+        "ui\\00_message\\quest\\q80301006.gmd",
+        0,
+        "",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "STG130",
+          "after": "<STG 130>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301006.arc",
+        "ui\\00_message\\quest\\q80301006.gmd",
+        0,
+        "",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "STG130",
+          "after": "<STG 130>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301006.arc",
+        "ui\\00_message\\quest\\q80301006.gmd",
+        0,
+        "",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "〈STG130〉",
+          "after": "<STG 130>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301006.arc",
+        "ui\\00_message\\quest\\q80301006.gmd",
+        0,
+        "",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈STG130〉",
+          "after": "<STG 130>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301050.arc",
+        "ui\\00_message\\quest\\q80301050.gmd",
+        0,
+        "",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "〈STG448〉",
+          "after": "<STG 448>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301062.arc",
+        "ui\\00_message\\quest\\q80301062.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "〈STG1001〉",
+          "after": "<STG 1001>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301062.arc",
+        "ui\\00_message\\quest_info\\q80301062_00.gmd",
+        5,
+        "q80301062_00_3555",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "NPC600",
+          "after": "<NPC 600>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301070.arc",
+        "ui\\00_message\\quest\\q80301070.gmd",
+        0,
+        "",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 31,
+          "before": "【NPC691】",
+          "after": "<NPC 691>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q80301070.arc",
+        "ui\\00_message\\quest_info\\q80301070_00.gmd",
+        8,
+        "q80301070_00_4420",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "〈STG474〉",
+          "after": "<STG 474>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\custom_skill_data_06.arc",
+        "ui\\00_message\\skill\\custom_skill_command_06.gmd",
+        11,
+        "CUSTOM_SKILL_COMMAND_06_79",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 104,
+          "before": "<KCT OUCH>",
+          "after": "<KC TOUCH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\custom_skill_data_06.arc",
+        "ui\\00_message\\skill\\custom_skill_command_06.gmd",
+        12,
+        "CUSTOM_SKILL_COMMAND_06_137",
+        12
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 38,
+          "before": "<ICONPAD_L2>",
+          "after": "<ICON PAD_L2>"
+        },
+        {
+          "offset": 52,
+          "before": "<ICONPAD_R2>",
+          "after": "<ICON PAD_R2>"
+        },
+        {
+          "offset": 79,
+          "before": "<KCT OUCH>",
+          "after": "<KC TOUCH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_03.arc",
+        "ui\\00_message\\skill\\normal_skill_command_03.gmd",
+        9,
+        "NORMAL_SKILL_COMMAND_03_49",
+        9
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 21,
+          "before": "<KCT OUCH>",
+          "after": "<KC TOUCH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_04.arc",
+        "ui\\00_message\\skill\\normal_skill_info_04.gmd",
+        3,
+        "NORMAL_SKILL_INFO_04_64",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 55,
+          "before": "<SaintOrax>",
+          "after": "《聖光靈氣EX》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_05.arc",
+        "ui\\00_message\\skill\\normal_skill_info_05.gmd",
+        2,
+        "NORMAL_SKILL_INFO_05_72",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 64,
+          "before": "<PentaElementChange>",
+          "after": "《五屬性變換》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_09.arc",
+        "ui\\00_message\\skill\\normal_skill_command_09.gmd",
+        7,
+        "NORMAL_SKILL_COMMAND_09_141",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "<KCELIXIR_CHANGE>",
+          "after": "<KC ELIXIR_CHANGE>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_09.arc",
+        "ui\\00_message\\skill\\normal_skill_info_09.gmd",
+        4,
+        "NORMAL_SKILL_INFO_09_138",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 77,
+          "before": "<ClusterMagic>",
+          "after": "《集束煉成》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_10.arc",
+        "ui\\00_message\\skill\\normal_skill_command_10.gmd",
+        8,
+        "NORMAL_SKILL_COMMAND_10_155",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "<KCELIXIR_CHANGE>",
+          "after": "<KC ELIXIR_CHANGE>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_10.arc",
+        "ui\\00_message\\skill\\normal_skill_command_10.gmd",
+        10,
+        "NORMAL_SKILL_COMMAND_10_162",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "<KCELIXIR_CHANGE>",
+          "after": "<KC ELIXIR_CHANGE>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_10.arc",
+        "ui\\00_message\\skill\\normal_skill_command_10.gmd",
+        12,
+        "NORMAL_SKILL_COMMAND_10_163",
+        12
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "<KCELIXIR_CHANGE>",
+          "after": "<KC ELIXIR_CHANGE>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_10.arc",
+        "ui\\00_message\\skill\\normal_skill_info_10.gmd",
+        4,
+        "NORMAL_SKILL_INFO_10_151",
+        4
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 74,
+          "before": "<AidMoll>",
+          "after": "《治療靈球》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_11.arc",
+        "ui\\00_message\\skill\\normal_skill_command_11.gmd",
+        7,
+        "NORMAL_SKILL_COMMAND_11_168",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 22,
+          "before": "<KCMARK_SHOT>",
+          "after": "<KC MARK_SHOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\normal_skill_data_11.arc",
+        "ui\\00_message\\skill\\normal_skill_command_11.gmd",
+        10,
+        "NORMAL_SKILL_COMMAND_11_173",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "<KCOVER_BRADE>",
+          "after": "<KC OVER_BRADE>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_114.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step114.gmd",
+        0,
+        "TUTORIAL_STEP_146",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 54,
+          "before": "<KCAUTO_RUN>",
+          "after": "<KC AUTO_RUN>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_114.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step114.gmd",
+        1,
+        "TUTORIAL_STEP_278",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 60,
+          "before": "【COLffdc78】",
+          "after": "<COL ffdc78>"
+        },
+        {
+          "offset": 83,
+          "before": "</COL】",
+          "after": "</COL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_121.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step121.gmd",
+        0,
+        "TUTORIAL_STEP_96",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 113,
+          "before": "<Map>",
+          "after": "《地圖》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_128.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step128.gmd",
+        2,
+        "TUTORIAL_STEP_303",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 36,
+          "before": "<LostState>",
+          "after": "《迷失狀態》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_180.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step180.gmd",
+        0,
+        "TUTORIAL_STEP_176",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 71,
+          "before": "<KCT OUCH>",
+          "after": "<KC TOUCH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_182.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step182.gmd",
+        2,
+        "TUTORIAL_STEP_332",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 41,
+          "before": "<COL ＞",
+          "after": "</COL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_208.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step208.gmd",
+        2,
+        "TUTORIAL_STEP_336",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 132,
+          "before": "【KCJUMP>",
+          "after": "<KC JUMP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_218.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step218.gmd",
+        0,
+        "TUTORIAL_STEP_345",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 103,
+          "before": "<KCELIXIR_CHANGE>",
+          "after": "<KC ELIXIR_CHANGE>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_222.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step222.gmd",
+        0,
+        "TUTORIAL_STEP_353",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 53,
+          "before": "<裂縫水晶>",
+          "after": "《異界石》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_235.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step235.gmd",
+        0,
+        "TUTORIAL_STEP_373",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 148,
+          "before": "<KCT OUCH>",
+          "after": "<KC TOUCH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_235.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step235.gmd",
+        1,
+        "TUTORIAL_STEP_94",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 65,
+          "before": "<KCT OUCH>",
+          "after": "<KC TOUCH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_237.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step237.gmd",
+        0,
+        "TUTORIAL_STEP_377",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 66,
+          "before": "<Score>",
+          "after": "《分數》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_24.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step24.gmd",
+        0,
+        "TUTORIAL_STEP_71",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 22,
+          "before": "<Map>",
+          "after": "《地圖》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_269.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step269.gmd",
+        0,
+        "TUTORIAL_STEP_438",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 64,
+          "before": "<KCELIXIR_CHANGE>",
+          "after": "<KC ELIXIR_CHANGE>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_27.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step27.gmd",
+        0,
+        "TUTORIAL_STEP_45",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 148,
+          "before": "<KCDASH>",
+          "after": "<KC DASH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_27.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step27.gmd",
+        1,
+        "TUTORIAL_STEP_46",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 152,
+          "before": "<KC CAMERA_RESET】",
+          "after": "<KC CAMERA_RESET>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_328.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step328.gmd",
+        0,
+        "TUTORIAL_STEP_493",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 89,
+          "before": "〈COLffdc78〉",
+          "after": "<COL ffdc78>"
+        },
+        {
+          "offset": 0,
+          "before": "〈COLffdc78〉",
+          "after": "<COL ffdc78>"
+        },
+        {
+          "offset": 106,
+          "before": "</COL〉",
+          "after": "</COL>"
+        },
+        {
+          "offset": 17,
+          "before": "</COL〉",
+          "after": "</COL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_334.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step334.gmd",
+        0,
+        "TUTORIAL_STEP_528",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 111,
+          "before": "<COL ＞",
+          "after": "</COL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_337.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step337.gmd",
+        0,
+        "TUTORIAL_STEP_539",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 121,
+          "before": "<KC UI_GOME_MENU>",
+          "after": "<KC UI_GAME_MENU>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_339.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step339.gmd",
+        1,
+        "TUTORIAL_STEP_697",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "<substoryLog>",
+          "after": "《支線故事紀錄》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_352.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step352.gmd",
+        0,
+        "TUTORIAL_STEP_608",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 99,
+          "before": "<EpitaFlood>",
+          "after": "《英靈深眠之路》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_374.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step374.gmd",
+        3,
+        "TUTORIAL_STEP_708",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 41,
+          "before": "<Communication>",
+          "after": "《通訊》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_377.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step377.gmd",
+        1,
+        "TUTORIAL_STEP_710",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "<substoryLog>",
+          "after": "《支線故事紀錄》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_388.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step388.gmd",
+        1,
+        "TUTORIAL_STEP_731",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 55,
+          "before": "<KCMARK_SHOT>",
+          "after": "<KC MARK_SHOT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_389.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step389.gmd",
+        1,
+        "TUTORIAL_STEP_732",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "<KCOVER_BRADE>",
+          "after": "<KC OVER_BRADE>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_391.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step391.gmd",
+        1,
+        "TUTORIAL_STEP_726",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 56,
+          "before": "<KCT OUCH>",
+          "after": "<KC TOUCH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_40.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step40.gmd",
+        0,
+        "TUTORIAL_STEP_100",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 111,
+          "before": "<Quest>",
+          "after": "《任務》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_410.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step410.gmd",
+        1,
+        "TUTORIAL_STEP_767",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "<substoryLog>",
+          "after": "《支線故事紀錄》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_42.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step42.gmd",
+        2,
+        "TUTORIAL_STEP_36",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 98,
+          "before": "【\nCOLffdc78】",
+          "after": "<COL ffdc78>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_427.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step427.gmd",
+        2,
+        "TUTORIAL_STEP_812",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 97,
+          "before": "</COL78f5ff>",
+          "after": "<COL 78f5ff>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_428.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step428.gmd",
+        0,
+        "TUTORIAL_STEP_870",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 139,
+          "before": "<COL78f5ff>",
+          "after": "<COL 78f5ff>"
+        },
+        {
+          "offset": 14,
+          "before": "<COL78f5ff>",
+          "after": "<COL 78f5ff>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_432.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step432.gmd",
+        3,
+        "TUTORIAL_STEP_866",
+        3
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 36,
+          "before": "<KillerArbe>",
+          "after": "《致命之風》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_46.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step46.gmd",
+        0,
+        "TUTORIAL_STEP_150",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 106,
+          "before": "【KC UI_CHAT】",
+          "after": "<KC UI_CHAT>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_53.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step53.gmd",
+        0,
+        "TUTORIAL_STEP_88",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 126,
+          "before": "【KCMOVE_FORWARD>",
+          "after": "<KC MOVE_FORWARD>"
+        },
+        {
+          "offset": 210,
+          "before": "【KCDASH】",
+          "after": "<KC DASH>"
+        },
+        {
+          "offset": 26,
+          "before": "<Climbing>",
+          "after": "《攀爬》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_75.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step75.gmd",
+        1,
+        "TUTORIAL_STEP_256",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 83,
+          "before": "<ICONKB_R>",
+          "after": "<ICON KB_R>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_86.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step86.gmd",
+        0,
+        "TUTORIAL_STEP_102",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 111,
+          "before": "<Shop>",
+          "after": "《商店》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_91.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step91.gmd",
+        1,
+        "TUTORIAL_STEP_244",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 120,
+          "before": "<Lim>",
+          "after": "《R》"
+        },
+        {
+          "offset": 60,
+          "before": "<LimTransfer>",
+          "after": "《異界転移》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\btlcontentreset.arc",
+        "ui\\00_message\\ui\\btlcontentreset_res.gmd",
+        5,
+        "BTL_CONTENT_RESET_CONF_RESET",
+        5
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 133,
+          "before": "<COL D7b450〉",
+          "after": "<COL d7b450>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\btlcontentreset.arc",
+        "ui\\00_message\\ui\\btlcontentreset_res.gmd",
+        6,
+        "BTL_CONTENT_RESET_CONF_GP",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 124,
+          "before": "%\nd",
+          "after": "%d"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\gui_cmn.arc",
+        "ui\\00_message\\ui\\hud.gmd",
+        58,
+        "hud_commontext_sorcery_cs14",
+        58
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 5,
+          "before": "<KCT OUCH>",
+          "after": "<KC TOUCH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\gui_cmn.arc",
+        "ui\\00_message\\ui\\system_log.gmd",
+        246,
+        "syslog_pp_get",
+        246
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "〈VALPP〉",
+          "after": "<VAL PP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\gui_cmn.arc",
+        "ui\\00_message\\ui\\system_log.gmd",
+        268,
+        "syslog_hb_get",
+        268
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "〈VAL HB〉",
+          "after": "<VAL HB>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\gui_cmn.arc",
+        "ui\\00_message\\ui\\system_log.gmd",
+        273,
+        "syslog_pgexp_get",
+        273
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "<VALPTP>",
+          "after": "<VAL PTP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\gui_cmn.arc",
+        "ui\\00_message\\ui\\system_log.gmd",
+        285,
+        "syslog_pap_limit_up",
+        285
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "<UNTNPAP>",
+          "after": "<UNTN PAP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\gui_cmn.arc",
+        "ui\\00_message\\ui\\system_log.gmd",
+        324,
+        "syslog_sdm_get",
+        324
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "<UNITSDM>",
+          "after": "<UNIT SDM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\gui_cmn.arc",
+        "ui\\00_message\\ui\\system_log.gmd",
+        327,
+        "syslog_sdm_lost",
+        327
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "<UNITSDM>",
+          "after": "<UNIT SDM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\gui_cmn.arc",
+        "ui\\00_message\\ui\\system_log.gmd",
+        363,
+        "syslog_sdm_get_ex",
+        363
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 23,
+          "before": "<UNITSDM>",
+          "after": "<UNIT SDM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\gui_cmn.arc",
+        "ui\\00_message\\ui\\system_log.gmd",
+        377,
+        "syslog_rp_possession_max",
+        377
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<UNTNRP>",
+          "after": "<UNTN RP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\menu_cmn.arc",
+        "ui\\00_message\\ui\\menu_common.gmd",
+        26,
+        "menu_cmn_shortage_gs",
+        26
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\menu_cmn.arc",
+        "ui\\00_message\\ui\\pawn_feedback_comment.gmd",
+        2,
+        "pawn_fb_03_comment",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 1,
+          "before": "VAL",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\menu_pawn_special_skill.arc",
+        "ui\\00_message\\ui\\pawnspskill_res.gmd",
+        8,
+        "pspskill_msg_009",
+        8
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 4,
+          "before": "〈VAL〉",
+          "after": "<VAL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiareamaster.arc",
+        "ui\\00_message\\master\\area17_rank_reward.gmd",
+        7,
+        "AREA_RANK_REWARD_313",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 21,
+          "before": "<Kinglight>",
+          "after": "《金格雷特》"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiareamaster.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiareamaster.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiareamaster.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiboxgachainfo.arc",
+        "ui\\00_message\\ui\\gacha_res.gmd",
+        85,
+        "gacha_msg_dialog_gp_lack",
+        85
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 28,
+          "before": "<COL ＞",
+          "after": "</COL>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiclanshop.arc",
+        "ui\\00_message\\ui\\clan_kyoten.gmd",
+        10,
+        "CLAN_KYOTEN_MSG_EXT_BUY_FUNC_CONFIRM",
+        10
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 29,
+          "before": "<VALCP>",
+          "after": "<VAL CP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiclanshop.arc",
+        "ui\\00_message\\ui\\clan_kyoten.gmd",
+        14,
+        "CLAN_KYOTEN_MSG_EXT_BUY_BUFF_CONFIRM",
+        14
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 29,
+          "before": "<VALCP>",
+          "after": "<VAL CP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiclanshop.arc",
+        "ui\\00_message\\ui\\clan_kyoten.gmd",
+        32,
+        "CLAN_KYOTEN_MSG_EXT_BUY_CONCIERGE_CONFIRM",
+        32
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 29,
+          "before": "<VALCP>",
+          "after": "<VAL CP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguieffectsealed.arc",
+        "ui\\00_message\\ui\\efcsealed_res.gmd",
+        15,
+        "EFC_SEALED_MSG_RESET",
+        15
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 69,
+          "before": "<VALRDM>",
+          "after": "<VAL RDM>"
+        },
+        {
+          "offset": 24,
+          "before": "<VALRDM>",
+          "after": "<VAL RDM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguieffectsealed.arc",
+        "ui\\00_message\\ui\\efcsealed_res.gmd",
+        16,
+        "EFC_SEALED_MSG_SEALED",
+        16
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 24,
+          "before": "<VALRDM>",
+          "after": "<VAL RDM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequipenhance.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        34,
+        "eqrecycle_recycle_count_over",
+        34
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 27,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequipenhance.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        35,
+        "eqrecycle_confirm_reset",
+        35
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequipenhance.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        45,
+        "eqenhance_omake_notice",
+        45
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 41,
+          "before": "<VALMS>",
+          "after": "<VAL MS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequipenhance.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        54,
+        "eqenhance_need_gs_text",
+        54
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequipenhanceannounce.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        34,
+        "eqrecycle_recycle_count_over",
+        34
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 27,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequipenhanceannounce.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        35,
+        "eqrecycle_confirm_reset",
+        35
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequipenhanceannounce.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        45,
+        "eqenhance_omake_notice",
+        45
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 41,
+          "before": "<VALMS>",
+          "after": "<VAL MS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequipenhanceannounce.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        54,
+        "eqenhance_need_gs_text",
+        54
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequiprecycleannounce.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        34,
+        "eqrecycle_recycle_count_over",
+        34
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 27,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequiprecycleannounce.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        35,
+        "eqrecycle_confirm_reset",
+        35
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequiprecycleannounce.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        45,
+        "eqenhance_omake_notice",
+        45
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 41,
+          "before": "<VALMS>",
+          "after": "<VAL MS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiequiprecycleannounce.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        54,
+        "eqenhance_need_gs_text",
+        54
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiexhint.arc",
+        "ui\\00_message\\ui\\ex_hint.gmd",
+        0,
+        "ex_hint_001",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 0,
+          "before": "<KCT OUCH>",
+          "after": "<KC TOUCH>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguigpconfirm.arc",
+        "ui\\00_message\\ui\\gpconfirm_res.gmd",
+        6,
+        "OSC_buy_goldstone",
+        6
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 11,
+          "before": "<VALCAP>",
+          "after": "<VAL CAP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguigpshop.arc",
+        "ui\\00_message\\ui\\gpshop_res.gmd",
+        21,
+        "OS_buy_goldstone",
+        21
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "<VALCAP>",
+          "after": "<VAL CAP>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguigpshop.arc",
+        "ui\\00_message\\ui\\gpshop_res.gmd",
+        37,
+        "OS_announce_use_item",
+        37
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "NAMEETC",
+          "after": "<NAME ETC>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguigpshop.arc",
+        "ui\\00_message\\ui\\gpshop_res.gmd",
+        41,
+        "OS_announce_use",
+        41
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 3,
+          "before": "NAMEETC",
+          "after": "<NAME ETC>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiitem01.arc",
+        "ui\\00_message\\ui\\item_strage_box.gmd",
+        100,
+        "bbi_embody_sub_02",
+        100
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiitem01.arc",
+        "ui\\00_message\\ui\\item_strage_box.gmd",
+        102,
+        "bbi_embody_conf_01",
+        102
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 24,
+          "before": "<VALGDM>",
+          "after": "<VAL GDM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiitem01.arc",
+        "ui\\00_message\\ui\\item_strage_box.gmd",
+        103,
+        "bbi_embody_conf_02",
+        103
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguimissioninfo.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguimissioninfo.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguimissioninfo.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguinewspaper.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguinewspaper.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguinewspaper.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguipackagequesthistory.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguipackagequesthistory.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguipackagequesthistory.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguipoprmcquestinfo.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguipoprmcquestinfo.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguipoprmcquestinfo.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguippshop.arc",
+        "ui\\00_message\\ui\\item_strage_box.gmd",
+        100,
+        "bbi_embody_sub_02",
+        100
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguippshop.arc",
+        "ui\\00_message\\ui\\item_strage_box.gmd",
+        102,
+        "bbi_embody_conf_01",
+        102
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 24,
+          "before": "<VALGDM>",
+          "after": "<VAL GDM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguippshop.arc",
+        "ui\\00_message\\ui\\item_strage_box.gmd",
+        103,
+        "bbi_embody_conf_02",
+        103
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestboard.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestboard.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestboard.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestdelivery.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestdelivery.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestdelivery.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestinfo.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestinfo.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestinfo.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestlist.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestlist.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestlist.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestreward.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        71,
+        "QUEST_MSG_BONUS_REWARD_XP",
+        71
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestreward.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        72,
+        "QUEST_MSG_BONUS_REWARD_AP",
+        72
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 8,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguiquestreward.arc",
+        "ui\\00_message\\ui\\quest_res.gmd",
+        74,
+        "QUEST_MSG_BONUS_REWARD_GOLD",
+        74
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 6,
+          "before": "2.1f",
+          "after": "%2.1f"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguishop.arc",
+        "ui\\00_message\\ui\\item_strage_box.gmd",
+        100,
+        "bbi_embody_sub_02",
+        100
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 2,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguishop.arc",
+        "ui\\00_message\\ui\\item_strage_box.gmd",
+        102,
+        "bbi_embody_conf_01",
+        102
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 24,
+          "before": "<VALGDM>",
+          "after": "<VAL GDM>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguishop.arc",
+        "ui\\00_message\\ui\\item_strage_box.gmd",
+        103,
+        "bbi_embody_conf_02",
+        103
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 15,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguisublist.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        34,
+        "eqrecycle_recycle_count_over",
+        34
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 27,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguisublist.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        35,
+        "eqrecycle_confirm_reset",
+        35
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguisublist.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        45,
+        "eqenhance_omake_notice",
+        45
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 41,
+          "before": "<VALMS>",
+          "after": "<VAL MS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguisublist.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        54,
+        "eqenhance_need_gs_text",
+        54
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguisubrecipe.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        34,
+        "eqrecycle_recycle_count_over",
+        34
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 27,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguisubrecipe.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        35,
+        "eqrecycle_confirm_reset",
+        35
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 12,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguisubrecipe.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        45,
+        "eqenhance_omake_notice",
+        45
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 41,
+          "before": "<VALMS>",
+          "after": "<VAL MS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\ui\\uguisubrecipe.arc",
+        "ui\\00_message\\ui\\equip_enhance.gmd",
+        54,
+        "eqenhance_need_gs_text",
+        54
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 14,
+          "before": "<UNTNGS>",
+          "after": "<UNTN GS>"
+        }
+      ]
+    }
+  ],
+  "preserved_terms_on_unmodified_cache_rows": {
+    "A": 174,
+    "AB": 132,
+    "AI": 1,
+    "AP": 27,
+    "Al": 2,
+    "B": 147,
+    "BGM": 32,
+    "BO": 2,
+    "BOSS": 4,
+    "BP": 1,
+    "C": 47,
+    "CAP": 5,
+    "CAPCOM": 1,
+    "COG": 5,
+    "CP": 16,
+    "Cry": 6,
+    "Ctrl": 1,
+    "D": 15,
+    "DDDA": 1,
+    "DDON": 4,
+    "DP": 12,
+    "Devils": 6,
+    "Dr": 6,
+    "E": 17,
+    "EX": 125,
+    "EXM": 3,
+    "EXP": 4,
+    "El": 5,
+    "F": 26,
+    "FPS": 1,
+    "FXAA": 2,
+    "Fi": 2,
+    "G": 12,
+    "GET": 1,
+    "GM": 17,
+    "GT": 2,
+    "H": 1,
+    "HEHE": 1,
+    "HO": 2,
+    "HP": 11,
+    "HQ": 1,
+    "HUD": 2,
+    "Hi": 4,
+    "Hu": 5,
+    "HxH": 1,
+    "I": 74,
+    "ID": 7,
+    "II": 120,
+    "III": 71,
+    "IR": 13,
+    "J": 2,
+    "JP": 17,
+    "K": 4,
+    "L": 6,
+    "LOD": 1,
+    "LOOP": 27,
+    "LT": 2,
+    "LTD": 1,
+    "LV": 1507,
+    "Lv": 4,
+    "M": 27,
+    "MAX": 1,
+    "MQ": 3,
+    "MR": 1,
+    "NPC": 264,
+    "Never": 6,
+    "No": 1,
+    "OFF": 16,
+    "OK": 5,
+    "OM": 15,
+    "ON": 2,
+    "P": 1,
+    "PC": 1,
+    "PL": 4,
+    "PP": 29,
+    "PQ": 1,
+    "PR": 1,
+    "PT": 1,
+    "PlayStationTMStore": 2,
+    "Pr": 2,
+    "Q": 30,
+    "R": 11,
+    "S": 44,
+    "SE": 1,
+    "SP": 2,
+    "ST": 4,
+    "Say": 8,
+    "Se": 4,
+    "Sh": 4,
+    "Shift": 1,
+    "So": 1,
+    "Sp": 2,
+    "Stage": 6,
+    "T": 2,
+    "TWDT": 1,
+    "Tell": 1,
+    "UI": 6,
+    "UP": 130,
+    "W": 13,
+    "WM": 12,
+    "WQ": 1,
+    "Wa": 1,
+    "Web": 1,
+    "Wily": 6,
+    "X": 4,
+    "XP": 9,
+    "a": 46,
+    "aa": 4,
+    "ab": 17,
+    "ac": 13,
+    "ah": 1,
+    "al": 14,
+    "ap": 20,
+    "b": 47,
+    "c": 41,
+    "cm": 2,
+    "d": 40,
+    "e": 22,
+    "ex": 40,
+    "eyeofkobold": 1,
+    "f": 10,
+    "g": 5,
+    "h": 4,
+    "i": 1,
+    "j": 1,
+    "np": 8,
+    "pt": 19,
+    "say": 2,
+    "st": 80,
+    "ver": 8,
+    "wb": 15,
+    "wl": 12,
+    "wp": 91,
+    "x": 17,
+    "Ｈｉ": 1,
+    "Ｈｕ": 1,
+    "Ｓｏ": 1
+  },
+  "prior_batch_remaining_findings": 0,
+  "unresolved_candidate_groups": 0
+}

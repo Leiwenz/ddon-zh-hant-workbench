@@ -1,0 +1,3352 @@
+{
+  "scanned_arcs": 33830,
+  "elapsed_seconds": 29.99,
+  "font_arcs_count": 66,
+  "unique_gfd_variants": {
+    "ui\\00_font\\button_pc": {
+      "ec00f920f4bc5d42ebfbb1c00a88b904397e16b0a100544709cbf612d7045db5": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_rodan_mini": {
+      "4a0a2e53ef2b9cb81b346a847a3a4b2e7e348c1c72bfbe6ece81dbf5e59e8bd7": [
+        "ui\\uGUIClock.arc",
+        "ui\\uGUIGaugeExp.arc",
+        "ui\\uGUIHudCannon.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_vivi02": {
+      "c3fac83668ee6cd89f549c3a69f20f4ef7dfd98c7f593cd7838a7ca5c385deb5": [
+        "ui\\uGUIGauge.arc",
+        "ui\\uGUIGaugeEnemy.arc",
+        "ui\\uGUIGaugeEnemyBoss.arc",
+        "ui\\uGUIHudJob10Gauge.arc"
+      ],
+      "b26567b976aec709c36fcaadf26679067eb186a736c0ea44998e6c2780460f3c": [
+        "ui\\GUIGame.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_img_fly": {
+      "d170edfb11d80b0c38594c090a80a0f00dd1d9eaa07eb23ad93fe5706a8acd71": [
+        "ui\\GUIField.arc",
+        "ui\\uGUIDamage.arc",
+        "ui\\uGUIGainInfo.arc",
+        "ui\\uGUIGaugeSorcery.arc",
+        "ui\\uGUIMap.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win": {
+      "82f2cee42358dfc433b99b273eba52818ac7259085720a3f2f288c1edf77cfdc": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc"
+      ],
+      "982ff2a7c028ecacd5eb7be06cb2156a838ae4939f32154aef9f95b174740c6a": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_number02": {
+      "c9d46b6a0621b45c64523e1f3cd5197f499f00509ed183893f36050171e89e1a": [
+        "ui\\uGUIBonusAnnounce.arc",
+        "ui\\uGUICraft.arc",
+        "ui\\uGUIQueueAnnounceLvUp.arc",
+        "ui\\uGUIRankUp.arc"
+      ]
+    },
+    "ui\\00_font\\button_hud_win": {
+      "6472e2ea202c7a6470e29ef8bffa57d9ba13b717e8febb8fdca24349ae81f8cc": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_adv": {
+      "3574e4566c88bfe1d48e12b4affcba55a99988ac2648a4d0c4bd049e26fff762": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_number05": {
+      "4937de94491e0ae4c126fc915f2c15411775d7c7aa121a0cb201f120db29f07f": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_credit": {
+      "ead86deb825d618a988e63b078d24f6a0ee7d25603f7eedb8ab3c4061ae0dbd5": [
+        "stage\\st0151\\st0151.arc",
+        "ui\\uGUICredit.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn": {
+      "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb": [
+        "launcher\\ui\\l_gui_cmn.arc",
+        "ui\\GUIGame.arc",
+        "ui\\uGUIBazaar.arc",
+        "ui\\uGUICaplinkChat.arc",
+        "ui\\uGUICaplinkFilter.arc",
+        "ui\\uGUICaplinkMailNotice.arc",
+        "ui\\uGUICaplinkProfile.arc",
+        "ui\\uGUICaplinkProfileEdit.arc",
+        "ui\\uGUICaplinkTag.arc",
+        "ui\\uGUICharacterEditDialog.arc",
+        "ui\\uGUIChat.arc",
+        "ui\\uGUIClanEdit.arc",
+        "ui\\uGUIClanList.arc",
+        "ui\\uGUIClanScout.arc",
+        "ui\\uGUIClanSearch.arc",
+        "ui\\uGUIClanShop.arc",
+        "ui\\uGUICraft.arc",
+        "ui\\uGUIDogmaOrb.arc",
+        "ui\\uGUIDragonSkillMix.arc",
+        "ui\\uGUIEmblemEdit.arc",
+        "ui\\uGUIEquipEnhance.arc",
+        "ui\\uGUIGPShopDialog.arc",
+        "ui\\uGUIItemSelectCommon.arc",
+        "ui\\uGUIJobEmblem.arc",
+        "ui\\uGUIJobOrbTree.arc",
+        "ui\\uGUILoginBonus.arc",
+        "ui\\uGUIPPShop.arc",
+        "ui\\uGUISaveListComment.arc",
+        "ui\\uGUISaveListPC.arc",
+        "ui\\uGUIShop.arc",
+        "ui\\uGUIShopBuy.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_calli109": {
+      "3683b421186c3eb8e31982e77fb9b7e37ecbae7a33b454451922040e1fdf9e5f": [
+        "ui\\uGUIShopTitle.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_retry": {
+      "460fd062bc897f298df747667efa99fba5ea190af09ef630d4743c381f357fce": [
+        "ui\\uGUIRetry.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_vivi01": {
+      "6795f11073689e8c56e6172fb3ba8c3acd074c04e8022dfc8c4fea53d743d8c4": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_vivi03": {
+      "045fc29337fd0b910b6d3e87e8be3318bd7cfbb71844db6505936bc32d6bc254": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_cmagic": {
+      "a76a73e743f7539ea9935a1100325aa162b0afcafa6eaa2181a00b0cb0202bdd": [
+        "stage\\st0151\\st0151.arc",
+        "ui\\uGUICredit.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_lifegauge": {
+      "3be8b4b809c68e3c1684b0769a4443120151d51292f5576f0b38dd0b245a3d87": [
+        "ui\\GUIGame.arc",
+        "ui\\uGUIGauge.arc",
+        "ui\\uGUIHudJob10Gauge.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_vivi": {
+      "5886a36fc5d63a55b580af9ca1e83853bef876b01bd0f6e2c7b4336710520076": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\button_ps3": {
+      "52e8716b3169d3d28366e6174a6975e53a6eb0be69306484aa3a094bfec7ecc9": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_number03": {
+      "c39b7fcbba6f00350618b0b0f5104c1195d7e1c5758a3295cfa8bd59637c9c39": [
+        "ui\\uGUIGaugeExp.arc"
+      ]
+    },
+    "ui\\00_font\\button_win": {
+      "af37862de02fb7dd1da588cf13ae4b87fc8e717004ae6fcc7ae565e18d1a4432": [
+        "ui\\gui_cmn_win.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_event": {
+      "17abc5470696097519caccb4847585e31820bda51eca4d5dabc335ce44e59eae": [
+        "ui\\uGUIDogmaOrb.arc",
+        "ui\\uGUIGaugeArtsV01_03.arc",
+        "ui\\uGUIJobOrbTree.arc",
+        "ui\\uGUIKokujuAnnounce.arc",
+        "ui\\uGUIQueueAnnouncePawn.arc",
+        "ui\\uGUIQueueAnnounceSeasonDungeon.arc",
+        "ui\\uGUIRetrySelect.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_event_a": {
+      "e809e803870ab1ad425ce08959fb04c3353837e61edc34a84786fb1be068e563": [
+        "ui\\uGUICaplinkChat.arc",
+        "ui\\uGUICaplinkProfile.arc",
+        "ui\\uGUICaplinkProfileEdit.arc",
+        "ui\\uGUICharacterEdit.arc",
+        "ui\\uGUICharacterSelect.arc",
+        "ui\\uGUIJobSelect.arc",
+        "ui\\uGUIJobSelectCommon.arc"
+      ]
+    }
+  },
+  "unique_tex_variants": {
+    "ui\\00_font\\ddo_font_jpn_02_ID_HQ": {
+      "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4": [
+        "launcher\\ui\\l_gui_cmn.arc",
+        "ui\\GUIGame.arc",
+        "ui\\uGUIBazaar.arc",
+        "ui\\uGUICaplinkChat.arc",
+        "ui\\uGUICaplinkFilter.arc",
+        "ui\\uGUICaplinkMailNotice.arc",
+        "ui\\uGUICaplinkProfile.arc",
+        "ui\\uGUICaplinkProfileEdit.arc",
+        "ui\\uGUICaplinkTag.arc",
+        "ui\\uGUICharacterEditDialog.arc",
+        "ui\\uGUIChat.arc",
+        "ui\\uGUIClanEdit.arc",
+        "ui\\uGUIClanList.arc",
+        "ui\\uGUIClanScout.arc",
+        "ui\\uGUIClanSearch.arc",
+        "ui\\uGUIClanShop.arc",
+        "ui\\uGUICraft.arc",
+        "ui\\uGUIDogmaOrb.arc",
+        "ui\\uGUIDragonSkillMix.arc",
+        "ui\\uGUIEmblemEdit.arc",
+        "ui\\uGUIEquipEnhance.arc",
+        "ui\\uGUIGPShopDialog.arc",
+        "ui\\uGUIItemSelectCommon.arc",
+        "ui\\uGUIJobEmblem.arc",
+        "ui\\uGUIJobOrbTree.arc",
+        "ui\\uGUILoginBonus.arc",
+        "ui\\uGUIPPShop.arc",
+        "ui\\uGUISaveListComment.arc",
+        "ui\\uGUISaveListPC.arc",
+        "ui\\uGUIShop.arc",
+        "ui\\uGUIShopBuy.arc"
+      ]
+    },
+    "etc\\browser\\fontjpn00_NOMIP": {
+      "305a7b849f912d8b92eff3ebc5e7ced7147dc395f85d5506038b6818084a4cad": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_event_00_ID": {
+      "9f99cdebd57b425855cd654500eece13756b2524e548864b70a1776a928e954b": [
+        "ui\\uGUIDogmaOrb.arc",
+        "ui\\uGUIGaugeArtsV01_03.arc",
+        "ui\\uGUIJobOrbTree.arc",
+        "ui\\uGUIKokujuAnnounce.arc",
+        "ui\\uGUIQueueAnnouncePawn.arc",
+        "ui\\uGUIQueueAnnounceSeasonDungeon.arc",
+        "ui\\uGUIRetrySelect.arc"
+      ]
+    },
+    "etc\\browser\\fontjpn01_NOMIP": {
+      "e05f1316db3df5be1c222d520133ed3b05d73de8bb05037f9cd575bdd8e4f5f2": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_08_ID_HQ": {
+      "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc",
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_lifegauge_00_ID_HQ": {
+      "fcfded9e9cfbd0fc731cccabe118b86230a51ba91f8fbbfff21e2e7216e5a66c": [
+        "ui\\GUIGame.arc",
+        "ui\\uGUIGauge.arc",
+        "ui\\uGUIHudJob10Gauge.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_00_ID_HQ": {
+      "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965": [
+        "launcher\\ui\\l_gui_cmn.arc",
+        "ui\\GUIGame.arc",
+        "ui\\uGUIBazaar.arc",
+        "ui\\uGUICaplinkChat.arc",
+        "ui\\uGUICaplinkFilter.arc",
+        "ui\\uGUICaplinkMailNotice.arc",
+        "ui\\uGUICaplinkProfile.arc",
+        "ui\\uGUICaplinkProfileEdit.arc",
+        "ui\\uGUICaplinkTag.arc",
+        "ui\\uGUICharacterEditDialog.arc",
+        "ui\\uGUIChat.arc",
+        "ui\\uGUIClanEdit.arc",
+        "ui\\uGUIClanList.arc",
+        "ui\\uGUIClanScout.arc",
+        "ui\\uGUIClanSearch.arc",
+        "ui\\uGUIClanShop.arc",
+        "ui\\uGUICraft.arc",
+        "ui\\uGUIDogmaOrb.arc",
+        "ui\\uGUIDragonSkillMix.arc",
+        "ui\\uGUIEmblemEdit.arc",
+        "ui\\uGUIEquipEnhance.arc",
+        "ui\\uGUIGPShopDialog.arc",
+        "ui\\uGUIItemSelectCommon.arc",
+        "ui\\uGUIJobEmblem.arc",
+        "ui\\uGUIJobOrbTree.arc",
+        "ui\\uGUILoginBonus.arc",
+        "ui\\uGUIPPShop.arc",
+        "ui\\uGUISaveListComment.arc",
+        "ui\\uGUISaveListPC.arc",
+        "ui\\uGUIShop.arc",
+        "ui\\uGUIShopBuy.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_00_ID_HQ": {
+      "983c48c5be438bb7b27b74e9af4d65096d32a184b0d242c3242f806bc28a4e32": [
+        "ui\\gui_cmn.arc"
+      ],
+      "911f42660b1d11366465d35893c22423d99ac51ff30616b96350a94c83d5cf45": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_01_ID_HQ": {
+      "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc",
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\button_win_02_ID_HQ": {
+      "c25dd8558575efc85fff8997897ef4cd86040881bed847f40a997b7a1e2b11be": [
+        "ui\\gui_cmn_win.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_cmagic_00_ID_HQ": {
+      "e4db0fd8beb8a1a28c46bd5b3400175e20488fdce183cff79ae7f509446b6a76": [
+        "stage\\st0151\\st0151.arc",
+        "ui\\uGUICredit.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_07_ID_HQ": {
+      "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc",
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_01_AM_NOMIP": {
+      "08c15799644ea5256b3c86339acedcf07de731c4eb674e9daf2692876e8d2da6": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_03_ID_HQ": {
+      "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc",
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_02_ID_HQ": {
+      "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc",
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_number03_00_ID_HQ": {
+      "99c81c1f02d6ec60e753635ed7930e2f9c18a3faee2000b7859138d0d4bb2811": [
+        "ui\\uGUIGaugeExp.arc"
+      ]
+    },
+    "ui\\00_font\\font_gra0_ID": {
+      "4a50098b664d6dc21972124de9d385841c6ca454bfbcd0c798b9e617eb19fdcc": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_03_AM_NOMIP": {
+      "ae2f709dc565898e4d04b4fdf186b3a7c8133be8a173e8f9948e7106ab28eb40": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_vivi03_00_ID_HQ": {
+      "daf2d6c3c1a51bd10a9f7601d37612dcd97d359263d2e6a91a74dbdd924f783b": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\button_win_00_ID_HQ": {
+      "454f409c78160ec8feba21457c3c094ca521a08e57db8ab646833b432ed2fa8e": [
+        "ui\\gui_cmn_win.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_credit_00_ID_HQ": {
+      "6dc573987ebdd0e1e35bfa6d8003e97108216a80b9a0f5e49a3f07acce324f00": [
+        "stage\\st0151\\st0151.arc",
+        "ui\\uGUICredit.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_00_AM_NOMIP": {
+      "dad79f17ddbbf7b567716a124862a6c5c08b1ebdd37fb837606820410297bcb8": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_04_AM_NOMIP": {
+      "d252cdad6fe81e003dd8e7f920f2d047483c78c4fd2c2b2bd34aaa674ee4369f": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\font_gra01_ID": {
+      "fc5ab919c5ec2e8d36cd8197cd68c6ba3e47892e597c967a355fa1d5f36ea257": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\button_win_01_ID_HQ": {
+      "e78fa22afbc980ea61a719d980599b9aa64a614d9811e834439371a1817a896f": [
+        "ui\\gui_cmn_win.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_05_AM_NOMIP": {
+      "e50f834c9a424c1610d8da4a0641898acb4bd3c8a1877ef24c5716126923590c": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_vivi02_00_ID_HQ": {
+      "000b745c5f82262c9197af1f0385cdf2a993123983366830cdacf542723b55c6": [
+        "ui\\GUIGame.arc"
+      ],
+      "1c160197062a6782688c7c58114b1b93545de18dbb81f9f068ce9d83170c0bf4": [
+        "ui\\uGUIGauge.arc",
+        "ui\\uGUIGaugeEnemy.arc",
+        "ui\\uGUIGaugeEnemyBoss.arc",
+        "ui\\uGUIHudJob10Gauge.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_rodan_mini_00_ID_HQ": {
+      "9c635ee476446e01eca01936dd2f7bdc8c7dc014c9663bdd3155e54c91b04e26": [
+        "ui\\uGUIClock.arc",
+        "ui\\uGUIGaugeExp.arc",
+        "ui\\uGUIHudCannon.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_09_ID_HQ": {
+      "ea300f8170e5420612a87cc85ebf8b07b3ec75867d11c1a1d78aed2a4dd84bb8": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_04_ID_HQ": {
+      "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315": [
+        "launcher\\ui\\l_gui_cmn.arc",
+        "ui\\GUIGame.arc",
+        "ui\\uGUIBazaar.arc",
+        "ui\\uGUICaplinkChat.arc",
+        "ui\\uGUICaplinkFilter.arc",
+        "ui\\uGUICaplinkMailNotice.arc",
+        "ui\\uGUICaplinkProfile.arc",
+        "ui\\uGUICaplinkProfileEdit.arc",
+        "ui\\uGUICaplinkTag.arc",
+        "ui\\uGUICharacterEditDialog.arc",
+        "ui\\uGUIChat.arc",
+        "ui\\uGUIClanEdit.arc",
+        "ui\\uGUIClanList.arc",
+        "ui\\uGUIClanScout.arc",
+        "ui\\uGUIClanSearch.arc",
+        "ui\\uGUIClanShop.arc",
+        "ui\\uGUICraft.arc",
+        "ui\\uGUIDogmaOrb.arc",
+        "ui\\uGUIDragonSkillMix.arc",
+        "ui\\uGUIEmblemEdit.arc",
+        "ui\\uGUIEquipEnhance.arc",
+        "ui\\uGUIGPShopDialog.arc",
+        "ui\\uGUIItemSelectCommon.arc",
+        "ui\\uGUIJobEmblem.arc",
+        "ui\\uGUIJobOrbTree.arc",
+        "ui\\uGUILoginBonus.arc",
+        "ui\\uGUIPPShop.arc",
+        "ui\\uGUISaveListComment.arc",
+        "ui\\uGUISaveListPC.arc",
+        "ui\\uGUIShop.arc",
+        "ui\\uGUIShopBuy.arc"
+      ]
+    },
+    "ui\\00_font\\button_ps3_01_ID_HQ": {
+      "a9ddbc5d176fd58b83bb1a3b9bc5ad6131e9875ef79bef440abd8d49fe44ed6e": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_02_AM_NOMIP": {
+      "f13d37f4fd53c706ab77ff02bd9c328f6614497b17fb91b0c51b008ce2ddf885": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_03_ID_HQ": {
+      "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2": [
+        "launcher\\ui\\l_gui_cmn.arc",
+        "ui\\GUIGame.arc",
+        "ui\\uGUIBazaar.arc",
+        "ui\\uGUICaplinkChat.arc",
+        "ui\\uGUICaplinkFilter.arc",
+        "ui\\uGUICaplinkMailNotice.arc",
+        "ui\\uGUICaplinkProfile.arc",
+        "ui\\uGUICaplinkProfileEdit.arc",
+        "ui\\uGUICaplinkTag.arc",
+        "ui\\uGUICharacterEditDialog.arc",
+        "ui\\uGUIChat.arc",
+        "ui\\uGUIClanEdit.arc",
+        "ui\\uGUIClanList.arc",
+        "ui\\uGUIClanScout.arc",
+        "ui\\uGUIClanSearch.arc",
+        "ui\\uGUIClanShop.arc",
+        "ui\\uGUICraft.arc",
+        "ui\\uGUIDogmaOrb.arc",
+        "ui\\uGUIDragonSkillMix.arc",
+        "ui\\uGUIEmblemEdit.arc",
+        "ui\\uGUIEquipEnhance.arc",
+        "ui\\uGUIGPShopDialog.arc",
+        "ui\\uGUIItemSelectCommon.arc",
+        "ui\\uGUIJobEmblem.arc",
+        "ui\\uGUIJobOrbTree.arc",
+        "ui\\uGUILoginBonus.arc",
+        "ui\\uGUIPPShop.arc",
+        "ui\\uGUISaveListComment.arc",
+        "ui\\uGUISaveListPC.arc",
+        "ui\\uGUIShop.arc",
+        "ui\\uGUIShopBuy.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_vivi_01_ID_HQ": {
+      "ed6eaa8b3e309f2459cde5111c8b5d713751a7d976add2cdbb2a73a0f49872c3": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_05_ID_HQ": {
+      "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc",
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_calli109_00_ID_HQ": {
+      "40643db287c2daa1ca0c1a66ab94576659a7f191350eb7bd9c03bcd9766750ed": [
+        "ui\\uGUIShopTitle.arc"
+      ]
+    },
+    "ui\\00_font\\button_ps3_02_ID_HQ": {
+      "2e44d123bc4caf62d18d738de900d196a0080cee4e5db52d8772a2b55959a883": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_adv_00_ID_HQ": {
+      "8427abf62c42c91c4fcdad908618d5eb54c2c58e487f9b497525fb96068464c7": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\font_gra02_ID": {
+      "7ce3f0ad6b44718d7f46f7d4a4d861e54ed5ff9b754293dd170b78a0ce395794": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\button_hud_win_00_ID_HQ": {
+      "2f481df223cca8fbe6f1154f90cc52abeda4bcce69ab27cb25e8d03e5cdae4c9": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_vivi01_00_ID_HQ": {
+      "4510ea2a4968348785fba91adffbf809ecdc25bafd9485d6f11b3de876482204": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_04_ID_HQ": {
+      "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc",
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_win_06_ID_HQ": {
+      "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299": [
+        "browser_font_win.arc",
+        "launcher\\browser_font_win.arc",
+        "launcher\\browser_win.arc",
+        "launcher\\ui\\l_uGUIDbgPrint.arc",
+        "launcher\\ui\\l_uGUIDbgRect.arc",
+        "stage\\st0151\\st0151.arc",
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\button_ps3_00_ID_HQ": {
+      "b3ab6dc62047ed044c1c564a365e87c7895bea29b763150038684c52578e888e": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_01_ID_HQ": {
+      "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0": [
+        "launcher\\ui\\l_gui_cmn.arc",
+        "ui\\GUIGame.arc",
+        "ui\\uGUIBazaar.arc",
+        "ui\\uGUICaplinkChat.arc",
+        "ui\\uGUICaplinkFilter.arc",
+        "ui\\uGUICaplinkMailNotice.arc",
+        "ui\\uGUICaplinkProfile.arc",
+        "ui\\uGUICaplinkProfileEdit.arc",
+        "ui\\uGUICaplinkTag.arc",
+        "ui\\uGUICharacterEditDialog.arc",
+        "ui\\uGUIChat.arc",
+        "ui\\uGUIClanEdit.arc",
+        "ui\\uGUIClanList.arc",
+        "ui\\uGUIClanScout.arc",
+        "ui\\uGUIClanSearch.arc",
+        "ui\\uGUIClanShop.arc",
+        "ui\\uGUICraft.arc",
+        "ui\\uGUIDogmaOrb.arc",
+        "ui\\uGUIDragonSkillMix.arc",
+        "ui\\uGUIEmblemEdit.arc",
+        "ui\\uGUIEquipEnhance.arc",
+        "ui\\uGUIGPShopDialog.arc",
+        "ui\\uGUIItemSelectCommon.arc",
+        "ui\\uGUIJobEmblem.arc",
+        "ui\\uGUIJobOrbTree.arc",
+        "ui\\uGUILoginBonus.arc",
+        "ui\\uGUIPPShop.arc",
+        "ui\\uGUISaveListComment.arc",
+        "ui\\uGUISaveListPC.arc",
+        "ui\\uGUIShop.arc",
+        "ui\\uGUIShopBuy.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_img_fly_01_ID_HQ": {
+      "f280228b9e47ba74693f9f28910dd6f9793d1b70d745a056daaa465441935e3a": [
+        "ui\\GUIField.arc",
+        "ui\\uGUIDamage.arc",
+        "ui\\uGUIGainInfo.arc",
+        "ui\\uGUIGaugeSorcery.arc",
+        "ui\\uGUIMap.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_event_a_00_ID": {
+      "fb176e9052674065e4031c78ec3bd0467ac6deaa42ea650435b29c7660775f01": [
+        "ui\\uGUICaplinkChat.arc",
+        "ui\\uGUICaplinkProfile.arc",
+        "ui\\uGUICaplinkProfileEdit.arc",
+        "ui\\uGUICharacterEdit.arc",
+        "ui\\uGUICharacterSelect.arc",
+        "ui\\uGUIJobSelect.arc",
+        "ui\\uGUIJobSelectCommon.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_number05_00_ID_HQ": {
+      "a2e1d8358b9b8a15da6be51e5ae561ae87f2fbe0cbb5f6ed024cce639ec2b60c": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_number02_00_ID_HQ": {
+      "29c1308c0b6d8e6ff1e7383099baf0e254471a4a4e30b0ed10b6ee5ad60e6694": [
+        "ui\\uGUIBonusAnnounce.arc",
+        "ui\\uGUICraft.arc",
+        "ui\\uGUIQueueAnnounceLvUp.arc",
+        "ui\\uGUIRankUp.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_vivi_00_ID_HQ": {
+      "f71cf2110e2171a334f40362c2757b864d5d3915bff2066f84a1cc3ed7e2901b": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_jpn_06_AM_NOMIP": {
+      "bb63a2d83b81b9afd735de34d8fc396a5e23599917d0cf26e41fcea28e4bd269": [
+        "launcher\\ui\\l_gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\button_pc_00_ID_HQ": {
+      "3c13faf17a3066bff60e95e7c1ee444792d1dcf4dbb3209b6750cd342f4c29a6": [
+        "ui\\gui_cmn.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_retry_00_ID": {
+      "3696e64b70658bfd7a62b133bdfae434938d57a0bd4460bfc13ca82cd96f96e0": [
+        "ui\\uGUIRetry.arc"
+      ]
+    },
+    "ui\\00_font\\ddo_font_img_fly_00_ID_HQ": {
+      "5dc8df199c2977c672e088a2ebab14ba9fc7a8b81a197422461f5512c07d9b18": [
+        "ui\\GUIField.arc",
+        "ui\\uGUIDamage.arc",
+        "ui\\uGUIGainInfo.arc",
+        "ui\\uGUIGaugeSorcery.arc",
+        "ui\\uGUIMap.arc"
+      ]
+    }
+  },
+  "font_arcs": [
+    {
+      "arc": "browser_font_win.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win",
+          "size": 117304,
+          "sha256": "82f2cee42358dfc433b99b273eba52818ac7259085720a3f2f288c1edf77cfdc",
+          "font_size": 32,
+          "page_count": 9,
+          "glyph_count": 7326
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "etc\\browser\\fontjpn00_NOMIP",
+          "size": 2097172,
+          "sha256": "305a7b849f912d8b92eff3ebc5e7ced7147dc395f85d5506038b6818084a4cad"
+        },
+        {
+          "arc_path": "etc\\browser\\fontjpn01_NOMIP",
+          "size": 2097172,
+          "sha256": "e05f1316db3df5be1c222d520133ed3b05d73de8bb05037f9cd575bdd8e4f5f2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "911f42660b1d11366465d35893c22423d99ac51ff30616b96350a94c83d5cf45"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_05_ID_HQ",
+          "size": 1048596,
+          "sha256": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_06_ID_HQ",
+          "size": 1048596,
+          "sha256": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_07_ID_HQ",
+          "size": 1048596,
+          "sha256": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_08_ID_HQ",
+          "size": 1048596,
+          "sha256": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac"
+        }
+      ]
+    },
+    {
+      "arc": "launcher\\browser_font_win.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win",
+          "size": 117304,
+          "sha256": "82f2cee42358dfc433b99b273eba52818ac7259085720a3f2f288c1edf77cfdc",
+          "font_size": 32,
+          "page_count": 9,
+          "glyph_count": 7326
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "etc\\browser\\fontjpn00_NOMIP",
+          "size": 2097172,
+          "sha256": "305a7b849f912d8b92eff3ebc5e7ced7147dc395f85d5506038b6818084a4cad"
+        },
+        {
+          "arc_path": "etc\\browser\\fontjpn01_NOMIP",
+          "size": 2097172,
+          "sha256": "e05f1316db3df5be1c222d520133ed3b05d73de8bb05037f9cd575bdd8e4f5f2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "911f42660b1d11366465d35893c22423d99ac51ff30616b96350a94c83d5cf45"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_05_ID_HQ",
+          "size": 1048596,
+          "sha256": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_06_ID_HQ",
+          "size": 1048596,
+          "sha256": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_07_ID_HQ",
+          "size": 1048596,
+          "sha256": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_08_ID_HQ",
+          "size": 1048596,
+          "sha256": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac"
+        }
+      ]
+    },
+    {
+      "arc": "launcher\\browser_win.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win",
+          "size": 117304,
+          "sha256": "82f2cee42358dfc433b99b273eba52818ac7259085720a3f2f288c1edf77cfdc",
+          "font_size": 32,
+          "page_count": 9,
+          "glyph_count": 7326
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "etc\\browser\\fontjpn00_NOMIP",
+          "size": 2097172,
+          "sha256": "305a7b849f912d8b92eff3ebc5e7ced7147dc395f85d5506038b6818084a4cad"
+        },
+        {
+          "arc_path": "etc\\browser\\fontjpn01_NOMIP",
+          "size": 2097172,
+          "sha256": "e05f1316db3df5be1c222d520133ed3b05d73de8bb05037f9cd575bdd8e4f5f2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "911f42660b1d11366465d35893c22423d99ac51ff30616b96350a94c83d5cf45"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_05_ID_HQ",
+          "size": 1048596,
+          "sha256": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_06_ID_HQ",
+          "size": 1048596,
+          "sha256": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_07_ID_HQ",
+          "size": 1048596,
+          "sha256": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_08_ID_HQ",
+          "size": 1048596,
+          "sha256": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac"
+        }
+      ]
+    },
+    {
+      "arc": "launcher\\ui\\l_gui_cmn.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\button_ps3",
+          "size": 1898,
+          "sha256": "52e8716b3169d3d28366e6174a6975e53a6eb0be69306484aa3a094bfec7ecc9",
+          "font_size": 20,
+          "page_count": 3,
+          "glyph_count": 114
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_AM_NOMIP",
+          "size": 524308,
+          "sha256": "d252cdad6fe81e003dd8e7f920f2d047483c78c4fd2c2b2bd34aaa674ee4369f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_AM_NOMIP",
+          "size": 524308,
+          "sha256": "dad79f17ddbbf7b567716a124862a6c5c08b1ebdd37fb837606820410297bcb8"
+        },
+        {
+          "arc_path": "ui\\00_font\\button_ps3_00_ID_HQ",
+          "size": 65556,
+          "sha256": "b3ab6dc62047ed044c1c564a365e87c7895bea29b763150038684c52578e888e"
+        },
+        {
+          "arc_path": "ui\\00_font\\button_ps3_01_ID_HQ",
+          "size": 65556,
+          "sha256": "a9ddbc5d176fd58b83bb1a3b9bc5ad6131e9875ef79bef440abd8d49fe44ed6e"
+        },
+        {
+          "arc_path": "ui\\00_font\\button_ps3_02_ID_HQ",
+          "size": 65556,
+          "sha256": "2e44d123bc4caf62d18d738de900d196a0080cee4e5db52d8772a2b55959a883"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_AM_NOMIP",
+          "size": 262164,
+          "sha256": "ae2f709dc565898e4d04b4fdf186b3a7c8133be8a173e8f9948e7106ab28eb40"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_AM_NOMIP",
+          "size": 524308,
+          "sha256": "08c15799644ea5256b3c86339acedcf07de731c4eb674e9daf2692876e8d2da6"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_05_AM_NOMIP",
+          "size": 524308,
+          "sha256": "e50f834c9a424c1610d8da4a0641898acb4bd3c8a1877ef24c5716126923590c"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_06_AM_NOMIP",
+          "size": 262164,
+          "sha256": "bb63a2d83b81b9afd735de34d8fc396a5e23599917d0cf26e41fcea28e4bd269"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_AM_NOMIP",
+          "size": 524308,
+          "sha256": "f13d37f4fd53c706ab77ff02bd9c328f6614497b17fb91b0c51b008ce2ddf885"
+        }
+      ]
+    },
+    {
+      "arc": "launcher\\ui\\l_uGUIDbgPrint.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win",
+          "size": 117304,
+          "sha256": "82f2cee42358dfc433b99b273eba52818ac7259085720a3f2f288c1edf77cfdc",
+          "font_size": 32,
+          "page_count": 9,
+          "glyph_count": 7326
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "911f42660b1d11366465d35893c22423d99ac51ff30616b96350a94c83d5cf45"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_05_ID_HQ",
+          "size": 1048596,
+          "sha256": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_06_ID_HQ",
+          "size": 1048596,
+          "sha256": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_07_ID_HQ",
+          "size": 1048596,
+          "sha256": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_08_ID_HQ",
+          "size": 1048596,
+          "sha256": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac"
+        }
+      ]
+    },
+    {
+      "arc": "launcher\\ui\\l_uGUIDbgRect.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win",
+          "size": 117304,
+          "sha256": "82f2cee42358dfc433b99b273eba52818ac7259085720a3f2f288c1edf77cfdc",
+          "font_size": 32,
+          "page_count": 9,
+          "glyph_count": 7326
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "911f42660b1d11366465d35893c22423d99ac51ff30616b96350a94c83d5cf45"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_05_ID_HQ",
+          "size": 1048596,
+          "sha256": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_06_ID_HQ",
+          "size": 1048596,
+          "sha256": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_07_ID_HQ",
+          "size": 1048596,
+          "sha256": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_08_ID_HQ",
+          "size": 1048596,
+          "sha256": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac"
+        }
+      ]
+    },
+    {
+      "arc": "stage\\st0151\\st0151.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win",
+          "size": 117304,
+          "sha256": "82f2cee42358dfc433b99b273eba52818ac7259085720a3f2f288c1edf77cfdc",
+          "font_size": 32,
+          "page_count": 9,
+          "glyph_count": 7326
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_credit",
+          "size": 1311,
+          "sha256": "ead86deb825d618a988e63b078d24f6a0ee7d25603f7eedb8ab3c4061ae0dbd5",
+          "font_size": 20,
+          "page_count": 1,
+          "glyph_count": 77
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_cmagic",
+          "size": 1311,
+          "sha256": "a76a73e743f7539ea9935a1100325aa162b0afcafa6eaa2181a00b0cb0202bdd",
+          "font_size": 20,
+          "page_count": 1,
+          "glyph_count": 77
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "911f42660b1d11366465d35893c22423d99ac51ff30616b96350a94c83d5cf45"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_05_ID_HQ",
+          "size": 1048596,
+          "sha256": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_06_ID_HQ",
+          "size": 1048596,
+          "sha256": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_07_ID_HQ",
+          "size": 1048596,
+          "sha256": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_08_ID_HQ",
+          "size": 1048596,
+          "sha256": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_credit_00_ID_HQ",
+          "size": 131092,
+          "sha256": "6dc573987ebdd0e1e35bfa6d8003e97108216a80b9a0f5e49a3f07acce324f00"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_cmagic_00_ID_HQ",
+          "size": 131092,
+          "sha256": "e4db0fd8beb8a1a28c46bd5b3400175e20488fdce183cff79ae7f509446b6a76"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\gui_cmn_win.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\button_win",
+          "size": 2074,
+          "sha256": "af37862de02fb7dd1da588cf13ae4b87fc8e717004ae6fcc7ae565e18d1a4432",
+          "font_size": 20,
+          "page_count": 3,
+          "glyph_count": 125
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\button_win_00_ID_HQ",
+          "size": 65556,
+          "sha256": "454f409c78160ec8feba21457c3c094ca521a08e57db8ab646833b432ed2fa8e"
+        },
+        {
+          "arc_path": "ui\\00_font\\button_win_01_ID_HQ",
+          "size": 65556,
+          "sha256": "e78fa22afbc980ea61a719d980599b9aa64a614d9811e834439371a1817a896f"
+        },
+        {
+          "arc_path": "ui\\00_font\\button_win_02_ID_HQ",
+          "size": 65556,
+          "sha256": "c25dd8558575efc85fff8997897ef4cd86040881bed847f40a997b7a1e2b11be"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\gui_cmn.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number05",
+          "size": 241,
+          "sha256": "4937de94491e0ae4c126fc915f2c15411775d7c7aa121a0cb201f120db29f07f",
+          "font_size": 14,
+          "page_count": 1,
+          "glyph_count": 10
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi03",
+          "size": 255,
+          "sha256": "045fc29337fd0b910b6d3e87e8be3318bd7cfbb71844db6505936bc32d6bc254",
+          "font_size": 24,
+          "page_count": 1,
+          "glyph_count": 11
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi01",
+          "size": 1263,
+          "sha256": "6795f11073689e8c56e6172fb3ba8c3acd074c04e8022dfc8c4fea53d743d8c4",
+          "font_size": 18,
+          "page_count": 1,
+          "glyph_count": 74
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_adv",
+          "size": 1196,
+          "sha256": "3574e4566c88bfe1d48e12b4affcba55a99988ac2648a4d0c4bd049e26fff762",
+          "font_size": 20,
+          "page_count": 1,
+          "glyph_count": 70
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi",
+          "size": 1437,
+          "sha256": "5886a36fc5d63a55b580af9ca1e83853bef876b01bd0f6e2c7b4336710520076",
+          "font_size": 34,
+          "page_count": 2,
+          "glyph_count": 85
+        },
+        {
+          "arc_path": "ui\\00_font\\button_hud_win",
+          "size": 478,
+          "sha256": "6472e2ea202c7a6470e29ef8bffa57d9ba13b717e8febb8fdca24349ae81f8cc",
+          "font_size": 16,
+          "page_count": 1,
+          "glyph_count": 25
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win",
+          "size": 116424,
+          "sha256": "982ff2a7c028ecacd5eb7be06cb2156a838ae4939f32154aef9f95b174740c6a",
+          "font_size": 32,
+          "page_count": 10,
+          "glyph_count": 7271
+        },
+        {
+          "arc_path": "ui\\00_font\\button_pc",
+          "size": 1593,
+          "sha256": "ec00f920f4bc5d42ebfbb1c00a88b904397e16b0a100544709cbf612d7045db5",
+          "font_size": 16,
+          "page_count": 1,
+          "glyph_count": 95
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_09_ID_HQ",
+          "size": 1048596,
+          "sha256": "ea300f8170e5420612a87cc85ebf8b07b3ec75867d11c1a1d78aed2a4dd84bb8"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "983c48c5be438bb7b27b74e9af4d65096d32a184b0d242c3242f806bc28a4e32"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_05_ID_HQ",
+          "size": 1048596,
+          "sha256": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_06_ID_HQ",
+          "size": 1048596,
+          "sha256": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_07_ID_HQ",
+          "size": 1048596,
+          "sha256": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_win_08_ID_HQ",
+          "size": 1048596,
+          "sha256": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number05_00_ID_HQ",
+          "size": 4116,
+          "sha256": "a2e1d8358b9b8a15da6be51e5ae561ae87f2fbe0cbb5f6ed024cce639ec2b60c"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi03_00_ID_HQ",
+          "size": 8212,
+          "sha256": "daf2d6c3c1a51bd10a9f7601d37612dcd97d359263d2e6a91a74dbdd924f783b"
+        },
+        {
+          "arc_path": "ui\\00_font\\font_gra0_ID",
+          "size": 532,
+          "sha256": "4a50098b664d6dc21972124de9d385841c6ca454bfbcd0c798b9e617eb19fdcc"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi01_00_ID_HQ",
+          "size": 65556,
+          "sha256": "4510ea2a4968348785fba91adffbf809ecdc25bafd9485d6f11b3de876482204"
+        },
+        {
+          "arc_path": "ui\\00_font\\font_gra01_ID",
+          "size": 532,
+          "sha256": "fc5ab919c5ec2e8d36cd8197cd68c6ba3e47892e597c967a355fa1d5f36ea257"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_adv_00_ID_HQ",
+          "size": 32788,
+          "sha256": "8427abf62c42c91c4fcdad908618d5eb54c2c58e487f9b497525fb96068464c7"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi_00_ID_HQ",
+          "size": 131092,
+          "sha256": "f71cf2110e2171a334f40362c2757b864d5d3915bff2066f84a1cc3ed7e2901b"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi_01_ID_HQ",
+          "size": 32788,
+          "sha256": "ed6eaa8b3e309f2459cde5111c8b5d713751a7d976add2cdbb2a73a0f49872c3"
+        },
+        {
+          "arc_path": "ui\\00_font\\button_hud_win_00_ID_HQ",
+          "size": 8212,
+          "sha256": "2f481df223cca8fbe6f1154f90cc52abeda4bcce69ab27cb25e8d03e5cdae4c9"
+        },
+        {
+          "arc_path": "ui\\00_font\\font_gra02_ID",
+          "size": 532,
+          "sha256": "7ce3f0ad6b44718d7f46f7d4a4d861e54ed5ff9b754293dd170b78a0ce395794"
+        },
+        {
+          "arc_path": "ui\\00_font\\button_pc_00_ID_HQ",
+          "size": 65556,
+          "sha256": "3c13faf17a3066bff60e95e7c1ee444792d1dcf4dbb3209b6750cd342f4c29a6"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\GUIField.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly",
+          "size": 1424,
+          "sha256": "d170edfb11d80b0c38594c090a80a0f00dd1d9eaa07eb23ad93fe5706a8acd71",
+          "font_size": 60,
+          "page_count": 2,
+          "glyph_count": 84
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_00_ID_HQ",
+          "size": 262164,
+          "sha256": "5dc8df199c2977c672e088a2ebab14ba9fc7a8b81a197422461f5512c07d9b18"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_01_ID_HQ",
+          "size": 262164,
+          "sha256": "f280228b9e47ba74693f9f28910dd6f9793d1b70d745a056daaa465441935e3a"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\GUIGame.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_lifegauge",
+          "size": 1186,
+          "sha256": "3be8b4b809c68e3c1684b0769a4443120151d51292f5576f0b38dd0b245a3d87",
+          "font_size": 20,
+          "page_count": 1,
+          "glyph_count": 69
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02",
+          "size": 319,
+          "sha256": "b26567b976aec709c36fcaadf26679067eb186a736c0ea44998e6c2780460f3c",
+          "font_size": 36,
+          "page_count": 1,
+          "glyph_count": 15
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_lifegauge_00_ID_HQ",
+          "size": 65556,
+          "sha256": "fcfded9e9cfbd0fc731cccabe118b86230a51ba91f8fbbfff21e2e7216e5a66c"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02_00_ID_HQ",
+          "size": 16404,
+          "sha256": "000b745c5f82262c9197af1f0385cdf2a993123983366830cdacf542723b55c6"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIBazaar.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIBonusAnnounce.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number02",
+          "size": 273,
+          "sha256": "c9d46b6a0621b45c64523e1f3cd5197f499f00509ed183893f36050171e89e1a",
+          "font_size": 128,
+          "page_count": 1,
+          "glyph_count": 12
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number02_00_ID_HQ",
+          "size": 262164,
+          "sha256": "29c1308c0b6d8e6ff1e7383099baf0e254471a4a4e30b0ed10b6ee5ad60e6694"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICaplinkChat.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a",
+          "size": 928,
+          "sha256": "e809e803870ab1ad425ce08959fb04c3353837e61edc34a84786fb1be068e563",
+          "font_size": 32,
+          "page_count": 1,
+          "glyph_count": 53
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a_00_ID",
+          "size": 262164,
+          "sha256": "fb176e9052674065e4031c78ec3bd0467ac6deaa42ea650435b29c7660775f01"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICaplinkFilter.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICaplinkMailNotice.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICaplinkProfile.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a",
+          "size": 928,
+          "sha256": "e809e803870ab1ad425ce08959fb04c3353837e61edc34a84786fb1be068e563",
+          "font_size": 32,
+          "page_count": 1,
+          "glyph_count": 53
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a_00_ID",
+          "size": 262164,
+          "sha256": "fb176e9052674065e4031c78ec3bd0467ac6deaa42ea650435b29c7660775f01"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICaplinkProfileEdit.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a",
+          "size": 928,
+          "sha256": "e809e803870ab1ad425ce08959fb04c3353837e61edc34a84786fb1be068e563",
+          "font_size": 32,
+          "page_count": 1,
+          "glyph_count": 53
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a_00_ID",
+          "size": 262164,
+          "sha256": "fb176e9052674065e4031c78ec3bd0467ac6deaa42ea650435b29c7660775f01"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICaplinkTag.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICharacterEdit.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a",
+          "size": 928,
+          "sha256": "e809e803870ab1ad425ce08959fb04c3353837e61edc34a84786fb1be068e563",
+          "font_size": 32,
+          "page_count": 1,
+          "glyph_count": 53
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a_00_ID",
+          "size": 262164,
+          "sha256": "fb176e9052674065e4031c78ec3bd0467ac6deaa42ea650435b29c7660775f01"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICharacterEditDialog.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICharacterSelect.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a",
+          "size": 928,
+          "sha256": "e809e803870ab1ad425ce08959fb04c3353837e61edc34a84786fb1be068e563",
+          "font_size": 32,
+          "page_count": 1,
+          "glyph_count": 53
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a_00_ID",
+          "size": 262164,
+          "sha256": "fb176e9052674065e4031c78ec3bd0467ac6deaa42ea650435b29c7660775f01"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIChat.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIClanEdit.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIClanList.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIClanScout.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIClanSearch.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIClanShop.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIClock.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_rodan_mini",
+          "size": 1203,
+          "sha256": "4a0a2e53ef2b9cb81b346a847a3a4b2e7e348c1c72bfbe6ece81dbf5e59e8bd7",
+          "font_size": 16,
+          "page_count": 1,
+          "glyph_count": 70
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_rodan_mini_00_ID_HQ",
+          "size": 32788,
+          "sha256": "9c635ee476446e01eca01936dd2f7bdc8c7dc014c9663bdd3155e54c91b04e26"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICraft.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number02",
+          "size": 273,
+          "sha256": "c9d46b6a0621b45c64523e1f3cd5197f499f00509ed183893f36050171e89e1a",
+          "font_size": 128,
+          "page_count": 1,
+          "glyph_count": 12
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number02_00_ID_HQ",
+          "size": 262164,
+          "sha256": "29c1308c0b6d8e6ff1e7383099baf0e254471a4a4e30b0ed10b6ee5ad60e6694"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUICredit.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_credit",
+          "size": 1311,
+          "sha256": "ead86deb825d618a988e63b078d24f6a0ee7d25603f7eedb8ab3c4061ae0dbd5",
+          "font_size": 20,
+          "page_count": 1,
+          "glyph_count": 77
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_cmagic",
+          "size": 1311,
+          "sha256": "a76a73e743f7539ea9935a1100325aa162b0afcafa6eaa2181a00b0cb0202bdd",
+          "font_size": 20,
+          "page_count": 1,
+          "glyph_count": 77
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_credit_00_ID_HQ",
+          "size": 131092,
+          "sha256": "6dc573987ebdd0e1e35bfa6d8003e97108216a80b9a0f5e49a3f07acce324f00"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_cmagic_00_ID_HQ",
+          "size": 131092,
+          "sha256": "e4db0fd8beb8a1a28c46bd5b3400175e20488fdce183cff79ae7f509446b6a76"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIDamage.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly",
+          "size": 1424,
+          "sha256": "d170edfb11d80b0c38594c090a80a0f00dd1d9eaa07eb23ad93fe5706a8acd71",
+          "font_size": 60,
+          "page_count": 2,
+          "glyph_count": 84
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_00_ID_HQ",
+          "size": 262164,
+          "sha256": "5dc8df199c2977c672e088a2ebab14ba9fc7a8b81a197422461f5512c07d9b18"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_01_ID_HQ",
+          "size": 262164,
+          "sha256": "f280228b9e47ba74693f9f28910dd6f9793d1b70d745a056daaa465441935e3a"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIDogmaOrb.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event",
+          "size": 302,
+          "sha256": "17abc5470696097519caccb4847585e31820bda51eca4d5dabc335ce44e59eae",
+          "font_size": 80,
+          "page_count": 1,
+          "glyph_count": 14
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_00_ID",
+          "size": 262164,
+          "sha256": "9f99cdebd57b425855cd654500eece13756b2524e548864b70a1776a928e954b"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIDragonSkillMix.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIEmblemEdit.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIEquipEnhance.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIGainInfo.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly",
+          "size": 1424,
+          "sha256": "d170edfb11d80b0c38594c090a80a0f00dd1d9eaa07eb23ad93fe5706a8acd71",
+          "font_size": 60,
+          "page_count": 2,
+          "glyph_count": 84
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_00_ID_HQ",
+          "size": 262164,
+          "sha256": "5dc8df199c2977c672e088a2ebab14ba9fc7a8b81a197422461f5512c07d9b18"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_01_ID_HQ",
+          "size": 262164,
+          "sha256": "f280228b9e47ba74693f9f28910dd6f9793d1b70d745a056daaa465441935e3a"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIGauge.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_lifegauge",
+          "size": 1186,
+          "sha256": "3be8b4b809c68e3c1684b0769a4443120151d51292f5576f0b38dd0b245a3d87",
+          "font_size": 20,
+          "page_count": 1,
+          "glyph_count": 69
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02",
+          "size": 287,
+          "sha256": "c3fac83668ee6cd89f549c3a69f20f4ef7dfd98c7f593cd7838a7ca5c385deb5",
+          "font_size": 36,
+          "page_count": 1,
+          "glyph_count": 13
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_lifegauge_00_ID_HQ",
+          "size": 65556,
+          "sha256": "fcfded9e9cfbd0fc731cccabe118b86230a51ba91f8fbbfff21e2e7216e5a66c"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02_00_ID_HQ",
+          "size": 16404,
+          "sha256": "1c160197062a6782688c7c58114b1b93545de18dbb81f9f068ce9d83170c0bf4"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIGaugeArtsV01_03.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event",
+          "size": 302,
+          "sha256": "17abc5470696097519caccb4847585e31820bda51eca4d5dabc335ce44e59eae",
+          "font_size": 80,
+          "page_count": 1,
+          "glyph_count": 14
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_00_ID",
+          "size": 262164,
+          "sha256": "9f99cdebd57b425855cd654500eece13756b2524e548864b70a1776a928e954b"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIGaugeEnemy.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02",
+          "size": 287,
+          "sha256": "c3fac83668ee6cd89f549c3a69f20f4ef7dfd98c7f593cd7838a7ca5c385deb5",
+          "font_size": 36,
+          "page_count": 1,
+          "glyph_count": 13
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02_00_ID_HQ",
+          "size": 16404,
+          "sha256": "1c160197062a6782688c7c58114b1b93545de18dbb81f9f068ce9d83170c0bf4"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIGaugeEnemyBoss.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02",
+          "size": 287,
+          "sha256": "c3fac83668ee6cd89f549c3a69f20f4ef7dfd98c7f593cd7838a7ca5c385deb5",
+          "font_size": 36,
+          "page_count": 1,
+          "glyph_count": 13
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02_00_ID_HQ",
+          "size": 16404,
+          "sha256": "1c160197062a6782688c7c58114b1b93545de18dbb81f9f068ce9d83170c0bf4"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIGaugeExp.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number03",
+          "size": 321,
+          "sha256": "c39b7fcbba6f00350618b0b0f5104c1195d7e1c5758a3295cfa8bd59637c9c39",
+          "font_size": 32,
+          "page_count": 1,
+          "glyph_count": 15
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_rodan_mini",
+          "size": 1203,
+          "sha256": "4a0a2e53ef2b9cb81b346a847a3a4b2e7e348c1c72bfbe6ece81dbf5e59e8bd7",
+          "font_size": 16,
+          "page_count": 1,
+          "glyph_count": 70
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number03_00_ID_HQ",
+          "size": 16404,
+          "sha256": "99c81c1f02d6ec60e753635ed7930e2f9c18a3faee2000b7859138d0d4bb2811"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_rodan_mini_00_ID_HQ",
+          "size": 32788,
+          "sha256": "9c635ee476446e01eca01936dd2f7bdc8c7dc014c9663bdd3155e54c91b04e26"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIGaugeSorcery.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly",
+          "size": 1424,
+          "sha256": "d170edfb11d80b0c38594c090a80a0f00dd1d9eaa07eb23ad93fe5706a8acd71",
+          "font_size": 60,
+          "page_count": 2,
+          "glyph_count": 84
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_00_ID_HQ",
+          "size": 262164,
+          "sha256": "5dc8df199c2977c672e088a2ebab14ba9fc7a8b81a197422461f5512c07d9b18"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_01_ID_HQ",
+          "size": 262164,
+          "sha256": "f280228b9e47ba74693f9f28910dd6f9793d1b70d745a056daaa465441935e3a"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIGPShopDialog.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIHudCannon.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_rodan_mini",
+          "size": 1203,
+          "sha256": "4a0a2e53ef2b9cb81b346a847a3a4b2e7e348c1c72bfbe6ece81dbf5e59e8bd7",
+          "font_size": 16,
+          "page_count": 1,
+          "glyph_count": 70
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_rodan_mini_00_ID_HQ",
+          "size": 32788,
+          "sha256": "9c635ee476446e01eca01936dd2f7bdc8c7dc014c9663bdd3155e54c91b04e26"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIHudJob10Gauge.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_lifegauge",
+          "size": 1186,
+          "sha256": "3be8b4b809c68e3c1684b0769a4443120151d51292f5576f0b38dd0b245a3d87",
+          "font_size": 20,
+          "page_count": 1,
+          "glyph_count": 69
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02",
+          "size": 287,
+          "sha256": "c3fac83668ee6cd89f549c3a69f20f4ef7dfd98c7f593cd7838a7ca5c385deb5",
+          "font_size": 36,
+          "page_count": 1,
+          "glyph_count": 13
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_lifegauge_00_ID_HQ",
+          "size": 65556,
+          "sha256": "fcfded9e9cfbd0fc731cccabe118b86230a51ba91f8fbbfff21e2e7216e5a66c"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_vivi02_00_ID_HQ",
+          "size": 16404,
+          "sha256": "1c160197062a6782688c7c58114b1b93545de18dbb81f9f068ce9d83170c0bf4"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIItemSelectCommon.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIJobEmblem.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIJobOrbTree.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event",
+          "size": 302,
+          "sha256": "17abc5470696097519caccb4847585e31820bda51eca4d5dabc335ce44e59eae",
+          "font_size": 80,
+          "page_count": 1,
+          "glyph_count": 14
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_00_ID",
+          "size": 262164,
+          "sha256": "9f99cdebd57b425855cd654500eece13756b2524e548864b70a1776a928e954b"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIJobSelect.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a",
+          "size": 928,
+          "sha256": "e809e803870ab1ad425ce08959fb04c3353837e61edc34a84786fb1be068e563",
+          "font_size": 32,
+          "page_count": 1,
+          "glyph_count": 53
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a_00_ID",
+          "size": 262164,
+          "sha256": "fb176e9052674065e4031c78ec3bd0467ac6deaa42ea650435b29c7660775f01"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIJobSelectCommon.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a",
+          "size": 928,
+          "sha256": "e809e803870ab1ad425ce08959fb04c3353837e61edc34a84786fb1be068e563",
+          "font_size": 32,
+          "page_count": 1,
+          "glyph_count": 53
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_a_00_ID",
+          "size": 262164,
+          "sha256": "fb176e9052674065e4031c78ec3bd0467ac6deaa42ea650435b29c7660775f01"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIKokujuAnnounce.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event",
+          "size": 302,
+          "sha256": "17abc5470696097519caccb4847585e31820bda51eca4d5dabc335ce44e59eae",
+          "font_size": 80,
+          "page_count": 1,
+          "glyph_count": 14
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_00_ID",
+          "size": 262164,
+          "sha256": "9f99cdebd57b425855cd654500eece13756b2524e548864b70a1776a928e954b"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUILoginBonus.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIMap.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly",
+          "size": 1424,
+          "sha256": "d170edfb11d80b0c38594c090a80a0f00dd1d9eaa07eb23ad93fe5706a8acd71",
+          "font_size": 60,
+          "page_count": 2,
+          "glyph_count": 84
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_00_ID_HQ",
+          "size": 262164,
+          "sha256": "5dc8df199c2977c672e088a2ebab14ba9fc7a8b81a197422461f5512c07d9b18"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_img_fly_01_ID_HQ",
+          "size": 262164,
+          "sha256": "f280228b9e47ba74693f9f28910dd6f9793d1b70d745a056daaa465441935e3a"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIPPShop.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIQueueAnnounceLvUp.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number02",
+          "size": 273,
+          "sha256": "c9d46b6a0621b45c64523e1f3cd5197f499f00509ed183893f36050171e89e1a",
+          "font_size": 128,
+          "page_count": 1,
+          "glyph_count": 12
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number02_00_ID_HQ",
+          "size": 262164,
+          "sha256": "29c1308c0b6d8e6ff1e7383099baf0e254471a4a4e30b0ed10b6ee5ad60e6694"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIQueueAnnouncePawn.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event",
+          "size": 302,
+          "sha256": "17abc5470696097519caccb4847585e31820bda51eca4d5dabc335ce44e59eae",
+          "font_size": 80,
+          "page_count": 1,
+          "glyph_count": 14
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_00_ID",
+          "size": 262164,
+          "sha256": "9f99cdebd57b425855cd654500eece13756b2524e548864b70a1776a928e954b"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIQueueAnnounceSeasonDungeon.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event",
+          "size": 302,
+          "sha256": "17abc5470696097519caccb4847585e31820bda51eca4d5dabc335ce44e59eae",
+          "font_size": 80,
+          "page_count": 1,
+          "glyph_count": 14
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_00_ID",
+          "size": 262164,
+          "sha256": "9f99cdebd57b425855cd654500eece13756b2524e548864b70a1776a928e954b"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIRankUp.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number02",
+          "size": 273,
+          "sha256": "c9d46b6a0621b45c64523e1f3cd5197f499f00509ed183893f36050171e89e1a",
+          "font_size": 128,
+          "page_count": 1,
+          "glyph_count": 12
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_number02_00_ID_HQ",
+          "size": 262164,
+          "sha256": "29c1308c0b6d8e6ff1e7383099baf0e254471a4a4e30b0ed10b6ee5ad60e6694"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIRetry.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_retry",
+          "size": 238,
+          "sha256": "460fd062bc897f298df747667efa99fba5ea190af09ef630d4743c381f357fce",
+          "font_size": 176,
+          "page_count": 1,
+          "glyph_count": 10
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_retry_00_ID",
+          "size": 524308,
+          "sha256": "3696e64b70658bfd7a62b133bdfae434938d57a0bd4460bfc13ca82cd96f96e0"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIRetrySelect.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event",
+          "size": 302,
+          "sha256": "17abc5470696097519caccb4847585e31820bda51eca4d5dabc335ce44e59eae",
+          "font_size": 80,
+          "page_count": 1,
+          "glyph_count": 14
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_event_00_ID",
+          "size": 262164,
+          "sha256": "9f99cdebd57b425855cd654500eece13756b2524e548864b70a1776a928e954b"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUISaveListComment.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUISaveListPC.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIShop.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIShopBuy.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn",
+          "size": 117284,
+          "sha256": "9d675e169b55d23a7521f302b5d04ed17aa9f3dfce6afe5a72f3c889677b47eb",
+          "font_size": 24,
+          "page_count": 5,
+          "glyph_count": 7325
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_00_ID_HQ",
+          "size": 1048596,
+          "sha256": "59f1c4777373b2bfa1ff5d3d6f485259ab1115d20454326dc9dbf8ac28edc965"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_01_ID_HQ",
+          "size": 1048596,
+          "sha256": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_02_ID_HQ",
+          "size": 1048596,
+          "sha256": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_03_ID_HQ",
+          "size": 1048596,
+          "sha256": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2"
+        },
+        {
+          "arc_path": "ui\\00_font\\ddo_font_jpn_04_ID_HQ",
+          "size": 1048596,
+          "sha256": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+        }
+      ]
+    },
+    {
+      "arc": "ui\\uGUIShopTitle.arc",
+      "gfds": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_calli109",
+          "size": 929,
+          "sha256": "3683b421186c3eb8e31982e77fb9b7e37ecbae7a33b454451922040e1fdf9e5f",
+          "font_size": 22,
+          "page_count": 1,
+          "glyph_count": 53
+        }
+      ],
+      "font_texs": [
+        {
+          "arc_path": "ui\\00_font\\ddo_font_calli109_00_ID_HQ",
+          "size": 131092,
+          "sha256": "40643db287c2daa1ca0c1a66ab94576659a7f191350eb7bd9c03bcd9766750ed"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

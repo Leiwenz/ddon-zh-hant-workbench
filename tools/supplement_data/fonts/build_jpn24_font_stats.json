@@ -1,0 +1,276 @@
+{
+  "extraction_method": "Arrowgene.Ddon.Client.dll (read-only)",
+  "source_shop_arc": "nativePC/rom/ui/uGUIShop.arc",
+  "source_community_arc": "tools/cache/gui_cmn.arc",
+  "reference_bbox_comparison": {
+    "猫": {
+      "jpn24_bbox": [
+        1,
+        5,
+        23,
+        27
+      ],
+      "win32_bbox": [
+        1,
+        5,
+        31,
+        35
+      ],
+      "expected_scale": 0.75
+    },
+    "耳": {
+      "jpn24_bbox": [
+        1,
+        5,
+        23,
+        27
+      ],
+      "win32_bbox": [
+        1,
+        7,
+        31,
+        35
+      ],
+      "expected_scale": 0.75
+    },
+    "白": {
+      "jpn24_bbox": [
+        2,
+        5,
+        21,
+        27
+      ],
+      "win32_bbox": [
+        3,
+        5,
+        29,
+        35
+      ],
+      "expected_scale": 0.75
+    },
+    "【": {
+      "jpn24_bbox": [
+        16,
+        4,
+        23,
+        27
+      ],
+      "win32_bbox": [
+        22,
+        5,
+        31,
+        35
+      ],
+      "expected_scale": 0.75
+    },
+    "】": {
+      "jpn24_bbox": [
+        1,
+        4,
+        8,
+        27
+      ],
+      "win32_bbox": [
+        1,
+        5,
+        10,
+        35
+      ],
+      "expected_scale": 0.75
+    }
+  },
+  "main_source_gfd_sha256": "982ff2a7c028ecacd5eb7be06cb2156a838ae4939f32154aef9f95b174740c6a",
+  "alias_map": "simplified_alias_map.json",
+  "server_locale": {
+    "source": "DDON-translation/Server Localization files/zh-CN.json",
+    "sha256": "bb8560e36a10a2b3b1d62186883d7aa9f342a08cabc797f916c0316ad03aed51",
+    "translation_count": 222,
+    "han_characters": "一七下与为久之亞人以侵倒健傷元充光兵冰刃分初刺刻剋剌前剛劍力加助励効動勢化匠印双受可司命咒唱器回囮堅堪塞填境墜士壮奏它守害家密射對屬岐崩巧巨已師度延式弓強当彩得徳必快急性怨恨悪慈慢戰手打拡挑探握撃攻放效敏敵斬斯新旋族无星是普暈暗更有格桑槍機止武死殺気氷治法活減渾溌源漲激火炎烈無煉熟牌物特狂猛獵獸环理生用甲異療癒的皮盛盾眠眩睡矢石硬祭福禦秘空突符箭節精素索給続緩縄翔翼者耐聖腐臨自舞英薬蝕術補襲覧言詛詠護语超跳身軟迅速造運過避重量金鍍鎮長闇防附降陣雷震霊露靈靜靭音類须飛骨骸體高鬥鬼魂魔麗黒龍"
+  },
+  "fonts": {
+    "gui_cmn": {
+      "original_records": 7271,
+      "duplicates_removed": 2,
+      "duplicate_codepoints": [
+        "U+4E1F",
+        "U+4F60"
+      ],
+      "preexisting_alias_codepoints": [],
+      "aliases_added": 1486,
+      "sha256_sorted_base_gfd": "d4902f5641f6553a5de45973d4247ef32091627888699a5a25b25603cac0b60d",
+      "base_layout": {},
+      "font_size": 32,
+      "page_count": 10,
+      "glyph_records": 8755,
+      "unique_codepoints": 8755,
+      "strictly_increasing": true,
+      "unique": true,
+      "gfd_size": 140168,
+      "sha256_gfd": "620038aa77f9a863ee3638df9c51635aa63c0ed7f90459e8775d204b85e3f53d",
+      "sha256_tex": "983c48c5be438bb7b27b74e9af4d65096d32a184b0d242c3242f806bc28a4e32",
+      "tex_sha256_unchanged": true,
+      "atlas_sha256": {
+        "00": "983c48c5be438bb7b27b74e9af4d65096d32a184b0d242c3242f806bc28a4e32",
+        "01": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6",
+        "02": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb",
+        "03": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f",
+        "04": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66",
+        "05": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900",
+        "06": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299",
+        "07": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f",
+        "08": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac",
+        "09": "ea300f8170e5420612a87cc85ebf8b07b3ec75867d11c1a1d78aed2a4dd84bb8"
+      },
+      "coverage": {
+        "lang_cn": {
+          "covered": 55,
+          "required": 55,
+          "complete": true
+        },
+        "server_locale_han": {
+          "covered": 246,
+          "required": 246,
+          "complete": true
+        },
+        "base_charset": {
+          "covered": 7269,
+          "required": 7269,
+          "complete": true
+        },
+        "simplified_alias_map": {
+          "covered": 1486,
+          "required": 1486,
+          "complete": true
+        }
+      }
+    },
+    "ddo_font_jpn": {
+      "original_records": 7325,
+      "duplicates_removed": 0,
+      "duplicate_codepoints": [],
+      "preexisting_alias_codepoints": [],
+      "aliases_added": 1486,
+      "sha256_sorted_base_gfd": "007267d1120336c04d47d5ce2d2611285d0c4ee0056a173cfabc8a683c507650",
+      "base_layout": {
+        "transplanted": 343,
+        "modified_pages": [
+          0
+        ],
+        "modified_bc3_blocks": 14828
+      },
+      "font_size": 24,
+      "page_count": 5,
+      "glyph_records": 8811,
+      "unique_codepoints": 8811,
+      "strictly_increasing": true,
+      "unique": true,
+      "gfd_size": 141060,
+      "sha256_gfd": "385f451d57c30800c26844a1d187ddb0dda5148cabd6188ba9c494169c646b11",
+      "sha256_tex": "2e32e9ad6919d54884f4021d8bb3045b485c6c3aa848b1d9bb4ac71e92626665",
+      "tex_sha256_unchanged": true,
+      "atlas_sha256": {
+        "00": "2e32e9ad6919d54884f4021d8bb3045b485c6c3aa848b1d9bb4ac71e92626665",
+        "01": "1df4ef8446d11afab7f85fc511ac580d0b1da9fbe1c9c4883dba23fa4af39cb0",
+        "02": "8677e298ea1ab1b26da047c4f52d3ae305a73b1105ab84d0b4465335e0235af4",
+        "03": "df6259a96302c430dd9128ce5a61cb311dba0f51f1d5f60c1147db19d8bf5bc2",
+        "04": "5e799b3e1b39007a5006171e33a29bb5961d3e715b0a0aa25258d30c967b0315"
+      },
+      "coverage": {
+        "lang_cn": {
+          "covered": 55,
+          "required": 55,
+          "complete": true
+        },
+        "server_locale_han": {
+          "covered": 246,
+          "required": 246,
+          "complete": true
+        },
+        "base_charset": {
+          "covered": 7269,
+          "required": 7269,
+          "complete": true
+        },
+        "simplified_alias_map": {
+          "covered": 1486,
+          "required": 1486,
+          "complete": true
+        }
+      }
+    },
+    "ddo_font_jpn_win_9p": {
+      "original_records": 7269,
+      "duplicates_removed": 0,
+      "duplicate_codepoints": [],
+      "preexisting_alias_codepoints": [],
+      "aliases_added": 1486,
+      "sha256_sorted_base_gfd": "e169d78b50096166dff5489fccff0547d9c021d21ec9a61f9927aadd85cf8c8c",
+      "base_layout": {
+        "moved_from_page9": [
+          "U+2611",
+          "U+2612",
+          "U+F00D"
+        ],
+        "reused_blank_page0_slot": "U+3000 (kept as zero-area blank glyph)",
+        "modified_pages": [
+          0
+        ],
+        "modified_bc3_blocks": 240
+      },
+      "font_size": 32,
+      "page_count": 9,
+      "glyph_records": 8755,
+      "unique_codepoints": 8755,
+      "strictly_increasing": true,
+      "unique": true,
+      "gfd_size": 140168,
+      "sha256_gfd": "a393be762a8fb03ba0f23378e5a49062cab8e284a4f654f12d6bf89e35047a5e",
+      "sha256_tex": "a7713c8f7c4f58d008fca963a8a171ff0848b43aaeff47b7a0a3a462d2845b2c",
+      "tex_sha256_unchanged": true,
+      "atlas_sha256": {
+        "00": "a7713c8f7c4f58d008fca963a8a171ff0848b43aaeff47b7a0a3a462d2845b2c",
+        "01": "50b3a4d5e849f1782b77910cce240d85a4a50ba7a66d1d8caaac26960e8237e6",
+        "02": "73bc8a85de990b989b8220e01276f529c922dda55139c438d72383d990c95edb",
+        "03": "cb372930fd0fd6addfe39658517b51d9922616cc3b8a5f1a4b0feb6871de848f",
+        "04": "9ea978faf56a36fdb06d4df153a9662f4fd8d003dcc078d7b139147df1e50d66",
+        "05": "5243aa11483c5a2806bdf125259ee986de3f512bd800e41283af2cf8e9b8e900",
+        "06": "374cab90b74df3b8140d761273795c43d59c7eb15b53816986c176b96fd31299",
+        "07": "d2e5f3c862130984e425352215d33474e10d00f001fa0bb012752f0f2b293c9f",
+        "08": "6de0eeb95b494e8bda35826aa6aefe004a1bd6780537b016037967f842e671ac"
+      },
+      "coverage": {
+        "lang_cn": {
+          "covered": 55,
+          "required": 55,
+          "complete": true
+        },
+        "server_locale_han": {
+          "covered": 246,
+          "required": 246,
+          "complete": true
+        },
+        "base_charset": {
+          "covered": 7269,
+          "required": 7269,
+          "complete": true
+        },
+        "simplified_alias_map": {
+          "covered": 1486,
+          "required": 1486,
+          "complete": true
+        }
+      }
+    }
+  },
+  "preview": "tools/supplement_data/fonts/preview_simplified_alias.png",
+  "preview_pixel_checks": {
+    "32px / 10 pages": {
+      "visible_characters": 65,
+      "valid_pixels": true
+    },
+    "24px / 5 pages": {
+      "visible_characters": 65,
+      "valid_pixels": true
+    }
+  }
+}

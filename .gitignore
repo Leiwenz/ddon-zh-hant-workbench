@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+tools/cache/
+zh-hant-pack.zip
+zh-hant-font.zip
+zh-hant-supplement.zip
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

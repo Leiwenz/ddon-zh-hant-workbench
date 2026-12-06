@@ -1,0 +1,1712 @@
+{
+  "preserve": {
+    "terms": [
+      "Lv",
+      "LV",
+      "lv",
+      "HP",
+      "MP",
+      "SP",
+      "AP",
+      "BO",
+      "HO",
+      "PP",
+      "GM",
+      "CP",
+      "IR",
+      "EX",
+      "NPC",
+      "UI",
+      "fps",
+      "DDON",
+      "PlayStationTMStore",
+      "PlayStation",
+      "BGM",
+      "COG",
+      "CAP",
+      "EXM",
+      "EXP",
+      "G",
+      "JP",
+      "ID",
+      "ST",
+      "OK",
+      "AB",
+      "XP",
+      "DP",
+      "FPS",
+      "USB",
+      "HDMI",
+      "LAN",
+      "PC",
+      "PS3",
+      "PS4",
+      "Say",
+      "Tell",
+      "PartyChat",
+      "WiFi",
+      "CAPCOM",
+      "RGB",
+      "PvE",
+      "DLC",
+      "OVERLORD",
+      "FXAA",
+      "Shift",
+      "Ctrl",
+      "ver",
+      "DDDA",
+      "R"
+    ],
+    "context_terms": [
+      "ALL",
+      "AUTO",
+      "Amazon",
+      "CAPCOM",
+      "CAPCOMID",
+      "CLEAR",
+      "COG",
+      "Caplink",
+      "Captomo",
+      "DDDA",
+      "DEBUG",
+      "DIRECT",
+      "DISP",
+      "Fate",
+      "Group",
+      "HARD",
+      "LOOP",
+      "Left",
+      "MAX",
+      "MENU",
+      "MHF",
+      "MHW",
+      "MIN",
+      "Memo",
+      "NORMAL",
+      "OFF",
+      "ON",
+      "ONLINE",
+      "OVERLORD",
+      "Online",
+      "PSN",
+      "Party",
+      "RT",
+      "Revival",
+      "Rift",
+      "Right",
+      "SELECT",
+      "START",
+      "Say",
+      "Shout",
+      "Steam",
+      "TEST",
+      "Training",
+      "Windows",
+      "Xbox",
+      "YouTube",
+      "dummy",
+      "say",
+      "ver"
+    ],
+    "phrases": [
+      "Re:Zero",
+      "龍族教義 Online",
+      "Devils Never Cry",
+      "Dr. Wily Stage 1",
+      "CAPCOM CO., LTD.",
+      "High Orb (HO)",
+      "Job Point (JP)",
+      "Play Points (PP)",
+      "目標BOSS",
+      "B站、抖音關注吃不痩的大霖獲取最新漢化\n致謝： @TWDT(白龍寺）@原味赤瞳 \n       @eyeofkobold @HEHE\n       @幼兒園園長老凜@勿忘雪痕        @HxH"
+    ]
+  },
+  "phrases": {
+    "随從 Expedition Support": "隨從遠征支援",
+    "Pawn Expedition Support": "隨從遠征支援",
+    "Seidun(裝備優先)": "整理（裝備優先）",
+    "Seidon(優先使用素材)": "整理（素材優先）",
+    "所有Box": "所有收納箱",
+    "Grand Mission": "大型任務",
+    "GrandMission": "大型任務",
+    "Alchemy熟練工": "煉金斬刀",
+    "Alchemy剪刀": "煉金穿刺刃",
+    "Alchemy破壞者": "煉金破壞者",
+    "Alchemy湮滅者": "煉金湮滅者",
+    "AlchemyCourt(煉金場)": "煉金長衣",
+    "真正的DarkParazonium": "真·暗影匕首",
+    "真正的CrimsonFilangi": "真·深紅彎劍",
+    "Crimson刀劍": "深紅匕首",
+    "Crimson工作人員": "深紅法杖",
+    "Everlance(永恆)": "永恆之槍",
+    "CrimsonLesserBottom(深紅色皮底下装着)": "深紅皮褲",
+    "【翠】OffingBow": "奧爾弗林弓【翠】",
+    "至高無上的OffingDagger": "至高·奧爾弗林匕首",
+    "至高?OffingSword": "至高·奧爾弗林劍",
+    "OfflingShell改版": "奧爾弗林魔盾改",
+    "<Megadosis地區＞": "（梅加多西斯地區）",
+    "Fusion Bonus": "融合獎勵",
+    "En..En..": "嗯嗯",
+    "En...": "嗯……",
+    "En..": "嗯",
+    "En…": "嗯……",
+    "En.": "嗯",
+    "Lv up": "升級",
+    "LV UP": "升級",
+    "LvUP": "升級",
+    "攻撃力UP": "攻擊力提升",
+    "遊玩點數s": "遊玩點數",
+    "我們s隨從": "我們隨從",
+    "(Albinomandragora)": "",
+    "(Mandragora)": "",
+    "Spot BOSS": "據點頭目",
+    "聚集地BOSS": "據點頭目",
+    "PlayStation?大獎獎盃": "PlayStation 大獎獎盃",
+    "Capcon在線遊戲(COG)": "卡普空線上遊戲（COG）",
+    "直到完成Master爲\n止哦。": "主人，再等一下就完成了哦。",
+    "直接發送Tell": "直接發送私聊訊息",
+    "(Albinomandoragora)": "",
+    "(MandragoraMandramashroom)": "",
+    "(Komachi)": "",
+    "是隻屬於": "是只屬於",
+    "魂Megadosis記憶": "魂深入梅加多西斯記憶",
+    "MegadcraftRoom": "梅加德工藝坊",
+    "《龍族教義 online》": "《龍族教義 Online》",
+    "s隨從": "隨從",
+    "<SPOT boss未出現＞": "《據點頭目尚未出現》",
+    "尋找Alkem提取物": "尋找煉成精華",
+    "AlchemBurst": "煉成爆破",
+    "Advantage": "優勢",
+    "甲Thong": "甲，因此",
+    "Thong": "",
+    "附着": "附著",
+    "情報販子,": "情報販子，",
+    "氏族酒巴": "氏族酒館",
+    "選擇要触發的": "選擇要發動的",
+    "毎LVUP": "每次升級",
+    "每LVUP": "每次升級",
+    "使用LVUP": "升級後",
+    "通過LVUP": "升級後",
+    "通過升級": "升級後",
+    "Modotte來了": "回來吧",
+    "大型任務（Grand Mission）": "大型任務",
+    "WildHunt(野外狩獵)": "野外狩獵",
+    "目標\nBOSS": "目標BOSS",
+    "<COL ffdc78>目標boss</COL>": "<COL ffdc78>目標BOSS</COL>",
+    "目標boss": "目標BOSS",
+    "地點BOSS": "目標BOSS"
+  },
+  "source_overrides": {
+    "白骨造型的Q彈軟糖\n具有硬質口感，食用後\n可恢復耐力": [
+      "gear_and_names",
+      "骨頭造型的彈牙軟糖，口感偏硬，食用後可恢復耐力。"
+    ],
+    "礦石類工藝材料銀(Silver)産品的原料礦石": [
+      "gear_and_names",
+      "礦石類工藝素材，可用於製作銀製品。"
+    ],
+    "用各種工藝材料HoraAnakaiko的繭製成的高強度絲線": [
+      "gear_and_names",
+      "以穴蠶的繭製成的強韌絲線，屬於雜項工藝素材。"
+    ],
+    "可安裝在浴缸中的Drake型熱水器，能讓祢沉浸在\n優雅的氛圍中": [
+      "gear_and_names",
+      "可裝在浴池的飛龍造型出水口，為浴室增添典雅氣息。"
+    ],
+    "可安裝在浴室的優雅感十足的ManEater型熱水器": [
+      "gear_and_names",
+      "可裝在浴池的食人魔造型出水口，為浴室增添典雅氣息。"
+    ],
+    "可以將自己房間的牆壁重新粉刷成HolarNight風格": [
+      "gear_and_names",
+      "可將自己房間的牆壁改為驚魂夜風格。"
+    ],
+    "適合HolarNight的抱枕": [
+      "gear_and_names",
+      "適合驚魂夜佈置的靠墊。"
+    ],
+    "TapestryFindam的配方": [
+      "gear_and_names",
+      "芬達姆掛毯的配方"
+    ],
+    "CrosstableForest的配方": [
+      "gear_and_names",
+      "十字桌·森林色的配方"
+    ],
+    "CrosstableRose的配方": [
+      "gear_and_names",
+      "十字桌·玫瑰色的配方"
+    ],
+    "CrosstableJacoll的配方": [
+      "gear_and_names",
+      "十字桌·炭灰色的配方"
+    ],
+    "CycloLantan的配方": [
+      "gear_and_names",
+      "獨眼巨人提燈的配方"
+    ],
+    "Cyclolantan【銀】的配方": [
+      "gear_and_names",
+      "獨眼巨人提燈【銀】的配方"
+    ],
+    "《TapestreyLuis》的配方": [
+      "gear_and_names",
+      "遺跡掛毯的配方"
+    ],
+    "TapestryWild的配方": [
+      "gear_and_names",
+      "荒野掛毯的配方"
+    ],
+    "TapestryAlkem的配方": [
+      "gear_and_names",
+      "煉金掛毯的配方"
+    ],
+    "Lafineview的配方": [
+      "gear_and_names",
+      "雅緻寶飾的配方"
+    ],
+    "LaffineLeggs的配方": [
+      "gear_and_names",
+      "雅緻護腿的配方"
+    ],
+    "NobleCurret的配方": [
+      "gear_and_names",
+      "貴族頭環的配方"
+    ],
+    "NobleVision的配方": [
+      "gear_and_names",
+      "貴族寶飾的配方"
+    ],
+    "NobleLegs的配方": [
+      "gear_and_names",
+      "貴族護腿的配方"
+    ],
+    "高級加羅x": [
+      "gear_and_names",
+      "高級加拉精華"
+    ],
+    "濃厚的加羅x": [
+      "gear_and_names",
+      "濃縮加拉精華"
+    ],
+    "CraftP重置貨幣": [
+      "gear_and_names",
+      "工藝點數重置用貨幣"
+    ],
+    "技能習得_Cerafim襟翼_剛": [
+      "gear_and_names",
+      "技能習得：熾天之翼·剛"
+    ],
+    "獲得技能：PileBinda技能": [
+      "gear_and_names",
+      "技能習得：煉樁束縛·技"
+    ],
+    "獲得技能：PileBinda剛": [
+      "gear_and_names",
+      "技能習得：煉樁束縛·剛"
+    ],
+    "獲得技能：WallGlasta剛": [
+      "gear_and_names",
+      "技能習得：煉成壁·剛"
+    ],
+    "超物防激減的Curst?改": [
+      "gear_and_names",
+      "大幅降低物防的紋章·改"
+    ],
+    "絶油的Cresst?改": [
+      "gear_and_names",
+      "絕油紋章·改"
+    ],
+    "DragonsToll(龍之旅)": [
+      "gear_and_names",
+      "龍之通行證"
+    ],
+    "閃光的巴黎-Ingdaga-": [
+      "gear_and_names",
+      "閃光格擋匕首"
+    ],
+    "邪印的SoulLanPage": [
+      "gear_and_names",
+      "邪印的狂魂臂甲"
+    ],
+    "COMEOMEW穿刺盾牌": [
+      "gear_and_names",
+      "高湯雙擊盾"
+    ],
+    "紅劍(SwordOverbrightening)": [
+      "gear_and_names",
+      "雷光劍【紅】"
+    ],
+    "真?ServantFete": [
+      "gear_and_names",
+      "真·侍從之命"
+    ],
+    "真Enigma": [
+      "gear_and_names",
+      "真·謎之刃"
+    ],
+    "真正的Goltoifi": [
+      "gear_and_names",
+      "真·戈爾特伊法"
+    ],
+    "RedLeagueGuard【紅】": [
+      "gear_and_names",
+      "儀典護盾【紅】"
+    ],
+    "遺寶的Tricaster": [
+      "gear_and_names",
+      "遺寶的三重魔杖"
+    ],
+    "IceSword(冰劍)": [
+      "gear_and_names",
+      "冰劍"
+    ],
+    "Noblesoblige【裝飾】": [
+      "gear_and_names",
+      "貴族之責【裝飾】"
+    ],
+    "真正的PolyschedBreaker": [
+      "gear_and_names",
+      "真·精工破鎚"
+    ],
+    "真正的Polyshddagger": [
+      "gear_and_names",
+      "真·精工匕首"
+    ],
+    "真?Polishedbow": [
+      "gear_and_names",
+      "真·精工弓"
+    ],
+    "真正的Polished施法": [
+      "gear_and_names",
+      "真·精工魔導書"
+    ],
+    "真?PolyshedStaff": [
+      "gear_and_names",
+      "真·精工法杖"
+    ],
+    "真正的Polyshydwans": [
+      "gear_and_names",
+      "真·精工魔杖"
+    ],
+    "真正的PolishDress": [
+      "gear_and_names",
+      "真·精工長槍"
+    ],
+    "雙重咒語(AblaszTwinSpell)": [
+      "gear_and_names",
+      "熾焰雙咒"
+    ],
+    "WONEZOBSTRIFF(狗咬狗)": [
+      "gear_and_names",
+      "爭鬥魔杖"
+    ],
+    "咒語obstrife": [
+      "gear_and_names",
+      "爭鬥魔導書"
+    ],
+    "AarmofStrife(反抗的手臂)": [
+      "gear_and_names",
+      "爭鬥臂甲"
+    ],
+    "Evaporation(蒸發)": [
+      "gear_and_names",
+      "蒸發之刃"
+    ],
+    "費徳爾塔的Saver": [
+      "gear_and_names",
+      "費德爾塔軍刀"
+    ],
+    "Volcan(火山)": [
+      "gear_and_names",
+      "火山之刃"
+    ],
+    "Ecreal的Bresh": [
+      "gear_and_names",
+      "艾克雷爾之息"
+    ],
+    "孤傲的Snipe刀": [
+      "gear_and_names",
+      "孤高的狙擊匕首"
+    ],
+    "邪印的ScalePertee": [
+      "gear_and_names",
+      "邪印的鱗盾"
+    ],
+    "Potitrich棒": [
+      "gear_and_names",
+      "波提里奇長杖"
+    ],
+    "天之禮炮(Ceremonialshell)": [
+      "gear_and_names",
+      "儀典外盾【天】"
+    ],
+    "禮儀Shell【天】": [
+      "gear_and_names",
+      "禮儀外盾【天】"
+    ],
+    "Red(紅色)": [
+      "gear_and_names",
+      "禮儀長杖【紅】"
+    ],
+    "Etan的權杖": [
+      "gear_and_names",
+      "艾坦長杖"
+    ],
+    "冰之杖(RodofIceAge)": [
+      "gear_and_names",
+      "冰河長杖"
+    ],
+    "化裝頭飾GailA": [
+      "gear_and_names",
+      "裝扮頭飾·凱爾 A"
+    ],
+    "化裝頭飾GyleB": [
+      "gear_and_names",
+      "裝扮頭飾·凱爾 B"
+    ],
+    "假面頭飾BegaA": [
+      "gear_and_names",
+      "裝扮頭飾·貝卡 A"
+    ],
+    "變裝頭飾BegaB": [
+      "gear_and_names",
+      "裝扮頭飾·貝卡 B"
+    ],
+    "化裝頭飾barlogA": [
+      "gear_and_names",
+      "裝扮頭飾·巴洛克 A"
+    ],
+    "化裝頭飾(barlog)B": [
+      "gear_and_names",
+      "裝扮頭飾·巴洛克 B"
+    ],
+    "假面頭飾TunleyA": [
+      "gear_and_names",
+      "裝扮頭飾·春麗 A"
+    ],
+    "變裝頭飾TunelyB": [
+      "gear_and_names",
+      "裝扮頭飾·春麗 B"
+    ],
+    "假面頭飾BlancaA": [
+      "gear_and_names",
+      "裝扮頭飾·布蘭卡 A"
+    ],
+    "Silverquilas(銀狐)": [
+      "gear_and_names",
+      "銀胸鎧"
+    ],
+    "Delutions長袍": [
+      "gear_and_names",
+      "幻象長袍"
+    ],
+    "Dudrorobe(長袍)": [
+      "gear_and_names",
+      "都德長袍"
+    ],
+    "Showdown外套": [
+      "gear_and_names",
+      "決勝夾克"
+    ],
+    "Trian羽絨夾克": [
+      "gear_and_names",
+      "凱旋夾克"
+    ],
+    "Missionary長袍": [
+      "gear_and_names",
+      "傳教士長袍"
+    ],
+    "皇家外套(LegalCoat)": [
+      "gear_and_names",
+      "王室長衣"
+    ],
+    "BRAVELYCOT(智慧外套)": [
+      "gear_and_names",
+      "勇氣長衣"
+    ],
+    "TideBelt(泰徳帶)": [
+      "gear_and_names",
+      "潮汐腰帶"
+    ],
+    "PredatorArmor(掠奪者裝甲)": [
+      "gear_and_names",
+      "獵食者鎧甲"
+    ],
+    "Sunny Pa雷歐": [
+      "gear_and_names",
+      "晴日圍裙"
+    ],
+    "臂板(blasplate)": [
+      "gear_and_names",
+      "黃銅板甲"
+    ],
+    "TravelersT恤": [
+      "gear_and_names",
+      "旅行者襯衫"
+    ],
+    "ChainMail(鏈條鎖)": [
+      "gear_and_names",
+      "鎖子甲"
+    ],
+    "WonderlorsT恤": [
+      "gear_and_names",
+      "流浪者襯衫"
+    ],
+    "Heros皮膚": [
+      "gear_and_names",
+      "英雄皮衣"
+    ],
+    "Silverbrest(銀色胸甲)": [
+      "gear_and_names",
+      "銀胸甲"
+    ],
+    "Hollybrest(聖誕樹)": [
+      "gear_and_names",
+      "聖潔胸甲"
+    ],
+    "Helgel臂": [
+      "gear_and_names",
+      "地獄牢獄臂甲"
+    ],
+    "OldAgeBanggle(老年手環)": [
+      "gear_and_names",
+      "古式腕環"
+    ],
+    "用於人敵a200011_0_0": [
+      "gear_and_names",
+      "人敵用aa200011_0_0"
+    ],
+    "用於人敵a200005_0_0": [
+      "gear_and_names",
+      "人敵用aa200005_0_0"
+    ],
+    "人敵用a200015_0_0": [
+      "gear_and_names",
+      "人敵用aa200015_0_0"
+    ],
+    "人敵用a200023_0_0": [
+      "gear_and_names",
+      "人敵用aa200023_0_0"
+    ],
+    "人敵用a200028_0_0": [
+      "gear_and_names",
+      "人敵用aa200028_0_0"
+    ],
+    "用於人敵a200013_0_0": [
+      "gear_and_names",
+      "人敵用aa200013_0_0"
+    ],
+    "用於人敵a200024_0_0": [
+      "gear_and_names",
+      "人敵用aa200024_0_0"
+    ],
+    "Benefit手套": [
+      "gear_and_names",
+      "恩惠手套"
+    ],
+    "Benefit腕錶": [
+      "gear_and_names",
+      "恩惠臂甲"
+    ],
+    "用於人敵a200009_1_1": [
+      "gear_and_names",
+      "人敵用aa200009_1_1"
+    ],
+    "用於人敵a200010_1_1": [
+      "gear_and_names",
+      "人敵用aa200010_1_1"
+    ],
+    "用於人敵a200027_1_1": [
+      "gear_and_names",
+      "人敵用aa200027_1_1"
+    ],
+    "Bishop手套": [
+      "gear_and_names",
+      "主教手套"
+    ],
+    "MoralitysLive(道徳救助)": [
+      "gear_and_names",
+      "德行護袖"
+    ],
+    "増強型Blazer": [
+      "gear_and_names",
+      "強化護腕"
+    ],
+    "Mountainonia布雷斯": [
+      "gear_and_names",
+      "登山者腕環"
+    ],
+    "Patrisian手環": [
+      "gear_and_names",
+      "貴族護袖"
+    ],
+    "Drahennagel【裝飾】": [
+      "gear_and_names",
+      "龍釘【裝飾】"
+    ],
+    "AcariaHand(無花果手)": [
+      "gear_and_names",
+      "阿卡利亞手甲"
+    ],
+    "DollsArms(玩偶手臂)": [
+      "gear_and_names",
+      "杜爾斯臂甲"
+    ],
+    "英雄的GenerasArm": [
+      "gear_and_names",
+      "英雄的寬宏臂甲"
+    ],
+    "Redglove(紅手套)": [
+      "gear_and_names",
+      "紅色護脛"
+    ],
+    "Prechas靴": [
+      "gear_and_names",
+      "珍品長靴"
+    ],
+    "Faceglove(臉部護腕)": [
+      "gear_and_names",
+      "信念護脛"
+    ],
+    "OldAgeShoes(老式鞋)": [
+      "gear_and_names",
+      "古式鞋"
+    ],
+    "Amilek靴子": [
+      "gear_and_names",
+      "阿米雷克長靴"
+    ],
+    "MadSpread(瘋狂傳播)": [
+      "gear_and_names",
+      "狂亂長靴"
+    ],
+    "GeniusLeggs(天才腿)": [
+      "gear_and_names",
+      "吉尼烏斯護腿"
+    ],
+    "MarvelicBoots(馬弗裏克靴)": [
+      "gear_and_names",
+      "獨行者長靴"
+    ],
+    "安裝手套(Enlightmentglove)": [
+      "gear_and_names",
+      "啟迪護脛"
+    ],
+    "ArtizanBoots(工匠靴)": [
+      "gear_and_names",
+      "工匠長靴"
+    ],
+    "EnhancedBoots(増強靴)": [
+      "gear_and_names",
+      "強化長靴"
+    ],
+    "AmbisionLeg(雄心腿)": [
+      "gear_and_names",
+      "雄心護腿"
+    ],
+    "聖印的Generas手環": [
+      "gear_and_names",
+      "聖印的寬宏護脛"
+    ],
+    "曲棍球運動員的GenerasLegs": [
+      "gear_and_names",
+      "奇士的寬宏護腿"
+    ],
+    "蠻勇的Sniplegs": [
+      "gear_and_names",
+      "蠻勇的狙擊護腿"
+    ],
+    "孤獨的SnapCue": [
+      "gear_and_names",
+      "孤高的狙擊腿甲"
+    ],
+    "LimberMetalHoose(林伯金屬水牛)": [
+      "gear_and_names",
+      "柔韌金屬長襪"
+    ],
+    "Walker緊身下装着": [
+      "gear_and_names",
+      "行者緊身褲"
+    ],
+    "TaskBreaker(任務破壞者)": [
+      "gear_and_names",
+      "破障護腿"
+    ],
+    "Landwalker(土地行者)": [
+      "gear_and_names",
+      "大地行者"
+    ],
+    "探索的Banded": [
+      "gear_and_names",
+      "探求的束帶護腿"
+    ],
+    "深灰色的Botamus": [
+      "gear_and_names",
+      "暗灰長褲"
+    ],
+    "HollyLegs(荷莉腿)": [
+      "gear_and_names",
+      "聖潔護腿"
+    ],
+    "黒毒腿(BlackVenomlegs)": [
+      "gear_and_names",
+      "黑毒護腿"
+    ],
+    "LuvanSchupants(盧旺達緊身下装着)": [
+      "gear_and_names",
+      "復仇長褲"
+    ],
+    "Borderney高筒襪【黒】": [
+      "gear_and_names",
+      "條紋過膝襪【黑】"
+    ],
+    "Boderney高筒襪【紅】": [
+      "gear_and_names",
+      "條紋過膝襪【紅】"
+    ],
+    "聖印的LibreyHorse": [
+      "gear_and_names",
+      "聖印的活力長襪"
+    ],
+    "英雄的LibraryUndershorts": [
+      "gear_and_names",
+      "英雄的活力短褲"
+    ],
+    "大鋁(AlcumiaMagna)": [
+      "gear_and_names",
+      "大煉金臂甲"
+    ],
+    "新人覺者的Himaflower": [
+      "gear_and_names",
+      "新人覺者的高階圍巾"
+    ],
+    "新人覺者的Lesermant": [
+      "gear_and_names",
+      "新人覺者的皮斗篷"
+    ],
+    "BenedictionManet(本篤會斗篷)": [
+      "gear_and_names",
+      "祝福斗篷"
+    ],
+    "王室的Sovermant": [
+      "gear_and_names",
+      "王家的索瓦爾斗篷"
+    ],
+    "Oracle皮爾斯": [
+      "gear_and_names",
+      "先知耳飾"
+    ],
+    "龍技的PierceII【戰士】": [
+      "gear_and_names",
+      "龍技耳飾 II【戰士】"
+    ],
+    "Cyclolantan【金】": [
+      "gear_and_names",
+      "獨眼巨人提燈【金】"
+    ],
+    "Justis學園，若葉雛田B": [
+      "gear_and_names",
+      "正義學園·若葉日向 B"
+    ],
+    "DDDAFeste零裝備": [
+      "gear_and_names",
+      "DDDA 費絲特裝扮套裝"
+    ],
+    "Great鼯鼠長袍·改版": [
+      "gear_and_names",
+      "大飛鼠長袍·改"
+    ],
+    "TapestryDecode(掛毯解碼)": [
+      "gear_and_names",
+      "紛爭掛毯"
+    ],
+    "博皮特·利維清潔v。": [
+      "gear_and_names",
+      "里維人偶·打掃版"
+    ],
+    "浴室和Holarnight的熱水": [
+      "gear_and_names",
+      "浴室·驚魂夜之湯"
+    ],
+    "悪魔眼偶(EvilEyePuppet)": [
+      "gear_and_names",
+      "邪眼人偶"
+    ],
+    "配方：RestanianPuppetCycle": [
+      "gear_and_names",
+      "配方：雷斯塔尼亞人偶·獨眼巨人"
+    ],
+    "配方：RestanianPuppetTower": [
+      "gear_and_names",
+      "配方：雷斯塔尼亞人偶·高塔"
+    ],
+    "配方：穆迪燈?Natural": [
+      "gear_and_names",
+      "配方：氛圍燈·原木色"
+    ],
+    "配方：MoodyLampBerry": [
+      "gear_and_names",
+      "配方：氛圍燈·莓果色"
+    ],
+    "配方：RestanianPuppetCycle大": [
+      "gear_and_names",
+      "配方：雷斯塔尼亞人偶·大型獨眼巨人"
+    ],
+    "配方：MoodyLampMint": [
+      "gear_and_names",
+      "配方：氛圍燈·薄荷色"
+    ],
+    "配方：TapestoryRestania": [
+      "gear_and_names",
+      "配方：雷斯塔尼亞掛毯"
+    ],
+    "配方：TapestoryPride": [
+      "gear_and_names",
+      "配方：榮耀掛毯"
+    ],
+    "配方：TapestreyFundam": [
+      "gear_and_names",
+      "配方：芬達姆掛毯"
+    ],
+    "配方：CrostableForest": [
+      "gear_and_names",
+      "配方：十字桌·森林色"
+    ],
+    "配方：CrostableJacol": [
+      "gear_and_names",
+      "配方：十字桌·炭灰色"
+    ],
+    "配方：TapestreeLouise": [
+      "gear_and_names",
+      "配方：遺跡掛毯"
+    ],
+    "配方：TapestoryWild": [
+      "gear_and_names",
+      "配方：荒野掛毯"
+    ],
+    "配方：幻視之光：Theodore": [
+      "gear_and_names",
+      "配方：幻視之光·特奧多爾"
+    ],
+    "配方：幻視之光：Plum": [
+      "gear_and_names",
+      "配方：幻視之光·普拉姆"
+    ],
+    "配方：幻視之光：Sonnel": [
+      "gear_and_names",
+      "配方：幻視之光·索尼爾"
+    ],
+    "Stigma(聖痕)": [
+      "gear_and_names",
+      "聖痕"
+    ],
+    "精靈(Jingen)": [
+      "mixed_terms",
+      "精靈"
+    ],
+    "要塞都市MegadcraftRoom": [
+      "mixed_terms",
+      "要塞都市梅加德工藝坊"
+    ],
+    "獎勵迷宮【GOLD】": [
+      "gear_and_names",
+      "獎勵迷宮【金幣】"
+    ],
+    "最終内容對話演示(Golgoran死亡)": [
+      "mixed_terms",
+      "終局內容對話演示（戈爾戈蘭死亡）"
+    ],
+    "030Gorotsuki審訊開始時坐着待命": [
+      "mixed_terms",
+      "030 混混受審時，坐著待命"
+    ],
+    "Soshite,祢這家夥現在後悔了巴，Surcotninaldaro!": [
+      "fragments",
+      "而你們這群傢伙，很快就會後悔！"
+    ],
+    "白化曼徳拉草(Albinomandoragora)是一種開花的特有物種，\n它們通過口服攝取肥料，這種白化物種經常\n表現出模仿人類的行爲。研究發現，它們雖\n然是植物，但也有喜歡肉類和草類的個體。\n濃縮肥料的色素會強烈反映在頭部。": [
+      "fragments",
+      "開出特有花朵的白化曼德拉草。以口攝取肥料的白化種常會模仿人類，也曾發現偏愛肉類或草類的個體。濃縮肥料的色素會明顯反映在頭部。"
+    ],
+    "生長在異國落葉樹上的白化曼徳拉草(Albinomandragora)白\n色樹皮的白化種和這種落葉樹的組合，在花\n芽形成時期給予充分的水分，並在根部施加\n有機肥料進行施肥，這一點至關重要。這種\n落葉樹被稱爲“小町”(Komachi)。": [
+      "fragments",
+      "長著異國落葉樹的白化曼德拉草。白色樹皮的白化種與這種落葉樹的組合，別名「小町」。花芽形成期間必須提供充足水分，並在根部施用有機肥料。"
+    ],
+    "使魔古羣生的鎧甲亞種曼徳拉草(MandragoraMandramashroom)的自然\n生長在任何地方都尚未被發現，人工栽培也\n尚未成功。研究認爲，當吸收的水分在頭部\n循環時，魔古會發生成分變化，成爲它們喜\n歡的形状。": [
+      "fragments",
+      "長滿菇類的鎧亞種曼德拉草。尚未在任何地方發現野生的曼德拉菇，人工栽培也未成功。研究推測，吸收的水在頭部循環時會發生成分變化，形成適合菇類生長的環境。"
+    ],
+    "破碎者(随從Crasher)": [
+      "mixed_terms",
+      "隨從粉碎者"
+    ],
+    "《死亡騎士》(DeathnightNovel)": [
+      "mixed_terms",
+      "漆黑死亡騎士"
+    ],
+    "達姆徳·毀滅者(DamdDestroyer)": [
+      "mixed_terms",
+      "受咒毀滅者"
+    ],
+    "霜龍(Frostwillum)": [
+      "mixed_terms",
+      "霜龍·冰霜巨龍"
+    ],
+    "《CriticalTiming》――記住，千葉似乎是這麼稱呼的。": [
+      "mixed_terms",
+      "大家似乎把這稱作「精準時機」――記住了。"
+    ],
+    "這個密蘇里州一帶樹木茂密，請注意不要迷\n路哦。特別是當偏離道路時，一定要依靠Kan來\n確認地圖哦。": [
+      "fragments",
+      "密蘇里一帶林木茂密，小心迷路。偏離道路時，記得看地圖，別只憑直覺走。"
+    ],
+    "Hit&Away,最重要的是緊緊抓住巨大魔物的浪漫！": [
+      "mixed_terms",
+      "打了就退，但最過癮的還是攀上巨大的魔物！"
+    ],
+    "《MyRoom(暫住)》是隻屬於覺者大人的私人空間哦！": [
+      "mixed_terms",
+      "《個人房間（暫用）》是只屬於覺者大人的私人空間哦！"
+    ],
+    "外面，走着的Tanoshi--": [
+      "fragments",
+      "在外面散步，真開心――"
+    ],
+    "哦哦――感謝ConnaniTaks先生。": [
+      "fragments",
+      "哦哦――這麼多，真是太感謝了。"
+    ],
+    "快點集合巴！\nYoshiYoshi,表揚": [
+      "fragments",
+      "這麼快就收集來了！好、好，我要好好誇獎你。"
+    ],
+    "這附近不缺採礦地點，畢竟到處都是礦井，\n所以Pickel請務必記住。": [
+      "mixed_terms",
+      "附近到處都是礦坑，採礦的地方多得是。別忘了帶上十字鎬。"
+    ],
+    "FnFn--FnFn--(哼歌)": [
+      "mixed_terms",
+      "哼哼――哼哼――（哼歌）"
+    ],
+    "雖然真實身分還不清楚，但我們決定稱之爲\n大石塊(Arch),祢也要記住這個名字。": [
+      "mixed_terms",
+      "雖然還不知道那是什麼，我們決定叫它「巨石方舟」。你也記住這個名字吧。"
+    ],
+    "他們稱那座島爲“魔赤島”(Masekitou)": [
+      "mixed_terms",
+      "他們稱那座島為「魔赤島」。"
+    ],
+    "交付物品Broot選擇時的對話": [
+      "mixed_terms",
+      "選擇交付道具路線 B 時的對話"
+    ],
+    "《平靜的原野》(Kantan)": [
+      "mixed_terms",
+      "《平靜的原野》（簡單）"
+    ],
+    "《豬鳴山》(Kantan)": [
+      "mixed_terms",
+      "《豬鳴山》（簡單）"
+    ],
+    "M--非常抱歉，目前這附近正在限制進入。": [
+      "fragments",
+      "唔――抱歉，目前這一帶禁止進入。"
+    ],
+    "阿呀，對不起對不起，我忘了平時的約定了。\n<COL ff2600>採掘結束後，給我＜５＞批<COL ＞\n能活着回來的人\n也很少，至少拜託祢了。": [
+      "runtime_tokens",
+      "哦，抱歉，我差點忘了之前的約定。<COL ff2600>採完礦，交給我五份。</COL>沒幾個人能活著回來，拜託你了。"
+    ],
+    "那麼，快點，那個＜問候?2>\n向我致意，Let’sEmmot!": [
+      "fragments",
+      "那就快用《問候·2》朝我打招呼吧！"
+    ],
+    "覺者大人，巧克力可以用《嚴選Kakao》和《治癒之藥製\n作。": [
+      "mixed_terms",
+      "覺者大人，可以用《嚴選可可》和《治癒藥》製作巧克力。"
+    ],
+    "喲！情人節玩得開心嘛？\n祢最喜歡的對手\n有拿到第一名嘛？En..？\n那麼，這次來的是\nMochiron!\n――爲了推廣新的祭典！": [
+      "fragments",
+      "喲！情人節玩得開心嗎？你支持的對象拿到第一名了嗎？嗯？我這次當然是來宣傳新祭典的！"
+    ],
+    "此外，由於<OPCS>的效果\n<COL ffdc78>《復活力》一天可以獲得多\n次<COL ＞": [
+      "runtime_tokens",
+      "另外，在<OPCS>的效果下，<COL ffdc78>可以在同一天多次領取《復活力》。</COL>"
+    ],
+    "<COL 78f5ff>煉金術師増加了新的反撃要素《CounteraAurum》!</COL>\n<COL ffdc78>《CounteraAurum》是一種針\n對敵人攻撃的反撃要素，可以通過在恰當的\n時機釋放自身技能來發動<COL ＞\n※部分迴避/防禦\n技能無法發動": [
+      "runtime_tokens",
+      "<COL 78f5ff>煉金術士追加了新的反擊機制《反噬黃金》！</COL><COL ffdc78>敵人出手時，抓準時機施放技能，就能發動《反噬黃金》。</COL>※部分閃避或防禦技能無法發動。"
+    ],
+    "Spot信息": [
+      "shop_ui",
+      "據點資訊"
+    ],
+    "随從 Profile": [
+      "shop_ui",
+      "隨從資料"
+    ],
+    "紋章 Break!": [
+      "shop_ui",
+      "紋章破損！"
+    ],
+    "紋章 Break": [
+      "shop_ui",
+      "紋章破損"
+    ],
+    "Lost(失落)": [
+      "shop_ui",
+      "迷失"
+    ],
+    "NEXT費用": [
+      "shop_ui",
+      "下次費用"
+    ],
+    "随從 Voice": [
+      "shop_ui",
+      "隨從語音"
+    ],
+    "随從 Order": [
+      "shop_ui",
+      "隨從指令"
+    ],
+    "GrandTotalScore(總得分)": [
+      "shop_ui",
+      "總得分"
+    ],
+    "FamilyName(家族名稱)": [
+      "shop_ui",
+      "家族名稱"
+    ],
+    "Normalred(正常紅色)": [
+      "shop_ui",
+      "標準紅色"
+    ],
+    "要使用“Caplink”,祢需要使用Capcon在線遊戲(COG)的ID登\n録。": [
+      "shop_ui",
+      "請以卡普空線上遊戲（COG）帳號登入，才能使用《卡普空連線》。"
+    ],
+    "要使用“支持報告”,祢需要使用COPCON在線遊戲\n(COG)ID登録。如需聯繫我們，請訪問官方網站。\n": [
+      "shop_ui",
+      "請以卡普空線上遊戲（COG）帳號登入，才能使用《支援與回報》。如需聯絡我們，請至官方網站。"
+    ],
+    "Set(設置)": [
+      "shop_ui",
+      "設定"
+    ],
+    "黄金石不足需要<COL ffdc78>黄金石<VAL>個<COL ＞\n(持有數：<VAL>)": [
+      "runtime_tokens",
+      "黃金石不足。抽取所選獎池需要<COL ffdc78><VAL>顆黃金石</COL>（持有：<VAL>）。"
+    ],
+    "Caplink:Captomo増加了": [
+      "shop_ui",
+      "卡普空連線：已新增好友"
+    ],
+    "Caplink:Captomo更改了個人資料": [
+      "shop_ui",
+      "卡普空連線：好友已更新個人資料"
+    ],
+    "Caplink:Captomo上線了": [
+      "shop_ui",
+      "卡普空連線：好友已上線"
+    ],
+    "Caplink:收到了Captomo申請": [
+      "shop_ui",
+      "卡普空連線：收到好友申請"
+    ],
+    "Couplink:收到遊戲邀請消息": [
+      "shop_ui",
+      "卡普空連線：收到遊戲邀請"
+    ],
+    "Cuplink:%s發來了遊戲邀請消息": [
+      "shop_ui",
+      "卡普空連線：收到%s發來的遊戲邀請"
+    ],
+    "Cuplink從<VAL>進入維護": [
+      "shop_ui",
+      "卡普空連線將於<VAL>開始維護"
+    ],
+    "Cuplink:收到消息": [
+      "shop_ui",
+      "卡普空連線：收到訊息"
+    ],
+    "DLCStation有未收到的下載内容": [
+      "shop_ui",
+      "下載內容中心有尚未領取的項目。"
+    ],
+    "Command命令": [
+      "shop_ui",
+      "指令"
+    ],
+    "?CAPCOMCo.，LTD.2015版權所有保留。": [
+      "fragments",
+      "CAPCOM CO., LTD. 2015 版權所有。"
+    ],
+    "這是在Dragon‘sDogmaOnline上拍攝的截圖。": [
+      "fragments",
+      "這是在《龍族教義 Online》中拍攝的遊戲截圖。"
+    ],
+    "要退出龍之信條online嘛？": [
+      "mixed_terms",
+      "要結束《龍族教義 Online》嗎？"
+    ],
+    "前輩，Taksanjibun好弱，好可怕，Taksanjibun": [
+      "fragments",
+      "好擔心，好多事要擔心。我很弱，好害怕。"
+    ],
+    "【1/4】感謝大家一直以來對DragonsDogmaonLine的支持！": [
+      "fragments",
+      "【1/4】感謝大家一路支持《龍族教義 Online》！"
+    ],
+    "察看比DanaCentram的Riagan更核心的樹所記得的戰鬥": [
+      "mixed_terms",
+      "向達娜中心的里亞甘詢問心樹所記得的戰鬥。"
+    ],
+    "初次通過龍力繼承提高覺者的技能cost": [
+      "mixed_terms",
+      "首次透過龍力繼承提高覺者的能力費用上限"
+    ],
+    "通過龍力繼承提高覺者的技能cost12次": [
+      "mixed_terms",
+      "透過龍力繼承提高覺者的能力費用上限 12 次"
+    ],
+    "THE·處刑人": [
+      "fragments",
+      "處刑人"
+    ],
+    "角類的製作素材\n強大的奇美拉族（ＬＶ．35～）D的山羊角": [
+      "fragments",
+      "角類工藝素材。來自強大奇美拉（LV.35 起）的山羊角。"
+    ],
+    "將一個工作類型提昇至80級，同時將技能提昇\n至6級，能力提昇至4級。\n<COL ffdc78>這將添加到NPC Joseph的菜單\n中</COL>": [
+      "gear_and_names",
+      "將一個職業升至80級，同時將技能升至6級、能力升至4級。<COL ffdc78>※達成後會加入 NPC 約瑟夫的選單。</COL>"
+    ],
+    "確保龍之力増強的四個頁面都已完全學習。\n<COL ffdc78>*這將添加到NPC Joseph的菜單中。</COL>": [
+      "gear_and_names",
+      "習得覺者《龍力繼承》四頁中的所有項目。<COL ffdc78>※達成後會加入 NPC 約瑟夫的選單。</COL>"
+    ],
+    "對Avadon的弱點部位造成一定程度的傷害後，會産\n生帶來巨大傷害的追撃。\n<COL ffdc78>毎次LVUP的追撃傷害\n都會進一歩増加</COL>": [
+      "mixed_terms",
+      "攻擊阿巴頓的弱點並累積一定傷害後，會觸發威力強大的追擊。<COL ffdc78>每次升級都會提高追擊傷害。</COL>"
+    ],
+    "在調察現場時發現的這分祕密文件――請梅\n加徳的通稱“Gaksha”翻譯後，上面寫着這樣的内\n容。": [
+      "mixed_terms",
+      "這是在現場調查時找到的密通文件。請梅加德人稱「學者」的那位翻譯後，才知道上面寫的是這些內容。"
+    ],
+    "<COL ffdc78>《礦泉的鑰匙·活力之泉》</COL>正在接待櫃檯熱銷！\n――Kinoza礦泉經理Roy": [
+      "mixed_terms",
+      "<COL ffdc78>《礦泉鑰匙·活力之泉》</COL>正在櫃檯熱賣！――基諾扎礦泉經理羅伊"
+    ],
+    "如果是同一個戰隊的成員，就可以通過專用\n的《Chat》和《Mail》進行聯繫，而且《随從》的雇傭金也會變得\n相當便宜。這也是所謂的覺者羈絆嘛？": [
+      "mixed_terms",
+      "同氏族的成員可以使用專用的《聊天》和《郵件》聯絡，雇用隨從所需的R也會少很多。這就是覺者之間的羈絆嗎？"
+    ],
+    "作爲聖誕派對的準備我想準備一些“特別的\n美食”!\n照村的Niki先生賣的香草沙拉是最棒\n的！": [
+      "mixed_terms",
+      "我想為聖誕派對準備些「特別的美食」！特爾村的呢基賣的香草沙拉可是一絕！"
+    ],
+    "今年開放海域的季節又來了！\n換上最喜歡\n的泳裝，就去盛夏炎熱的布里亞海灘Let’sgo巴！": [
+      "fragments",
+      "又到開放海灘的季節了！換上最喜歡的泳裝，去盛夏的布里亞海灘吧！"
+    ],
+    "HoshikataDemoChocsetsuyenyaidakaraiaiaiiwainaidemolatekittawai這個詞是什麼意思？": [
+      "fragments",
+      "我也想要，可是沒法直接開口。所以我求對方別說出去，就把東西帶回來了。我做了壞事。"
+    ],
+    "協助Citecredaro!？": [
+      "fragments",
+      "願意幫個忙吧！？"
+    ],
+    "En..――説到可能會解讀古文書的人――我好\n像聽説在Mung<STG 1001>的人很瞭解――祢還認識其他可能\n瞭解的人嘛？": [
+      "fragments",
+      "嗯――說到能讀懂古文書的人，我聽說<STG 1001>有人懂這個。你還認識其他可能懂的人嗎？"
+    ],
+    "――如果捨了的話，一定要再去討伐魔物獲\n得道具，千萬別忘了給格里高利看看x000b!": [
+      "fragments",
+      "要是弄丟了，就再去討伐魔物取得道具。千萬別忘記拿給格里高利看！"
+    ],
+    "將《<SQDI NAME>》給<SQDI NUM>Mayleaf(剩餘：<SQDI DNUM>)": [
+      "mixed_terms",
+      "把《<SQDI NAME>》交給梅麗芙，共<SQDI NUM>個（剩餘：<SQDI DNUM>）"
+    ],
+    "《<SQDI NAME>》傳遞給<SQDI NUM>個人，傳遞給Theodoll(剩餘：<SQDI DNUM>)": [
+      "mixed_terms",
+      "把《<SQDI NAME>》交給特奧多爾，共<SQDI NUM>個（剩餘：<SQDI DNUM>）"
+    ],
+    "在＜魔物集結地點＞《<SQDI NAME>》採集<SPOT boss未出現＞期間，完成了＜５＞次\n納貨。": [
+      "mixed_terms",
+      "在目標BOSS出現前，從魔物集結地點採集《<SQDI NAME>》並交付5個。"
+    ],
+    "對心上人的愛的形式＜２＞（輸入- QKL完成任務）": [
+      "fragments",
+      "對心上人表達愛意的方式〈2〉"
+    ],
+    "【EX追加效果】\n向打入煉成杭的敵人釋放的\n長生不老藥/AlchemBurst的状態異常値上昇": [
+      "mixed_terms",
+      "【EX 追加效果】對嵌有煉成樁的敵人施放長生不老藥或煉成爆破時，提高異常狀態累積值。"
+    ],
+    "聊天對話對象類型如下：<COL ffdc78>Say</COL>:周圍玩家<COL ffdc78>Shout</COL>:同世\n界的所有玩家<COL ffdc78>Party</COL>:隊友<COL ffdc78>Tell</COL>:特定個人<COL ffdc78>氏族</COL>:氏族\n成員<COL ffdc78>Group</COL>:羣聊成員<COL ffdc78>EntryBoard</COL>:EntryBoard參與者": [
+      "mixed_terms",
+      "可選擇以下聊天對象。<COL ffdc78>Say</COL>：附近的玩家。<COL ffdc78>Shout</COL>：同一世界的所有玩家。<COL ffdc78>Party</COL>：隊友。<COL ffdc78>Tell</COL>：指定玩家。<COL ffdc78>氏族</COL>：氏族成員。<COL ffdc78>Group</COL>：群聊成員。<COL ffdc78>招募板</COL>：同一招募板的參與者。"
+    ],
+    "＜備忘録功能＞\n輸入與<COL ffdc78>Memo</COL>對應的文本，説話後不\n會被對方聽到，而是會被記録在<COL ffdc78>備忘録</COL>中。\n可以通過將通道選項卡移動到最左側來察看\n備忘録。此外，還可以從聊天記録中選擇任\n意文本並“記録”到備忘録中。": [
+      "mixed_terms",
+      "《備忘錄》選擇<COL ffdc78>Memo</COL>後輸入文字，內容會存入<COL ffdc78>備忘錄</COL>，其他玩家看不到。切到最左側的頻道分頁即可查看，也能從聊天記錄選取文字存入備忘錄。"
+    ],
+    "此外，箭矢裝填槽的水藍色部分顯示爲裝填\n<COL ffdc78>《完美時間》</COL>在該時刻顯示<PADM>【<ICON STG_TOUCH>按鈕】<KEYM>【<ICONKB_R>】</KEYM>按下<COL ffdc78>\n變成《達人裝填》</COL>後滑行時間縮短，威力上昇爲藍色(Great!)\n滑行時間縮短，射箭初次撃中3支箭矢\n爲水藍色(Good!)滑行時間縮短": [
+      "mixed_terms",
+      "裝填量表的水藍色和藍色區段代表<COL ffdc78>最佳時機</COL>。此時按下<PADM>【<ICON STG_TOUCH>按鈕】<KEYM>【<ICON KB_R>】</KEYM>，就能進行<COL ffdc78>達人裝填</COL>，縮短硬直並提高威力。藍色可縮短硬直，首發同時射出三支箭。水藍色可縮短硬直。"
+    ],
+    "《Attacker》:戰士、獵人等職業的主要職責。對敵人造成傷害。\n《Healer》:牧師等職業的主要職責，治療同伴並根據戰況提供支援。\n《Tank》:盾之賢者等職業的主要職責，活用其高防御力，承担吸引敌人注意力与承受攻击。": [
+      "mixed_terms",
+      "《輸出》如戰士、獵人，主要負責對敵人造成傷害。《治療》如牧師，負責為隊友恢復體力並視戰況支援。《坦克》如盾之賢者，運用高防禦力吸引敵人並承受攻擊。"
+    ],
+    "當随從的生産技能等級提昇時，\n可以獲得\n<COL ffdc78>《生産技能點數》</COL>。通過將該點數從生産技能菜\n單<status確認＞中分配給想要提昇的<COL ffdc78>＜生産技能技能＞</COL>,\n可以提高所需的技能。": [
+      "mixed_terms",
+      "隨從的工藝等級提升後，可以取得<COL ffdc78>《工藝點數》</COL>。在工藝選單的《查看狀態》中將點數分配到想強化的<COL ffdc78>《工藝技能》</COL>，即可提升所需的技術。"
+    ],
+    "這種金色纏繞的效果會持續一定時間。\n<COL ffdc78>最\n大的特徴是，在效果持續期間，即使受到攻\n撃，也能自動阻斷敵人的攻撃。無論是在地\n面、空中還是緊貼状態，都可以發動《CounteraAurum》,所以\n要積極地尋求發動機會。": [
+      "mixed_terms",
+      "黃金包覆的效果會持續一段時間。<COL ffdc78>效果持續時，即使受到攻擊，也會自動擋下敵人的攻擊。無論在地面、空中或攀附魔物時，都能發動《反噬黃金》，不妨把握時機出手。"
+    ],
+    "攻撃戰甲時，表面會出現<COL ffdc78>紅色裂紋</COL>。在這種\n状態下，<COL ffdc78>可以通過撃飛強度對戰甲造成傷害。\n</COL>由於其高防禦性能受到阻礙，無法削弱體\n力。</COL>\n<COL ffdc78>※撃飛強度造成的傷害顯示爲紫色。\n</COL>\n此外，戰甲具有自我修復能力，随着時間\n的推移會自我修復。Thong<COL ffdc78>紅色裂紋表示具有自我\n修復能力和高防禦性能的状態。</COL>": [
+      "mixed_terms",
+      "攻擊戰甲後，表面會出現<COL ffdc78>紅色裂紋</COL>。此時<COL ffdc78>可用擊飛力對戰甲造成傷害</COL>，但因其防禦力很高，仍無法削減體力。</COL><COL ffdc78>※擊飛力造成的傷害以紫色顯示。</COL>戰甲會隨時間自行修復，<COL ffdc78>紅色裂紋</COL>表示戰甲仍能修復且保有高防禦力。"
+    ],
+    "＜《招手》情感表達的使用方法＞\n【<KC UI_GAME_MENU>】從遊戲菜單\n<Communication>中選擇＜情感表達＞,然後從左側顯示的<COL ffdc78>Category</COL>中選擇\n<COL ffdc78>action?1</COL>。從右側列表中選擇<COL ffdc78>招手</COL>即爲信號。\n<COL ffdc78>※\n事先進行＜快捷鍵註冊＞會很方便。": [
+      "runtime_tokens",
+      "《招手》表情動作。按【<KC UI_GAME_MENU>】打開遊戲選單，從《通訊》進入《表情動作》。在左側<COL ffdc78>分類</COL>選擇<COL ffdc78>動作·1</COL>，再從右側選擇<COL ffdc78>招手</COL>發出信號。<COL ffdc78>※可以先設定快捷鍵。"
+    ],
+    "■<COL ffdc78>《今天的隊伍獎勵》</COL>詳情\n＜獎勵發生條件＞？\n與其他玩家組隊完成對象世界任務<VAL>通關(與\n随從組成混合隊伍OK)＜獎勵内容＞\n<COL ffdc78>★今天是<Bloodob</COL><VAL BO><COL ffdc78>追\n加！</COL>？任務獎勵(XP/G/R/AP)的獎勵倍率·等級和\n進度差異導致的獎勵懲罰無效※對象任務毎\n天都會發生變化※祢可以在毎個任務的委託\n界面、日誌的獎勵欄中察看獎勵詳情。": [
+      "runtime_tokens",
+      "■<COL ffdc78>《今日隊伍獎勵》</COL>。與其他玩家組隊完成指定世界任務<VAL>次，隊伍可包含隨從。<COL ffdc78>★今日加送血珠</COL><VAL BO><COL ffdc78>！</COL>任務獎勵（XP/G/R/AP）有倍率加成，等級和進度差異不會降低獎勵。指定任務每日更換，可從委託畫面或日誌的獎勵欄確認。"
+    ],
+    "前段時間，我去常去釣魚的“SPOT946”時，看到一\n個像影子一樣的東西嗖地飛來飛去。": [
+      "runtime_tokens",
+      "前些日子，我正要去常去釣魚的《<SPOT 946>》，看到一道像影子似的東西來回穿梭。"
+    ],
+    "平時可能不會注意到，但對随從和其他覺醒\n者的呼喚，以及Lim的轉移，都是通過那個空間\n進行的。": [
+      "mixed_terms",
+      "平時可能不會注意到，但對隨從和其他覺者的呼喚，以及異界転移，都是通過那個空間進行的。"
+    ],
+    "我通過Lim在這座祠堂瞻仰覺者大人的活躍表現。\n": [
+      "mixed_terms",
+      "我通過異界在這座祠堂瞻仰覺者大人的活躍表現。"
+    ],
+    "我要傳送到Lim了。": [
+      "mixed_terms",
+      "我要進行傳送了。"
+    ],
+    "那麼，也請代我向塞内卡問好，下次再一起\n喫飯巴――En..，拜託祢對伊莉絲保密。": [
+      "fragments",
+      "那麼，也請代我向塞內加問好，下次再一起喫飯巴――嗯，拜託祢對伊莉絲保密。"
+    ],
+    "成爲進入深眠在埃皮塔弗拉徳的靈魂Megadosis記憶深\n處的力量。": [
+      "mixed_terms",
+      "成為進入深眠在埃皮塔弗洛徳的靈魂深入梅加多西斯記憶深處的力量。"
+    ],
+    "――En..，主人，這條路相當險峻呢，山路可\n能和博爾徳一樣多。": [
+      "fragments",
+      "――嗯，主人，這條路相當險峻呢，山路可能和波爾多一樣多。"
+    ],
+    "建議利用這個Hobolik作爲密蘇里森林、博爾徳礦\n山和陶氏峽谷的中繼站。": [
+      "mixed_terms",
+      "建議利用這個霍博利克作為密蘇里森林、波爾多礦山和陶氏峽谷的中繼站。"
+    ],
+    "我總覺得在何處見過波爾徳礦山那個男人的\n樣子。不知爲何，浮現在腦海中的是酒館的\n熱鬧景象――En..，這種事情一想不起來，鼻\n子就會癢癢的呢。": [
+      "fragments",
+      "我總覺得在何處見過波爾多礦山那個男人的樣子。不知為何，浮現在腦海中的是酒館的熱鬧景象――嗯，這種事情一想不起來，鼻子就會癢癢的呢。"
+    ],
+    "波爾徳礦山裏有個叫<LQEM>的麻煩人物，那家夥身\n邊有些人遇到了困難。他們不是基諾扎人，\nEn..，算是“其他部族”巴――能請祢們只消\n滅<LQVA>的身體嘛？\n畢竟從結果來看，這也符合\n我們的利益。": [
+      "fragments",
+      "波爾多礦山裡有個叫<LQEM>的麻煩人物，那傢夥身邊有些人遇到了困難。他們不是基諾扎人，嗯，算是“其他部族”巴――能請祢們只消滅<LQVA>的身體嘛？畢竟從結果來看，這也符合我們的利益。"
+    ],
+    "在博爾徳大坑道與召喚士White的戰鬥中，毎個覺\n醒者的戰鬥力分配是決定勝利的關鍵，因此\n根據具體情況採取適當的應對措施至關重要。\n": [
+      "mixed_terms",
+      "在波爾多大坑道與召喚士白色的戰鬥中，每個覺者的戰鬥力分配是決定勝利的關鍵，因此根據具體情況採取適當的應對措施至關重要。"
+    ],
+    "使用Emmot【招手】向索内爾發送信號": [
+      "mixed_terms",
+      "使用表情動作【招手】向索尼爾發送信號"
+    ],
+    "<ITEM 17883>即使估計很長時間也挖不出來\n<COL ff2600>估計在目標\nBOSS出現之前都只能是</COL>巴。再待下去也沒意義了。\n結束後就回來吧。": [
+      "mixed_terms",
+      "<ITEM 17883>即使估計很長時間也挖不出來 <COL ff2600>估計在目標BOSS出現之前都只能是</COL>巴。再待下去也沒意義了。結束後就回來吧。"
+    ],
+    "納呢――祢説祢要去？\n那麼，如果發現目標\nBOSS不在的話，記得跟我説一聲，我會再跟祢説\n一遍情況的。": [
+      "mixed_terms",
+      "納呢――祢說祢要去？那麼，如果發現目標BOSS不在的話，記得跟我說一聲，我會再跟祢說一遍情況的。"
+    ],
+    "納呢，祢打算打倒地點BOSS嘛？\n是這樣嘛――不，\n我是在爲祢加油哦。如果祢成功討伐了BOSS,\n地點的情況又有變化的話，請一定要告訴我\n哦。": [
+      "mixed_terms",
+      "納呢，祢打算打倒目標BOSS嘛？是這樣嘛――不，我是在為祢加油哦。如果祢成功討伐了頭目, 地點的情況又有變化的話，請一定要告訴我哦。"
+    ],
+    "如果對自己的實力有信心，現在説要討伐目\n標BOSS的魔物們只不過是在利用那家夥而已。如\n果BOSS不在了，它們就會夾着尾巴逃走――這樣\n一來，反而是回收的機會阿。": [
+      "mixed_terms",
+      "如果對自己的實力有信心，現在說要討伐目標BOSS的魔物們只不過是在利用那傢夥而已。如果頭目不在了，它們就會夾着尾巴逃走――這樣一來，反而是回收的機會阿。"
+    ],
+    "<COL ffdc78>目標boss</COL>正在出現！": [
+      "mixed_terms",
+      "<COL ffdc78>目標BOSS</COL>正在出現！"
+    ],
+    "隨從主要分爲兩種類型。\n<COL ffdc78>一種是祢已經簽訂\n契約的《主隨從》,令一種是可以從其他覺者那\n裏雇傭的《支持隨從》</COL>\n如果祢想邀請s隨從成爲隊伍\n成員，可以從<COL ffdc78>《裂縫水晶》或遊戲菜單《隊伍管理\n》中召喚它</COL>": [
+      "mixed_terms",
+      "隨從主要分為兩種類型。 <COL ffdc78>一種是祢已經簽訂契約的《主隨從》,令一種是可以從其他覺者那裡雇用的《支援隨從》</COL> 如果祢想邀請隨從成為隊伍成員，可以從<COL ffdc78>《異界石》或遊戲菜單《隊伍管理 》中召喚它</COL>"
+    ],
+    "此外，在特定的<OPCS>激活期間，可以直接從裂縫水晶中恢\n復捨失的主要随從。從裂縫水晶的菜單中選擇<COL ffdc78>《随從的\n恢復》</COL>,可以立即使用與對象随從等級相應的\nLim進行復活。": [
+      "mixed_terms",
+      "此外，在特定的<OPCS>激活期間，可以直接從異界石中恢復迷失的主要隨從。從異界石的菜單中選擇<COL ffdc78>《隨從的恢復》</COL>,可以立即使用與對象隨從等級相應的 R進行復活。"
+    ],
+    "En..--?\n是關於克蘭達迷宮的事嘛？": [
+      "fragments",
+      "嗯--? 是關於氏族迷宮的事嘛？"
+    ],
+    "《覺者的自室》是隻屬於祢的私人空間！": [
+      "mixed_terms",
+      "《覺者的房間》是只屬於祢的私人空間！"
+    ],
+    "然後，〈VALSPOT〉發生了異變，主人，讓我們全體\n公會成員一起進行探索巴！": [
+      "runtime_tokens",
+      "然後，<VAL SPOT>發生了異變，主人，讓我們全體氏族成員一起進行探索巴！"
+    ],
+    "這麼説來，覺者大人！\n《〈VALSPOT〉》似乎發生了異\n變，我們戰隊成員一起去探索巴！": [
+      "runtime_tokens",
+      "這麼說來，覺者大人！《<VAL SPOT>》似乎發生了異變，我們氏族成員一起去探索巴！"
+    ],
+    "En..――是要我協助物資調度的任務巴？\n確\n實有被拜託過，不過――那個區域管理者，\n是不是對人相當粗暴阿？": [
+      "fragments",
+      "嗯――是要我協助物資調度的任務巴？確實有被拜託過，不過――那個區域大師，是不是對人相當粗暴阿？"
+    ],
+    "區域主宰娜迪亞阿。能幇我個小忙嘛？〈LQEM〉\n出現在索瑪附近，覺者先生或騎士先生，祢\n們能幇我討伐一下〈LQVA〉的身體嘛？": [
+      "runtime_tokens",
+      "區域大師娜迪亞阿。能幫我個小忙嘛？<LQEM> 出現在索瑪附近，覺者先生或騎士先生，祢們能幫我討伐一下<LQVA>的身體嘛？"
+    ],
+    "區域主宰娜迪亞阿，有傳言説Zoma附近的<LQEM>正在増\n加，對吧？我想保護這個難得恢復活力的城\n鎮，即使需要時間也在所不惜。祢能幇我討\n伐<LQVA>的屍體，消除這個傳言的來源嘛？": [
+      "mixed_terms",
+      "區域大師娜迪亞阿，有傳言說索馬附近的<LQEM>正在增加，對吧？我想保護這個難得恢復活力的城鎮，即使需要時間也在所不惜。祢能幫我討伐<LQVA>的屍體，消除這個傳言的來源嘛？"
+    ],
+    "向區域主管的NPC4512報告": [
+      "runtime_tokens",
+      "向區域大師的<NPC 4512>報告"
+    ],
+    "如果主要随從無法復活而以死亡状態消失，<COL ffdc78>就會\n變成<LostState></COL>,無法再次召喚出來。\n<COL ffdc78>失去的随從會\n再次被囚禁在＜随從郷＞的＜異界的夾縫＞中。讓我\n們前往＜異界的夾縫＞並將其救出巴。通過這樣\n做，我們就能再次召喚出它。": [
+      "fragments",
+      "如果主要隨從無法復活而以死亡狀態消失，<COL ffdc78>就會變成《迷失狀態》</COL>,無法再次召喚出來。 <COL ffdc78>迷失的隨從會再次被囚禁在＜隨從鄉＞的＜異界的夾縫＞中。讓我們前往＜異界的夾縫＞並將其救出巴。通過這樣做，我們就能再次召喚出它。"
+    ],
+    "【公開任務】:普通獎勵......這是\n一個向所有玩家公開發生地點、獎勵、敵人\n等信息的任務。【未公開任務】:額外獎勵\n......這是一個需要自主探索並找到\n目標，或向區域主宰支付信息費的任務。【\nCOLffdc78】通關時僅一次可獲得未公開獎勵。": [
+      "runtime_tokens",
+      "【公開任務】:普通獎勵......這是一個向所有玩家公開發生地點、獎勵、敵人等信息的任務。【未公開任務】:額外獎勵 ......這是一個需要自主探索並找到目標，或向區域大師支付信息費的任務。<COL ffdc78>通關時僅一次可獲得未公開獎勵。"
+    ]
+  },
+  "decorative_labels": {
+    "<Communication>": [
+      "《コミュニケーション》",
+      "《通訊》"
+    ],
+    "<AidMoll>": [
+      "＜エイド・モール＞",
+      "《治療靈球》"
+    ],
+    "<AreaOrder>": [
+      "エリアオーダー",
+      "〈區域委託〉"
+    ],
+    "<Climbing>": [
+      "クライミング",
+      "《攀爬》"
+    ],
+    "<ClusterMagic>": [
+      "クラスター・マギス",
+      "《集束煉成》"
+    ],
+    "<EpitaFlood>": [
+      "エピタフロード",
+      "《英靈深眠之路》"
+    ],
+    "<KillerArbe>": [
+      "キラーアルベ",
+      "《致命之風》"
+    ],
+    "<Kinglight>": [
+      "キンガライト",
+      "《金格雷特》"
+    ],
+    "<Lim>": [
+      "《リム》",
+      "《R》"
+    ],
+    "<LimTransfer>": [
+      "リム転移",
+      "《異界転移》"
+    ],
+    "<LittleFrost>": [
+      "リトル・フロスト",
+      "《小霜》"
+    ],
+    "<LostState>": [
+      "ロスト状態",
+      "《迷失狀態》"
+    ],
+    "<Map>": [
+      "《マップ》",
+      "《地圖》"
+    ],
+    "<PentaElementChange>": [
+      "ペンタエレメントチェンジ",
+      "《五屬性變換》"
+    ],
+    "<Quest>": [
+      "《クエスト》",
+      "《任務》"
+    ],
+    "<SaintOrax>": [
+      "セイントオーラエクス",
+      "《聖光靈氣EX》"
+    ],
+    "<Score>": [
+      "《スコア》",
+      "《分數》"
+    ],
+    "<Shop>": [
+      "《ショップ》",
+      "《商店》"
+    ],
+    "<substoryLog>": [
+      "サブストーリーログ",
+      "《支線故事紀錄》"
+    ],
+    "<裂縫水晶>": [
+      "《リムストーン》",
+      "《異界石》"
+    ]
+  },
+  "terms": {
+    "Alchemy": "煉金",
+    "OffingBow": "奧爾弗林弓",
+    "Offlingbow": "奧爾弗林弓",
+    "OffingSword": "奧爾弗林劍",
+    "OfflingSword": "奧爾弗林劍",
+    "OfflingCain": "奧爾弗林法杖",
+    "OffingBreaker": "奧爾弗林破鎚",
+    "OfflingBreaker": "奧爾弗林破鎚",
+    "OfflingShell": "奧爾弗林魔盾",
+    "OffingDagger": "奧爾弗林匕首",
+    "OfflingDagger": "奧爾弗林匕首",
+    "OffingWangs": "奧爾弗林魔杖",
+    "OffingShooter": "奧爾弗林射弓",
+    "OfflingRod": "奧爾弗林魔杖",
+    "DarkParazonium": "暗影匕首",
+    "CrimsonFilangi": "深紅彎劍",
+    "Crimson": "深紅",
+    "Everlance": "永恆之槍",
+    "Sniprince": "狙擊長槍",
+    "SnaipGlove": "狙擊手套",
+    "Modestree": "素雅",
+    "WildHunt": "野外狩獵",
+    "Melgoda": "梅爾戈達",
+    "RelicSteel": "遺物鋼",
+    "HighEnsent": "高階古代",
+    "Kittytail": "貓尾",
+    "Acaria": "阿卡利亞",
+    "Monochrome": "黒白",
+    "Pandit": "班迪特",
+    "Odanba": "活潑",
+    "Berry": "莓果",
+    "Goldup": "金幣加成",
+    "Ice": "冰",
+    "Underwear": "內衣",
+    "Questboard": "任務板",
+    "Sunny": "薩呢",
+    "Tapestry": "掛毯",
+    "Yellow": "黃",
+    "Sonel": "索尼爾",
+    "Alver": "阿爾瓦",
+    "Liz": "利茲",
+    "Lisa": "麗莎",
+    "Dana": "達娜",
+    "Linwood": "林伍德",
+    "Zoma": "索馬",
+    "Megad": "梅加德",
+    "Megadosis": "梅加多西斯",
+    "Renten": "倫滕",
+    "Lotes": "洛特斯",
+    "Sonia": "索尼亞",
+    "Kinoza": "基諾扎",
+    "ElteDinan": "艾爾特迪南",
+    "Bold": "波爾多",
+    "LittleFrost": "小霜",
+    "EpitaFlood": "英靈深眠之路",
+    "Pixie": "小妖精",
+    "Skeleton": "骷髏",
+    "Blossom": "盛花",
+    "Emot": "表情動作",
+    "Party": "隊伍",
+    "World": "世界",
+    "OnlineShop": "網上商店",
+    "Arealist": "區域列表",
+    "Erialist": "區域列表",
+    "Master": "主人",
+    "Fusion": "融合",
+    "Lim": "R",
+    "Rim": "R",
+    "En": "嗯",
+    "duo": "朵",
+    "BOSS": "頭目",
+    "SpotBOSS": "據點頭目",
+    "LVUP": "升級",
+    "UP": "提升",
+    "Shop": "商店",
+    "Box": "收納箱",
+    "Camp": "營地",
+    "Stamina": "耐力",
+    "Cry": "戰吼",
+    "Devils": "惡魔",
+    "White": "白色",
+    "XMAS": "聖誕",
+    "Mainpon": "主要隨從",
+    "DON": "DDON",
+    "Cuplink": "Caplink",
+    "Joseph": "約瑟夫",
+    "Gaksha": "學者",
+    "HealAura": "治癒光環",
+    "ForceGuard": "攻力防禦",
+    "ForceGain": "攻力獲取",
+    "ForceEnchant": "攻力附魔",
+    "Spelling": "詠唱術",
+    "GronNorth": "格隆諾斯",
+    "BandedHornt": "班德霍恩特",
+    "BandedHorn": "班德霍恩特",
+    "EranaWater": "埃拉納水",
+    "PimonLubeEye": "派蒙紅寶石眼",
+    "Yo": "喲",
+    "Oh": "哦",
+    "Nomel": "諾梅爾",
+    "Henruda": "亨魯達",
+    "Enchant": "附魔",
+    "SilverRoa": "銀鬃哮獸",
+    "MyRoom": "個人房間",
+    "PationPapyrus": "激情紙莎草",
+    "PaysionPapyrus": "激情紙莎草",
+    "Wild": "豪放型",
+    "CransShop": "氏族商店",
+    "Hugiable": "希吉布爾",
+    "Pickel": "十字鎬",
+    "Daw": "達烏",
+    "Hobolik": "霍博利克",
+    "Hobolic": "霍博利克",
+    "Misial": "米希阿爾",
+    "Sneaker": "史尼卡",
+    "Seda": "塞達",
+    "Oowarakamitsuki": "大顎咬蟲",
+    "SonelCamp": "索尼爾營地",
+    "Johoya": "情報販子",
+    "Johouya": "情報販子",
+    "Sem": "塞姆",
+    "Josh": "喬舒",
+    "Sludgeman": "污泥人",
+    "Gash": "加修",
+    "Misslius": "密蘇里",
+    "Drawan": "德拉旺",
+    "Echol": "埃科爾",
+    "Moro": "莫羅",
+    "Inataya": "伊納泰亞",
+    "ElderDragonBlaze": "遠古龍炎",
+    "ElderDragon": "古老巨龍",
+    "Cran": "氏族",
+    "Chat": "聊天",
+    "Mail": "郵件",
+    "Renteen": "倫滕",
+    "Alchem": "煉金術",
+    "Alkem": "煉金術",
+    "AlkemFuga": "煉成·遁走",
+    "AlchemFuga": "煉成·遁走",
+    "PickUp": "精選",
+    "Macomic": "馬可米克",
+    "WEEKFlight": "弱化光",
+    "JobMaster": "職業大師",
+    "OldGloryEnt": "古老樹人",
+    "SpotInformation": "據點資訊",
+    "Kakao": "可可",
+    "Cholet": "巧克力",
+    "FinderEnt": "芬達姆樹人",
+    "Demon": "魔族",
+    "WillMarker": "意志標記",
+    "Hancock": "漢考克",
+    "Hankock": "漢考克",
+    "Grada": "加拉達",
+    "Quintus": "昆塔斯",
+    "Garada": "加拉達",
+    "Jingen": "精靈",
+    "Fabio": "法比奧",
+    "Lona": "羅娜",
+    "Emmot": "表情動作",
+    "Got": "戈特",
+    "Weekly": "每週",
+    "Tel": "特爾村",
+    "Megard": "梅加德",
+    "Kibisa": "基比薩",
+    "Marco": "馬可",
+    "RestaniaWine": "雷斯塔尼亞葡萄酒",
+    "Kirsty": "克爾斯蒂",
+    "BackLeap": "後撤跳躍",
+    "HighSepter": "魔法劍士",
+    "Craig": "克雷格",
+    "Risalt": "結算",
+    "PartyPlay": "組隊遊玩",
+    "PartyManagement": "隊伍管理",
+    "CounteraAurum": "反噬黃金",
+    "Communication": "通訊",
+    "PhotoMode": "照片模式",
+    "Counter": "反擊",
+    "SubStoryLog": "支線故事紀錄",
+    "Voice": "語音",
+    "buff": "增益",
+    "Cameron": "卡梅倫",
+    "Prof": "個人資料",
+    "WillStand": "意志架式",
+    "Kran": "氏族",
+    "Kiviza": "基比薩",
+    "Patricia": "派翠西亞",
+    "Obe": "寶珠",
+    "Zachary": "扎卡里",
+    "AlcumiaMagna": "大煉金臂甲",
+    "Great": "大",
+    "Throng": "因此",
+    "Blue": "藍"
+  },
+  "prior_batch_cleanup": {
+    "batch_b_cleaned_ids": [
+      "B-0110",
+      "B-0156",
+      "B-0188",
+      "B-0336",
+      "B-0338",
+      "B-0341",
+      "B-0378",
+      "B-0414",
+      "B-0421",
+      "B-0436",
+      "B-0706",
+      "B-0716",
+      "B-0881",
+      "B-0948",
+      "B-0973",
+      "B-1136",
+      "B-1167",
+      "B-1175",
+      "B-1179",
+      "B-1181",
+      "B-1186",
+      "B-1187",
+      "B-1188",
+      "B-1203"
+    ],
+    "batch_c_duplicate_reference_ids": [
+      "C-0025",
+      "C-0026",
+      "C-0027",
+      "C-0028",
+      "C-0029"
+    ]
+  }
+}

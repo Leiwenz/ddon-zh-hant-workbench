@@ -1,0 +1,3074 @@
+[
+  {
+    "id": "C-0001",
+    "gmd_path": "ui\\00_message\\event\\st0213\\ev000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 10,
+    "jp_text": "――だろうね\nとにかく、落ち着いてよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――也是呢\n總之，先冷靜下來吧",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0213\\st0213ev000.arc",
+        "arc_name": "st0213ev000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0002",
+    "gmd_path": "ui\\00_message\\event\\st0417\\ev020.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 3,
+    "jp_text": "――了解、レオ統率",
+    "broken_text": "#NAME?",
+    "zh_text": "――了解，里奧統率",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0417\\st0417ev020.arc",
+        "arc_name": "st0417ev020.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0003",
+    "gmd_path": "ui\\00_message\\event\\st0423\\ev005.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――が、まだまだだな",
+    "broken_text": "#NAME?",
+    "zh_text": "――不過，還差得遠呢",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0423\\st0423ev005.arc",
+        "arc_name": "st0423ev005.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0004",
+    "gmd_path": "ui\\00_message\\event\\st0472\\ev000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 246,
+    "jp_text": "――レジスタンス狩りが始まるだろうな\n無駄な血が流れることになるぜ、お前らのせいでな",
+    "broken_text": "#NAME?",
+    "zh_text": "――接下來大概會開始獵殺反抗軍吧\n都怪你們，將會有無謂的鮮血流下",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0472\\st0472ev000.arc",
+        "arc_name": "st0472ev000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0005",
+    "gmd_path": "ui\\00_message\\event\\st0472\\ev000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 291,
+    "jp_text": "――――わかった、俺の負けだ\nあんたらに協力するよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――――知道了，是我輸了\n我會協助你們",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0472\\st0472ev000.arc",
+        "arc_name": "st0472ev000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0006",
+    "gmd_path": "ui\\00_message\\event\\st0472\\ev005.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 109,
+    "jp_text": "――ゲハハハッ！\n愚カナ人間、頭オカシクナッタカ",
+    "broken_text": "#NAME?",
+    "zh_text": "――嘎哈哈哈！\n愚蠢的人類，腦袋壞掉了嗎",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0472\\st0472ev005.arc",
+        "arc_name": "st0472ev005.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0007",
+    "gmd_path": "ui\\00_message\\event\\st0472\\ev005.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 178,
+    "jp_text": "――オ前タチ、読メナインダロウ？",
+    "broken_text": "#NAME?",
+    "zh_text": "――你們，看不懂吧？",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0472\\st0472ev005.arc",
+        "arc_name": "st0472ev005.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0008",
+    "gmd_path": "ui\\00_message\\event\\st0472\\ev005.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 270,
+    "jp_text": "――ガッハッハ！\n人間ノ罰ナド、何ノ面白味モ無イガ\n受ケルノガ、アノ人間ナラバ――面白ソウダ",
+    "broken_text": "#NAME?",
+    "zh_text": "――嘎哈哈！\n人類的懲罰本來毫無樂趣\n不過若是由那個人類承受――似乎很有趣",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0472\\st0472ev005.arc",
+        "arc_name": "st0472ev005.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0009",
+    "gmd_path": "ui\\00_message\\event\\st0472\\ev005.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 294,
+    "jp_text": "――とはいえ\nオークの証言だけでは糾弾する証拠として\nあまりにも弱い",
+    "broken_text": "#NAME?",
+    "zh_text": "――話雖如此\n只有獸人的證詞，作為譴責的證據\n實在太薄弱了",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0472\\st0472ev005.arc",
+        "arc_name": "st0472ev005.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0010",
+    "gmd_path": "ui\\00_message\\event\\st0472\\ev005.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 421,
+    "jp_text": "――あぁ、オークの処遇なら心配するな\n約束を破るようなことはしない",
+    "broken_text": "#NAME?",
+    "zh_text": "――啊，獸人的處置不必擔心\n我不會做出違背約定的事",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0472\\st0472ev005.arc",
+        "arc_name": "st0472ev005.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0011",
+    "gmd_path": "ui\\00_message\\event\\st0473\\ev000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 13,
+    "jp_text": "――そうか、残念だが仕方ない",
+    "broken_text": "#NAME?",
+    "zh_text": "――是嗎，雖然遺憾也沒辦法",
+    "arcs": [
+      {
+        "arc_path": "\\event\\st0473\\st0473ev000.arc",
+        "arc_name": "st0473ev000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0012",
+    "gmd_path": "ui\\00_message\\examine_message\\common\\common_examine.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 54,
+    "jp_text": "――扉は閉ざされている――\nメンバー全員が集まらなければ\nこの先へは進めません\nメンバーを招集しますか？",
+    "broken_text": "#NAME?",
+    "zh_text": "――門扉緊閉――\n若全體成員尚未到齊\n便無法繼續前進\n要召集成員嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\game_common.arc",
+        "arc_name": "game_common.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0013",
+    "gmd_path": "ui\\00_message\\examine_message\\common\\common_examine.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 57,
+    "jp_text": "――扉は閉ざされている――\nリーダーアクションがなければ\nこの先へは進めません",
+    "broken_text": "#NAME?",
+    "zh_text": "――門扉緊閉――\n若隊長沒有採取行動\n便無法繼續前進",
+    "arcs": [
+      {
+        "arc_path": "\\game_common.arc",
+        "arc_name": "game_common.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0014",
+    "gmd_path": "ui\\00_message\\examine_message\\stage\\stage_examine_st0524.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 7,
+    "jp_text": "――嘆いても仕方ない――\n冷静に、残された私達にできることを\n考えなければ",
+    "broken_text": "#NAME?",
+    "zh_text": "――哀嘆也無濟於事――\n必須冷靜思考，留下來的我們\n還能做些什麼",
+    "arcs": [
+      {
+        "arc_path": "\\stage\\st0524\\st0524.arc",
+        "arc_name": "st0524.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0015",
+    "gmd_path": "ui\\00_message\\examine_message\\stage\\stage_examine_st1043.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――手と頭のてっぺんが冷たい\n家に帰りたい\nでももう歩けそうにない",
+    "broken_text": "#NAME?",
+    "zh_text": "――手和頭頂都好冷\n我想回家\n可是已經走不動了",
+    "arcs": [
+      {
+        "arc_path": "\\stage\\st1043\\st1043.arc",
+        "arc_name": "st1043.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0016",
+    "gmd_path": "ui\\00_message\\npc\\base\\n0004.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 208,
+    "jp_text": "――よろしい\n無事、レベルがあがったようだぞ",
+    "broken_text": "#NAME?",
+    "zh_text": "――很好\n看來順利提升等級了",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n0004.arc",
+        "arc_name": "n0004.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0017",
+    "gmd_path": "ui\\00_message\\npc\\base\\n0004.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 209,
+    "jp_text": "――よろしい\n無事、スキルが解放されたようだぞ",
+    "broken_text": "#NAME?",
+    "zh_text": "――很好\n看來順利解鎖技能了",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n0004.arc",
+        "arc_name": "n0004.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0018",
+    "gmd_path": "ui\\00_message\\npc\\base\\n0010.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 22,
+    "jp_text": "――そうだね、ジョブレベル１８と\nいったところだろうか",
+    "broken_text": "#NAME?",
+    "zh_text": "――是啊，大概是職業等級18\n左右吧",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n0010.arc",
+        "arc_name": "n0010.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0019",
+    "gmd_path": "ui\\00_message\\npc\\base\\n0556.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 5,
+    "jp_text": "――レスタニアの人って\n角が無くて困らないの？\n何かスカスカした感じ、しない？",
+    "broken_text": "#NAME?",
+    "zh_text": "――雷斯塔尼亞的人\n沒有角不會不方便嗎？\n不覺得好像空蕩蕩的嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n0556.arc",
+        "arc_name": "n0556.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0020",
+    "gmd_path": "ui\\00_message\\npc\\base\\n0597.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――なんだって？\nすまない、大砲の音のせいか\nここのところ耳が遠くなったみたいだ",
+    "broken_text": "#NAME?",
+    "zh_text": "――你說什麼？\n抱歉，可能是大砲聲的關係\n最近耳朵好像不太靈了",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n0597.arc",
+        "arc_name": "n0597.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0021",
+    "gmd_path": "ui\\00_message\\npc\\base\\n0609.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――よくやってくれた\nこれだけの力が戻れば\nこの道を拓く程度のことはできるだろう",
+    "broken_text": "#NAME?",
+    "zh_text": "――做得很好\n恢復了這麼多力量\n要開通這條路應該辦得到",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n0609.arc",
+        "arc_name": "n0609.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0022",
+    "gmd_path": "ui\\00_message\\npc\\base\\n0705.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――恐らく、ネド王子は\n覚者殿を\"覚者の手本\"となさるのでしょうね",
+    "broken_text": "#NAME?",
+    "zh_text": "――恐怕涅德王子\n是將覺者大人視為『覺者的典範』吧",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n0705.arc",
+        "arc_name": "n0705.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0023",
+    "gmd_path": "ui\\00_message\\npc\\base\\n1024.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 25,
+    "jp_text": "――これは失礼いたしました\n覚者さまにはまだ《自室》を\nご案内していなかったようです",
+    "broken_text": "#NAME?",
+    "zh_text": "――真是失禮了\n看來還沒帶覺者大人去過《自室》",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n1024.arc",
+        "arc_name": "n1024.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0024",
+    "gmd_path": "ui\\00_message\\npc\\base\\n1025.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 6,
+    "jp_text": "――呼び込み？　と言われていたか\nとにかく、ここで覚者たちにそう伝えるよう\n私は言いつかっている",
+    "broken_text": "#NAME?",
+    "zh_text": "――好像是叫作招攬客人吧\n總之，我受命在此將這件事告訴覺者們",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n1025.arc",
+        "arc_name": "n1025.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0025",
+    "gmd_path": "ui\\00_message\\npc\\base\\n1046.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 4,
+    "jp_text": "――うん、やっぱり実戦に出ている人の\nボディラインって違うわねぇ\n体幹がしっかりしてるっていうか",
+    "broken_text": "#NAME?",
+    "zh_text": "――嗯，果然上過戰場的人\n身體線條就是不一樣呢\n該說是核心很穩嗎",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n1046.arc",
+        "arc_name": "n1046.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0026",
+    "gmd_path": "ui\\00_message\\npc\\base\\n1048.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 27,
+    "jp_text": "――お待ちしておりました！\n今日は覚者様のために、とっておきの\n珍しい依頼を取り揃えておいたんです！\nぜひご覧になってくださいね",
+    "broken_text": "#NAME?",
+    "zh_text": "――恭候多時了！\n今天特別為覺者大人準備了\n難得一見的委託！\n請務必看看啊",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n1048.arc",
+        "arc_name": "n1048.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0027",
+    "gmd_path": "ui\\00_message\\npc\\base\\n1205.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 25,
+    "jp_text": "――もう、何ていうかさ\nあんたがローテスに来てくれて\n本当に良かったよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――該怎麼說呢\n你能來到羅提斯\n真是太好了",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n1205.arc",
+        "arc_name": "n1205.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0028",
+    "gmd_path": "ui\\00_message\\npc\\base\\n1205.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 68,
+    "jp_text": "――もう、何ていうかさ\nあんたがローテスに来てくれて\n本当に良かったよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――該怎麼說呢\n你能來到羅提斯\n真是太好了",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n1205.arc",
+        "arc_name": "n1205.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0029",
+    "gmd_path": "ui\\00_message\\npc\\base\\n1508.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 80,
+    "jp_text": "――恐れ入りますが覚者様\nあなたにぜひお願いしたいことがあるのです",
+    "broken_text": "#NAME?",
+    "zh_text": "――不好意思，覺者大人\n有件事無論如何都想拜託您",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n1508.arc",
+        "arc_name": "n1508.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0030",
+    "gmd_path": "ui\\00_message\\npc\\base\\n1811.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 15,
+    "jp_text": "――ふふ、弟子入りの順番待ちをしてる\nソーニャには悪いけどね",
+    "broken_text": "#NAME?",
+    "zh_text": "――呵呵，雖然這樣有點對不起\n還在排隊等著拜師的索妮雅",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n1811.arc",
+        "arc_name": "n1811.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0031",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2107.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 25,
+    "jp_text": "――貴方が纏う気配、そして眼差し\n今や貴方は私以上に多くの生死に\n触れてきたのかもしれません",
+    "broken_text": "#NAME?",
+    "zh_text": "――您身上的氣息，以及您的眼神\n如今您或許已比我接觸過\n更多的生死",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2107.arc",
+        "arc_name": "n2107.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0032",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2304.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 10,
+    "jp_text": "――ずっと後悔してきた\n今ばかりは後悔の無い選択をしたい",
+    "broken_text": "#NAME?",
+    "zh_text": "――我一直都很後悔\n至少這一次，我想做出不會後悔的選擇",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2304.arc",
+        "arc_name": "n2304.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0033",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2500.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 4,
+    "jp_text": "――お前たちは別の大陸から来た\n別の竜の覚者だと言ったな",
+    "broken_text": "#NAME?",
+    "zh_text": "――你們說自己來自另一片大陸\n是侍奉另一頭龍的覺者吧",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2500.arc",
+        "arc_name": "n2500.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0034",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2503.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 5,
+    "jp_text": "――まずは身の証を立ててから\n買い物しに来てくれるとうれしいわ\nちょっと信用できないもの",
+    "broken_text": "#NAME?",
+    "zh_text": "――先證明自己的身分\n再來買東西，我會很高興啊\n畢竟現在還不太能信任你",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2503.arc",
+        "arc_name": "n2503.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0035",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2504.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 5,
+    "jp_text": "――だけど、イーヴィの好みは\n\"誰よりも強い男\"なんだよなぁ",
+    "broken_text": "#NAME?",
+    "zh_text": "――可是，伊薇喜歡的類型\n是『比任何人都強的男人』啊",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2504.arc",
+        "arc_name": "n2504.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0036",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2600.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 26,
+    "jp_text": "――森に入った者からの報告を\nお聞きになりたいのですか？\nええ、いつでもお話しいたしますよ\n私に再び声をおかけください",
+    "broken_text": "#NAME?",
+    "zh_text": "――您想聽進入森林者的報告嗎？\n當然，我隨時都能告訴您\n請再跟我說話吧",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2600.arc",
+        "arc_name": "n2600.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0037",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2700.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 29,
+    "jp_text": "――異なる竜に仕えているというのに\nフィンダムにも救いの手を差し伸べてくれるとは\n貴君も人が良いのだな",
+    "broken_text": "#NAME?",
+    "zh_text": "――明明侍奉著不同的龍\n卻也願意向芬達姆伸出援手\n閣下真是個好人啊",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2700.arc",
+        "arc_name": "n2700.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0038",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2705.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 5,
+    "jp_text": "――お前さん\n自分だけは強いから\n遺跡の災いも怖くないと思ってるんじゃないか？\n思い上がりだぞ、それは",
+    "broken_text": "#NAME?",
+    "zh_text": "――我說你啊\n是不是覺得只有自己很強\n所以根本不怕遺跡的災厄？\n那只是自以為是",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2705.arc",
+        "arc_name": "n2705.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0039",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2800.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 10,
+    "jp_text": "――こんな状況だ\n満足に支援品も出せんのだ\nまぁ、無いよりはマシだろう",
+    "broken_text": "#NAME?",
+    "zh_text": "――目前就是這種狀況\n也拿不出像樣的支援物資\n不過，總比沒有好吧",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2800.arc",
+        "arc_name": "n2800.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0040",
+    "gmd_path": "ui\\00_message\\npc\\base\\n2909.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――腹でも減ったのか？\nそこにある魚をつまんでいってもいいぞ\n焼いただけだが、味は保障する",
+    "broken_text": "#NAME?",
+    "zh_text": "――肚子餓了嗎？\n可以拿那邊的魚吃\n雖然只是烤過，但味道我敢保證",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n2909.arc",
+        "arc_name": "n2909.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0041",
+    "gmd_path": "ui\\00_message\\npc\\base\\n3112.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 3,
+    "jp_text": "――色々あるけど、ま、展望城が\n取り戻せたのはよ――\n嬉しいよな、うん",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然發生了很多事，不過能夠\n奪回展望城――\n還是很高興吧，嗯",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n3112.arc",
+        "arc_name": "n3112.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0042",
+    "gmd_path": "ui\\00_message\\npc\\base\\n3145.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 3,
+    "jp_text": "――今はまだ、身の回りのことを\nどうにかするので精一杯ですけどね",
+    "broken_text": "#NAME?",
+    "zh_text": "――現在光是處理身邊的事\n就已經竭盡全力了",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n3145.arc",
+        "arc_name": "n3145.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0043",
+    "gmd_path": "ui\\00_message\\npc\\base\\n3200.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 27,
+    "jp_text": "――我々は\"メガド王宮近衛隊\"\nこの都市と、王族をお守りするため編成されました\n自力での奪還こそ叶いませんでしたが\n再びここに立つことができ、感慨無量です",
+    "broken_text": "#NAME?",
+    "zh_text": "――我們是『梅嘉德王宮近衛隊』\n為守護這座都市與王族而編成\n雖然未能憑自己的力量奪回此地\n但能再次站在這裡，真是感慨萬千",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n3200.arc",
+        "arc_name": "n3200.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0044",
+    "gmd_path": "ui\\00_message\\npc\\base\\n3263.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――メガドの観光案内でもしてほしいのか？\nすまんが、手が空くまで待ってくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――想讓我帶你遊覽梅嘉德嗎？\n抱歉，等我有空再說吧",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n3263.arc",
+        "arc_name": "n3263.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0045",
+    "gmd_path": "ui\\00_message\\npc\\base\\n3267.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 3,
+    "jp_text": "――顔色が悪い？\n気にしないでくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――臉色很差？\n不用在意",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n3267.arc",
+        "arc_name": "n3267.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0046",
+    "gmd_path": "ui\\00_message\\npc\\base\\n3271.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 4,
+    "jp_text": "――\"滅びの渦\"か\nああ、ごめん\nいつもの鑑定交換かな？",
+    "broken_text": "#NAME?",
+    "zh_text": "――『毀滅之渦』嗎\n啊，抱歉\n還是平常的鑑定交換嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n3271.arc",
+        "arc_name": "n3271.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0047",
+    "gmd_path": "ui\\00_message\\npc\\base\\n4508.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 58,
+    "jp_text": "――たまに、身に覚えのない紙も\nあるんだけどね",
+    "broken_text": "#NAME?",
+    "zh_text": "――偶爾也會有些自己毫無印象的紙張\n混在裡面就是了",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n4508.arc",
+        "arc_name": "n4508.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0048",
+    "gmd_path": "ui\\00_message\\npc\\base\\n4509.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 54,
+    "jp_text": "――そうですわ、覚者様\n《<SPOT 890>》の封鎖を解いておきますので\n近くにお立ち寄りの際に、中を覗いてきて\nいただけませんか？",
+    "broken_text": "#NAME?",
+    "zh_text": "――對了，覺者大人\n我會解除《<SPOT 890>》的封鎖\n若您經過附近，能否進去查看一下呢？",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n4509.arc",
+        "arc_name": "n4509.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0049",
+    "gmd_path": "ui\\00_message\\npc\\base\\n4513.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 23,
+    "jp_text": "――ただし、義理は通してこなければ\n君の修練周りを管理している人がいるんだろう？\nその人にきちんと挨拶しておいで",
+    "broken_text": "#NAME?",
+    "zh_text": "――不過，你得先盡到禮數\n有人負責管理你的修練吧？\n先去好好向那個人打聲招呼",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n4513.arc",
+        "arc_name": "n4513.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0050",
+    "gmd_path": "ui\\00_message\\npc\\base\\n4758.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――やることがあるんだ\n用が無いなら、放っておいてくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――我還有事要做\n沒事的話就別管我",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n4758.arc",
+        "arc_name": "n4758.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0051",
+    "gmd_path": "ui\\00_message\\npc\\base\\n4903.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――ただ波の音に耳を傾け\n無心に己の精神と向き合ってみるのも良いな\nどうだ、貴様もそこに座って\n少し心を落ち着けていくか",
+    "broken_text": "#NAME?",
+    "zh_text": "――只是傾聽浪潮之聲\n忘我地面對自己的心靈也不錯\n如何，你也坐下來\n稍微平靜一下心情吧",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n4903.arc",
+        "arc_name": "n4903.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0052",
+    "gmd_path": "ui\\00_message\\npc\\base\\n4915.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 5,
+    "jp_text": "――ソファカバーか！\nさてはこの間、俺が\n家具職人を呼んだのを見てただろ",
+    "broken_text": "#NAME?",
+    "zh_text": "――沙發套嗎！\n你之前看見我\n把家具工匠叫來了吧",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n4915.arc",
+        "arc_name": "n4915.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0053",
+    "gmd_path": "ui\\00_message\\npc\\base\\n4923.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 6,
+    "jp_text": "――紙も、言葉も、文字のデザインも\nこれだけ揃えるのは大変だったろう",
+    "broken_text": "#NAME?",
+    "zh_text": "――紙張、用詞和文字設計\n要湊齊這些一定很辛苦吧",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n4923.arc",
+        "arc_name": "n4923.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0054",
+    "gmd_path": "ui\\00_message\\npc\\base\\n4961.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 3,
+    "jp_text": "――よかったら、コーネリアにも\n会っていってくれ\nなかなか良い色の水着が手に入ったんだ",
+    "broken_text": "#NAME?",
+    "zh_text": "――可以的話，也去見見柯妮莉亞吧\n我弄到了一件顏色相當不錯的泳裝",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n4961.arc",
+        "arc_name": "n4961.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0055",
+    "gmd_path": "ui\\00_message\\npc\\base\\n4991.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 5,
+    "jp_text": "――ありがとう\nさっきはああ言ったけど\n本当にくれるだなんて、思ってもみなかった",
+    "broken_text": "#NAME?",
+    "zh_text": "――謝謝\n剛才雖然那麼說\n但沒想到你真的會送給我",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\n4991.arc",
+        "arc_name": "n4991.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0056",
+    "gmd_path": "ui\\00_message\\pawn\\clan\\ppm004.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 16,
+    "jp_text": "――覚者の同志殿に力が劣らぬよう\nポーンに可能な最大限の努力は行う所存",
+    "broken_text": "#NAME?",
+    "zh_text": "――為了不讓力量遜於覺者的同伴大人\n身為隨從，定當竭盡所能",
+    "arcs": [
+      {
+        "arc_path": "\\clankyoten.arc",
+        "arc_name": "clankyoten.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0057",
+    "gmd_path": "ui\\00_message\\pawn\\p0004.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 10,
+    "jp_text": "――くっ\nより技術を磨き、さらに生産効率を\n上げなければ",
+    "broken_text": "#NAME?",
+    "zh_text": "――可惡\n必須更加磨練技術，進一步提升\n生產效率才行",
+    "arcs": [
+      {
+        "arc_path": "\\npc\\npc_common.arc",
+        "arc_name": "npc_common.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0058",
+    "gmd_path": "ui\\00_message\\pawn\\talk\\common\\persona05.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 3,
+    "jp_text": "――何か思うところがあるのですね\n私もちょうど、主殿の理想とする戦徒の姿について\n自室でゆっくりと伺いたい、そう思っていたのですよ\n主の気の向くとき、自室のベルでお呼びください",
+    "broken_text": "#NAME?",
+    "zh_text": "――看來您有所思量\n我正好也想在自室裡慢慢請教主人\n心目中理想戰士的模樣\n主人有興致時，請用自室的鈴呼喚我",
+    "arcs": [
+      {
+        "arc_path": "\\pw_talk\\pt_common_persona05.arc",
+        "arc_name": "pt_common_persona05.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0059",
+    "gmd_path": "ui\\00_message\\pawn\\talk\\stage\\feature3003\\persona02.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――水が流れているみたいです\nそのせいか、少し涼しいですね",
+    "broken_text": "#NAME?",
+    "zh_text": "――好像有水在流動\n或許因此，這裡有點涼爽",
+    "arcs": [
+      {
+        "arc_path": "\\pw_talk\\pt_feature3003_persona02.arc",
+        "arc_name": "pt_feature3003_persona02.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0060",
+    "gmd_path": "ui\\00_message\\pawn\\talk\\stage\\feature3004\\persona02.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――水が流れているみたいです\nそのせいか、少し涼しいですね",
+    "broken_text": "#NAME?",
+    "zh_text": "――好像有水在流動\n或許因此，這裡有點涼爽",
+    "arcs": [
+      {
+        "arc_path": "\\pw_talk\\pt_feature3004_persona02.arc",
+        "arc_name": "pt_feature3004_persona02.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0061",
+    "gmd_path": "ui\\00_message\\pawn\\talk\\stage\\feature3011\\persona01.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――私も、ここへ送られることにならぬよう\n日頃から注意せねば",
+    "broken_text": "#NAME?",
+    "zh_text": "――我平時也得多加注意\n以免有一天被送到這裡",
+    "arcs": [
+      {
+        "arc_path": "\\pw_talk\\pt_feature3011_persona01.arc",
+        "arc_name": "pt_feature3011_persona01.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0062",
+    "gmd_path": "ui\\00_message\\pawn\\talk\\stage\\feature3016\\persona02.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――水が流れているみたいです\nそのせいか、少し涼しいですね",
+    "broken_text": "#NAME?",
+    "zh_text": "――好像有水在流動\n或許因此，這裡有點涼爽",
+    "arcs": [
+      {
+        "arc_path": "\\pw_talk\\pt_feature3016_persona02.arc",
+        "arc_name": "pt_feature3016_persona02.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0063",
+    "gmd_path": "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona01.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 9,
+    "jp_text": "――そうですよね、申し訳ございません\n不相応なお願いをしてしまいました",
+    "broken_text": "#NAME?",
+    "zh_text": "――您說得對，真的很抱歉\n我提出了不合身分的請求",
+    "arcs": [
+      {
+        "arc_path": "\\pw_talk\\pt_feature9001_persona01.arc",
+        "arc_name": "pt_feature9001_persona01.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0064",
+    "gmd_path": "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona04.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 32,
+    "jp_text": "――私は、最期までお傍に",
+    "broken_text": "#NAME?",
+    "zh_text": "――直到最後，我都會陪在主人身旁",
+    "arcs": [
+      {
+        "arc_path": "\\pw_talk\\pt_feature9001_persona04.arc",
+        "arc_name": "pt_feature9001_persona04.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0065",
+    "gmd_path": "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona04.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 50,
+    "jp_text": "――主の留守の間\nウェアの洗濯、室内の掃除、装備の手入れ\n全て完了した",
+    "broken_text": "#NAME?",
+    "zh_text": "――主人不在期間\n衣物洗滌、室內清掃、裝備保養\n全都完成了",
+    "arcs": [
+      {
+        "arc_path": "\\pw_talk\\pt_feature9001_persona04.arc",
+        "arc_name": "pt_feature9001_persona04.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0066",
+    "gmd_path": "ui\\00_message\\quest\\q00000016.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 27,
+    "jp_text": "――って、もう。なんだいそのカオ\n私がどう言って止めようが無駄みたいだね\n情報あげた人に死なれちゃ、夢見が悪いんだけど\n教えないで無茶して死なれるよりはマシかね",
+    "broken_text": "#NAME?",
+    "zh_text": "――真是的，那是什麼表情\n看來不管我怎麼勸都沒用\n提供情報後害人送命，我心裡也不好受\n但總比你不知道就亂來送死好吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00000016.arc",
+        "arc_name": "q00000016.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0067",
+    "gmd_path": "ui\\00_message\\quest\\q00000027.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 42,
+    "jp_text": "――そうか――よくやった\nでは、その古文書を見せてくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――是嗎――做得很好\n那麼，把那份古文書給我看看",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00000027.arc",
+        "arc_name": "q00000027.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0068",
+    "gmd_path": "ui\\00_message\\quest\\q00000028.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 22,
+    "jp_text": "――でも、来てくれたのがあなたで良かった\n少しだけわたしのわがままに付き合って\nくれませんか？",
+    "broken_text": "#NAME?",
+    "zh_text": "――不過，來的人是你真是太好了\n能陪我任性一下嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00000028.arc",
+        "arc_name": "q00000028.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0069",
+    "gmd_path": "ui\\00_message\\quest\\q00020050.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 23,
+    "jp_text": "――レオに関しては釈然としないものが残るが\n掃討作戦は成功した\n後始末は我々に任せて貴殿は神殿に戻るといい",
+    "broken_text": "#NAME?",
+    "zh_text": "――對里奧一事仍有些無法釋懷\n但掃蕩作戰已經成功\n善後交給我們，閣下回神殿去吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00020050.arc",
+        "arc_name": "q00020050.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0070",
+    "gmd_path": "ui\\00_message\\quest\\q00020100.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 23,
+    "jp_text": "――そうですか、言えませんか",
+    "broken_text": "#NAME?",
+    "zh_text": "――是嗎，不能說嗎",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00020100.arc",
+        "arc_name": "q00020100.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0071",
+    "gmd_path": "ui\\00_message\\quest\\q00020120.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 17,
+    "jp_text": "――さしでがましいようだが\nわたしに和解の仲立ちをさせてくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然有些多管閒事\n但請讓我居中調停，助你們和解",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00020120.arc",
+        "arc_name": "q00020120.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0072",
+    "gmd_path": "ui\\00_message\\quest\\q00030010.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 49,
+    "jp_text": "――敵意は感じませんけど\n歓迎されているわけでもなさそうですね",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然感覺不到敵意\n但看來也並不歡迎我們",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00030010.arc",
+        "arc_name": "q00030010.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0073",
+    "gmd_path": "ui\\00_message\\quest\\q00030030.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 71,
+    "jp_text": "――お年寄りなんて言ったら\n大変なことになりそうですけど",
+    "broken_text": "#NAME?",
+    "zh_text": "――要是叫她老人家\n感覺會惹出大麻煩",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00030030.arc",
+        "arc_name": "q00030030.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0074",
+    "gmd_path": "ui\\00_message\\quest\\q00030125.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 70,
+    "jp_text": "――さ、わしよりも、はやくみんなをここから\n連れ出してやってくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――別管老夫了，快把大家\n帶離這裡",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00030125.arc",
+        "arc_name": "q00030125.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0075",
+    "gmd_path": "ui\\00_message\\quest\\q00030140.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 93,
+    "jp_text": "――戦闘で脚を負傷してね\n敵がここまで来たらもう逃げることもできない",
+    "broken_text": "#NAME?",
+    "zh_text": "――戰鬥時腿受了傷\n敵人若來到這裡，我已經逃不掉了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00030140.arc",
+        "arc_name": "q00030140.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0076",
+    "gmd_path": "ui\\00_message\\quest\\q00030150.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 53,
+    "jp_text": "――おう、承知した\n陽動作戦、喜んで参加しよう",
+    "broken_text": "#NAME?",
+    "zh_text": "――好，知道了\n我很樂意參加佯攻作戰",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00030150.arc",
+        "arc_name": "q00030150.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0077",
+    "gmd_path": "ui\\00_message\\quest\\q00030190.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 58,
+    "jp_text": "――黒い鎧の騎士と戦う時は\nこれまでにあなたたちから受けた恩――\n全部返す意気込みで頑張るよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――與黒甲騎士交戰時\n我會抱著回報你們至今所有恩情的決心――\n全力以赴",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00030190.arc",
+        "arc_name": "q00030190.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0078",
+    "gmd_path": "ui\\00_message\\quest\\q00030430.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 103,
+    "jp_text": "――あの時の――初対面の印象が\n聞きたければ無事に戻って来いよ\nけして闇に飲まれるな",
+    "broken_text": "#NAME?",
+    "zh_text": "――想知道當時――初次見面的印象\n就平安回來吧\n絕對不要被黑暗吞噬",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q00030430.arc",
+        "arc_name": "q00030430.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0079",
+    "gmd_path": "ui\\00_message\\quest\\q10300102.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 50,
+    "jp_text": "――そうだよね\n行動した分だけ、ちゃんと得たものがあるよね",
+    "broken_text": "#NAME?",
+    "zh_text": "――說得也是\n只要付諸行動，就確實會有所收穫",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10300102.arc",
+        "arc_name": "q10300102.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0080",
+    "gmd_path": "ui\\00_message\\quest\\q10300301.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 64,
+    "jp_text": "――助かったわ\n毎日ギリギリの生活で\nもう食料が底を尽きかけてたの",
+    "broken_text": "#NAME?",
+    "zh_text": "――幫大忙了\n每天的生活都捉襟見肘\n糧食也快見底了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10300301.arc",
+        "arc_name": "q10300301.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0081",
+    "gmd_path": "ui\\00_message\\quest\\q10300303.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 64,
+    "jp_text": "――誰か、入り込んでる？\nちょっと様子を見てきてもらえない？",
+    "broken_text": "#NAME?",
+    "zh_text": "――有人闖進去了嗎？\n可以幫我去看看情況嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10300303.arc",
+        "arc_name": "q10300303.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0082",
+    "gmd_path": "ui\\00_message\\quest\\q10300401.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 28,
+    "jp_text": "――お待たせ！\nあの子に食料も渡したし\nさっさと檻を回収しちゃおうか",
+    "broken_text": "#NAME?",
+    "zh_text": "――久等了！\n也把糧食交給那孩子了\n趕快去回收籠子吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10300401.arc",
+        "arc_name": "q10300401.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0083",
+    "gmd_path": "ui\\00_message\\quest\\q10300401.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 73,
+    "jp_text": "――隠れてないで出てこればいいのに\n何で隠れるんだろうね？\nアタシたち、あの子をいじめたこともないんだからさ",
+    "broken_text": "#NAME?",
+    "zh_text": "――明明不用躲，直接出來就好了\n為什麼要躲起來呢？\n我們又從沒欺負過那孩子",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10300401.arc",
+        "arc_name": "q10300401.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0084",
+    "gmd_path": "ui\\00_message\\quest\\q10300701.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 21,
+    "jp_text": "――ビックリしたね\nそれじゃ、檻を確認しに行こう",
+    "broken_text": "#NAME?",
+    "zh_text": "――真嚇人\n那麼，去確認籠子吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10300701.arc",
+        "arc_name": "q10300701.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0085",
+    "gmd_path": "ui\\00_message\\quest\\q10310100.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 4,
+    "jp_text": "――さ、準備ができたら教えてくれ\n協力してくれるよね？",
+    "broken_text": "#NAME?",
+    "zh_text": "――準備好就告訴我\n你會幫忙吧？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10310100.arc",
+        "arc_name": "q10310100.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0086",
+    "gmd_path": "ui\\00_message\\quest\\q10310101.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 111,
+    "jp_text": "――ほら、こいつを持って行ってくれ\n奴が櫓上の見張りをしたときの張り紙さ\nいつか使えねぇかと、失敬しておいたんだ",
+    "broken_text": "#NAME?",
+    "zh_text": "――來，把這個拿去\n這是那人在望樓放哨時貼的告示\n我想也許哪天能派上用場，就順手拿來了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10310101.arc",
+        "arc_name": "q10310101.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0087",
+    "gmd_path": "ui\\00_message\\quest\\q10320200.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 56,
+    "jp_text": "――なるほど\n覚者殿のお力で、資材も職人も\n無事に集まりそうですな",
+    "broken_text": "#NAME?",
+    "zh_text": "――原來如此\n憑覺者大人的力量，資材和工匠\n看來都能順利聚集",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320200.arc",
+        "arc_name": "q10320200.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0088",
+    "gmd_path": "ui\\00_message\\quest\\q10320201.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 27,
+    "jp_text": "――はっ！　す、すみません\n自分に何かご用だったんでしょうか",
+    "broken_text": "#NAME?",
+    "zh_text": "――啊！　對、對不起\n請問找我有什麼事嗎",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320201.arc",
+        "arc_name": "q10320201.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0089",
+    "gmd_path": "ui\\00_message\\quest\\q10320202.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 62,
+    "jp_text": "――元は共に働いた仲間を\nこのような形で捕えることになるとは\n残念だ",
+    "broken_text": "#NAME?",
+    "zh_text": "――沒想到會以這種形式\n逮捕過去一同工作的夥伴\n真遺憾",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320202.arc",
+        "arc_name": "q10320202.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0090",
+    "gmd_path": "ui\\00_message\\quest\\q10320300.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 7,
+    "jp_text": "――俺の準備はいつでも万端だ\n出発する時に、また声をかけてくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――我隨時都準備好了\n出發時再來叫我",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320300.arc",
+        "arc_name": "q10320300.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0091",
+    "gmd_path": "ui\\00_message\\quest\\q10320300.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 94,
+    "jp_text": "――これでいいですか？\n　　　　　それじゃ、失礼します",
+    "broken_text": "#NAME?",
+    "zh_text": "――這樣可以嗎？\n　　　　　那麼，我先告辭了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320300.arc",
+        "arc_name": "q10320300.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0092",
+    "gmd_path": "ui\\00_message\\quest\\q10320300.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 149,
+    "jp_text": "――協力、感謝する\nまた明日からもよろしく頼む",
+    "broken_text": "#NAME?",
+    "zh_text": "――感謝你的協助\n從明天起也請多多關照",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320300.arc",
+        "arc_name": "q10320300.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0093",
+    "gmd_path": "ui\\00_message\\quest\\q10320301.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 41,
+    "jp_text": "――えーと\n最近ぼくらの縄張りに来るようになったんだ\nそれで、見て回りながら\nいろいろなことをメモしているみたい",
+    "broken_text": "#NAME?",
+    "zh_text": "――這個嘛\n他最近才來到我們的地盤\n好像一邊四處查看\n一邊記錄各種事情",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320301.arc",
+        "arc_name": "q10320301.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0094",
+    "gmd_path": "ui\\00_message\\quest\\q10320301.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 62,
+    "jp_text": "――まぁどっちでもいいさ\n気が向いたらまた来ておくれよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――哪一個都無所謂\n有興致的話再來吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320301.arc",
+        "arc_name": "q10320301.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0095",
+    "gmd_path": "ui\\00_message\\quest\\q10320301.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 109,
+    "jp_text": "――こんなことしていたら\n憲兵さんに怪しまれてしまうんじゃがなぁ\nぼちぼち戻るとするかのう",
+    "broken_text": "#NAME?",
+    "zh_text": "――繼續這樣下去\n恐怕會被憲兵懷疑\n也該慢慢回去了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320301.arc",
+        "arc_name": "q10320301.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0096",
+    "gmd_path": "ui\\00_message\\quest\\q10320400.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 9,
+    "jp_text": "――頼りにしてるぜ、相棒",
+    "broken_text": "#NAME?",
+    "zh_text": "――靠你了，搭檔",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320400.arc",
+        "arc_name": "q10320400.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0097",
+    "gmd_path": "ui\\00_message\\quest\\q10320500.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 39,
+    "jp_text": "――――いや、待てよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――――不，等等",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320500.arc",
+        "arc_name": "q10320500.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0098",
+    "gmd_path": "ui\\00_message\\quest\\q10320501.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 34,
+    "jp_text": "――目撃証言を元に\nオークの討伐をするよう侯爵に依頼された？\nフン、なるほどな\n我々と同じ任務に従事しているという訳か",
+    "broken_text": "#NAME?",
+    "zh_text": "――侯爵根據目擊證詞\n委託你討伐獸人？\n哼，原來如此\n也就是說，你與我們執行相同的任務",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320501.arc",
+        "arc_name": "q10320501.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0099",
+    "gmd_path": "ui\\00_message\\quest\\q10320501.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 44,
+    "jp_text": "――向かわれるのならばお気をつけて\nあなたに竜の加護があらんことを",
+    "broken_text": "#NAME?",
+    "zh_text": "――若要前往，請務必小心\n願龍的庇佑與你同在",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320501.arc",
+        "arc_name": "q10320501.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0100",
+    "gmd_path": "ui\\00_message\\quest\\q10320501.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 70,
+    "jp_text": "――兄から爵位を受け継いでから、私は\nこの街のために全てをなげうって参りました\nそのやり方に異論を唱える者もおりますが\n誰もが納得する方法など存在しません",
+    "broken_text": "#NAME?",
+    "zh_text": "――自從繼承兄長的爵位，我便\n為這座城市奉獻了一切\n雖然也有人對我的作法提出異議\n但不可能有讓所有人都滿意的方法",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320501.arc",
+        "arc_name": "q10320501.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0101",
+    "gmd_path": "ui\\00_message\\quest\\q10320501.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 73,
+    "jp_text": "――そろそろ、あなたの帰りを待つ者が\n心配するのでは？\nお帰りならば私がお送りいたしましょう",
+    "broken_text": "#NAME?",
+    "zh_text": "――差不多該回去了吧，等待你歸來的人\n不會擔心嗎？\n若要回去，就由我送你一程",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320501.arc",
+        "arc_name": "q10320501.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0102",
+    "gmd_path": "ui\\00_message\\quest\\q10320601.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 118,
+    "jp_text": "――うふふ、一緒に遊ぼうよ！\nもし私たちに勝ったら、良いものあげるよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――呵呵，一起玩吧！\n如果能贏過我們，就送你好東西",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320601.arc",
+        "arc_name": "q10320601.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0103",
+    "gmd_path": "ui\\00_message\\quest\\q10320601.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 138,
+    "jp_text": "――見つかっちゃった？\nえへへ、見つけてくれてありがとう\nひとりで隠れるの、ちょっと心細かったの",
+    "broken_text": "#NAME?",
+    "zh_text": "――被發現了嗎？\n嘿嘿，謝謝你找到我\n一個人躲著，心裡有點不安",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320601.arc",
+        "arc_name": "q10320601.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0104",
+    "gmd_path": "ui\\00_message\\quest\\q10320601.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 139,
+    "jp_text": "――みんな楽しかったみたい\nあなたのおかげだね\nいっしょに遊んでくれてありがとう",
+    "broken_text": "#NAME?",
+    "zh_text": "――大家好像都玩得很開心\n都是你的功勞\n謝謝你陪我們一起玩",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320601.arc",
+        "arc_name": "q10320601.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0105",
+    "gmd_path": "ui\\00_message\\quest\\q10320601.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 147,
+    "jp_text": "――――あれ\n見つかっちゃった？\nなかなかやるじゃん覚者さん",
+    "broken_text": "#NAME?",
+    "zh_text": "――――咦\n被發現了嗎？\n挺有一套嘛，覺者",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320601.arc",
+        "arc_name": "q10320601.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0106",
+    "gmd_path": "ui\\00_message\\quest\\q10320601.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 250,
+    "jp_text": "――１人だけ心当たりがあるぞ！\n紹介してやってもいいが、一つ条件がある",
+    "broken_text": "#NAME?",
+    "zh_text": "――我只想得到一個人！\n可以介紹給你，但有一個條件",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320601.arc",
+        "arc_name": "q10320601.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0107",
+    "gmd_path": "ui\\00_message\\quest\\q10320700.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 26,
+    "jp_text": "――それじゃあ、また明日な",
+    "broken_text": "#NAME?",
+    "zh_text": "――那麼，明天見",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320700.arc",
+        "arc_name": "q10320700.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0108",
+    "gmd_path": "ui\\00_message\\quest\\q10320700.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 57,
+    "jp_text": "――私、覚者さんとみんなにとっても感謝してるの\n集会所で尋問の跡を掃除したり\nドキドキしながら街で聞き込みをしたり――\n酒場の店員のままじゃ、絶対できない経験だもの",
+    "broken_text": "#NAME?",
+    "zh_text": "――我真的很感謝覺者和大家\n在集會所清理審問的痕跡\n還提心吊膽地在城裡打聽消息――\n這些都是只當酒館店員絕對不會有的經歷",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320700.arc",
+        "arc_name": "q10320700.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0109",
+    "gmd_path": "ui\\00_message\\quest\\q10320701.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 48,
+    "jp_text": "――――\n――ダメね、しっかりしなきゃ",
+    "broken_text": "#NAME?",
+    "zh_text": "――――\n――不行，我得振作起來",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q10320701.arc",
+        "arc_name": "q10320701.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0110",
+    "gmd_path": "ui\\00_message\\quest\\q20000003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 28,
+    "jp_text": "――申し訳ない――本当に助かった\nいや、助かりました\n君がいてくれなかったら――そう考えたら\n本当にゾッとするよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――對不起――真的得救了\n不，是您救了我\n一想到如果沒有你在――\n我就真的不寒而慄",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20000003.arc",
+        "arc_name": "q20000003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0111",
+    "gmd_path": "ui\\00_message\\quest\\q20030003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――と、知りつつ誘ってみるんだけどさ\n城内の魔物、退治してくれない？",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然明知如此，還是想邀請你\n能幫忙消滅城內的魔物嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20030003.arc",
+        "arc_name": "q20030003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0112",
+    "gmd_path": "ui\\00_message\\quest\\q20030003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 4,
+    "jp_text": "――と、知りつつ誘ってみるんだけどさ\n城内の魔物、退治してくれない？",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然明知如此，還是想邀請你\n能幫忙消滅城內的魔物嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20030003.arc",
+        "arc_name": "q20030003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0113",
+    "gmd_path": "ui\\00_message\\quest\\q20030003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 8,
+    "jp_text": "――と、知りつつ誘ってみるんだけどさ\n城内の魔物、退治してくれない？",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然明知如此，還是想邀請你\n能幫忙消滅城內的魔物嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20030003.arc",
+        "arc_name": "q20030003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0114",
+    "gmd_path": "ui\\00_message\\quest\\q20030006.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 25,
+    "jp_text": "――しかたない\n奴が言うなら、信用おける人物なのだろう\nほら、これを持って行け",
+    "broken_text": "#NAME?",
+    "zh_text": "――沒辦法\n既然是他說的，應該是值得信任的人\n拿著，把這個帶走",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20030006.arc",
+        "arc_name": "q20030006.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0115",
+    "gmd_path": "ui\\00_message\\quest\\q20040000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 16,
+    "jp_text": "――でもこれ、そのままじゃ使えないみたい\n頑張って染料の作り方を勉強しなきゃね",
+    "broken_text": "#NAME?",
+    "zh_text": "――可是這個好像不能直接使用\n得努力學習染料的製作方法才行",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20040000.arc",
+        "arc_name": "q20040000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0116",
+    "gmd_path": "ui\\00_message\\quest\\q20040002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 10,
+    "jp_text": "――だかラ、またオレの為に働けヨ",
+    "broken_text": "#NAME?",
+    "zh_text": "――所、所以，再為我工作吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20040002.arc",
+        "arc_name": "q20040002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0117",
+    "gmd_path": "ui\\00_message\\quest\\q20040002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 12,
+    "jp_text": "――だかラ、またオレの為に働けヨ",
+    "broken_text": "#NAME?",
+    "zh_text": "――所、所以，再為我工作吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20040002.arc",
+        "arc_name": "q20040002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0118",
+    "gmd_path": "ui\\00_message\\quest\\q20040002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 15,
+    "jp_text": "――だかラ、またオレの為に働けヨ",
+    "broken_text": "#NAME?",
+    "zh_text": "――所、所以，再為我工作吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20040002.arc",
+        "arc_name": "q20040002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0119",
+    "gmd_path": "ui\\00_message\\quest\\q20045008.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――お前、覚者だな\n最近このレスタニア中で話題になっている\n\"怪盗団\"の噂を知っているか？",
+    "broken_text": "#NAME?",
+    "zh_text": "――你是覺者吧\n知道最近在整個雷斯塔尼亞\n鬧得沸沸揚揚的『怪盜團』傳聞嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20045008.arc",
+        "arc_name": "q20045008.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0120",
+    "gmd_path": "ui\\00_message\\quest\\q20045008.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 9,
+    "jp_text": "――お前、覚者だな\n最近このレスタニア中で話題になっている\n\"怪盗団\"の噂を知っているか？",
+    "broken_text": "#NAME?",
+    "zh_text": "――你是覺者吧\n知道最近在整個雷斯塔尼亞\n鬧得沸沸揚揚的『怪盜團』傳聞嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20045008.arc",
+        "arc_name": "q20045008.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0121",
+    "gmd_path": "ui\\00_message\\quest\\q20045008.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 18,
+    "jp_text": "――お前、覚者だな\n最近このレスタニア中で話題になっている\n\"怪盗団\"の噂を知っているだろう？",
+    "broken_text": "#NAME?",
+    "zh_text": "――你是覺者吧\n你應該知道最近在整個雷斯塔尼亞\n鬧得沸沸揚揚的『怪盜團』傳聞吧？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20045008.arc",
+        "arc_name": "q20045008.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0122",
+    "gmd_path": "ui\\00_message\\quest\\q20045008.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 27,
+    "jp_text": "――お前、覚者だろう\nしかも、見たところ腕が立ちそうだ\n――最近このレスタニア中で話題になっている\n\"怪盗団\"の噂を知っているな",
+    "broken_text": "#NAME?",
+    "zh_text": "――你是覺者吧\n而且看起來身手不凡\n――最近在整個雷斯塔尼亞鬧得沸沸揚揚的\n『怪盜團』傳聞，你知道吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20045008.arc",
+        "arc_name": "q20045008.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0123",
+    "gmd_path": "ui\\00_message\\quest\\q20055006.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "―――\n―――――\nわぁ！ \nびっくりして木から落ちるところだったよ",
+    "broken_text": "#NAME?",
+    "zh_text": "―――\n―――――\n哇！ \n嚇得我差點從樹上掉下去",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20055006.arc",
+        "arc_name": "q20055006.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0124",
+    "gmd_path": "ui\\00_message\\quest\\q20060000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――なら丁度いいや、チャッチャと\nやっちゃおうよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――那正好，趕快\n動手吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20060000.arc",
+        "arc_name": "q20060000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0125",
+    "gmd_path": "ui\\00_message\\quest\\q20060000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 7,
+    "jp_text": "――なら丁度いいや、チャッチャと\nやっちゃおうよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――那正好，趕快\n動手吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20060000.arc",
+        "arc_name": "q20060000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0126",
+    "gmd_path": "ui\\00_message\\quest\\q20060000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 13,
+    "jp_text": "――なら丁度いいや、チャッチャと\nやっちゃおうよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――那正好，趕快\n動手吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20060000.arc",
+        "arc_name": "q20060000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0127",
+    "gmd_path": "ui\\00_message\\quest\\q20070000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――あの、少しいいでしょうか？\n本日３番目に話しかけてきた人に\n頼もうと決めていたことがあるんです",
+    "broken_text": "#NAME?",
+    "zh_text": "――不好意思，可以打擾一下嗎？\n我決定拜託今天第3個\n向我搭話的人一件事",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20070000.arc",
+        "arc_name": "q20070000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0128",
+    "gmd_path": "ui\\00_message\\quest\\q20070000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 4,
+    "jp_text": "――あの、少しいいでしょうか？\n本日４番目に話しかけてきた人に\n頼もうと決めていたことがあるんです",
+    "broken_text": "#NAME?",
+    "zh_text": "――不好意思，可以打擾一下嗎？\n我決定拜託今天第4個\n向我搭話的人一件事",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20070000.arc",
+        "arc_name": "q20070000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0129",
+    "gmd_path": "ui\\00_message\\quest\\q20070000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 9,
+    "jp_text": "――あの、少しいいでしょうか？\n本日５番目に話しかけてきた人に\n頼もうと決めていたことがあるんです",
+    "broken_text": "#NAME?",
+    "zh_text": "――不好意思，可以打擾一下嗎？\n我決定拜託今天第5個\n向我搭話的人一件事",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20070000.arc",
+        "arc_name": "q20070000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0130",
+    "gmd_path": "ui\\00_message\\quest\\q20075009.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――驚いた、こんな所で人に会うとはね\nこんな辺鄙な場所に来るなんて、ずいぶん暇――\nじゃなくて、腕の立つ覚者なんだろうね",
+    "broken_text": "#NAME?",
+    "zh_text": "――真意外，竟會在這種地方遇見人\n會來如此偏僻之地，想必很閒――\n不對，想必是身手高強的覺者吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20075009.arc",
+        "arc_name": "q20075009.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0131",
+    "gmd_path": "ui\\00_message\\quest\\q20090003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 16,
+    "jp_text": "――彼の物ではないような――\nええ、ちがいますとも",
+    "broken_text": "#NAME?",
+    "zh_text": "――看來不是他的東西――\n是的，確實不是",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20090003.arc",
+        "arc_name": "q20090003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0132",
+    "gmd_path": "ui\\00_message\\quest\\q20090003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 19,
+    "jp_text": "――彼の物ではないような――\nええ、ちがいますとも",
+    "broken_text": "#NAME?",
+    "zh_text": "――看來不是他的東西――\n是的，確實不是",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20090003.arc",
+        "arc_name": "q20090003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0133",
+    "gmd_path": "ui\\00_message\\quest\\q20090003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 23,
+    "jp_text": "――彼の物ではないような――\nええ、ちがいますとも",
+    "broken_text": "#NAME?",
+    "zh_text": "――看來不是他的東西――\n是的，確實不是",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20090003.arc",
+        "arc_name": "q20090003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0134",
+    "gmd_path": "ui\\00_message\\quest\\q21014001.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――そもそもなんで俺がいるんだ、って顔だな\n実は、こっちにある珍しい品を\nレスタニアでも売ろうと思って調達しにきたんだ\nもちろん表向きは未知の大陸の調査、だけどな",
+    "broken_text": "#NAME?",
+    "zh_text": "――你一臉『我為什麼會在這裡』的表情\n其實我是來採購這裡的稀有商品\n打算拿到雷斯塔尼亞販賣\n當然，名義上是調查未知大陸",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21014001.arc",
+        "arc_name": "q21014001.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0135",
+    "gmd_path": "ui\\00_message\\quest\\q21014004.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――俺か？　俺だって覚者の端くれだからな\nジョゼフのじいさんに声をかけられて\nこっちに来たってわけ\nこんな美味しい話、逃す訳にいかないからな",
+    "broken_text": "#NAME?",
+    "zh_text": "――我嗎？　我好歹也是個覺者\n受約瑟夫老爺子邀請\n所以才來到這裡\n這麼好的機會，我可不能錯過",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21014004.arc",
+        "arc_name": "q21014004.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0136",
+    "gmd_path": "ui\\00_message\\quest\\q21014013.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 7,
+    "jp_text": "――そうですか\nいや、命が無事ならまずは安心です\n調査隊の本隊には\n自分から事情を説明しておききます",
+    "broken_text": "#NAME?",
+    "zh_text": "――是嗎\n不，至少性命無恙就讓人放心了\n調查隊本隊那邊\n我會親自說明情況",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21014013.arc",
+        "arc_name": "q21014013.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0137",
+    "gmd_path": "ui\\00_message\\quest\\q21014020.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 7,
+    "jp_text": "――命に別状は無さそうなのね\n本当に良かった――\nもっと早く助けてよと言いたいところだけど――\nアンタも精一杯やったんでしょ？",
+    "broken_text": "#NAME?",
+    "zh_text": "――看來沒有生命危險\n真的太好了――\n雖然想說怎麼不早點救人――\n但你也已經盡力了吧？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21014020.arc",
+        "arc_name": "q21014020.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0138",
+    "gmd_path": "ui\\00_message\\quest\\q21014021.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 6,
+    "jp_text": "――怖気づいたのですか？\n綺麗事を言ってもやはり、本心が出ましたね\n私の信頼など、危険をおかすほどの\n価値はないという事でしょう",
+    "broken_text": "#NAME?",
+    "zh_text": "――你害怕了嗎？\n嘴上說得再漂亮，終究還是露出真心了\n看來我的信任，並不值得你\n冒險相助",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21014021.arc",
+        "arc_name": "q21014021.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0139",
+    "gmd_path": "ui\\00_message\\quest\\q21015002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――ちょっと相談にのってもらえるかい？\n実はさっきデューイから報告があったんだけど\n深刻な事態が起こってるみたいでね",
+    "broken_text": "#NAME?",
+    "zh_text": "――能聽我商量一件事嗎？\n剛才杜威傳來報告\n好像發生了嚴重的事",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21015002.arc",
+        "arc_name": "q21015002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0140",
+    "gmd_path": "ui\\00_message\\quest\\q21015009.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――君、竜の力を受けた覚者なんだって？\nさぞかし強いんだろうなぁ\n僕は見ての通りだからさ、憧れるよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――聽說你是獲得龍之力的覺者？\n一定很強吧\n我就像你看到的這樣，真令人羨慕",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21015009.arc",
+        "arc_name": "q21015009.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0141",
+    "gmd_path": "ui\\00_message\\quest\\q21015012.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 19,
+    "jp_text": "――外、出タノ――悪いコトばかり、違う\nお前、良いヤツ！\n礼シタイ",
+    "broken_text": "#NAME?",
+    "zh_text": "――離開外面――不全是壞事\n你，是好人！\n想道謝",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21015012.arc",
+        "arc_name": "q21015012.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0142",
+    "gmd_path": "ui\\00_message\\quest\\q21015013.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 21,
+    "jp_text": "――え？　エトナって――\nああ、あの女の子に聞いたのか",
+    "broken_text": "#NAME?",
+    "zh_text": "――咦？　你說艾特娜――\n啊，是聽那個女孩說的嗎",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21015013.arc",
+        "arc_name": "q21015013.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0143",
+    "gmd_path": "ui\\00_message\\quest\\q21016003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 6,
+    "jp_text": "――あれだけお優しい方です\nこのような贈り物を受けることなど\n日常茶飯事かもしれませんが、\nそれでも気持ちをお伝えしたいのです",
+    "broken_text": "#NAME?",
+    "zh_text": "――那位大人如此溫柔\n收到這樣的禮物或許\n早已是家常便飯\n但我仍想傳達自己的心意",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21016003.arc",
+        "arc_name": "q21016003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0144",
+    "gmd_path": "ui\\00_message\\quest\\q21016012.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 7,
+    "jp_text": "――戻ってきたら、最高のハーブを使って\n美味しい料理で労ってあげようかしら\nたっぷり、年寄り扱いしてあげないとね",
+    "broken_text": "#NAME?",
+    "zh_text": "――回來後，就用最好的香草\n做美味料理慰勞她吧\n得好好把她當老人家照顧才行",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21016012.arc",
+        "arc_name": "q21016012.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0145",
+    "gmd_path": "ui\\00_message\\quest\\q21016020.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――レスタニアの覚者だな\n出し抜けで恐縮だが、1つ手伝い願いたい\n戦力をお借りできないだろうか",
+    "broken_text": "#NAME?",
+    "zh_text": "――你是雷斯塔尼亞的覺者吧\n冒昧打擾，想請你幫一個忙\n能借助你的戰力嗎",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21016020.arc",
+        "arc_name": "q21016020.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0146",
+    "gmd_path": "ui\\00_message\\quest\\q21016020.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 20,
+    "jp_text": "――此度の協力、感謝する\nこの件は主に伝え、しかるべき礼を\nさせていただくことになるだろう",
+    "broken_text": "#NAME?",
+    "zh_text": "――感謝此次協助\n我會將此事稟告主人\n屆時必會給予相應的謝禮",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21016020.arc",
+        "arc_name": "q21016020.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0147",
+    "gmd_path": "ui\\00_message\\quest\\q21017003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――この村に滞在しているからには\n物資も消費しているのだろう？\n少しは、剣を揮うばかりでなく\n物資問題に貢献しようという気持ちは起きぬか",
+    "broken_text": "#NAME?",
+    "zh_text": "――既然在這個村子停留\n想必也消耗了不少物資吧？\n別只顧著揮劍\n難道不想為物資問題盡一份力嗎",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21017003.arc",
+        "arc_name": "q21017003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0148",
+    "gmd_path": "ui\\00_message\\quest\\q21017009.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 10,
+    "jp_text": "――こんなこと言ってたら、\nナーヴさんに怒られちゃうかな？",
+    "broken_text": "#NAME?",
+    "zh_text": "――說這種話\n會不會被納瓦先生罵呢？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21017009.arc",
+        "arc_name": "q21017009.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0149",
+    "gmd_path": "ui\\00_message\\quest\\q21017014.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――まぁ、共に闘ってくださるのですか？\nそれは――なんともありがたいことです",
+    "broken_text": "#NAME?",
+    "zh_text": "――哎呀，您願意與我們並肩作戰嗎？\n那真是――令人感激不盡",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21017014.arc",
+        "arc_name": "q21017014.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0150",
+    "gmd_path": "ui\\00_message\\quest\\q21017014.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 7,
+    "jp_text": "――命だけは助かったか\n不用意にあの辺りをうろつくと\nどういう事になるか\nいい薬にはなっただろう",
+    "broken_text": "#NAME?",
+    "zh_text": "――至少保住性命了嗎\n毫無戒心地在那附近徘徊\n會有什麼下場\n這次應該讓你得到教訓了吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21017014.arc",
+        "arc_name": "q21017014.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0151",
+    "gmd_path": "ui\\00_message\\quest\\q21017020.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 10,
+    "jp_text": "――なんだい\n情報を扱うのは、もうやめたんだ\n買いに来ても、何も売らないよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――怎麼了\n我已經不再做情報生意\n就算來買，也沒有東西賣你",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21017020.arc",
+        "arc_name": "q21017020.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0152",
+    "gmd_path": "ui\\00_message\\quest\\q21017021.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 14,
+    "jp_text": "――迅速に、他地域の拠点で\nその傷付いた体を清められることですな\nさすれば、この場はキアラン殿の顔を立て\n引き続きの塔内施設利用を許可いたします",
+    "broken_text": "#NAME?",
+    "zh_text": "――請儘速前往其他地區的據點\n清理你那受傷的身體\n如此一來，我就看在基亞蘭大人的面子上\n准許你繼續使用塔內設施",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q21017021.arc",
+        "arc_name": "q21017021.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0153",
+    "gmd_path": "ui\\00_message\\quest\\q22018006.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 8,
+    "jp_text": "――戦うことにはまだ興味はないけれど\n覚者さんみたいに、誰かを守るっていうのは\nなんだか素敵ですね",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然我對戰鬥還沒有興趣\n但像覺者一樣守護某個人\n感覺也很棒呢",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q22018006.arc",
+        "arc_name": "q22018006.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0154",
+    "gmd_path": "ui\\00_message\\quest\\q22018007.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 5,
+    "jp_text": "――老婆心で言っているんだが、まさか本当に\nその装備で奴らに挑むつもりじゃないだろうな\nせめてもう少し、上質な火山植物を使った装備を\n身に着けた方が良いぞ",
+    "broken_text": "#NAME?",
+    "zh_text": "――我也是好心提醒，你該不會真的想\n穿著那套裝備挑戰它們吧\n至少換上用更優質火山植物製作的裝備\n再去會比較好",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q22018007.arc",
+        "arc_name": "q22018007.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0155",
+    "gmd_path": "ui\\00_message\\quest\\q22018027.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 25,
+    "jp_text": "――あまり大きな声を出すと、気付かれます\n《<QDEL NAME 0 6>》の採取ですか？\nオークは多くなってきましたが\nまだ少しは残っているかもしれませんね",
+    "broken_text": "#NAME?",
+    "zh_text": "――聲音太大會被發現\n你是來採集《<QDEL NAME 0 6>》的嗎？\n雖然獸人變多了\n但或許還剩下一些",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q22018027.arc",
+        "arc_name": "q22018027.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0156",
+    "gmd_path": "ui\\00_message\\quest\\q22018031.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 21,
+    "jp_text": "――――何だ？\n戦果はちゃんと報告する\n心配しないでくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――――什麼事？\n我會好好報告戰果\n不用擔心",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q22018031.arc",
+        "arc_name": "q22018031.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0157",
+    "gmd_path": "ui\\00_message\\quest\\q22018045.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 10,
+    "jp_text": "――ふぅ、まさに生き返る心地だ\nありがとう、覚者殿\nあんたは恩人だ",
+    "broken_text": "#NAME?",
+    "zh_text": "――呼，簡直像重獲新生\n謝謝你，覺者大人\n你是我的恩人",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q22018045.arc",
+        "arc_name": "q22018045.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0158",
+    "gmd_path": "ui\\00_message\\quest\\q22018049.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 20,
+    "jp_text": "――ふう、ここはなんとかなりそうですね\n助勢に来ていただきありがとうございます\n覚者さま",
+    "broken_text": "#NAME?",
+    "zh_text": "――呼，這裡看來能撐過去了\n感謝您前來支援\n覺者大人",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q22018049.arc",
+        "arc_name": "q22018049.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0159",
+    "gmd_path": "ui\\00_message\\quest\\q22018051.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――その都度、始末してやってるんだが\nこのままではキリがなさそうでな",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然每次都會處理掉\n但照這樣下去似乎沒完沒了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q22018051.arc",
+        "arc_name": "q22018051.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0160",
+    "gmd_path": "ui\\00_message\\quest\\q60000012.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 72,
+    "jp_text": "――以上、真面目な話、終了だ",
+    "broken_text": "#NAME?",
+    "zh_text": "――以上，正經話到此結束",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60000012.arc",
+        "arc_name": "q60000012.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0161",
+    "gmd_path": "ui\\00_message\\quest\\q60000013.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 55,
+    "jp_text": "――本当に助かりました\nこれで一安心です、無くしたその方には\n後でお渡しできそうです",
+    "broken_text": "#NAME?",
+    "zh_text": "――真的幫了大忙\n這下可以放心了，之後應該能\n交還給遺失它的人",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60000013.arc",
+        "arc_name": "q60000013.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0162",
+    "gmd_path": "ui\\00_message\\quest\\q60010002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 7,
+    "jp_text": "――面倒をかけてばかりだが、この通りだ\nどうか貴君の力でテルの闇を\n突きとめてくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――總是給你添麻煩，但拜託了\n請用閣下的力量查明\n泰爾的黑暗真相",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60010002.arc",
+        "arc_name": "q60010002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0163",
+    "gmd_path": "ui\\00_message\\quest\\q60020002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 9,
+    "jp_text": "――まぁ、しないか\nあんたが言うんだしな",
+    "broken_text": "#NAME?",
+    "zh_text": "――也是，不會那麼做吧\n畢竟是你說的",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60020002.arc",
+        "arc_name": "q60020002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0164",
+    "gmd_path": "ui\\00_message\\quest\\q60200014.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 11,
+    "jp_text": "――いまさらこんなことを言わなくても\nいいだろうが、現地へ向かう時には\nエリアランクが十分かどうか自分で判断して\n向かってくれ",
+    "broken_text": "#NAME?",
+    "zh_text": "――事到如今或許不用再說\n但前往現場之前\n請自行判斷區域階級是否足夠\n再出發",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60200014.arc",
+        "arc_name": "q60200014.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0165",
+    "gmd_path": "ui\\00_message\\quest\\q60200025.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――チッ\nなんだよ、他の奴に渡すのかよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――嘖\n什麼嘛，要送給別人嗎",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60200025.arc",
+        "arc_name": "q60200025.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0166",
+    "gmd_path": "ui\\00_message\\quest\\q60200025.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 9,
+    "jp_text": "――ま、仕方ない！\n今度別のものでもおごってよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――算了，沒辦法！\n下次請我吃別的東西吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60200025.arc",
+        "arc_name": "q60200025.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0167",
+    "gmd_path": "ui\\00_message\\quest\\q60200025.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 28,
+    "jp_text": "――どうだった？\n喜んでもらえたかしら？",
+    "broken_text": "#NAME?",
+    "zh_text": "――怎麼樣？\n對方喜歡嗎？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60200025.arc",
+        "arc_name": "q60200025.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0168",
+    "gmd_path": "ui\\00_message\\quest\\q60200134.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 3,
+    "jp_text": "――試練の場へは、エリアランクが足りないと\n入れないこともあるんだ\nちゃんと自分で確認してから向かうようにね",
+    "broken_text": "#NAME?",
+    "zh_text": "――區域階級不足時\n有些試練之地無法進入\n前往之前記得自己確認清楚",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60200134.arc",
+        "arc_name": "q60200134.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0169",
+    "gmd_path": "ui\\00_message\\quest\\q60200134.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 5,
+    "jp_text": "――試練の場へは、エリアランクが足りないと\n入れないこともあるんだ\nちゃんと自分で確認してから向かうようにね",
+    "broken_text": "#NAME?",
+    "zh_text": "――區域階級不足時\n有些試練之地無法進入\n前往之前記得自己確認清楚",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60200134.arc",
+        "arc_name": "q60200134.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0170",
+    "gmd_path": "ui\\00_message\\quest\\q60200135.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 3,
+    "jp_text": "――試練の場へは、エリアランクが足りないと\n入れないこともあるんだ\nちゃんと自分で確認してから向かうようにね",
+    "broken_text": "#NAME?",
+    "zh_text": "――區域階級不足時\n有些試練之地無法進入\n前往之前記得自己確認清楚",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60200135.arc",
+        "arc_name": "q60200135.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0171",
+    "gmd_path": "ui\\00_message\\quest\\q60200135.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 5,
+    "jp_text": "――試練の場へは、エリアランクが足りないと\n入れないこともあるんだ\nちゃんと自分で確認してから向かうようにね",
+    "broken_text": "#NAME?",
+    "zh_text": "――區域階級不足時\n有些試練之地無法進入\n前往之前記得自己確認清楚",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60200135.arc",
+        "arc_name": "q60200135.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0172",
+    "gmd_path": "ui\\00_message\\quest\\q60300032.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "jp_text": "――王都メガド解放の功労者である\nレスタニア大陸の覚者様ですね？\nお待ちしておりました",
+    "broken_text": "#NAME?",
+    "zh_text": "――您就是解放王都梅嘉德的功臣\n來自雷斯塔尼亞大陸的覺者大人吧？\n恭候多時了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60300032.arc",
+        "arc_name": "q60300032.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0173",
+    "gmd_path": "ui\\00_message\\quest\\q60300032.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 14,
+    "jp_text": "――と、まぁ立ち話も難ですので\n覚者殿にお部屋を用意させていただきました",
+    "broken_text": "#NAME?",
+    "zh_text": "――站著說話也不方便\n我們已為覺者大人準備了房間",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60300032.arc",
+        "arc_name": "q60300032.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0174",
+    "gmd_path": "ui\\00_message\\quest\\q60300040.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――短い間だが、色々なことがあったな\n何が一番お前の心に残っているか\n一つ聞かせてくれないか",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然時間不長，卻發生了很多事\n其中最令你難忘的是什麼\n能告訴我一件嗎",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60300040.arc",
+        "arc_name": "q60300040.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0175",
+    "gmd_path": "ui\\00_message\\quest\\q60300042.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――恐縮ですが、覚者様\nこれまでのことについて\n少しお話しできないでしょうか",
+    "broken_text": "#NAME?",
+    "zh_text": "――冒昧打擾，覺者大人\n能否和您稍微談談\n至今發生的事？",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60300042.arc",
+        "arc_name": "q60300042.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0176",
+    "gmd_path": "ui\\00_message\\quest\\q60301021.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 2,
+    "jp_text": "――って言うと思ったでしょ？\nでも今年はね、量より質でいこうと思うの\nたった一つの特別なプレゼントに\nありったけの気持ちをこめるのよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――你以為我會這麼說吧？\n不過今年我想重質不重量\n將所有心意\n注入唯一一份特別的禮物",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60301021.arc",
+        "arc_name": "q60301021.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0177",
+    "gmd_path": "ui\\00_message\\quest\\q60301030.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 31,
+    "jp_text": "――あなたが想いを込めた\nその黒く輝く芳醇な香りのデザートは\nあたくしの唇に触れたがってはいないかしら？\nふふ――誰に贈るにしろ、しっかり考えなさいな",
+    "broken_text": "#NAME?",
+    "zh_text": "――你傾注心意製作的\n那份閃耀黒光、香氣醇厚的甜點\n是否渴望觸碰我的雙唇呢？\n呵呵――不論送給誰，都要好好考慮",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60301030.arc",
+        "arc_name": "q60301030.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0178",
+    "gmd_path": "ui\\00_message\\quest\\q60301053.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 32,
+    "jp_text": "――ふむふむ、なるほどね\nちょっとよく分かんないけど\n「本当にお菓子が欲しかった」ってだけなのね",
+    "broken_text": "#NAME?",
+    "zh_text": "――嗯嗯，原來如此\n雖然我不太明白\n但你只是『真的很想要點心』吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60301053.arc",
+        "arc_name": "q60301053.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0179",
+    "gmd_path": "ui\\00_message\\quest\\q60310000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 20,
+    "jp_text": "――頭ニ乗ルナヨ、人間\nコレ以上、モモン――アインズ様ノ邪魔スレバ\n殺ス",
+    "broken_text": "#NAME?",
+    "zh_text": "――別得意忘形，人類\n再敢妨礙莫莫――安茲大人\n就殺了你",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60310000.arc",
+        "arc_name": "q60310000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0180",
+    "gmd_path": "ui\\00_message\\quest\\q60310000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 47,
+    "jp_text": "――コノ世界ノ空気ハ随分ト湿ッテイルナ\nコウモ腐リヤスクテハ、アンデッド達モ\nサゾ暮ラシニクカロウ",
+    "broken_text": "#NAME?",
+    "zh_text": "――這個世界的空氣相當潮濕\n如此容易腐爛，想必不死族們\n也很難生活吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60310000.arc",
+        "arc_name": "q60310000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0181",
+    "gmd_path": "ui\\00_message\\quest\\q60319000.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 41,
+    "jp_text": "――メフィテの村に向かえばいいんだよね？\nそこで任務について詳しく聞かせてもらおうかな",
+    "broken_text": "#NAME?",
+    "zh_text": "――前往梅菲特村就行了吧？\n到那裡再讓我聽聽任務詳情",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60319000.arc",
+        "arc_name": "q60319000.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0182",
+    "gmd_path": "ui\\00_message\\quest\\q60319002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 23,
+    "jp_text": "――そうだよね\n色々と都合もあるだろうし\nまた気が向いたらお願いね",
+    "broken_text": "#NAME?",
+    "zh_text": "――也是呢\n你應該也有各種不便\n下次有興致時再拜託你",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60319002.arc",
+        "arc_name": "q60319002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0183",
+    "gmd_path": "ui\\00_message\\quest\\q60319010.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 30,
+    "jp_text": "――まだ足りないぜ\n残りもよろしく頼むよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――還不夠\n剩下的也拜託了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60319010.arc",
+        "arc_name": "q60319010.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0184",
+    "gmd_path": "ui\\00_message\\quest\\q60320002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 17,
+    "jp_text": "――解放軍の方の依頼を請け負う代わりに\n食糧を多めに分けてもらうことになっていまして\nようやく家族を、たった一晩でも\n腹一杯にさせてやれます",
+    "broken_text": "#NAME?",
+    "zh_text": "――作為承接解放軍委託的交換\n他們答應多分一些糧食給我們\n終於能讓家人哪怕只有一晚\n也吃個飽了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60320002.arc",
+        "arc_name": "q60320002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0185",
+    "gmd_path": "ui\\00_message\\quest\\q60320002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 21,
+    "jp_text": "――解放軍の方の依頼を請け負う代わりに\n食糧を多めに分けてもらうことになっていまして\nようやく家族を、たった一晩でも\n腹一杯にさせてやれます",
+    "broken_text": "#NAME?",
+    "zh_text": "――作為承接解放軍委託的交換\n他們答應多分一些糧食給我們\n終於能讓家人哪怕只有一晚\n也吃個飽了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60320002.arc",
+        "arc_name": "q60320002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0186",
+    "gmd_path": "ui\\00_message\\quest\\q60340001.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 38,
+    "jp_text": "――ココだけの話、ジジイに渡しておけば\n周りにはやされることも\n今後変な噂が立つこともあるまい",
+    "broken_text": "#NAME?",
+    "zh_text": "――只在這裡說，交給老頭子的話\n應該就不會被周圍起鬨\n今後也不會傳出奇怪的謠言",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60340001.arc",
+        "arc_name": "q60340001.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0187",
+    "gmd_path": "ui\\00_message\\quest\\q60340003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 1,
+    "jp_text": "――まぁ、多少は出会いがしらに頭を下げたが\n俺たちのキューピッドでもある君のためだ\n気合いを入れてスカウトしてきたよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――雖然初次見面時多少低了點頭\n但這是為了身為我們丘比特的你\n我可是卯足幹勁去招募了",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60340003.arc",
+        "arc_name": "q60340003.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0188",
+    "gmd_path": "ui\\00_message\\quest\\q60350002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 4,
+    "jp_text": "――覚悟はできているんだな？\nそれじゃあ、向かうとするか\n現地までは俺が案内しよう",
+    "broken_text": "#NAME?",
+    "zh_text": "――已經做好覺悟了吧？\n那麼，出發吧\n由我帶你前往現場",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q60350002.arc",
+        "arc_name": "q60350002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0189",
+    "gmd_path": "ui\\00_message\\quest\\q61000002.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 4,
+    "jp_text": "――黒竜が全ての闇を統べるというのなら\n全ての竜で対抗すれば望みがあるのではないか\nいや、全ての竜の力で対抗するよりほか\nないのではないか",
+    "broken_text": "#NAME?",
+    "zh_text": "――若黒龍統御一切黑暗\n集合所有龍來對抗，或許就有希望\n不，除了集合所有龍的力量對抗\n恐怕別無他法",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q61000002.arc",
+        "arc_name": "q61000002.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0190",
+    "gmd_path": "ui\\00_message\\quest\\q80301070.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 43,
+    "jp_text": "――――なぜ俺が\n盗みに入った犯人だと分かった？\n覚者――やはり只者ではなかったか",
+    "broken_text": "#NAME?",
+    "zh_text": "――――你怎麼知道\n我就是闖入行竊的犯人？\n覺者――果然不是普通人",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q80301070.arc",
+        "arc_name": "q80301070.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0191",
+    "gmd_path": "ui\\00_message\\quest\\q80301070.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 45,
+    "jp_text": "――――なぜ俺が\n盗みに入った犯人だと分かった？\n覚者――やはり只者ではなかったか",
+    "broken_text": "#NAME?",
+    "zh_text": "――――你怎麼知道\n我就是闖入行竊的犯人？\n覺者――果然不是普通人",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q80301070.arc",
+        "arc_name": "q80301070.arc"
+      }
+    ]
+  },
+  {
+    "id": "C-0192",
+    "gmd_path": "ui\\00_message\\quest_info\\q20050004_00.gmd",
+    "index": 3,
+    "key": "q20050004_00_56",
+    "read_index": 3,
+    "jp_text": "――聞いてくれます？\n僕ね、燐光虫の洞窟に、エキセントリックで\nエキゾチック、そのうえエキサイティングな女性が\n居るっていうから、期待値最高で行ってみたんです\nそしたら、もうアレで――\nまあ、あなたも一度訪ねてみてくださいよ",
+    "broken_text": "#NAME?",
+    "zh_text": "――能聽我說嗎？\n聽說燐光蟲洞窟裡有一位古怪又\n充滿異國風情，而且令人興奮的女性\n我滿懷最高期待前去拜訪\n結果實在是――\n總之，你也去見她一次吧",
+    "arcs": [
+      {
+        "arc_path": "\\quest\\q20050004.arc",
+        "arc_name": "q20050004.arc"
+      }
+    ]
+  }
+]
