@@ -1067,11 +1067,17 @@ def main(argv=None) -> int:
     try:
         path = args.game_dir
         if path is None:
-            entered = input("请拖入或输入 R 服独立客户端目录，然后按回车：").strip().strip('"')
+            entered = input("请拖入或输入 R 服独立客户端游戏文件夹（不要精确到 .exe 文件），然后按回车：").strip().strip('"')
             if not entered:
                 raise ValueError("未输入客户端目录")
             path = Path(entered)
         game = path.expanduser().resolve(strict=True)
+        if game.is_file():
+            if (game.parent / "nativePC" / "rom").is_dir():
+                print(f"提示：检测到输入的是文件，已自动定位到所在游戏文件夹：{game.parent}")
+                game = game.parent
+            else:
+                raise ValueError(f"输入的是文件而不是游戏文件夹，请拖入整个游戏根目录（不要精确到 .exe 文件）：{game}")
         if not (args.dry_run or args.verify or args.allow_revival_dir) and is_revival(game):
             raise ValueError(
                 f"检测到 Revival 目录，已拒绝写入：{game}。请使用独立客户端目录，"

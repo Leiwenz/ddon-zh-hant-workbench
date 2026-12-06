@@ -1737,7 +1737,7 @@ try {
 
     $rawPath = $GameDir
     if ([string]::IsNullOrWhiteSpace($rawPath)) {
-        $rawPath = Read-Host "请拖入或输入 R 服独立客户端目录，然后按回车"
+        $rawPath = Read-Host "请拖入或输入 R 服独立客户端游戏文件夹（不要精确到 .exe 文件），然后按回车"
     }
     if ([string]::IsNullOrWhiteSpace($rawPath)) {
         throw "未输入客户端目录。"
@@ -1748,6 +1748,19 @@ try {
     }
     if ([string]::IsNullOrWhiteSpace($rawPath)) {
         throw "未输入客户端目录。"
+    }
+    if (Test-Path -LiteralPath $rawPath -PathType Leaf) {
+        $resolvedFile = Resolve-Path -LiteralPath $rawPath
+        if ($resolvedFile.Provider.Name -ne "FileSystem") {
+            throw "客户端路径必须是文件系统路径：$rawPath"
+        }
+        $parentDir = [System.IO.Path]::GetDirectoryName($resolvedFile.ProviderPath)
+        if ($parentDir -and [System.IO.Directory]::Exists((Join-Path (Join-Path $parentDir "nativePC") "rom"))) {
+            Write-Host "提示：检测到输入的是文件，已自动定位到所在游戏文件夹：$parentDir"
+            $rawPath = $parentDir
+        } else {
+            throw "输入的是文件而不是游戏文件夹，请拖入整个游戏根目录（不要精确到 .exe 文件）：$rawPath"
+        }
     }
     if (-not (Test-Path -LiteralPath $rawPath -PathType Container)) {
         throw "找不到客户端目录：$rawPath"
