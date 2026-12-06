@@ -76,7 +76,7 @@ DDON 繁體中文三套字庫離線安裝包 / Standalone 3-Set Chinese Font Ins
    在 Nexus Mods 頁面下載 Optional 檔案 "DDON_Traditional_Chinese_Full_GMD" 內的 gmd.csv 自行匯入。
 
 二、注入三套繁體中文字庫：
-1. 將本壓縮包完整解壓到任意資料夾（請保持 Install_Chinese_Fonts.cmd 與 tools\\、dist\\ 同目錄結構）。
+1. 將本壓縮包完整解壓到任意資料夾（請保持 Install_Chinese_Fonts.cmd 與 tools\\、fonts_pack\\ 同目錄結構）。
 2. 雙擊執行 Install_Chinese_Fonts.cmd。
 3. 輸入 1 並按 Enter（可選 2 先做唯讀相容性檢查；若需還原原版字庫可選 4）。
 4. 將你的遊戲根目錄資料夾（含 nativePC 或 rom 的資料夾）拖進視窗並按 Enter。
@@ -97,7 +97,7 @@ Offline 3-set Traditional Chinese font installer (32px main, 24px UI/shop, 9-pag
    - Offline: Download the Optional file "DDON_Traditional_Chinese_Full_GMD" on Nexus Mods.
 
 2. Inject 3-Set Chinese Fonts:
-   - Extract the entire archive (keep Install_Chinese_Fonts.cmd alongside tools\\ and dist\\).
+   - Extract the entire archive (keep Install_Chinese_Fonts.cmd alongside tools\\ and fonts_pack\\).
    - Double-click Install_Chinese_Fonts.cmd.
    - Choose [1] to inject fonts (or [2] for read-only compatibility check, [4] to restore backups).
    - Drag and drop your DDON game root folder into the console window and press Enter.
@@ -174,18 +174,22 @@ def recompress_zip(src_zip: Path, dst_zip: Path) -> None:
 def build_standalone_installer_zip(
     dst_zip: Path, ps1_path: Path, fonts_zip_path: Path
 ) -> None:
-    """Build pure-ASCII offline standalone font installer ZIP."""
+    """Build pure-ASCII offline standalone font installer ZIP without nested archives."""
     cmd_bytes = INSTALL_CMD_TEMPLATE.replace("\r\n", "\n").replace("\n", "\r\n").encode("ascii")
     readme_bytes = UTF8_BOM + STANDALONE_README.replace("\r\n", "\n").replace("\n", "\r\n").encode("utf-8")
     ps1_bytes = ps1_path.read_bytes()
-    fonts_zip_bytes = fonts_zip_path.read_bytes()
 
-    with zipfile.ZipFile(
+    with zipfile.ZipFile(fonts_zip_path, "r") as zfonts, zipfile.ZipFile(
         dst_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9
     ) as zout:
         zout.writestr("Install_Chinese_Fonts.cmd", cmd_bytes)
         zout.writestr("tools/apply_fonts_for_rising.ps1", ps1_bytes)
-        zout.writestr("dist/DDON_Traditional_Chinese_fonts_mod.zip", fonts_zip_bytes)
+        for info in zfonts.infolist():
+            assert_ascii_path(info.filename, str(fonts_zip_path))
+            out_name = f"fonts_pack/{info.filename}"
+            out_info = zipfile.ZipInfo(out_name, date_time=info.date_time)
+            out_info.compress_type = zipfile.ZIP_DEFLATED
+            zout.writestr(out_info, zfonts.read(info.filename))
         zout.writestr("README.txt", readme_bytes)
 
 
@@ -199,8 +203,11 @@ def build_full_gmd_zip(dst_zip: Path, gmd_path: Path) -> None:
         zout.writestr("README_GMD.txt", readme_bytes)
 
 
+NESTED_ARCHIVE_EXTS = (".zip", ".7z", ".rar", ".tar", ".gz")
+
+
 def verify_output_zip(zip_path: Path, require_root_manifest: bool = False) -> tuple[int, str]:
-    """Validate produced ZIP integrity, ASCII entries, and compute SHA256."""
+    """Validate produced ZIP integrity, ASCII entries, no nested archives, and compute SHA256."""
     with zipfile.ZipFile(zip_path, "r") as zf:
         bad = zf.testzip()
         if bad is not None:
@@ -208,6 +215,8 @@ def verify_output_zip(zip_path: Path, require_root_manifest: bool = False) -> tu
         names = zf.namelist()
         for name in names:
             assert_ascii_path(name, str(zip_path))
+            if name.lower().endswith(NESTED_ARCHIVE_EXTS):
+                raise ValueError(f"Nested archive entry not allowed in {zip_path}: {name!r}")
         if require_root_manifest and "manifest.json" not in names:
             raise ValueError(f"Root manifest.json missing in {zip_path}")
 

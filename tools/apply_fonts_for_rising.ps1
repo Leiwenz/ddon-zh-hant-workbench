@@ -31,7 +31,7 @@ function Show-Usage {
     Write-Host ""
     Write-Host "选项："
     Write-Host "  -GameDir <路径>       独立客户端目录（未指定时交互式提示输入）"
-    Write-Host "  -ZipPath <路径>       指定本地字库 ZIP（也支持 zh-hant-pack.zip）"
+    Write-Host "  -ZipPath <路径>       指定本地字库 ZIP 或解压后的字库目录（支持 fonts_pack 或 zh-hant-pack.zip）"
     Write-Host "  -Download             从 GitHub 自动下载最新发布字库 ZIP"
     Write-Host "  -DryRun               只读兼容性检测与预演，不改写游戏文件并生成诊断报告"
     Write-Host "  -Verify               只读逐个校验字体成员 SHA256"
@@ -767,19 +767,13 @@ function Read-ManifestFromZipFile {
     }
 }
 
-function Read-ManifestFromArchive {
-    param([System.IO.Compression.ZipArchive]$Archive)
-    $manifestEntry = $Archive.GetEntry("manifest.json")
-    if ($null -eq $manifestEntry) {
-        throw "ZIP 中找不到 manifest.json"
-    }
-    $sr = New-Object System.IO.StreamReader($manifestEntry.Open(), [System.Text.Encoding]::UTF8, $true)
-    try {
-        $manifestText = $sr.ReadToEnd()
-    } finally {
-        $sr.Dispose()
-    }
-    $manifest = $manifestText | ConvertFrom-Json
+function Parse-FontManifest {
+    param(
+        [string]$ManifestText,
+        [scriptblock]$ReadPayload,
+        [string]$SourceLabel = "ZIP"
+    )
+    $manifest = $ManifestText | ConvertFrom-Json
 
     $packs = New-Object "System.Collections.Generic.Dictionary[string, object]" ([System.StringComparer]::Ordinal)
     $archiveNames = @{}
@@ -836,19 +830,7 @@ function Read-ManifestFromArchive {
             }
 
             if (-not $payloadCache.ContainsKey($src)) {
-                $matches = @($Archive.Entries | Where-Object { $_.FullName -eq $src })
-                if ($matches.Count -ne 1) {
-                    throw "ZIP 字体文件缺失或重名：$src"
-                }
-                $ms = New-Object System.IO.MemoryStream
-                $entryStream = $matches[0].Open()
-                try {
-                    $entryStream.CopyTo($ms)
-                } finally {
-                    $entryStream.Dispose()
-                }
-                $bytes = $ms.ToArray()
-                $ms.Dispose()
+                $bytes = & $ReadPayload $src
                 $payloadCache[$src] = @{
                     Data   = $bytes
                     Digest = Get-Sha256Hex $bytes
@@ -858,11 +840,11 @@ function Read-ManifestFromArchive {
             $payloadObj = $payloadCache[$src]
             $bytesData = $payloadObj.Data
             if ($bytesData.Length -lt 4) {
-                throw "ZIP 字体文件损坏：$src"
+                throw "$SourceLabel 字体文件损坏：$src"
             }
             $sigHex = ([System.BitConverter]::ToString($bytesData, 0, 4)).Replace("-", "")
             if ($sigHex -ne $FONT_SIGNATURES[$dstHash]) {
-                throw "ZIP 字体文件类型不符：$src"
+                throw "$SourceLabel 字体文件类型不符：$src"
             }
 
             if (-not $packs.ContainsKey($relative)) {
@@ -884,10 +866,69 @@ function Read-ManifestFromArchive {
     return $packs
 }
 
+function Read-ManifestFromArchive {
+    param([System.IO.Compression.ZipArchive]$Archive)
+    $manifestEntry = $Archive.GetEntry("manifest.json")
+    if ($null -eq $manifestEntry) {
+        throw "ZIP 中找不到 manifest.json"
+    }
+    $sr = New-Object System.IO.StreamReader($manifestEntry.Open(), [System.Text.Encoding]::UTF8, $true)
+    try {
+        $manifestText = $sr.ReadToEnd()
+    } finally {
+        $sr.Dispose()
+    }
+    return Parse-FontManifest -ManifestText $manifestText -SourceLabel "ZIP" -ReadPayload {
+        param([string]$src)
+        $matches = @($Archive.Entries | Where-Object { $_.FullName -eq $src })
+        if ($matches.Count -ne 1) {
+            throw "ZIP 字体文件缺失或重名：$src"
+        }
+        $ms = New-Object System.IO.MemoryStream
+        $entryStream = $matches[0].Open()
+        try {
+            $entryStream.CopyTo($ms)
+        } finally {
+            $entryStream.Dispose()
+        }
+        $bytes = $ms.ToArray()
+        $ms.Dispose()
+        return ,$bytes
+    }
+}
+
+function Read-ManifestFromDirectory {
+    param([string]$DirPath)
+    $resolvedDir = (Resolve-Path -LiteralPath $DirPath).Path
+    $manifestPath = Resolve-ConfinedPath $resolvedDir "manifest.json"
+    if (-not [System.IO.File]::Exists($manifestPath)) {
+        throw "字库目录中找不到 manifest.json：$resolvedDir"
+    }
+    $manifestText = [System.IO.File]::ReadAllText($manifestPath, [System.Text.Encoding]::UTF8)
+    return Parse-FontManifest -ManifestText $manifestText -SourceLabel "目录" -ReadPayload {
+        param([string]$src)
+        $payloadPath = Resolve-ConfinedPath $resolvedDir $src
+        if (-not [System.IO.File]::Exists($payloadPath)) {
+            throw "字库目录中缺少字体文件：$src ($payloadPath)"
+        }
+        return ,([System.IO.File]::ReadAllBytes($payloadPath))
+    }
+}
+
 function Load-FontPacks {
     if ($ZipPath) {
+        if (Test-Path -LiteralPath $ZipPath -PathType Container) {
+            $resolvedDir = (Resolve-Path -LiteralPath $ZipPath).Path
+            $manifestInDir = Join-Path $resolvedDir "manifest.json"
+            if (-not [System.IO.File]::Exists($manifestInDir)) {
+                throw "指定的字库目录缺少 manifest.json：$resolvedDir"
+            }
+            $script:ResolvedZipSource = $resolvedDir
+            Write-Host "字库目录：$resolvedDir"
+            return Read-ManifestFromDirectory $resolvedDir
+        }
         if (-not (Test-Path -LiteralPath $ZipPath -PathType Leaf)) {
-            throw "找不到指定的字库 ZIP：$ZipPath"
+            throw "找不到指定的字库 ZIP 或目录：$ZipPath"
         }
         $resolvedZip = (Resolve-Path -LiteralPath $ZipPath).Path
         $script:ResolvedZipSource = $resolvedZip
@@ -896,6 +937,22 @@ function Load-FontPacks {
     }
 
     $repoRoot = Split-Path -Parent $PSScriptRoot
+    $dirCandidates = @(
+        (Join-Path $repoRoot "fonts_pack"),
+        (Join-Path $PSScriptRoot "fonts_pack")
+    )
+    if (-not $Download) {
+        foreach ($dc in $dirCandidates) {
+            $manifestFile = Join-Path $dc "manifest.json"
+            if ([System.IO.File]::Exists($manifestFile)) {
+                $resolvedDir = (Resolve-Path -LiteralPath $dc).Path
+                $script:ResolvedZipSource = $resolvedDir
+                Write-Host "字库目录：$resolvedDir"
+                return Read-ManifestFromDirectory $resolvedDir
+            }
+        }
+    }
+
     $candidates = @(
         (Join-Path (Join-Path $repoRoot "dist") $ZIP_NAME),
         (Join-Path $PSScriptRoot $ZIP_NAME),

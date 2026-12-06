@@ -87,7 +87,7 @@ A complete [b]Traditional Chinese (繁體中文)[/b] translation and 3-set font 
 [*][b]Install Chinese Text (安裝漢化文本):[/b] In Dogma Rising launcher, go to [b]Settings -> Translation -> Custom link[/b], paste the URL below and click [b]INSTALL TRANSLATION[/b]:
 [code]https://raw.githubusercontent.com/Leiwenz/DDON-translation/refs/heads/zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv[/code]
 [i](If GitHub Raw is unreachable, download Optional File [b]Full Traditional Chinese gmd.csv (Offline)[/b].)[/i]
-[*][b]Inject 3-Set Fonts (注入三套中文字庫):[/b] Download and extract [b]Main File 2[/b] ([code]DDON_Traditional_Chinese_Standalone_Font_Installer_v1.0.0.zip[/code]). Keep [code]Install_Chinese_Fonts.cmd[/code] alongside the [code]tools\[/code] and [code]dist\[/code] folders.
+[*][b]Inject 3-Set Fonts (注入三套中文字庫):[/b] Download and extract [b]Main File 2[/b] ([code]DDON_Traditional_Chinese_Standalone_Font_Installer_v1.0.0.zip[/code]). Keep [code]Install_Chinese_Fonts.cmd[/code] alongside the [code]tools\[/code] and [code]fonts_pack\[/code] folders.
 [*]Double-click [code]Install_Chinese_Fonts.cmd[/code] (no Python needed). Enter [b]1[/b] to inject fonts (or [b]2[/b] for a read-only compatibility check, [b]4[/b] to restore original backups).
 [*]Drag and drop your DDON game root folder (e.g. [code]E:\Dogma Rising[/code]) into the console window and press Enter.
 [/list]
@@ -104,7 +104,7 @@ A few strings are sent directly by the private server at runtime rather than rea
 [size=4][b]Credits & Links / 致謝與相關連結[/b][/size]
 [list]
 [*][b]Latest Updates (獲取最新漢化):[/b] B站 / 抖音關注 [b]吃不瘦的大霖[/b]
-[*][b]Special Thanks (特別致謝):[/b] @TWDT(白龍寺), @原味赤瞳, @eyeofkobold, @HEHE, @幼兒園園長老滬, @勿忘雪痕, @HxH
+[*][b]Special Thanks (特別致謝):[/b] @TWDT(白龍寺), @原味赤瞳, @eyeofkobold, @HEHE, @幼兒園園長老凜, @勿忘雪痕, @HxH
 [*][b]Upstream Community Translation:[/b] [url=https://github.com/Sapphiratelaemara/DDON-translation]Sapphiratelaemara/DDON-translation[/url] (and historical base [url=https://github.com/Alex0920/DDON-Chinese]Alex0920/DDON-Chinese[/url])
 [*][b]Workbench & Source Code:[/b] [url=https://github.com/Leiwenz/ddon-zh-hant-workbench]Leiwenz/ddon-zh-hant-workbench[/url]
 [*][b]DDON Chinese Database & Interactive Map:[/b] [url=https://ddon-hub.com]ddon-hub.com[/url]

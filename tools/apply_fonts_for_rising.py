@@ -419,48 +419,73 @@ class Font:
     destination: str
 
 
-def read_manifest(source) -> dict[str, list[Font]]:
+def _parse_manifest_entries(manifest_text: str, read_entry, source_label: str) -> dict[str, list[Font]]:
     packs: dict[str, list[Font]] = {}
     archive_names: dict[str, str] = {}
     payloads: dict[str, tuple[bytes, str]] = {}
     seen = set()
-    with zipfile.ZipFile(source) as archive:
-        manifest = json.loads(archive.read("manifest.json").decode("utf-8-sig"))
-        for group in manifest["arcs"]:
-            for action in group["actions"]:
-                if action["action"] != "replace":
-                    continue
-                relative = arc_relative(group["arc"])
-                relative = archive_names.setdefault(relative.casefold(), relative)
-                src = "/".join(relative_parts(action["src"]))
-                dst = relative_parts(action["dst"])
-                if len(dst) < 3 or tuple(part.casefold() for part in dst[:2]) != ("ui", "00_font"):
-                    raise ValueError(f"替换目标须位于 ui\\00_font：{action['dst']}")
-                stem, dst_ext = os.path.splitext(dst[-1])
-                src_ext = Path(src).suffix.casefold()
-                src_hash = FONT_HASHES.get(src_ext)
-                if re.fullmatch(r"\.[0-9a-f]{8}", src_ext):
-                    src_hash = int(src_ext[1:], 16)
-                dst_hash = FONT_HASHES.get(dst_ext.casefold()) if dst_ext else src_hash
-                if dst_hash not in FONT_SIGNATURES or (src_hash is not None and src_hash != dst_hash):
-                    raise ValueError(f"清单字体扩展名或哈希不符：{src} → {action['dst']}")
-                name = "\\".join((*dst[:-1], stem))
-                key = (relative, name.casefold(), dst_hash)
-                if key in seen:
-                    raise ValueError(f"清单重复替换成员：{relative} / {action['dst']}")
-                seen.add(key)
-                if src not in payloads:
-                    if sum(info.filename == src for info in archive.infolist()) != 1:
-                        raise ValueError(f"ZIP 字体文件缺失或重名：{src}")
-                    payload = archive.read(src)
-                    payloads[src] = payload, sha256(payload).hexdigest()
-                payload, digest = payloads[src]
-                if payload[:4] != FONT_SIGNATURES[dst_hash]:
-                    raise ValueError(f"ZIP 字体文件类型不符：{src}")
-                packs.setdefault(relative, []).append(Font(name, dst_hash, payload, digest, action["dst"]))
+    manifest = json.loads(manifest_text)
+    for group in manifest["arcs"]:
+        for action in group["actions"]:
+            if action["action"] != "replace":
+                continue
+            relative = arc_relative(group["arc"])
+            relative = archive_names.setdefault(relative.casefold(), relative)
+            src = "/".join(relative_parts(action["src"]))
+            dst = relative_parts(action["dst"])
+            if len(dst) < 3 or tuple(part.casefold() for part in dst[:2]) != ("ui", "00_font"):
+                raise ValueError(f"替换目标须位于 ui\\00_font：{action['dst']}")
+            stem, dst_ext = os.path.splitext(dst[-1])
+            src_ext = Path(src).suffix.casefold()
+            src_hash = FONT_HASHES.get(src_ext)
+            if re.fullmatch(r"\.[0-9a-f]{8}", src_ext):
+                src_hash = int(src_ext[1:], 16)
+            dst_hash = FONT_HASHES.get(dst_ext.casefold()) if dst_ext else src_hash
+            if dst_hash not in FONT_SIGNATURES or (src_hash is not None and src_hash != dst_hash):
+                raise ValueError(f"清单字体扩展名或哈希不符：{src} → {action['dst']}")
+            name = "\\".join((*dst[:-1], stem))
+            key = (relative, name.casefold(), dst_hash)
+            if key in seen:
+                raise ValueError(f"清单重复替换成员：{relative} / {action['dst']}")
+            seen.add(key)
+            if src not in payloads:
+                payload = read_entry(src)
+                payloads[src] = payload, sha256(payload).hexdigest()
+            payload, digest = payloads[src]
+            if payload[:4] != FONT_SIGNATURES[dst_hash]:
+                raise ValueError(f"{source_label} 字体文件类型不符：{src}")
+            packs.setdefault(relative, []).append(Font(name, dst_hash, payload, digest, action["dst"]))
     if not packs:
         raise ValueError("manifest.json 没有可注入的字体替换项")
     return packs
+
+
+def read_manifest(source) -> dict[str, list[Font]]:
+    with zipfile.ZipFile(source) as archive:
+        manifest_text = archive.read("manifest.json").decode("utf-8-sig")
+
+        def read_zip_entry(src: str) -> bytes:
+            if sum(info.filename == src for info in archive.infolist()) != 1:
+                raise ValueError(f"ZIP 字体文件缺失或重名：{src}")
+            return archive.read(src)
+
+        return _parse_manifest_entries(manifest_text, read_zip_entry, "ZIP")
+
+
+def read_manifest_dir(dir_path: Path) -> dict[str, list[Font]]:
+    resolved = dir_path.resolve()
+    manifest_file = confined(resolved, "manifest.json")
+    if not manifest_file.is_file():
+        raise ValueError(f"字库目录中找不到 manifest.json：{resolved}")
+    manifest_text = manifest_file.read_text(encoding="utf-8-sig")
+
+    def read_dir_entry(src: str) -> bytes:
+        entry_path = confined(resolved, src)
+        if not entry_path.is_file():
+            raise ValueError(f"字库目录中缺少字体文件：{src} ({entry_path})")
+        return entry_path.read_bytes()
+
+    return _parse_manifest_entries(manifest_text, read_dir_entry, "目录")
 
 
 @contextmanager
@@ -500,7 +525,21 @@ def load_pack(args) -> dict[str, list[Font]]:
 
     if args.zip is not None:
         path = args.zip
+        if path.is_dir():
+            _RESOLVED_ZIP_SOURCE = str(path.resolve())
+            print(f"字库目录：{path}")
+            return read_manifest_dir(path)
     else:
+        dir_candidates = (
+            SCRIPT_DIR.parent / "fonts_pack",
+            SCRIPT_DIR / "fonts_pack",
+        )
+        font_dir = next((d for d in dir_candidates if (d / "manifest.json").is_file()), None)
+        if font_dir is not None:
+            _RESOLVED_ZIP_SOURCE = str(font_dir.resolve())
+            print(f"字库目录：{font_dir}")
+            return read_manifest_dir(font_dir)
+
         candidates = (
             SCRIPT_DIR.parent / "dist" / ZIP_NAME,
             SCRIPT_DIR / ZIP_NAME,
