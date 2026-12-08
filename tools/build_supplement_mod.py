@@ -37,9 +37,10 @@ BATCH_FILES = {
     "e": "batch_e_server_archives.json",
     "f": "batch_f_missing_chars.json",
     "g": "batch_g_mixed_cleanup.json",
+    "h": "batch_h_legacy_char_restore.json",
 }
 ALL_BATCHES = ",".join(BATCH_FILES)
-REF_BATCHES = ("d", "f", "g")
+REF_BATCHES = ("d", "f", "g", "h")
 OBSOLETE_MODS = ("zh-hant-font", "zh-hant-supplement")
 CSV_HEADER = [
     "#Index", "Key", "MsgJp", "MsgEn", "GmdPath", "ArcPath", "ArcName", "ReadIndex"
@@ -85,9 +86,9 @@ MANIFEST = {
         "zh-Hant": "繁體中文完整漢化包",
     },
     "groupDescriptions": {
-        "en": "Includes the main 32px font, 24px shop and UI font, 9-page compatible font, and all Season 3.1 supplemental translations (Batches A–G).",
-        "zh-Hans": "包含 32px 主字库、商店和界面用 24px 字库、9 页兼容字库，以及 S3.1 的 A–G 全量补全译文。",
-        "zh-Hant": "包含 32px 主字庫、商店和介面用 24px 字庫、9 頁相容字庫，以及 S3.1 的 A–G 全量補全譯文。",
+        "en": "Includes the main 32px font, 24px shop and UI font, 9-page compatible font, and all Season 3.1 supplemental translations (Batches A–H).",
+        "zh-Hans": "包含 32px 主字库、商店和界面用 24px 字库、9 页兼容字库，以及 S3.1 的 A–H 全量补全译文。",
+        "zh-Hant": "包含 32px 主字庫、商店和介面用 24px 字庫、9 頁相容字庫，以及 S3.1 的 A–H 全量補全譯文。",
     },
     "arcs": [
         {
@@ -170,8 +171,10 @@ def validate_record(batch, record, charset):
             )
 
     # Older batches contain intentional message line breaks, including CRLF.
+    # Allow control characters already present in the original source text (e.g., 0x0B before <Say>).
     text = zh_text if batch in ("f", "g") else zh_text.replace("\r\n", "\n").replace("\n", "")
-    if any(unicodedata.category(ch) in {"Cc", "Cf"} for ch in text):
+    source_ctrls = {ch for ch in source_for(record) if unicodedata.category(ch) in {"Cc", "Cf"}}
+    if any(unicodedata.category(ch) in {"Cc", "Cf"} and ch not in source_ctrls for ch in text):
         errors.append(f"CONTROL {prefix}: stray control character in zh_text")
     return errors
 

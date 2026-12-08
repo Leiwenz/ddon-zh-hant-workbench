@@ -120,7 +120,7 @@ DDON 全量繁體中文文本離線包 / Full Traditional Chinese gmd.csv (Offli
 - 線上訂閱更新連結（Dogma Rising Settings -> Translation -> Custom link）：
   https://raw.githubusercontent.com/Leiwenz/DDON-translation/refs/heads/zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv
 - DDON Revival 玩家：
-  請直接使用主包 "DDON_Traditional_Chinese_Revival_Launcher"，其已包含 S3.1 全量 A-G 補全譯文與三套字庫。
+  請直接使用主包 "DDON_Traditional_Chinese_Revival_Launcher"，其已包含 S3.1 全量 A-H 補全譯文與三套字庫。
 
 ------------------------------------------------------------------------
 
@@ -130,7 +130,7 @@ This optional archive provides an offline snapshot of Traditional Chinese gmd.cs
 - For Dogma Rising / Standalone clients:
   Install the 3-set Chinese fonts first using "DDON_Traditional_Chinese_Standalone_Font_Installer", then import this gmd.csv via your launcher's local translation option.
 - For DDON Revival users:
-  Use the "DDON_Traditional_Chinese_Revival_Launcher" main file instead (it already bundles the 3-set fonts + S3.1 Batches A-G supplemental gmd).
+  Use the "DDON_Traditional_Chinese_Revival_Launcher" main file instead (it already bundles the 3-set fonts + S3.1 Batches A-H supplemental gmd).
 
 Source & Workbench: https://github.com/Leiwenz/ddon-zh-hant-workbench
 """

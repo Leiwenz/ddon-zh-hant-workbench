@@ -22,7 +22,7 @@
     "source_text": "Shall we be off?",
     "jp_text": "ともに参りましょう",
     "existing_zh": "讓我們一起前進巴",
-    "zh_text": "讓我們一起前進巴",
+    "zh_text": "讓我們一起前進吧",
     "id": "B-0002"
   },
   {
@@ -35,7 +35,7 @@
     "source_text": "It's not going well...",
     "jp_text": "うまくいきませんね――",
     "existing_zh": "看來進展不順利阿――",
-    "zh_text": "看來進展不順利阿――",
+    "zh_text": "看來進展不順利啊――",
     "id": "B-0003"
   },
   {
@@ -74,7 +74,7 @@
     "source_text": "I'm going to finish him off\nwith this big move! Here we go!",
     "jp_text": "この大技で仕留める！ いくぞ！",
     "existing_zh": "我要用這個大招解決祢！來吧！",
-    "zh_text": "我要用這個大招解決祢！來吧！",
+    "zh_text": "我要用這個大招解決你！來吧！",
     "id": "B-0006"
   },
   {
@@ -87,7 +87,7 @@
     "source_text": "<COL B6FF01>《Special Skill》 \n I will show you a power surpassing my limits!</COL>",
     "jp_text": "<COL B6FF01>《特技》限界を超えた力、今お見せします！</COL>",
     "existing_zh": "<COL B6FF01>《特技》超越極限的力量，現在就讓祢見識一下！</COL>",
-    "zh_text": "<COL B6FF01>《特技》超越極限的力量，現在就讓祢見識一下！</COL>",
+    "zh_text": "<COL B6FF01>《特技》超越極限的力量，現在就讓你見識一下！</COL>",
     "id": "B-0007"
   },
   {
@@ -126,7 +126,7 @@
     "source_text": "<COL B6FF01>《Harden》 \nTake away its stamina in one go!</COL>",
     "jp_text": "<COL B6FF01>《剛化》一気に体力を奪ってみせます！</COL>",
     "existing_zh": "<COL B6FF01>《剛化》我要一口氣奪走祢的體力！</COL>",
-    "zh_text": "<COL B6FF01>《剛化》我要一口氣奪走祢的體力！</COL>",
+    "zh_text": "<COL B6FF01>《剛化》我要一口氣奪走你的體力！</COL>",
     "id": "B-0010"
   },
   {
@@ -152,7 +152,7 @@
     "source_text": "<COL B6FF01>《Heavy》\nI'll make him fall as quickly as possible!</COL>",
     "jp_text": "<COL B6FF01>《重化》早々に倒れさせてみせます！</COL>",
     "existing_zh": "<COL B6FF01>《重化》我會盡快讓祢倒下的！</COL>",
-    "zh_text": "<COL B6FF01>《重化》我會盡快讓祢倒下的！</COL>",
+    "zh_text": "<COL B6FF01>《重化》我會盡快讓你倒下的！</COL>",
     "id": "B-0012"
   },
   {
@@ -204,7 +204,7 @@
     "source_text": "<COL B6FF01>《Restoration》\nWith the power of healing, we'll overcome this!</COL>",
     "jp_text": "<COL B6FF01>《癒活》癒しの力で、窮地を越えましょう！</COL>",
     "existing_zh": "<COL B6FF01>《愈活》讓我們用治癒的力量度過難關巴！</COL>",
-    "zh_text": "<COL B6FF01>《愈活》讓我們用治癒的力量度過難關巴！</COL>",
+    "zh_text": "<COL B6FF01>《愈活》讓我們用治癒的力量度過難關吧！</COL>",
     "id": "B-0016"
   },
   {
@@ -334,7 +334,7 @@
     "source_text": "<COL B6FF01>《Protection》\nIncreasing defense power! Let's attack!</COL>",
     "jp_text": "<COL B6FF01>《守護》防御性能を引き上げます！\n攻めましょう！</COL>",
     "existing_zh": "<COL B6FF01>《守護》提昇防禦性能！\n進攻巴！</COL>",
-    "zh_text": "<COL B6FF01>《守護》提昇防禦性能！\n進攻巴！</COL>",
+    "zh_text": "<COL B6FF01>《守護》提昇防禦性能！\n進攻吧！</COL>",
     "id": "B-0026"
   },
   {
@@ -412,7 +412,7 @@
     "source_text": "Arisen,\nIt appears that you have achieved\nremarkable mastery in your training!",
     "jp_text": "覚者さま、\n見事修練を達成されたようです！",
     "existing_zh": "覺者大人，祢似乎完成了出色的修行！",
-    "zh_text": "覺者大人，祢似乎完成了出色的修行！",
+    "zh_text": "覺者大人，你似乎完成了出色的修行！",
     "id": "B-0032"
   },
   {
@@ -464,7 +464,7 @@
     "source_text": "Arisen,\nthere may aught nearby. Let's investigate.",
     "jp_text": "覚者さま、\n近くに何かありそうです、ご確認を",
     "existing_zh": "覺者大人，附近似乎有什麼東西，請祢確認\n一下。",
-    "zh_text": "覺者大人，附近似乎有什麼東西，請祢確認\n一下。",
+    "zh_text": "覺者大人，附近似乎有什麼東西，請你確認\n一下。",
     "id": "B-0036"
   },
   {
@@ -477,7 +477,7 @@
     "source_text": "This place...\nThere's something nearby.",
     "jp_text": "この場所は――\nなにかありそうですね",
     "existing_zh": "這個地方――看起來好像有什麼東西阿。",
-    "zh_text": "這個地方――看起來好像有什麼東西阿。",
+    "zh_text": "這個地方――看起來好像有什麼東西啊。",
     "id": "B-0037"
   },
   {
@@ -503,7 +503,7 @@
     "source_text": "This enemy... \nHow unexpected.",
     "jp_text": "この敵――予期せぬ事態ですね",
     "existing_zh": "這個敵人――――真是意想不到的事態阿。",
-    "zh_text": "這個敵人――――真是意想不到的事態阿。",
+    "zh_text": "這個敵人――――真是意想不到的事態啊。",
     "id": "B-0039"
   },
   {
@@ -555,7 +555,7 @@
     "source_text": "You are a friend of Master. We have been\nwaiting for you.",
     "jp_text": "主のご友人ですね、お待ちしていました",
     "existing_zh": "祢是主的朋友巴，我一直在等祢。",
-    "zh_text": "祢是主的朋友巴，我一直在等祢。",
+    "zh_text": "你是主的朋友吧，我一直在等你。",
     "id": "B-0043"
   },
   {
@@ -724,7 +724,7 @@
     "source_text": "Let's get through this safely.",
     "jp_text": "無事、生き抜きましょう",
     "existing_zh": "讓我們平安地活下去巴。",
-    "zh_text": "讓我們平安地活下去巴。",
+    "zh_text": "讓我們平安地活下去吧。",
     "id": "B-0056"
   },
   {
@@ -763,7 +763,7 @@
     "source_text": "Thanks to you, Master,\nI have gained new strength.\nI will support you once again!",
     "jp_text": "覚者さま、貴方のおかげで\n新たな力を身につけることができました\n改めてあなたをサポートさせていただきます",
     "existing_zh": "覺者大人，多虧了祢，我才能獲得新的力量。\n請允許我再次支持祢。",
-    "zh_text": "覺者大人，多虧了祢，我才能獲得新的力量。\n請允許我再次支持祢。",
+    "zh_text": "覺者大人，多虧了你，我才能獲得新的力量。\n請允許我再次支持你。",
     "id": "B-0059"
   },
   {
@@ -776,7 +776,7 @@
     "source_text": "Arisen, \nallow me to accompany you on your adventures.\nI will be happy to support you!",
     "jp_text": "覚者さま、私を冒険に同行させて下さい　\nあなたをサポートさせていただきます",
     "existing_zh": "覺者大人，請讓我與祢同行，我將全力支持\n祢的冒險。",
-    "zh_text": "覺者大人，請讓我與祢同行，我將全力支持\n祢的冒險。",
+    "zh_text": "覺者大人，請讓我與你同行，我將全力支持\n你的冒險。",
     "id": "B-0060"
   },
   {
@@ -828,7 +828,7 @@
     "source_text": "That one looks like trouble...",
     "jp_text": "あの敵は、まずいですね――",
     "existing_zh": "那個敵人，真是糟了阿――",
-    "zh_text": "那個敵人，真是糟了阿――",
+    "zh_text": "那個敵人，真是糟了啊――",
     "id": "B-0064"
   },
   {
@@ -841,7 +841,7 @@
     "source_text": "It's an honor to meet you!",
     "jp_text": "お会いできて光栄です",
     "existing_zh": "很榮幸見到祢。",
-    "zh_text": "很榮幸見到祢。",
+    "zh_text": "很榮幸見到你。",
     "id": "B-0065"
   },
   {
@@ -1036,7 +1036,7 @@
     "source_text": "What a dire situation.",
     "jp_text": "厳しい状況ですね",
     "existing_zh": "情況真嚴峻阿。",
-    "zh_text": "情況真嚴峻阿。",
+    "zh_text": "情況真嚴峻啊。",
     "id": "B-0080"
   },
   {
@@ -1127,7 +1127,7 @@
     "source_text": "Please, use my powers to your liking.",
     "jp_text": "どうか、私の力を存分にお使いください",
     "existing_zh": "請盡情使用我的力量巴。",
-    "zh_text": "請盡情使用我的力量巴。",
+    "zh_text": "請盡情使用我的力量吧。",
     "id": "B-0087"
   },
   {
@@ -1179,7 +1179,7 @@
     "source_text": "Take this!",
     "jp_text": "喰らえ！",
     "existing_zh": "接招巴！",
-    "zh_text": "接招巴！",
+    "zh_text": "接招吧！",
     "id": "B-0091"
   },
   {
@@ -1205,7 +1205,7 @@
     "source_text": "You won't get away!",
     "jp_text": "逃さない！",
     "existing_zh": "不會讓祢逃掉的！",
-    "zh_text": "不會讓祢逃掉的！",
+    "zh_text": "不會讓你逃掉的！",
     "id": "B-0093"
   },
   {
@@ -1283,7 +1283,7 @@
     "source_text": "Arisen,\nare you prepared for an adventure?",
     "jp_text": "覚者さま、冒険のご準備ですか？",
     "existing_zh": "覺者大人，祢準備好冒險了嘛？",
-    "zh_text": "覺者大人，祢準備好冒險了嘛？",
+    "zh_text": "覺者大人，你準備好冒險了嗎？",
     "id": "B-0099"
   },
   {
@@ -1296,7 +1296,7 @@
     "source_text": "Are you preparing to sortie?\nPlease allow me to accompany you.",
     "jp_text": "お出かけですか？必要とあらばお誘い下さい",
     "existing_zh": "祢要出門嘛？如果需要的話請随時邀請我。",
-    "zh_text": "祢要出門嘛？如果需要的話請随時邀請我。",
+    "zh_text": "你要出門嗎？如果需要的話請随時邀請我。",
     "id": "B-0100"
   },
   {
@@ -1413,7 +1413,7 @@
     "source_text": "Your friend has appeared.",
     "jp_text": "ご友人がお見えです",
     "existing_zh": "祢的朋友來了。",
-    "zh_text": "祢的朋友來了。",
+    "zh_text": "你的朋友來了。",
     "id": "B-0109"
   },
   {
@@ -1465,7 +1465,7 @@
     "source_text": "We will surely protect you\nwith the armor we have received.",
     "jp_text": "いただいた武具を活かし、きっとお守りいたします",
     "existing_zh": "我一定會活用收到的武器，好好保護祢的。",
-    "zh_text": "我一定會活用收到的武器，好好保護祢的。",
+    "zh_text": "我一定會活用收到的武器，好好保護你的。",
     "id": "B-0113"
   },
   {
@@ -1504,7 +1504,7 @@
     "source_text": "We've traveled quite a bit\nin the last few days, so let's take it easy for a while.",
     "jp_text": "この間も結構な旅でしたし――　今しばらく、ゆっくりいたしましょう",
     "existing_zh": "這段時間也是一段不錯的旅程阿――現在讓\n我們稍微放鬆一下巴。",
-    "zh_text": "這段時間也是一段不錯的旅程阿――現在讓\n我們稍微放鬆一下巴。",
+    "zh_text": "這段時間也是一段不錯的旅程啊――現在讓\n我們稍微放鬆一下吧。",
     "id": "B-0116"
   },
   {
@@ -1517,7 +1517,7 @@
     "source_text": "Where shall I accompany you today?",
     "jp_text": "今日はどこにお供しましょう？",
     "existing_zh": "今天我該陪祢去何處呢？",
-    "zh_text": "今天我該陪祢去何處呢？",
+    "zh_text": "今天我該陪你去何處呢？",
     "id": "B-0117"
   },
   {
@@ -1530,7 +1530,7 @@
     "source_text": "Yes, what is it?",
     "jp_text": "はい、なんでしょう？",
     "existing_zh": "好的，有什麼事嘛？",
-    "zh_text": "好的，有什麼事嘛？",
+    "zh_text": "好的，有什麼事嗎？",
     "id": "B-0118"
   },
   {
@@ -1543,7 +1543,7 @@
     "source_text": "Good work, Arisen!",
     "jp_text": "覚者さま、お見事です",
     "existing_zh": "覺者大人，祢真是太強大了。",
-    "zh_text": "覺者大人，祢真是太強大了。",
+    "zh_text": "覺者大人，你真是太強大了。",
     "id": "B-0119"
   },
   {
@@ -1569,7 +1569,7 @@
     "source_text": "Master, I am with you!",
     "jp_text": "覚者さま、私はあなたと共に――！",
     "existing_zh": "覺者大人，我與祢同在――!",
-    "zh_text": "覺者大人，我與祢同在――!",
+    "zh_text": "覺者大人，我與你同在――!",
     "id": "B-0121"
   },
   {
@@ -1634,7 +1634,7 @@
     "source_text": "Dear Arisen, thanks to my service to you, my\ncommunication skills have improved!",
     "jp_text": "覚者さま、あなたにお仕えしてきたおかげで\n私の意思疎通力が上がりました！",
     "existing_zh": "覺者大人，多虧了一直侍奉祢，我的溝通能\n力提昇了！",
-    "zh_text": "覺者大人，多虧了一直侍奉祢，我的溝通能\n力提昇了！",
+    "zh_text": "覺者大人，多虧了一直侍奉你，我的溝通能\n力提昇了！",
     "id": "B-0126"
   },
   {
@@ -1660,7 +1660,7 @@
     "source_text": "Arisen,\nI see that you have acquired new household goods! \nIt will become even more comfortable!",
     "jp_text": "覚者さま、新しい家財を入手されたのですね！\n一層快適になりそうです！",
     "existing_zh": "覺者大人，祢獲得了新的家産呢！\n看來會\n變得更加舒適呢！",
-    "zh_text": "覺者大人，祢獲得了新的家産呢！\n看來會\n變得更加舒適呢！",
+    "zh_text": "覺者大人，你獲得了新的家産呢！\n看來會\n變得更加舒適呢！",
     "id": "B-0128"
   },
   {
@@ -1699,7 +1699,7 @@
     "source_text": "Arisen,\nit's a relief that you have returned safely",
     "jp_text": "覚者さま、ご無事で戻られて何よりです",
     "existing_zh": "覺者大人，祢平安回來真是太好了。",
-    "zh_text": "覺者大人，祢平安回來真是太好了。",
+    "zh_text": "覺者大人，你平安回來真是太好了。",
     "id": "B-0131"
   },
   {
@@ -1712,7 +1712,7 @@
     "source_text": "I was worried\nwhen you didn't return for awhile.",
     "jp_text": "長くお戻りにならず、心配いたしました――",
     "existing_zh": "祢這麼久沒回來，讓我很擔心――",
-    "zh_text": "祢這麼久沒回來，讓我很擔心――",
+    "zh_text": "你這麼久沒回來，讓我很擔心――",
     "id": "B-0132"
   },
   {
@@ -1725,7 +1725,7 @@
     "source_text": "You made it back safely, didn't you?",
     "jp_text": "無事に帰ってこられましたね",
     "existing_zh": "祢平安回來了呢。",
-    "zh_text": "祢平安回來了呢。",
+    "zh_text": "你平安回來了呢。",
     "id": "B-0133"
   },
   {
@@ -1751,7 +1751,7 @@
     "source_text": "Before you run out of stamina,\nlet's take a break.",
     "jp_text": "体力に不安があれば、ひと休みしていきましょう",
     "existing_zh": "如果對體力感到不安，就先休息一下巴。",
-    "zh_text": "如果對體力感到不安，就先休息一下巴。",
+    "zh_text": "如果對體力感到不安，就先休息一下吧。",
     "id": "B-0135"
   },
   {
@@ -1777,7 +1777,7 @@
     "source_text": "Arrived at the base.\nDo we have any tools or information to gather?",
     "jp_text": "拠点に到着です、仕入れるべき道具、情報はありますか？",
     "existing_zh": "已經到達據點，需要採購什麼道具嘛？有什\n麼信息嘛？",
-    "zh_text": "已經到達據點，需要採購什麼道具嘛？有什\n麼信息嘛？",
+    "zh_text": "已經到達據點，需要採購什麼道具嗎？有什\n麼信息嗎？",
     "id": "B-0137"
   },
   {
@@ -1816,7 +1816,7 @@
     "source_text": "Arisen!\nAre you alright?",
     "jp_text": "覚者さま、大丈夫ですか！",
     "existing_zh": "覺者大人，祢沒事巴！",
-    "zh_text": "覺者大人，祢沒事巴！",
+    "zh_text": "覺者大人，你沒事吧！",
     "id": "B-0140"
   },
   {
@@ -1946,7 +1946,7 @@
     "source_text": "The offensive has changed,\nI will support you!",
     "jp_text": "攻勢に転じられるよう、支援します！",
     "existing_zh": "我會支援祢轉守爲攻！",
-    "zh_text": "我會支援祢轉守爲攻！",
+    "zh_text": "我會支援你轉守爲攻！",
     "id": "B-0150"
   },
   {
@@ -1985,7 +1985,7 @@
     "source_text": "If possible, bring a companion...",
     "jp_text": "できたらお供を――",
     "existing_zh": "如果可以的話，請祢陪同――",
-    "zh_text": "如果可以的話，請祢陪同――",
+    "zh_text": "如果可以的話，請你陪同――",
     "id": "B-0153"
   },
   {
@@ -2011,7 +2011,7 @@
     "source_text": "Increasing attributes!\nLet's attack!",
     "jp_text": "属性を付与します！　攻めに出てください！",
     "existing_zh": "我要賦予屬性了！請出撃巴！",
-    "zh_text": "我要賦予屬性了！請出撃巴！",
+    "zh_text": "我要賦予屬性了！請出撃吧！",
     "id": "B-0155"
   },
   {
@@ -2076,7 +2076,7 @@
     "source_text": "<COL B6FF01>《Special Skill》\nIf you want to turn the tide, now is the time!</COL>",
     "jp_text": "<COL B6FF01>《特技》流れを変えるなら――いまだ！</COL>",
     "existing_zh": "<COL B6FF01>如果祢想改變《特技》的流向――就是現在！</COL>",
-    "zh_text": "<COL B6FF01>如果祢想改變《特技》的流向――就是現在！</COL>",
+    "zh_text": "<COL B6FF01>如果你想改變《特技》的流向――就是現在！</COL>",
     "id": "B-0160"
   },
   {
@@ -2258,7 +2258,7 @@
     "source_text": "<COL B6FF01>《Attraction》\nHey, over here! Come this way!</COL>",
     "jp_text": "<COL B6FF01>《集視》こ、こらー！　こっちだぞー！</COL>",
     "existing_zh": "<COL B6FF01>《集視》,喂！這邊阿！</COL>",
-    "zh_text": "<COL B6FF01>《集視》,喂！這邊阿！</COL>",
+    "zh_text": "<COL B6FF01>《集視》,喂！這邊啊！</COL>",
     "id": "B-0174"
   },
   {
@@ -2310,7 +2310,7 @@
     "source_text": "<COL B6FF01>《Resurrection》\nI'll aid you, Arisen...!</COL>",
     "jp_text": "<COL B6FF01>《蘇生》自分がお助けします！　覚者さま――！</COL>",
     "existing_zh": "<COL B6FF01>《蘇生》我會幇助祢的！覺者大人――!</COL>",
-    "zh_text": "<COL B6FF01>《蘇生》我會幇助祢的！覺者大人――!</COL>",
+    "zh_text": "<COL B6FF01>《蘇生》我會幇助你的！覺者大人――!</COL>",
     "id": "B-0178"
   },
   {
@@ -2518,7 +2518,7 @@
     "source_text": "Erm, it's an honor to meet you.",
     "jp_text": "あの、お会いできて光栄です",
     "existing_zh": "那個，很榮幸能見到祢。",
-    "zh_text": "那個，很榮幸能見到祢。",
+    "zh_text": "那個，很榮幸能見到你。",
     "id": "B-0194"
   },
   {
@@ -2557,7 +2557,7 @@
     "source_text": "My nerves...",
     "jp_text": "緊張しますね",
     "existing_zh": "真讓人緊張阿。",
-    "zh_text": "真讓人緊張阿。",
+    "zh_text": "真讓人緊張啊。",
     "id": "B-0197"
   },
   {
@@ -2583,7 +2583,7 @@
     "source_text": "Wah!",
     "jp_text": "うわぁっ",
     "existing_zh": "哇阿！",
-    "zh_text": "哇阿！",
+    "zh_text": "哇啊！",
     "id": "B-0199"
   },
   {
@@ -2713,7 +2713,7 @@
     "source_text": "I'd like to be of more help to you, Arisen.\nI have but one favor to ask...",
     "jp_text": "か、覚者さま――もっとお役にたてるように\n１つお願いがあるんです――",
     "existing_zh": "覺者大人阿――爲了能更好地發揮作用我有\n一個請求――",
-    "zh_text": "覺者大人阿――爲了能更好地發揮作用我有\n一個請求――",
+    "zh_text": "覺者大人啊――爲了能更好地發揮作用我有\n一個請求――",
     "id": "B-0209"
   },
   {
@@ -2726,7 +2726,7 @@
     "source_text": "Thank you very much...\nI will work hard so that you, Arisen,\nwill be able to rely on me more\nwith the power I have acquired.",
     "jp_text": "ありがとうございました――\n身に付けた力で、もっと覚者さまに\n頼っていただけるように、頑張ります――",
     "existing_zh": "非常感謝祢――我會努力用自己獲得的力量，\n讓覺者大人更加依頼我――",
-    "zh_text": "非常感謝祢――我會努力用自己獲得的力量，\n讓覺者大人更加依頼我――",
+    "zh_text": "非常感謝你――我會努力用自己獲得的力量，\n讓覺者大人更加依頼我――",
     "id": "B-0210"
   },
   {
@@ -2739,7 +2739,7 @@
     "source_text": "Dear Master, um, \nwould you like to go on an adventure?\nI will be more useful to you than ever before.",
     "jp_text": "覚者さま、あの、冒険に行きませんか？\n今まで以上に、お役に立ってみせますから――",
     "existing_zh": "覺者大人，那個，祢要不要去冒險呢？\n我\n會比以往任何時候都更能幇上忙的――",
-    "zh_text": "覺者大人，那個，祢要不要去冒險呢？\n我\n會比以往任何時候都更能幇上忙的――",
+    "zh_text": "覺者大人，那個，你要不要去冒險呢？\n我\n會比以往任何時候都更能幇上忙的――",
     "id": "B-0211"
   },
   {
@@ -2752,7 +2752,7 @@
     "source_text": "O-over there!",
     "jp_text": "あっ、あそこに！",
     "existing_zh": "阿，在那裏！",
-    "zh_text": "阿，在那裏！",
+    "zh_text": "啊，在那裏！",
     "id": "B-0212"
   },
   {
@@ -2804,7 +2804,7 @@
     "source_text": "I...I'm so grateful that we can be together.",
     "jp_text": "ご、ご一緒できて感激です",
     "existing_zh": "非、非常感激能和祢一起工作。",
-    "zh_text": "非、非常感激能和祢一起工作。",
+    "zh_text": "非、非常感激能和你一起工作。",
     "id": "B-0216"
   },
   {
@@ -2843,7 +2843,7 @@
     "source_text": "Help!!",
     "jp_text": "助けて！！",
     "existing_zh": "救命阿！！",
-    "zh_text": "救命阿！！",
+    "zh_text": "救命啊！！",
     "id": "B-0219"
   },
   {
@@ -2856,7 +2856,7 @@
     "source_text": "Argh...\nS-someone, please!",
     "jp_text": "うわあっ、だ、誰かっ！",
     "existing_zh": "哇阿，有、有人嘛！",
-    "zh_text": "哇阿，有、有人嘛！",
+    "zh_text": "哇啊，有、有人嘛！",
     "id": "B-0220"
   },
   {
@@ -2869,7 +2869,7 @@
     "source_text": "Ah... I'm losing strength...",
     "jp_text": "ああ――力が、抜けていく――",
     "existing_zh": "阿阿――力量正在流失――",
-    "zh_text": "阿阿――力量正在流失――",
+    "zh_text": "啊啊――力量正在流失――",
     "id": "B-0221"
   },
   {
@@ -2934,7 +2934,7 @@
     "source_text": "Ah... I was so nervous!",
     "jp_text": "ああ――緊張しましたぁ",
     "existing_zh": "阿阿――緊張死了。",
-    "zh_text": "阿阿――緊張死了。",
+    "zh_text": "啊啊――緊張死了。",
     "id": "B-0226"
   },
   {
@@ -2960,7 +2960,7 @@
     "source_text": "I am so glad you are safe.",
     "jp_text": "ご無事で本当に良かったです",
     "existing_zh": "祢平安無事真是太好了。",
-    "zh_text": "祢平安無事真是太好了。",
+    "zh_text": "你平安無事真是太好了。",
     "id": "B-0228"
   },
   {
@@ -3155,7 +3155,7 @@
     "source_text": "Enough is enough!",
     "jp_text": "いい加減に！",
     "existing_zh": "適可而止巴！",
-    "zh_text": "適可而止巴！",
+    "zh_text": "適可而止吧！",
     "id": "B-0243"
   },
   {
@@ -3168,7 +3168,7 @@
     "source_text": "Ah, geez!",
     "jp_text": "ああっ、もうっ！",
     "existing_zh": "阿阿，真是的！",
-    "zh_text": "阿阿，真是的！",
+    "zh_text": "啊啊，真是的！",
     "id": "B-0244"
   },
   {
@@ -3233,7 +3233,7 @@
     "source_text": "May our journey find success.",
     "jp_text": "どうか、旅が成功しますように――",
     "existing_zh": "希望祢的旅程可以成功――",
-    "zh_text": "希望祢的旅程可以成功――",
+    "zh_text": "希望你的旅程可以成功――",
     "id": "B-0249"
   },
   {
@@ -3246,7 +3246,7 @@
     "source_text": "Are you preparing for an adventure?",
     "jp_text": "冒険の準備をされるんですか？",
     "existing_zh": "祢是在爲冒險做準備嘛？",
-    "zh_text": "祢是在爲冒險做準備嘛？",
+    "zh_text": "你是在爲冒險做準備嗎？",
     "id": "B-0250"
   },
   {
@@ -3259,7 +3259,7 @@
     "source_text": "Um, are you going out?\nIf you don't mind, let me accompany you...",
     "jp_text": "あの、お出かけですか？　良ければお供を――",
     "existing_zh": "那個，祢要出門嘛？如果方便的話，我可以\n陪祢一起去――",
-    "zh_text": "那個，祢要出門嘛？如果方便的話，我可以\n陪祢一起去――",
+    "zh_text": "那個，你要出門嗎？如果方便的話，我可以\n陪你一起去――",
     "id": "B-0251"
   },
   {
@@ -3272,7 +3272,7 @@
     "source_text": "If you're tired,\nyou should get some rest.",
     "jp_text": "お疲れでしたら休まれた方が――",
     "existing_zh": "如果祢累了，最好休息一下――",
-    "zh_text": "如果祢累了，最好休息一下――",
+    "zh_text": "如果你累了，最好休息一下――",
     "id": "B-0252"
   },
   {
@@ -3298,7 +3298,7 @@
     "source_text": "Ah, good night, Arisen.",
     "jp_text": "あ、お休みなさい、覚者さま",
     "existing_zh": "阿，晩安，覺者大人。",
-    "zh_text": "阿，晩安，覺者大人。",
+    "zh_text": "啊，晩安，覺者大人。",
     "id": "B-0254"
   },
   {
@@ -3493,7 +3493,7 @@
     "source_text": "Ah,\nare you possibly heading out, ser?",
     "jp_text": "あ、もしかしてお出かけですか？",
     "existing_zh": "阿，難道祢要出門嘛？",
-    "zh_text": "阿，難道祢要出門嘛？",
+    "zh_text": "啊，難道你要出門嗎？",
     "id": "B-0269"
   },
   {
@@ -3532,7 +3532,7 @@
     "source_text": "Umm, what's the matter?",
     "jp_text": "あのう、どうかしましたか？",
     "existing_zh": "那個，怎麼了嘛？",
-    "zh_text": "那個，怎麼了嘛？",
+    "zh_text": "那個，怎麼了嗎？",
     "id": "B-0272"
   },
   {
@@ -3636,7 +3636,7 @@
     "source_text": "Dear Arisen,\nI see that you have acquired new household goods!\nThis is going to be comfortable...",
     "jp_text": "覚者さま、新しい家財を入手されたんですね！\nこれは快適になりそう――",
     "existing_zh": "覺者大人，祢獲得了新的家産阿！\n這看起\n來會變得很舒適――",
-    "zh_text": "覺者大人，祢獲得了新的家産阿！\n這看起\n來會變得很舒適――",
+    "zh_text": "覺者大人，你獲得了新的家産啊！\n這看起\n來會變得很舒適――",
     "id": "B-0280"
   },
   {
@@ -3675,7 +3675,7 @@
     "source_text": "Hah, I'm so relieved you're okay.",
     "jp_text": "はぁ、ご無事で安心しました",
     "existing_zh": "哈，祢平安無事我就放心了。",
-    "zh_text": "哈，祢平安無事我就放心了。",
+    "zh_text": "哈，你平安無事我就放心了。",
     "id": "B-0283"
   },
   {
@@ -3688,7 +3688,7 @@
     "source_text": "I was worried...\nbecause you didn't come back for a long time.",
     "jp_text": "長い間お戻りにならなかったから、ずっと心配でした――",
     "existing_zh": "祢很長時間沒有回來，我一直很擔心――",
-    "zh_text": "祢很長時間沒有回來，我一直很擔心――",
+    "zh_text": "你很長時間沒有回來，我一直很擔心――",
     "id": "B-0284"
   },
   {
@@ -3701,7 +3701,7 @@
     "source_text": "What a relief.\nI was able to safely take you home.",
     "jp_text": "良かった、\n無事に家までお送りできた――",
     "existing_zh": "太好了，順利把祢送回家了――",
-    "zh_text": "太好了，順利把祢送回家了――",
+    "zh_text": "太好了，順利把你送回家了――",
     "id": "B-0285"
   },
   {
@@ -3727,7 +3727,7 @@
     "source_text": "Would you like to take a break, Master?",
     "jp_text": "覚者さま、一休みしていかれますか？",
     "existing_zh": "覺者大人，祢要休息一下嘛？",
-    "zh_text": "覺者大人，祢要休息一下嘛？",
+    "zh_text": "覺者大人，你要休息一下嗎？",
     "id": "B-0287"
   },
   {
@@ -3753,7 +3753,7 @@
     "source_text": "Shall we check out\nthe various requests and information?",
     "jp_text": "依頼や情報――いろいろと確認しましょう",
     "existing_zh": "委託和信息--讓我們來確認各種事項巴",
-    "zh_text": "委託和信息--讓我們來確認各種事項巴",
+    "zh_text": "委託和信息--讓我們來確認各種事項吧",
     "id": "B-0289"
   },
   {
@@ -3792,7 +3792,7 @@
     "source_text": "Arisen!\nA-are you alright?",
     "jp_text": "覚者さま！だ、大丈夫ですか？",
     "existing_zh": "覺者大人！祢、祢沒事巴？",
-    "zh_text": "覺者大人！祢、祢沒事巴？",
+    "zh_text": "覺者大人！你、你沒事吧？",
     "id": "B-0292"
   },
   {
@@ -3857,7 +3857,7 @@
     "source_text": "Ah, an opportunity!",
     "jp_text": "あっ、敵に隙ができました！",
     "existing_zh": "阿，敵人露出破綻了！",
-    "zh_text": "阿，敵人露出破綻了！",
+    "zh_text": "啊，敵人露出破綻了！",
     "id": "B-0297"
   },
   {
@@ -3961,7 +3961,7 @@
     "source_text": "You are the best partner, Master!",
     "jp_text": "最高のパートナーですね、マスター！",
     "existing_zh": "真是最棒的搭档阿，主人！",
-    "zh_text": "真是最棒的搭档阿，主人！",
+    "zh_text": "真是最棒的搭档啊，主人！",
     "id": "B-0305"
   },
   {
@@ -3987,7 +3987,7 @@
     "source_text": "Increased attributes! Let's attack!",
     "jp_text": "属性を付与します！　攻めましょう！",
     "existing_zh": "我要賦予屬性了！讓我們發起進攻巴！",
-    "zh_text": "我要賦予屬性了！讓我們發起進攻巴！",
+    "zh_text": "我要賦予屬性了！讓我們發起進攻吧！",
     "id": "B-0307"
   },
   {
@@ -4013,7 +4013,7 @@
     "source_text": "Burn this polished technique into your body!",
     "jp_text": "磨き上げたこの妙技、その身に焼き付けろ！",
     "existing_zh": "將這精煉的妙技，烙印在祢的身上巴！",
-    "zh_text": "將這精煉的妙技，烙印在祢的身上巴！",
+    "zh_text": "將這精煉的妙技，烙印在你的身上吧！",
     "id": "B-0309"
   },
   {
@@ -4039,7 +4039,7 @@
     "source_text": "<COL B6FF01>《Special Skill》\nWith this, it's time to go all out!</COL>",
     "jp_text": "<COL B6FF01>《特技》この奥義、刮目せよ！</COL>",
     "existing_zh": "<COL B6FF01>《特技》這個奧義，讓我刮目相看巴！</COL>",
-    "zh_text": "<COL B6FF01>《特技》這個奧義，讓我刮目相看巴！</COL>",
+    "zh_text": "<COL B6FF01>《特技》這個奧義，讓我刮目相看吧！</COL>",
     "id": "B-0311"
   },
   {
@@ -4091,7 +4091,7 @@
     "source_text": "<COL B6FF01>《Heavy》\nNow 'twil be harder for it to stand!</COL>",
     "jp_text": "<COL B6FF01>《重化》これ以上立っていられると思うな！</COL>",
     "existing_zh": "<COL B6FF01>《重化》別以爲祢還能繼續站着！</COL>",
-    "zh_text": "<COL B6FF01>《重化》別以爲祢還能繼續站着！</COL>",
+    "zh_text": "<COL B6FF01>《重化》別以爲你還能繼續站着！</COL>",
     "id": "B-0315"
   },
   {
@@ -4104,7 +4104,7 @@
     "source_text": "<COL B6FF01>《Heavy》\nNow, break its posture in one go!</COL>",
     "jp_text": "<COL B6FF01>《重化》一気に体勢を崩してやります！</COL>",
     "existing_zh": "<COL B6FF01>《重化》我要一口氣讓祢失去平衡！</COL>",
-    "zh_text": "<COL B6FF01>《重化》我要一口氣讓祢失去平衡！</COL>",
+    "zh_text": "<COL B6FF01>《重化》我要一口氣讓你失去平衡！</COL>",
     "id": "B-0316"
   },
   {
@@ -4130,7 +4130,7 @@
     "source_text": "<COL B6FF01>《Restoration》\nI call upon the power of healing!</COL>",
     "jp_text": "<COL B6FF01>《癒活》癒しの力で、後押しします！</COL>",
     "existing_zh": "<COL B6FF01>《愈活》用治癒的力量支持祢！</COL>",
-    "zh_text": "<COL B6FF01>《愈活》用治癒的力量支持祢！</COL>",
+    "zh_text": "<COL B6FF01>《愈活》用治癒的力量支持你！</COL>",
     "id": "B-0318"
   },
   {
@@ -4156,7 +4156,7 @@
     "source_text": "<COL B6FF01>《Weaken》 \nWith this, I will weaken them! </COL>",
     "jp_text": "<COL B6FF01>《柔化》その攻め、いま鈍らせてやるぞ！</COL>",
     "existing_zh": "<COL B6FF01>《柔化》那個攻撃，我現在就讓祢變得遲鈍！</COL>",
-    "zh_text": "<COL B6FF01>《柔化》那個攻撃，我現在就讓祢變得遲鈍！</COL>",
+    "zh_text": "<COL B6FF01>《柔化》那個攻撃，我現在就讓你變得遲鈍！</COL>",
     "id": "B-0320"
   },
   {
@@ -4195,7 +4195,7 @@
     "source_text": "<COL B6FF01>《Concentration》\nMy magical power, now is the time to shine!</COL>",
     "jp_text": "<COL B6FF01>《集中》我が魔力よ、いまこそ力を！</COL>",
     "existing_zh": "<COL B6FF01>＜集中＞我的魔力阿，現在就賜予我力量巴！</COL>",
-    "zh_text": "<COL B6FF01>＜集中＞我的魔力阿，現在就賜予我力量巴！</COL>",
+    "zh_text": "<COL B6FF01>＜集中＞我的魔力啊，現在就賜予我力量吧！</COL>",
     "id": "B-0323"
   },
   {
@@ -4273,7 +4273,7 @@
     "source_text": "<COL B6FF01>《Protection》\nWe're going on the offensive!</COL>",
     "jp_text": "<COL B6FF01>《守護》守りを固めます、攻勢に出ましょう！</COL>",
     "existing_zh": "<COL B6FF01>《守護》加強防禦，發起攻勢巴！</COL>",
-    "zh_text": "<COL B6FF01>《守護》加強防禦，發起攻勢巴！</COL>",
+    "zh_text": "<COL B6FF01>《守護》加強防禦，發起攻勢吧！</COL>",
     "id": "B-0329"
   },
   {
@@ -4364,7 +4364,7 @@
     "source_text": "You've done it, Master! \nYou've completed the job training!",
     "jp_text": "さすがはマスター！　\nジョブ修練を達成されましたね！",
     "existing_zh": "不愧是Master!祢完成了職業修煉呢！",
-    "zh_text": "不愧是主人!祢完成了職業修煉呢！",
+    "zh_text": "不愧是主人!你完成了職業修煉呢！",
     "id": "B-0336"
   },
   {
@@ -4481,7 +4481,7 @@
     "source_text": "Master, if you don't mind,\nI'd like to train with you!",
     "jp_text": "マスター、\nよろしければ戦術育成をお願いします！",
     "existing_zh": "主人，如果可以的話，請祢進行戰術培養！",
-    "zh_text": "主人，如果可以的話，請祢進行戰術培養！",
+    "zh_text": "主人，如果可以的話，請你進行戰術培養！",
     "id": "B-0345"
   },
   {
@@ -4585,7 +4585,7 @@
     "source_text": "Do you have it?!",
     "jp_text": "捉えられるか！？",
     "existing_zh": "能捕捉到嘛！？",
-    "zh_text": "能捕捉到嘛！？",
+    "zh_text": "能捕捉到嗎！？",
     "id": "B-0353"
   },
   {
@@ -4598,7 +4598,7 @@
     "source_text": "Burn it with fire!",
     "jp_text": "炎で攻めましょう！",
     "existing_zh": "用火炎攻撃巴！",
-    "zh_text": "用火炎攻撃巴！",
+    "zh_text": "用火炎攻撃吧！",
     "id": "B-0354"
   },
   {
@@ -4611,7 +4611,7 @@
     "source_text": "Strike with ice!",
     "jp_text": "氷で攻めましょう！",
     "existing_zh": "用冰攻撃巴！",
-    "zh_text": "用冰攻撃巴！",
+    "zh_text": "用冰攻撃吧！",
     "id": "B-0355"
   },
   {
@@ -4624,7 +4624,7 @@
     "source_text": "Strike with lightning!",
     "jp_text": "雷で攻めましょう！",
     "existing_zh": "讓我們用雷霆進攻巴！",
-    "zh_text": "讓我們用雷霆進攻巴！",
+    "zh_text": "讓我們用雷霆進攻吧！",
     "id": "B-0356"
   },
   {
@@ -4637,7 +4637,7 @@
     "source_text": "Strike with holy light!",
     "jp_text": "聖で攻めましょう！",
     "existing_zh": "用神聖的力量進攻巴！",
-    "zh_text": "用神聖的力量進攻巴！",
+    "zh_text": "用神聖的力量進攻吧！",
     "id": "B-0357"
   },
   {
@@ -4650,7 +4650,7 @@
     "source_text": "Shroud it with darkness!",
     "jp_text": "闇で攻めましょう！",
     "existing_zh": "用黒暗進攻巴！",
-    "zh_text": "用黒暗進攻巴！",
+    "zh_text": "用黒暗進攻吧！",
     "id": "B-0358"
   },
   {
@@ -4702,7 +4702,7 @@
     "source_text": "Master! \nI would like to make a request to you today,\nso that I can better serve you in the future.",
     "jp_text": "マスター！　今後一層のお役にたてるよう\n今日は折り入ってお願いがあります",
     "existing_zh": "主人！爲了今後能爲祢做出更大的貢獻，今\n天我有一個懇切的請求。",
-    "zh_text": "主人！爲了今後能爲祢做出更大的貢獻，今\n天我有一個懇切的請求。",
+    "zh_text": "主人！爲了今後能爲你做出更大的貢獻，今\n天我有一個懇切的請求。",
     "id": "B-0362"
   },
   {
@@ -4715,7 +4715,7 @@
     "source_text": "Oh, thank you, Master! \nWith the power in my hands,\nI will be more useful to you than ever before!",
     "jp_text": "ああ――感謝します、マスター！\n手にした力で、今まで以上に\nお役に立ってみせます！",
     "existing_zh": "阿阿――――非常感謝祢，主人！\n我會用\n我所獲得的力量，比以往任何時候都更好地\n爲祢效勞！",
-    "zh_text": "阿阿――――非常感謝祢，主人！\n我會用\n我所獲得的力量，比以往任何時候都更好地\n爲祢效勞！",
+    "zh_text": "啊啊――――非常感謝你，主人！\n我會用\n我所獲得的力量，比以往任何時候都更好地\n爲你效勞！",
     "id": "B-0363"
   },
   {
@@ -4728,7 +4728,7 @@
     "source_text": "Master,\nlet's go on an adventure now! \nI will surely be of aid to you!",
     "jp_text": "マスター、いますぐ冒険に出ましょう！\n必ずお役に立ってみせます！",
     "existing_zh": "主人，我們現在就去冒險巴！\n我一定會幇\n上忙的！",
-    "zh_text": "主人，我們現在就去冒險巴！\n我一定會幇\n上忙的！",
+    "zh_text": "主人，我們現在就去冒險吧！\n我一定會幇\n上忙的！",
     "id": "B-0364"
   },
   {
@@ -4767,7 +4767,7 @@
     "source_text": "As if I'd let you\ninterfere with my Master!",
     "jp_text": "我がマスターの邪魔はさせるか！",
     "existing_zh": "祢敢妨礙我的主人嘛！",
-    "zh_text": "祢敢妨礙我的主人嘛！",
+    "zh_text": "你敢妨礙我的主人嘛！",
     "id": "B-0367"
   },
   {
@@ -4793,7 +4793,7 @@
     "source_text": "How reassuring!\nI don't feel like losing!",
     "jp_text": "なんと心強い！　負ける気がしません！",
     "existing_zh": "多麼令人安心阿！完全不覺得自己會輸！",
-    "zh_text": "多麼令人安心阿！完全不覺得自己會輸！",
+    "zh_text": "多麼令人安心啊！完全不覺得自己會輸！",
     "id": "B-0369"
   },
   {
@@ -5040,7 +5040,7 @@
     "source_text": "Ma, mastaaaaaaaah!",
     "jp_text": "マ、マスタァアーー！！！",
     "existing_zh": "主、主人阿――!！！",
-    "zh_text": "主、主人阿――!！！",
+    "zh_text": "主、主人啊――!！！",
     "id": "B-0388"
   },
   {
@@ -5053,7 +5053,7 @@
     "source_text": "Haaaaaaah!",
     "jp_text": "はあああああっ！",
     "existing_zh": "哈阿阿阿阿阿！",
-    "zh_text": "哈阿阿阿阿阿！",
+    "zh_text": "哈啊啊啊啊啊！",
     "id": "B-0389"
   },
   {
@@ -5105,7 +5105,7 @@
     "source_text": "I'll support you, Arisen!",
     "jp_text": "何度でも助けます！",
     "existing_zh": "無論多少次我都會幇祢的！",
-    "zh_text": "無論多少次我都會幇祢的！",
+    "zh_text": "無論多少次我都會幇你的！",
     "id": "B-0393"
   },
   {
@@ -5118,7 +5118,7 @@
     "source_text": "As if I'd let you do that!",
     "jp_text": "そうはさせるか！",
     "existing_zh": "怎麼能讓祢得逞！",
-    "zh_text": "怎麼能讓祢得逞！",
+    "zh_text": "怎麼能讓你得逞！",
     "id": "B-0394"
   },
   {
@@ -5144,7 +5144,7 @@
     "source_text": "Take this!",
     "jp_text": "受けてみろ！",
     "existing_zh": "接招巴！",
-    "zh_text": "接招巴！",
+    "zh_text": "接招吧！",
     "id": "B-0396"
   },
   {
@@ -5235,7 +5235,7 @@
     "source_text": "Oh, are you preparing for an adventure?",
     "jp_text": "おお、冒険のご準備でしょうか？",
     "existing_zh": "哦哦，是在準備冒險嘛？",
-    "zh_text": "哦哦，是在準備冒險嘛？",
+    "zh_text": "哦哦，是在準備冒險嗎？",
     "id": "B-0403"
   },
   {
@@ -5248,7 +5248,7 @@
     "source_text": "When is your departure? \nPlease let me accompany you!",
     "jp_text": "ご出発はいつでしょうか？\n是非、お供を！",
     "existing_zh": "請問祢何時出發？\n請務必随行！",
-    "zh_text": "請問祢何時出發？\n請務必随行！",
+    "zh_text": "請問你何時出發？\n請務必随行！",
     "id": "B-0404"
   },
   {
@@ -5261,7 +5261,7 @@
     "source_text": "Master?\nAre you tired, by any chance?",
     "jp_text": "マスター？もしやお疲れではありませんか？",
     "existing_zh": "主人？祢是不是累了？",
-    "zh_text": "主人？祢是不是累了？",
+    "zh_text": "主人？你是不是累了？",
     "id": "B-0405"
   },
   {
@@ -5287,7 +5287,7 @@
     "source_text": "You are going to have\na good night's rest, Master! Sweet dreams!",
     "jp_text": "お休みになるのですね、マスター！よき夢を！",
     "existing_zh": "主人，祢該休息了！祝祢做個好夢！",
-    "zh_text": "主人，祢該休息了！祝祢做個好夢！",
+    "zh_text": "主人，你該休息了！祝你做個好夢！",
     "id": "B-0407"
   },
   {
@@ -5300,7 +5300,7 @@
     "source_text": "Get energized for your next adventure!",
     "jp_text": "次の冒険に向けて英気を養いましょう！",
     "existing_zh": "讓我們爲下一次冒險養精蓄鋭巴！",
-    "zh_text": "讓我們爲下一次冒險養精蓄鋭巴！",
+    "zh_text": "讓我們爲下一次冒險養精蓄鋭吧！",
     "id": "B-0408"
   },
   {
@@ -5365,7 +5365,7 @@
     "source_text": "Ohh! Isn't that guy here?",
     "jp_text": "おお！　あの方が来られたのでは？",
     "existing_zh": "哦哦！那位大人來了嘛？",
-    "zh_text": "哦哦！那位大人來了嘛？",
+    "zh_text": "哦哦！那位大人來了嗎？",
     "id": "B-0413"
   },
   {
@@ -5443,7 +5443,7 @@
     "source_text": "Oh, I can't wait to try this skill!",
     "jp_text": "ああ、はやくこのスキルを試したい！",
     "existing_zh": "阿，真想快點試試這個技能！",
-    "zh_text": "阿，真想快點試試這個技能！",
+    "zh_text": "啊，真想快點試試這個技能！",
     "id": "B-0419"
   },
   {
@@ -5456,7 +5456,7 @@
     "source_text": "Alright, we will show you a renewed battle!",
     "jp_text": "よーし、新たな戦いをお見せいたします！",
     "existing_zh": "好，讓大家看看新的戰鬥巴！",
-    "zh_text": "好，讓大家看看新的戰鬥巴！",
+    "zh_text": "好，讓大家看看新的戰鬥吧！",
     "id": "B-0420"
   },
   {
@@ -5625,7 +5625,7 @@
     "source_text": "I see that you have acquired new household goods!\nIt will make your room even more comfortable!",
     "jp_text": "新しい家財を入手されたのですね！\n部屋が一段と快適になりそうです！",
     "existing_zh": "祢獲得了新的家産阿！\n房間似乎會變得更\n加舒適！",
-    "zh_text": "祢獲得了新的家産阿！\n房間似乎會變得更\n加舒適！",
+    "zh_text": "你獲得了新的家産啊！\n房間似乎會變得更\n加舒適！",
     "id": "B-0433"
   },
   {
@@ -5664,7 +5664,7 @@
     "source_text": "Glad to see you back in one piece, Master!",
     "jp_text": "無事のご帰還何よりです、マスター！",
     "existing_zh": "恭喜祢平安歸來，Master!",
-    "zh_text": "恭喜祢平安歸來，主人!",
+    "zh_text": "恭喜你平安歸來，主人!",
     "id": "B-0436"
   },
   {
@@ -5677,7 +5677,7 @@
     "source_text": "I am so glad you are back! \nI believed that we would definitely see you again!",
     "jp_text": "お戻りになりましたか！　必ずまたお会いできると、信じていました！",
     "existing_zh": "祢回來了嘛！我一直相信一定能再次見到祢！",
-    "zh_text": "祢回來了嘛！我一直相信一定能再次見到祢！",
+    "zh_text": "你回來了嘛！我一直相信一定能再次見到你！",
     "id": "B-0437"
   },
   {
@@ -5690,7 +5690,7 @@
     "source_text": "It was a great honor\nto accompany you on this trip as well!",
     "jp_text": "今回の旅も、お供できて光栄でした！",
     "existing_zh": "這次可以陪伴祢旅行，我感到非常榮幸！",
-    "zh_text": "這次可以陪伴祢旅行，我感到非常榮幸！",
+    "zh_text": "這次可以陪伴你旅行，我感到非常榮幸！",
     "id": "B-0438"
   },
   {
@@ -5716,7 +5716,7 @@
     "source_text": "We can finally take a break.\nAre you hurt, Master?",
     "jp_text": "ようやく一息つけますね  お怪我はありませんか、マスター",
     "existing_zh": "終於可以喘口氣了呢，主人，祢沒受傷巴？",
-    "zh_text": "終於可以喘口氣了呢，主人，祢沒受傷巴？",
+    "zh_text": "終於可以喘口氣了呢，主人，你沒受傷吧？",
     "id": "B-0440"
   },
   {
@@ -5742,7 +5742,7 @@
     "source_text": "Check your tools and equipment!",
     "jp_text": "道具や装備の点検をしておきましょう！",
     "existing_zh": "檢察一下道具和裝備巴！",
-    "zh_text": "檢察一下道具和裝備巴！",
+    "zh_text": "檢察一下道具和裝備吧！",
     "id": "B-0442"
   },
   {
@@ -5755,7 +5755,7 @@
     "source_text": "Master! I'll assist you right now!",
     "jp_text": "マスター！　いまお助けします！",
     "existing_zh": "主人！我現在就去救祢！",
-    "zh_text": "主人！我現在就去救祢！",
+    "zh_text": "主人！我現在就去救你！",
     "id": "B-0443"
   },
   {
@@ -5768,7 +5768,7 @@
     "source_text": "Are you okay?\nI'll be over there now!",
     "jp_text": "大丈夫ですか！いまそちらに！",
     "existing_zh": "祢沒事巴！我馬上過去！",
-    "zh_text": "祢沒事巴！我馬上過去！",
+    "zh_text": "你沒事吧！我馬上過去！",
     "id": "B-0444"
   },
   {
@@ -5781,7 +5781,7 @@
     "source_text": "What's going on?\nHold tight!",
     "jp_text": "どうされました！ しっかりと！",
     "existing_zh": "祢怎麼了！振作點！",
-    "zh_text": "祢怎麼了！振作點！",
+    "zh_text": "你怎麼了！振作點！",
     "id": "B-0445"
   },
   {
@@ -5820,7 +5820,7 @@
     "source_text": "Heh, 'tis mad with rage!",
     "jp_text": "ふっ、怒っているな！",
     "existing_zh": "呵，祢生氣了阿！",
-    "zh_text": "呵，祢生氣了阿！",
+    "zh_text": "呵，你生氣了啊！",
     "id": "B-0448"
   },
   {
@@ -5872,7 +5872,7 @@
     "source_text": "I'll shake it down!",
     "jp_text": "疲れ果てるまで揺さぶってやる！",
     "existing_zh": "我要一直搖晃祢，直到祢筋疲力盡！",
-    "zh_text": "我要一直搖晃祢，直到祢筋疲力盡！",
+    "zh_text": "我要一直搖晃你，直到你筋疲力盡！",
     "id": "B-0452"
   },
   {
@@ -5885,7 +5885,7 @@
     "source_text": "Weaknesses are uncovered! --That's it!",
     "jp_text": "弱点を暴き出します！　――そこだっ！",
     "existing_zh": "我要揭露祢的弱點！――就是那裏！",
-    "zh_text": "我要揭露祢的弱點！――就是那裏！",
+    "zh_text": "我要揭露你的弱點！――就是那裏！",
     "id": "B-0453"
   },
   {
@@ -5911,7 +5911,7 @@
     "source_text": "Now, we take the offensive!\nI'll aid you!",
     "jp_text": "さぁ、攻めに出ましょう！　支援します！",
     "existing_zh": "來吧，讓我們發起進攻巴！我們會支援祢的！",
-    "zh_text": "來吧，讓我們發起進攻巴！我們會支援祢的！",
+    "zh_text": "來吧，讓我們發起進攻吧！我們會支援你的！",
     "id": "B-0455"
   },
   {
@@ -5937,7 +5937,7 @@
     "source_text": "Working together to achieve our mission",
     "jp_text": "<COL B6FF01>《蘇生》主よ、あなたをお守りすると誓ったはず</COL>",
     "existing_zh": "<COL B6FF01>《蘇生》我的主人阿，我應該發誓要保護祢的</COL>",
-    "zh_text": "<COL B6FF01>《蘇生》我的主人阿，我應該發誓要保護祢的</COL>",
+    "zh_text": "<COL B6FF01>《蘇生》我的主人啊，我應該發誓要保護你的</COL>",
     "id": "B-0457"
   },
   {
@@ -6002,7 +6002,7 @@
     "source_text": "Silence the target with your most powerful\ntechnique.",
     "jp_text": "持てる最大の技にて、対象を沈黙させる",
     "existing_zh": "用祢所擁有的最強技巧，讓對方沉默",
-    "zh_text": "用祢所擁有的最強技巧，讓對方沉默",
+    "zh_text": "用你所擁有的最強技巧，讓對方沉默",
     "id": "B-0462"
   },
   {
@@ -6288,7 +6288,7 @@
     "source_text": "<COL B6FF01>《Resurrection》 \nO Lord, I pledged to protect you.</COL>",
     "jp_text": "<COL B6FF01>《蘇生》主よ、あなたをお守りすると誓ったはず</COL>",
     "existing_zh": "<COL B6FF01>《蘇生》我的主人阿，我應該發誓要保護祢的</COL>",
-    "zh_text": "<COL B6FF01>《蘇生》我的主人阿，我應該發誓要保護祢的</COL>",
+    "zh_text": "<COL B6FF01>《蘇生》我的主人啊，我應該發誓要保護你的</COL>",
     "id": "B-0484"
   },
   {
@@ -6301,7 +6301,7 @@
     "source_text": "Lord, I have come up with a new Special Skill",
     "jp_text": "主よ、新たな特技を閃いた",
     "existing_zh": "主阿，我突然想到了一個新的特技。",
-    "zh_text": "主阿，我突然想到了一個新的特技。",
+    "zh_text": "主啊，我突然想到了一個新的特技。",
     "id": "B-0485"
   },
   {
@@ -6405,7 +6405,7 @@
     "source_text": "Lord, I suggest a quick search of the area.",
     "jp_text": "主よ、速やかに周辺の探索を勧める",
     "existing_zh": "主阿，請儘快探索周邊地區。",
-    "zh_text": "主阿，請儘快探索周邊地區。",
+    "zh_text": "主啊，請儘快探索周邊地區。",
     "id": "B-0493"
   },
   {
@@ -6483,7 +6483,7 @@
     "source_text": "My Lord has told me of your war exploits.",
     "jp_text": "我が主よりあなたの戦功を聞いている",
     "existing_zh": "我從我主那裏聽説了祢的戰功。",
-    "zh_text": "我從我主那裏聽説了祢的戰功。",
+    "zh_text": "我從我主那裏聽説了你的戰功。",
     "id": "B-0499"
   },
   {
@@ -6548,7 +6548,7 @@
     "source_text": "I thought I could fight with this.",
     "jp_text": "これで戦えるかと",
     "existing_zh": "這樣還能戰鬥嘛？",
-    "zh_text": "這樣還能戰鬥嘛？",
+    "zh_text": "這樣還能戰鬥嗎？",
     "id": "B-0504"
   },
   {
@@ -6652,7 +6652,7 @@
     "source_text": "Lord, what do you want here?",
     "jp_text": "主よ、ここに何をお望みか",
     "existing_zh": "主阿，祢在這裏有何旨意？",
-    "zh_text": "主阿，祢在這裏有何旨意？",
+    "zh_text": "主啊，你在這裏有何旨意？",
     "id": "B-0512"
   },
   {
@@ -6665,7 +6665,7 @@
     "source_text": "No matter the situation,\nI shall be by your side.",
     "jp_text": "いかなる状況であれ、お傍に",
     "existing_zh": "無論任何情況，都要陪伴在祢身邊",
-    "zh_text": "無論任何情況，都要陪伴在祢身邊",
+    "zh_text": "無論任何情況，都要陪伴在你身邊",
     "id": "B-0513"
   },
   {
@@ -6691,7 +6691,7 @@
     "source_text": "My Lord, I would like to obtain power to meet\nyour further expectations Would you not promptly\ngrant my request--?",
     "jp_text": "我が主よ、さらなる期待に沿えるよう、力を手に入れたい\n速やかに私の願いを聞いていただけないだろうか――",
     "existing_zh": "我的主阿，爲了滿足更多的期待，能否請祢\n儘快滿足我的願望，讓我儘快獲得力量呢？\n――",
-    "zh_text": "我的主阿，爲了滿足更多的期待，能否請祢\n儘快滿足我的願望，讓我儘快獲得力量呢？\n――",
+    "zh_text": "我的主啊，爲了滿足更多的期待，能否請你\n儘快滿足我的願望，讓我儘快獲得力量呢？\n――",
     "id": "B-0515"
   },
   {
@@ -6704,7 +6704,7 @@
     "source_text": "Learning new powers - Lord, I will support you\nmore precisely in the future.",
     "jp_text": "新たな力を習得――主よ、今後\nより的確にあなたをサポートする",
     "existing_zh": "獲得新的力量――主阿，今後我將更加準確\n地支持祢",
-    "zh_text": "獲得新的力量――主阿，今後我將更加準確\n地支持祢",
+    "zh_text": "獲得新的力量――主啊，今後我將更加準確\n地支持你",
     "id": "B-0516"
   },
   {
@@ -6717,7 +6717,7 @@
     "source_text": "My Lord, if you are going on an adventure, let\nme-- I promise to help you fight more effectively.\nI promise you the right resources and the right\nsupport.",
     "jp_text": "我が主よ、冒険へ出るなら私を――\n戦いがより冴えるよう\n的確なサポートを約束する",
     "existing_zh": "我的主阿，如果祢要踏上冒險之旅，我保證\n會給予祢精確的支持，讓戰鬥更加激烈。",
-    "zh_text": "我的主阿，如果祢要踏上冒險之旅，我保證\n會給予祢精確的支持，讓戰鬥更加激烈。",
+    "zh_text": "我的主啊，如果你要踏上冒險之旅，我保證\n會給予你精確的支持，讓戰鬥更加激烈。",
     "id": "B-0517"
   },
   {
@@ -6782,7 +6782,7 @@
     "source_text": "Gathered Arisen, let us serve you with loyalty",
     "jp_text": "同行の覚者よ、あなたに忠義を尽くそう",
     "existing_zh": "同行的覺者阿，我將盡忠於祢。",
-    "zh_text": "同行的覺者阿，我將盡忠於祢。",
+    "zh_text": "同行的覺者啊，我將盡忠於你。",
     "id": "B-0522"
   },
   {
@@ -7211,7 +7211,7 @@
     "source_text": "May we cooperate well.",
     "jp_text": "良き連携のために、最大限努力しよう",
     "existing_zh": "爲了良好的合作，讓我們盡最大努力巴。",
-    "zh_text": "爲了良好的合作，讓我們盡最大努力巴。",
+    "zh_text": "爲了良好的合作，讓我們盡最大努力吧。",
     "id": "B-0555"
   },
   {
@@ -7237,7 +7237,7 @@
     "source_text": "My Lord, I see that the time for your departure\nis near.",
     "jp_text": "我が主よ、出立の時が近いとお見受けする",
     "existing_zh": "我的主人阿，看來出發的時刻已經臨近了。",
-    "zh_text": "我的主人阿，看來出發的時刻已經臨近了。",
+    "zh_text": "我的主人啊，看來出發的時刻已經臨近了。",
     "id": "B-0557"
   },
   {
@@ -7289,7 +7289,7 @@
     "source_text": "Lord, I'll wait here while you rest.",
     "jp_text": "主よ、お休みの間ここに待機していよう",
     "existing_zh": "主阿，請讓我在祢休息時在此等候。",
-    "zh_text": "主阿，請讓我在祢休息時在此等候。",
+    "zh_text": "主啊，請讓我在你休息時在此等候。",
     "id": "B-0561"
   },
   {
@@ -7328,7 +7328,7 @@
     "source_text": "Lord, I'm back from exploring the area.",
     "jp_text": "主よ、ただいまエリア探索より帰還",
     "existing_zh": "主阿，我剛從區域探索回來",
-    "zh_text": "主阿，我剛從區域探索回來",
+    "zh_text": "主啊，我剛從區域探索回來",
     "id": "B-0564"
   },
   {
@@ -7380,7 +7380,7 @@
     "source_text": "Lord, I sense a presence in the garden.",
     "jp_text": "主よ、庭に気配を感知",
     "existing_zh": "主阿，感知到庭院中的氣息",
-    "zh_text": "主阿，感知到庭院中的氣息",
+    "zh_text": "主啊，感知到庭院中的氣息",
     "id": "B-0568"
   },
   {
@@ -7471,7 +7471,7 @@
     "source_text": "Let us prepare for our Lord's next purpose.",
     "jp_text": "我が主の、次なる目的に備えよう",
     "existing_zh": "爲吾主的下一個目的做好準備巴。",
-    "zh_text": "爲吾主的下一個目的做好準備巴。",
+    "zh_text": "爲吾主的下一個目的做好準備吧。",
     "id": "B-0575"
   },
   {
@@ -7484,7 +7484,7 @@
     "source_text": "Lord, what is your purpose today?",
     "jp_text": "主よ、本日の目的は如何に",
     "existing_zh": "主阿，今天的目的是什麼？",
-    "zh_text": "主阿，今天的目的是什麼？",
+    "zh_text": "主啊，今天的目的是什麼？",
     "id": "B-0576"
   },
   {
@@ -7510,7 +7510,7 @@
     "source_text": "Answering the call.",
     "jp_text": "呼びかけに応えよう",
     "existing_zh": "回應呼喚巴",
-    "zh_text": "回應呼喚巴",
+    "zh_text": "回應呼喚吧",
     "id": "B-0578"
   },
   {
@@ -7666,7 +7666,7 @@
     "source_text": "Lord, I have been away for a long time, and I\nhave been anxious--",
     "jp_text": "主よ、長き留守、憂慮していた――",
     "existing_zh": "主阿，祢長時間不在，我很擔心――",
-    "zh_text": "主阿，祢長時間不在，我很擔心――",
+    "zh_text": "主啊，你長時間不在，我很擔心――",
     "id": "B-0590"
   },
   {
@@ -7939,7 +7939,7 @@
     "source_text": "You may be the key to this adventure!",
     "jp_text": "この冒険の鍵を握るのは、貴方かも知れません",
     "existing_zh": "掌握這次冒險關鍵的人，可能就是祢。",
-    "zh_text": "掌握這次冒險關鍵的人，可能就是祢。",
+    "zh_text": "掌握這次冒險關鍵的人，可能就是你。",
     "id": "B-0611"
   },
   {
@@ -7952,7 +7952,7 @@
     "source_text": "Too bad. Another time--",
     "jp_text": "残念。またの機会に――",
     "existing_zh": "遺憾。下次有機會再説巴――",
-    "zh_text": "遺憾。下次有機會再説巴――",
+    "zh_text": "遺憾。下次有機會再説吧――",
     "id": "B-0612"
   },
   {
@@ -7978,7 +7978,7 @@
     "source_text": "I hope you can hold out for this attack with\npower on board.",
     "jp_text": "力を乗せたこの攻撃、我慢できるといいですが",
     "existing_zh": "希望祢能承受住這種帶有力量的攻撃。",
-    "zh_text": "希望祢能承受住這種帶有力量的攻撃。",
+    "zh_text": "希望你能承受住這種帶有力量的攻撃。",
     "id": "B-0614"
   },
   {
@@ -8004,7 +8004,7 @@
     "source_text": "<COL B6FF01>I will show you the power that\nsurpasses the limit!</COL>",
     "jp_text": "<COL B6FF01>《特技》限界を超えし力、お見せしましょう！</COL>",
     "existing_zh": "<COL B6FF01>《特技》讓祢見識超越極限的力量巴！</COL>",
-    "zh_text": "<COL B6FF01>《特技》讓祢見識超越極限的力量巴！</COL>",
+    "zh_text": "<COL B6FF01>《特技》讓你見識超越極限的力量吧！</COL>",
     "id": "B-0616"
   },
   {
@@ -8017,7 +8017,7 @@
     "source_text": "<COL B6FF01>《Special Skill》 Let's give it our all\n-- here we go!</COL>",
     "jp_text": "<COL B6FF01>《特技》全力を出してあげましょう――いきますよ！</COL>",
     "existing_zh": "<COL B6FF01>《特技》讓我們全力以赴巴――――要上了哦！\n</COL>",
-    "zh_text": "<COL B6FF01>《特技》讓我們全力以赴巴――――要上了哦！\n</COL>",
+    "zh_text": "<COL B6FF01>《特技》讓我們全力以赴吧――――要上了哦！\n</COL>",
     "id": "B-0617"
   },
   {
@@ -8030,7 +8030,7 @@
     "source_text": "<COL B6FF01>《Special Skill》 Well -- let's wrap\nthis up:</COL>",
     "jp_text": "<COL B6FF01>《特技》さあ――これで終わりにしましょうか</COL>",
     "existing_zh": "<COL B6FF01>《特技》來吧――――就這樣結束巴</COL>",
-    "zh_text": "<COL B6FF01>《特技》來吧――――就這樣結束巴</COL>",
+    "zh_text": "<COL B6FF01>《特技》來吧――――就這樣結束吧</COL>",
     "id": "B-0618"
   },
   {
@@ -8043,7 +8043,7 @@
     "source_text": "<COL B6FF01>《Harden》\nThis attack, you may burn it into your body!</COL>",
     "jp_text": "<COL B6FF01>《剛化》この攻撃、その身に焼き付けるといい！</COL>",
     "existing_zh": "<COL B6FF01>＜剛化＞這個攻撃，就烙印在祢身上巴！</COL>",
-    "zh_text": "<COL B6FF01>＜剛化＞這個攻撃，就烙印在祢身上巴！</COL>",
+    "zh_text": "<COL B6FF01>＜剛化＞這個攻撃，就烙印在你身上吧！</COL>",
     "id": "B-0619"
   },
   {
@@ -8069,7 +8069,7 @@
     "source_text": "<COL B6FF01>《Doubling》You should lick the\nground!</COL>",
     "jp_text": "<COL B6FF01>《重化》あなたは地面を舐めていなさい！</COL>",
     "existing_zh": "<COL B6FF01>《重化》祢給我舔地面！</COL>",
-    "zh_text": "<COL B6FF01>《重化》祢給我舔地面！</COL>",
+    "zh_text": "<COL B6FF01>《重化》你給我舔地面！</COL>",
     "id": "B-0621"
   },
   {
@@ -8082,7 +8082,7 @@
     "source_text": "<COL B6FF01>《Deepening》 How long can you stand\nstill?</COL>",
     "jp_text": "<COL B6FF01>《重化》いつまで立っていられますかね？</COL>",
     "existing_zh": "<COL B6FF01>《重化》祢能站多久呢？</COL>",
-    "zh_text": "<COL B6FF01>《重化》祢能站多久呢？</COL>",
+    "zh_text": "<COL B6FF01>《重化》你能站多久呢？</COL>",
     "id": "B-0622"
   },
   {
@@ -8095,7 +8095,7 @@
     "source_text": "Huh. You're getting strong again.",
     "jp_text": "ふ。また強くなってしまったのか",
     "existing_zh": "呵。又變強了嘛？",
-    "zh_text": "呵。又變強了嘛？",
+    "zh_text": "呵。又變強了嗎？",
     "id": "B-0623"
   },
   {
@@ -8134,7 +8134,7 @@
     "source_text": "<COL B6FF01>《Weaken》\nNow, I'm going to lower its ability!</COL>",
     "jp_text": "<COL B6FF01>《柔化》今から、あなたの能力を――下げます！</COL>",
     "existing_zh": "<COL B6FF01>《軟化》從現在開始，降低祢的能力！</COL>",
-    "zh_text": "<COL B6FF01>《軟化》從現在開始，降低祢的能力！</COL>",
+    "zh_text": "<COL B6FF01>《軟化》從現在開始，降低你的能力！</COL>",
     "id": "B-0626"
   },
   {
@@ -8160,7 +8160,7 @@
     "source_text": "<COL B6FF01>Focus: Great Power, grant us\nvictory.</COL>",
     "jp_text": "<COL B6FF01>《集中》大いなる力よ、我らに勝利を</COL>",
     "existing_zh": "<COL B6FF01>《集中》偉大的力量阿，請賜予我們勝利</COL>",
-    "zh_text": "<COL B6FF01>《集中》偉大的力量阿，請賜予我們勝利</COL>",
+    "zh_text": "<COL B6FF01>《集中》偉大的力量啊，請賜予我們勝利</COL>",
     "id": "B-0628"
   },
   {
@@ -8199,7 +8199,7 @@
     "source_text": "<COL B6FF01>《Fearless》So, you have to try to\nscratch it - if you can.</COL>",
     "jp_text": "<COL B6FF01>《無恐》さぁ、傷をつけてみることですね――可能ならですが</COL>",
     "existing_zh": "<COL B6FF01>《無畏》,來吧，試着給對方造成傷害巴――如\n果可能的話</COL>",
-    "zh_text": "<COL B6FF01>《無畏》,來吧，試着給對方造成傷害巴――如\n果可能的話</COL>",
+    "zh_text": "<COL B6FF01>《無畏》,來吧，試着給對方造成傷害吧――如\n果可能的話</COL>",
     "id": "B-0631"
   },
   {
@@ -8225,7 +8225,7 @@
     "source_text": "<COL B6FF01>I'll be your decoy for a while.</COL>",
     "jp_text": "<COL B6FF01>《集視》いいでしょう、\nしばらくはおとり役をこなしますよ</COL>",
     "existing_zh": "<COL B6FF01>《集視》好吧，我暫時來當誘餌巴</COL>",
-    "zh_text": "<COL B6FF01>《集視》好吧，我暫時來當誘餌巴</COL>",
+    "zh_text": "<COL B6FF01>《集視》好吧，我暫時來當誘餌吧</COL>",
     "id": "B-0633"
   },
   {
@@ -8277,7 +8277,7 @@
     "source_text": "<COL B6FF01>Revive, Master Arisen, it is I who\nwill protect you.</COL>",
     "jp_text": "<COL B6FF01>《蘇生》覚者殿、貴方をお守りするのはこの私</COL>",
     "existing_zh": "<COL B6FF01>《蘇生》覺者閣下，保護祢的是我</COL>",
-    "zh_text": "<COL B6FF01>《蘇生》覺者閣下，保護祢的是我</COL>",
+    "zh_text": "<COL B6FF01>《蘇生》覺者閣下，保護你的是我</COL>",
     "id": "B-0637"
   },
   {
@@ -8290,7 +8290,7 @@
     "source_text": "It's raining new specialties It's called\ninspiration.",
     "jp_text": "新しい特技が降ってきました\n閃きというものですね",
     "existing_zh": "新的特技降臨了，這就是所謂的靈光一閃巴。\n",
-    "zh_text": "新的特技降臨了，這就是所謂的靈光一閃巴。\n",
+    "zh_text": "新的特技降臨了，這就是所謂的靈光一閃吧。\n",
     "id": "B-0638"
   },
   {
@@ -8316,7 +8316,7 @@
     "source_text": "Oh, Looks like there's a job training enemy\naround here.",
     "jp_text": "おや、\nこの辺りにジョブ修練敵がいるようですね",
     "existing_zh": "阿呀，這附近似乎有職業修練敵呢。",
-    "zh_text": "阿呀，這附近似乎有職業修練敵呢。",
+    "zh_text": "啊呀，這附近似乎有職業修練敵呢。",
     "id": "B-0640"
   },
   {
@@ -8342,7 +8342,7 @@
     "source_text": "You've achieved the ordeal, I'll have to go\nreport it to the jobmaster at",
     "jp_text": "修練達成ですか、ジョブマスターに\n報告に行かねばなりませんね",
     "existing_zh": "修煉達成了嘛？我得去向職業大師報告才行\n呢。",
-    "zh_text": "修煉達成了嘛？我得去向職業大師報告才行\n呢。",
+    "zh_text": "修煉達成了嗎？我得去向職業大師報告才行\n呢。",
     "id": "B-0642"
   },
   {
@@ -8368,7 +8368,7 @@
     "source_text": "There will be rare treasures to be found in this\nvicinity, if you look for them.",
     "jp_text": "この付近、探せば希少な宝があるでしょう",
     "existing_zh": "在這附近尋找的話，應該能找到稀有的寶藏\n巴。",
-    "zh_text": "在這附近尋找的話，應該能找到稀有的寶藏\n巴。",
+    "zh_text": "在這附近尋找的話，應該能找到稀有的寶藏\n吧。",
     "id": "B-0644"
   },
   {
@@ -8381,7 +8381,7 @@
     "source_text": "Ahh! I want to show off my honed skills!",
     "jp_text": "あぁ！　磨いた力を披露したい！",
     "existing_zh": "阿！真想展示一下我磨練出來的力量！",
-    "zh_text": "阿！真想展示一下我磨練出來的力量！",
+    "zh_text": "啊！真想展示一下我磨練出來的力量！",
     "id": "B-0645"
   },
   {
@@ -8394,7 +8394,7 @@
     "source_text": "I'm sure you're feeling it too, Arisen. There's\nsomething going on around here.",
     "jp_text": "覚者殿も感じてらっしゃるでしょう\nこの辺り、何かありますね",
     "existing_zh": "覺者大人也感覺到了巴，這附近有什麼東西\n呢。",
-    "zh_text": "覺者大人也感覺到了巴，這附近有什麼東西\n呢。",
+    "zh_text": "覺者大人也感覺到了吧，這附近有什麼東西\n呢。",
     "id": "B-0646"
   },
   {
@@ -8407,7 +8407,7 @@
     "source_text": "I smell it--may I suggest you check around a bit?",
     "jp_text": "匂いますね――少し辺りを調べてみては？",
     "existing_zh": "好像有味道阿――要不要稍微調察一下週圍\n呢？",
-    "zh_text": "好像有味道阿――要不要稍微調察一下週圍\n呢？",
+    "zh_text": "好像有味道啊――要不要稍微調察一下週圍\n呢？",
     "id": "B-0647"
   },
   {
@@ -8433,7 +8433,7 @@
     "source_text": "Well, well, well. You've been greeted by an\nunusual enemy.",
     "jp_text": "これはこれは、\n珍しい敵が出迎えてくれましたね",
     "existing_zh": "阿呀阿呀，難得遇到這麼稀奇的敵人呢。",
-    "zh_text": "阿呀阿呀，難得遇到這麼稀奇的敵人呢。",
+    "zh_text": "啊呀啊呀，難得遇到這麼稀奇的敵人呢。",
     "id": "B-0649"
   },
   {
@@ -8446,7 +8446,7 @@
     "source_text": "What's this? I'll take care of it.",
     "jp_text": "これは？　私が預かっておきましょう",
     "existing_zh": "這是什麼？我來保管巴。",
-    "zh_text": "這是什麼？我來保管巴。",
+    "zh_text": "這是什麼？我來保管吧。",
     "id": "B-0650"
   },
   {
@@ -8459,7 +8459,7 @@
     "source_text": "My wise Lord, I would like to learn from you in\ntactical training.",
     "jp_text": "聡明なる我が主殿、\n戦術育成にて教えを請いたいですね",
     "existing_zh": "我聰明的主人，我想請教祢關於戰術培養的\n知識呢。",
-    "zh_text": "我聰明的主人，我想請教祢關於戰術培養的\n知識呢。",
+    "zh_text": "我聰明的主人，我想請教你關於戰術培養的\n知識呢。",
     "id": "B-0651"
   },
   {
@@ -8472,7 +8472,7 @@
     "source_text": "Well, well, well. I've heard rumors--",
     "jp_text": "これはこれは、お噂はかねがね――",
     "existing_zh": "這真是太好了，久仰大名阿――",
-    "zh_text": "這真是太好了，久仰大名阿――",
+    "zh_text": "這真是太好了，久仰大名啊――",
     "id": "B-0652"
   },
   {
@@ -8511,7 +8511,7 @@
     "source_text": "I will do so.",
     "jp_text": "そういたしましょう",
     "existing_zh": "就這麼搞巴。",
-    "zh_text": "就這麼搞巴。",
+    "zh_text": "就這麼搞吧。",
     "id": "B-0655"
   },
   {
@@ -8537,7 +8537,7 @@
     "source_text": "Let's get you back on your feet.",
     "jp_text": "回復いたしましょう",
     "existing_zh": "讓我們恢復巴。",
-    "zh_text": "讓我們恢復巴。",
+    "zh_text": "讓我們恢復吧。",
     "id": "B-0657"
   },
   {
@@ -8563,7 +8563,7 @@
     "source_text": "You think you're going to win?",
     "jp_text": "当たるとでも？",
     "existing_zh": "祢以爲能打中嘛？",
-    "zh_text": "祢以爲能打中嘛？",
+    "zh_text": "你以爲能打中嗎？",
     "id": "B-0659"
   },
   {
@@ -8654,7 +8654,7 @@
     "source_text": "Let's go find what you want, Arisen!",
     "jp_text": "覚者殿のお望みのものを\n探しにまいりましょう",
     "existing_zh": "讓我們去尋找覺者閣下想要的東西巴",
-    "zh_text": "讓我們去尋找覺者閣下想要的東西巴",
+    "zh_text": "讓我們去尋找覺者閣下想要的東西吧",
     "id": "B-0666"
   },
   {
@@ -8667,7 +8667,7 @@
     "source_text": "Of course, I will accompany you wherever you go.",
     "jp_text": "もちろん、どこまでもお伴しますよ",
     "existing_zh": "當然，我會一直陪伴祢的。",
-    "zh_text": "當然，我會一直陪伴祢的。",
+    "zh_text": "當然，我會一直陪伴你的。",
     "id": "B-0667"
   },
   {
@@ -8693,7 +8693,7 @@
     "source_text": "Dear Arisen, please rejoice my power for you is\nnow complete!",
     "jp_text": "覚者殿、お喜びください\nあなたのための私の力が、\n完全なものとなりました",
     "existing_zh": "覺者大人，請高興巴，我爲祢而存在的力量\n已經完全實現了。",
-    "zh_text": "覺者大人，請高興巴，我爲祢而存在的力量\n已經完全實現了。",
+    "zh_text": "覺者大人，請高興吧，我爲你而存在的力量\n已經完全實現了。",
     "id": "B-0669"
   },
   {
@@ -8706,7 +8706,7 @@
     "source_text": "Come on Master, let's go on an adventure My hands\nare full of power too!",
     "jp_text": "さあ覚者殿、冒険へ出ようではありませんか\nこの手にも力がみなぎっています",
     "existing_zh": "來吧，覺者閣下，讓我們一起去冒險巴，這\n隻手也充滿了力量。",
-    "zh_text": "來吧，覺者閣下，讓我們一起去冒險巴，這\n隻手也充滿了力量。",
+    "zh_text": "來吧，覺者閣下，讓我們一起去冒險吧，這\n隻手也充滿了力量。",
     "id": "B-0670"
   },
   {
@@ -8719,7 +8719,7 @@
     "source_text": "Is the enemy here?",
     "jp_text": "敵のお出ましですか",
     "existing_zh": "敵人出現了嘛？",
-    "zh_text": "敵人出現了嘛？",
+    "zh_text": "敵人出現了嗎？",
     "id": "B-0671"
   },
   {
@@ -8732,7 +8732,7 @@
     "source_text": "Oops, there's something here.",
     "jp_text": "おっと、何かいますね",
     "existing_zh": "阿呀，有什麼東西呢。",
-    "zh_text": "阿呀，有什麼東西呢。",
+    "zh_text": "啊呀，有什麼東西呢。",
     "id": "B-0672"
   },
   {
@@ -8771,7 +8771,7 @@
     "source_text": "It is a great pleasure to be with you.",
     "jp_text": "ご一緒できるとは無上の喜び――",
     "existing_zh": "能和祢在一起真是無上的喜悅――",
-    "zh_text": "能和祢在一起真是無上的喜悅――",
+    "zh_text": "能和你在一起真是無上的喜悅――",
     "id": "B-0675"
   },
   {
@@ -8784,7 +8784,7 @@
     "source_text": "To run or to stand? It's a real toss-up.",
     "jp_text": "逃げるか、立ち向かうか。実に悩ましい――",
     "existing_zh": "逃走還是正面對抗？真是令人煩惱阿――",
-    "zh_text": "逃走還是正面對抗？真是令人煩惱阿――",
+    "zh_text": "逃走還是正面對抗？真是令人煩惱啊――",
     "id": "B-0676"
   },
   {
@@ -8797,7 +8797,7 @@
     "source_text": "Thank you!",
     "jp_text": "あなたに感謝を！",
     "existing_zh": "感謝祢！",
-    "zh_text": "感謝祢！",
+    "zh_text": "感謝你！",
     "id": "B-0677"
   },
   {
@@ -8914,7 +8914,7 @@
     "source_text": "Oh, I have a feeling we are in for a great\nadventure!",
     "jp_text": "あぁ、素晴らしい冒険の予感がいたします",
     "existing_zh": "阿，我有一種美好冒險的預感。",
-    "zh_text": "阿，我有一種美好冒險的預感。",
+    "zh_text": "啊，我有一種美好冒險的預感。",
     "id": "B-0686"
   },
   {
@@ -8927,7 +8927,7 @@
     "source_text": "A beautiful celebration of victory, to you and\nthe dragon.",
     "jp_text": "勝利の美酒を、竜と貴方に",
     "existing_zh": "將勝利的美酒，獻給龍和祢",
-    "zh_text": "將勝利的美酒，獻給龍和祢",
+    "zh_text": "將勝利的美酒，獻給龍和你",
     "id": "B-0687"
   },
   {
@@ -9031,7 +9031,7 @@
     "source_text": "Come on! Take it.",
     "jp_text": "さぁ！　受けてみるがいい",
     "existing_zh": "來吧！接受挑戰巴",
-    "zh_text": "來吧！接受挑戰巴",
+    "zh_text": "來吧！接受挑戰吧",
     "id": "B-0695"
   },
   {
@@ -9057,7 +9057,7 @@
     "source_text": "Let us see you with flowers for your success!",
     "jp_text": "ご活躍に花を添えてご覧にいれましょう",
     "existing_zh": "讓我們爲祢的活躍表現錦上添花巴！",
-    "zh_text": "讓我們爲祢的活躍表現錦上添花巴！",
+    "zh_text": "讓我們爲你的活躍表現錦上添花吧！",
     "id": "B-0697"
   },
   {
@@ -9083,7 +9083,7 @@
     "source_text": "Let's make it easier to fight!",
     "jp_text": "戦いやすくいたしましょう！",
     "existing_zh": "讓我們好好戰鬥巴！",
-    "zh_text": "讓我們好好戰鬥巴！",
+    "zh_text": "讓我們好好戰鬥吧！",
     "id": "B-0699"
   },
   {
@@ -9135,7 +9135,7 @@
     "source_text": "Dance!",
     "jp_text": "踊りなさい！",
     "existing_zh": "跳舞巴！",
-    "zh_text": "跳舞巴！",
+    "zh_text": "跳舞吧！",
     "id": "B-0703"
   },
   {
@@ -9148,7 +9148,7 @@
     "source_text": "Let's let them fly high!",
     "jp_text": "高く飛ばして差し上げましょう！",
     "existing_zh": "讓我們一起飛得高高的巴！",
-    "zh_text": "讓我們一起飛得高高的巴！",
+    "zh_text": "讓我們一起飛得高高的吧！",
     "id": "B-0704"
   },
   {
@@ -9187,7 +9187,7 @@
     "source_text": "Oops, I can't do that.",
     "jp_text": "おっと、それはできませんね",
     "existing_zh": "阿呀，那可不行呢。",
-    "zh_text": "阿呀，那可不行呢。",
+    "zh_text": "啊呀，那可不行呢。",
     "id": "B-0707"
   },
   {
@@ -9213,7 +9213,7 @@
     "source_text": "Preparing for your next adventure?",
     "jp_text": "次なる冒険譚のご準備ですか？",
     "existing_zh": "祢是在爲下一個冒險故事做準備嘛？",
-    "zh_text": "祢是在爲下一個冒險故事做準備嘛？",
+    "zh_text": "你是在爲下一個冒險故事做準備嗎？",
     "id": "B-0709"
   },
   {
@@ -9226,7 +9226,7 @@
     "source_text": "Oh, Arisen, are we departing?",
     "jp_text": "おや、覚者殿、出発でしょうか？",
     "existing_zh": "阿呀，覺者閣下，要出發了嘛？",
-    "zh_text": "阿呀，覺者閣下，要出發了嘛？",
+    "zh_text": "啊呀，覺者閣下，要出發了嗎？",
     "id": "B-0710"
   },
   {
@@ -9239,7 +9239,7 @@
     "source_text": "Arisen, please let me know if you need anything.",
     "jp_text": "覚者殿、ご用があれば何なりと",
     "existing_zh": "覺者大人，如果祢有什麼需要，請儘管吩咐。\n",
-    "zh_text": "覺者大人，如果祢有什麼需要，請儘管吩咐。\n",
+    "zh_text": "覺者大人，如果你有什麼需要，請儘管吩咐。\n",
     "id": "B-0711"
   },
   {
@@ -9265,7 +9265,7 @@
     "source_text": "I'm sure you must be tired, so please take a good\nrest.",
     "jp_text": "疲れも溜まっているでしょう、ゆっくりとお休みなさいませ",
     "existing_zh": "疲勞也積累了巴，請慢慢休息。",
-    "zh_text": "疲勞也積累了巴，請慢慢休息。",
+    "zh_text": "疲勞也積累了吧，請慢慢休息。",
     "id": "B-0713"
   },
   {
@@ -9278,7 +9278,7 @@
     "source_text": "Sweet dreams, Master.",
     "jp_text": "良き夢を、覚者殿",
     "existing_zh": "祝祢做個好夢，覺者閣下",
-    "zh_text": "祝祢做個好夢，覺者閣下",
+    "zh_text": "祝你做個好夢，覺者閣下",
     "id": "B-0714"
   },
   {
@@ -9304,7 +9304,7 @@
     "source_text": "Hmm, rearranging the room, great taste.",
     "jp_text": "ううーん、模様替え、素晴らしいセンスですね",
     "existing_zh": "En..，改變風格，真是了不起的品味阿。",
-    "zh_text": "嗯，改變風格，真是了不起的品味阿。",
+    "zh_text": "嗯，改變風格，真是了不起的品味啊。",
     "id": "B-0716"
   },
   {
@@ -9343,7 +9343,7 @@
     "source_text": "Oh? Looks like someone's here.",
     "jp_text": "おや？　どなたかおいでのようですね",
     "existing_zh": "阿呀？好像有人來了呢。",
-    "zh_text": "阿呀？好像有人來了呢。",
+    "zh_text": "啊呀？好像有人來了呢。",
     "id": "B-0719"
   },
   {
@@ -9408,7 +9408,7 @@
     "source_text": "We will meet your expectations-- No, we promise\nto exceed them!",
     "jp_text": "ご期待に添う――\nいえ、それ以上の成果をお約束しましょう",
     "existing_zh": "符合祢的期望――不，我保證會取得更好的\n成果。",
-    "zh_text": "符合祢的期望――不，我保證會取得更好的\n成果。",
+    "zh_text": "符合你的期望――不，我保證會取得更好的\n成果。",
     "id": "B-0724"
   },
   {
@@ -9434,7 +9434,7 @@
     "source_text": "I see, I should be very active with this skill.",
     "jp_text": "なるほど、このスキルで大活躍すれば良いのですね",
     "existing_zh": "原來如此，只要用這個技能大展身手就行了\n阿。",
-    "zh_text": "原來如此，只要用這個技能大展身手就行了\n阿。",
+    "zh_text": "原來如此，只要用這個技能大展身手就行了\n啊。",
     "id": "B-0726"
   },
   {
@@ -9447,7 +9447,7 @@
     "source_text": "Rest is also a duty of a fighter.",
     "jp_text": "休息も戦う者の務め、いまは英気を養いましょう",
     "existing_zh": "休息也是戰士的職責，現在讓我們養精蓄鋭\n巴。",
-    "zh_text": "休息也是戰士的職責，現在讓我們養精蓄鋭\n巴。",
+    "zh_text": "休息也是戰士的職責，現在讓我們養精蓄鋭\n吧。",
     "id": "B-0727"
   },
   {
@@ -9460,7 +9460,7 @@
     "source_text": "Is it my turn? Which stage today?",
     "jp_text": "私の出番でしょうか？ 本日はどちらの舞台に？",
     "existing_zh": "輪到我出場了嘛？今天是在何舞臺上？",
-    "zh_text": "輪到我出場了嘛？今天是在何舞臺上？",
+    "zh_text": "輪到我出場了嗎？今天是在何舞臺上？",
     "id": "B-0728"
   },
   {
@@ -9486,7 +9486,7 @@
     "source_text": "Well, I guess that's to be expected.",
     "jp_text": "ふ、当然の結果でしょう",
     "existing_zh": "呵，這是理所當然的結果巴。",
-    "zh_text": "呵，這是理所當然的結果巴。",
+    "zh_text": "呵，這是理所當然的結果吧。",
     "id": "B-0730"
   },
   {
@@ -9499,7 +9499,7 @@
     "source_text": "What, are you asking about my beauty?",
     "jp_text": "えっ、私の美しさについてですか？",
     "existing_zh": "阿，是關於我的美貌嘛？",
-    "zh_text": "阿，是關於我的美貌嘛？",
+    "zh_text": "啊，是關於我的美貌嗎？",
     "id": "B-0731"
   },
   {
@@ -9512,7 +9512,7 @@
     "source_text": "All of my talents have always been for you.",
     "jp_text": "私の才能の全ては、いつも貴方様のために――",
     "existing_zh": "我所有的才能，一直都是爲了祢――",
-    "zh_text": "我所有的才能，一直都是爲了祢――",
+    "zh_text": "我所有的才能，一直都是爲了你――",
     "id": "B-0732"
   },
   {
@@ -9564,7 +9564,7 @@
     "source_text": "Arisen, today I will make a combat technique\nproposal",
     "jp_text": "覚者殿、今日は私から戦技のご提案を致しましょう",
     "existing_zh": "覺者大人，今天由我來提出戰技的建議巴。",
-    "zh_text": "覺者大人，今天由我來提出戰技的建議巴。",
+    "zh_text": "覺者大人，今天由我來提出戰技的建議吧。",
     "id": "B-0736"
   },
   {
@@ -9577,7 +9577,7 @@
     "source_text": "Dear Arisen, my communication skills have\nimproved thanks to my service to you!",
     "jp_text": "覚者殿、貴方様にお仕えしてきたおかげで\n私の意思疎通力が上がりました！",
     "existing_zh": "覺者大人，多虧了一直侍奉祢，我的意念溝\n通能力提昇了！",
-    "zh_text": "覺者大人，多虧了一直侍奉祢，我的意念溝\n通能力提昇了！",
+    "zh_text": "覺者大人，多虧了一直侍奉你，我的意念溝\n通能力提昇了！",
     "id": "B-0737"
   },
   {
@@ -9603,7 +9603,7 @@
     "source_text": "You have acquired a new family property! This is\nworthy of the honor of the Master of the Arisen!",
     "jp_text": "新しい家財を入手されたのですね！\nこれぞ覚者殿の誉にふさわしい！",
     "existing_zh": "祢獲得了新的家産阿！\n這才配得上覺者閣\n下的榮譽！",
-    "zh_text": "祢獲得了新的家産阿！\n這才配得上覺者閣\n下的榮譽！",
+    "zh_text": "你獲得了新的家産啊！\n這才配得上覺者閣\n下的榮譽！",
     "id": "B-0739"
   },
   {
@@ -9616,7 +9616,7 @@
     "source_text": "Your return will finally make me feel at home.",
     "jp_text": "貴方様のお戻りで、やっと人心地着くというもの",
     "existing_zh": "祢的歸來，終於讓我感到安心了。",
-    "zh_text": "祢的歸來，終於讓我感到安心了。",
+    "zh_text": "你的歸來，終於讓我感到安心了。",
     "id": "B-0740"
   },
   {
@@ -9642,7 +9642,7 @@
     "source_text": "Glad to see you back safe and sound!",
     "jp_text": "無事のご帰還、何よりです",
     "existing_zh": "祢平安歸來，真是太好了。",
-    "zh_text": "祢平安歸來，真是太好了。",
+    "zh_text": "你平安歸來，真是太好了。",
     "id": "B-0742"
   },
   {
@@ -9655,7 +9655,7 @@
     "source_text": "I've been eagerly waiting for your return!",
     "jp_text": "お戻りになるのを、今か今かとお待ちしていたのです！",
     "existing_zh": "我一直在焦急地等待祢的歸來！",
-    "zh_text": "我一直在焦急地等待祢的歸來！",
+    "zh_text": "我一直在焦急地等待你的歸來！",
     "id": "B-0743"
   },
   {
@@ -9694,7 +9694,7 @@
     "source_text": "Well, let's take a short break.",
     "jp_text": "ふぅ、小休憩といたしましょう",
     "existing_zh": "呼，稍微休息一下巴。",
-    "zh_text": "呼，稍微休息一下巴。",
+    "zh_text": "呼，稍微休息一下吧。",
     "id": "B-0746"
   },
   {
@@ -9707,7 +9707,7 @@
     "source_text": "This place is a veritable oasis.",
     "jp_text": "ここは正にオアシス、といったところですね",
     "existing_zh": "這裏簡直就是緑洲阿。",
-    "zh_text": "這裏簡直就是緑洲阿。",
+    "zh_text": "這裏簡直就是緑洲啊。",
     "id": "B-0747"
   },
   {
@@ -9720,7 +9720,7 @@
     "source_text": "Have you checked the Quest Board? This is your\nchance to make a name for yourself.",
     "jp_text": "クエストボードの確認はしましたか？\n貴方様の名を上げるチャンスです",
     "existing_zh": "祢確認過任務面板了嘛？\n這是提及祢名字\n的機會。",
-    "zh_text": "祢確認過任務面板了嘛？\n這是提及祢名字\n的機會。",
+    "zh_text": "你確認過任務面板了嗎？\n這是提及你名字\n的機會。",
     "id": "B-0748"
   },
   {
@@ -9733,7 +9733,7 @@
     "source_text": "Oops, let me come over to you.",
     "jp_text": "おっと、そちらに伺いましょう",
     "existing_zh": "哦，我們去那邊看看巴。",
-    "zh_text": "哦，我們去那邊看看巴。",
+    "zh_text": "哦，我們去那邊看看吧。",
     "id": "B-0749"
   },
   {
@@ -9798,7 +9798,7 @@
     "source_text": "You are angry. It is unseemly.",
     "jp_text": "怒っていますね、見苦しいことです",
     "existing_zh": "祢生氣了巴，真是難看。",
-    "zh_text": "祢生氣了巴，真是難看。",
+    "zh_text": "你生氣了吧，真是難看。",
     "id": "B-0754"
   },
   {
@@ -9811,7 +9811,7 @@
     "source_text": "You are very excited, my dear sir.",
     "jp_text": "ずいぶんと興奮していますね、ご注意を覚者殿",
     "existing_zh": "祢看起來相當興奮呢，請注意，覺者閣下。",
-    "zh_text": "祢看起來相當興奮呢，請注意，覺者閣下。",
+    "zh_text": "你看起來相當興奮呢，請注意，覺者閣下。",
     "id": "B-0755"
   },
   {
@@ -9824,7 +9824,7 @@
     "source_text": "Oh, where's that swagger you had earlier?",
     "jp_text": "おや、先ほどの威勢はどこへやら",
     "existing_zh": "阿呀，剛才的氣勢何去了？",
-    "zh_text": "阿呀，剛才的氣勢何去了？",
+    "zh_text": "啊呀，剛才的氣勢何去了？",
     "id": "B-0756"
   },
   {
@@ -9837,7 +9837,7 @@
     "source_text": "Are you down already? Now let's move on to the\nattack!",
     "jp_text": "もうダウンですか？ さあ攻撃に移りましょう！",
     "existing_zh": "已經倒下了嘛？那麼，讓我們乘勝追擊吧！",
-    "zh_text": "已經倒下了嘛？那麼，讓我們乘勝追擊吧！",
+    "zh_text": "已經倒下了嗎？那麼，讓我們乘勝追擊吧！",
     "id": "B-0757"
   },
   {
@@ -9850,7 +9850,7 @@
     "source_text": "It can't be helped, let's shake them up!",
     "jp_text": "しょうがない、揺さぶって差し上げましょう！",
     "existing_zh": "沒法子，就讓我來搖晃祢巴！",
-    "zh_text": "沒法子，就讓我來搖晃祢巴！",
+    "zh_text": "沒法子，就讓我來搖晃你吧！",
     "id": "B-0758"
   },
   {
@@ -9863,7 +9863,7 @@
     "source_text": "Weaknesses, you think I can't see them?",
     "jp_text": "弱点、見抜けないとでも？",
     "existing_zh": "難道祢看不穿弱點嘛？",
-    "zh_text": "難道祢看不穿弱點嘛？",
+    "zh_text": "難道你看不穿弱點嗎？",
     "id": "B-0759"
   },
   {
@@ -9876,7 +9876,7 @@
     "source_text": "Can you stand to be hit on your weak points?",
     "jp_text": "弱点を叩かれても我慢できるかな？",
     "existing_zh": "我能忍受弱點被攻撃嘛？",
-    "zh_text": "我能忍受弱點被攻撃嘛？",
+    "zh_text": "我能忍受弱點被攻撃嗎？",
     "id": "B-0760"
   },
   {
@@ -9889,7 +9889,7 @@
     "source_text": "Let me assist you, with this technique!",
     "jp_text": "私が支援しましょう、この技で！",
     "existing_zh": "我來支援祢巴，用這個技能！",
-    "zh_text": "我來支援祢巴，用這個技能！",
+    "zh_text": "我來支援你吧，用這個技能！",
     "id": "B-0761"
   },
   {
@@ -9902,7 +9902,7 @@
     "source_text": "Let's change the enemy's state, with this\ntechnique!",
     "jp_text": "敵の状態を変えてやりましょう、この技で！",
     "existing_zh": "用這招改變敵人的状態巴！",
-    "zh_text": "用這招改變敵人的状態巴！",
+    "zh_text": "用這招改變敵人的状態吧！",
     "id": "B-0762"
   },
   {
@@ -9941,7 +9941,7 @@
     "source_text": "Ah, a failure. It's so frustrating...",
     "jp_text": "あ～、失敗かぁ。悔しいなぁ――",
     "existing_zh": "阿，失敗了阿。真不甘心阿――",
-    "zh_text": "阿，失敗了阿。真不甘心阿――",
+    "zh_text": "啊，失敗了啊。真不甘心啊――",
     "id": "B-0765"
   },
   {
@@ -10006,7 +10006,7 @@
     "source_text": "<COL B6FF01>《Special Skill》This battle - let's\nend this one!</COL>",
     "jp_text": "<COL B6FF01>《特技》この戦い――これで終わらせよう！</COL>",
     "existing_zh": "<COL B6FF01>《特技》這場戰鬥――讓我們就此結束巴！</COL>",
-    "zh_text": "<COL B6FF01>《特技》這場戰鬥――讓我們就此結束巴！</COL>",
+    "zh_text": "<COL B6FF01>《特技》這場戰鬥――讓我們就此結束吧！</COL>",
     "id": "B-0770"
   },
   {
@@ -10032,7 +10032,7 @@
     "source_text": "<COL B6FF01>《Harden》I'm sorry, but I'm going to\nhave to hurt you!</COL>",
     "jp_text": "<COL B6FF01>《剛化》悪いけど、痛い目みて貰うよ！</COL>",
     "existing_zh": "<COL B6FF01>《剛化》不好意思，我要讓祢看看我的強大！</COL>",
-    "zh_text": "<COL B6FF01>《剛化》不好意思，我要讓祢看看我的強大！</COL>",
+    "zh_text": "<COL B6FF01>《剛化》不好意思，我要讓你看看我的強大！</COL>",
     "id": "B-0772"
   },
   {
@@ -10058,7 +10058,7 @@
     "source_text": "<COL B6FF01>《Heavy》I will make them fall down\nnow, Master!</COL>",
     "jp_text": "<COL B6FF01>《重化》覚者さま、いま倒れさせますから！</COL>",
     "existing_zh": "<COL B6FF01>《重化》覺者大人，我現在就讓祢倒下！</COL>",
-    "zh_text": "<COL B6FF01>《重化》覺者大人，我現在就讓祢倒下！</COL>",
+    "zh_text": "<COL B6FF01>《重化》覺者大人，我現在就讓你倒下！</COL>",
     "id": "B-0774"
   },
   {
@@ -10123,7 +10123,7 @@
     "source_text": "<COL B6FF01>《Weaken》I'd love to see that guy\nweakened!</COL>",
     "jp_text": "<COL B6FF01>《柔化》あいつが弱ったところ、\n見てみたいですよね！</COL>",
     "existing_zh": "<COL B6FF01>《柔化》真想看看那家夥軟弱的樣子阿！</COL>",
-    "zh_text": "<COL B6FF01>《柔化》真想看看那家夥軟弱的樣子阿！</COL>",
+    "zh_text": "<COL B6FF01>《柔化》真想看看那家夥軟弱的樣子啊！</COL>",
     "id": "B-0779"
   },
   {
@@ -10136,7 +10136,7 @@
     "source_text": "<COL B6FF01>《Weaken》First to weaken it!</COL>",
     "jp_text": "<COL B6FF01>《柔化》まずは弱らせてみましょう！</COL>",
     "existing_zh": "<COL B6FF01>《軟化》首先試着弱化一下巴！</COL>",
-    "zh_text": "<COL B6FF01>《軟化》首先試着弱化一下巴！</COL>",
+    "zh_text": "<COL B6FF01>《軟化》首先試着弱化一下吧！</COL>",
     "id": "B-0780"
   },
   {
@@ -10162,7 +10162,7 @@
     "source_text": "<COL B6FF01>《Concentration》With this magic, I'm\ngoing to say goodbye!</COL>",
     "jp_text": "<COL B6FF01>《集中》この魔法でお別れだよ！</COL>",
     "existing_zh": "<COL B6FF01>《集中》,用這個魔法告別巴！</COL>",
-    "zh_text": "<COL B6FF01>《集中》,用這個魔法告別巴！</COL>",
+    "zh_text": "<COL B6FF01>《集中》,用這個魔法告別吧！</COL>",
     "id": "B-0782"
   },
   {
@@ -10227,7 +10227,7 @@
     "source_text": "Ah! I suddenly feel stronger now!",
     "jp_text": "あ！　なんだか今、強くなりました！",
     "existing_zh": "阿！總覺得現在變強了！",
-    "zh_text": "阿！總覺得現在變強了！",
+    "zh_text": "啊！總覺得現在變強了！",
     "id": "B-0787"
   },
   {
@@ -10266,7 +10266,7 @@
     "source_text": "<COL B6FF01>《Resurrection》Revive, Ser Arisen!\nI'll save you! Come on!</COL>",
     "jp_text": "<COL B6FF01>《蘇生》覚者さま！　僕が助けます！　さあ！</COL>",
     "existing_zh": "<COL B6FF01>《蘇生》覺者阿！我來救祢！來吧！</COL>",
-    "zh_text": "<COL B6FF01>《蘇生》覺者阿！我來救祢！來吧！</COL>",
+    "zh_text": "<COL B6FF01>《蘇生》覺者啊！我來救你！來吧！</COL>",
     "id": "B-0790"
   },
   {
@@ -10318,7 +10318,7 @@
     "source_text": "Ah, Master Arisen! There's your training enemy\nright there!",
     "jp_text": "あっ、覚者さま！　\nそこに修練敵がいますよ！",
     "existing_zh": "阿，覺者大人！那邊有修練敵人哦！",
-    "zh_text": "阿，覺者大人！那邊有修練敵人哦！",
+    "zh_text": "啊，覺者大人！那邊有修練敵人哦！",
     "id": "B-0794"
   },
   {
@@ -10331,7 +10331,7 @@
     "source_text": "Dear Arisen, you have achieved your job training!\nYay!",
     "jp_text": "覚者さま、ジョブ修練達成ですね！　\nやったぁ！",
     "existing_zh": "覺者大人，祢完成了職業修煉呢！太好了！",
-    "zh_text": "覺者大人，祢完成了職業修煉呢！太好了！",
+    "zh_text": "覺者大人，你完成了職業修煉呢！太好了！",
     "id": "B-0795"
   },
   {
@@ -10370,7 +10370,7 @@
     "source_text": "I will become stronger than you and I will\nprotect you!",
     "jp_text": "覚者さまより強くなって、きっと守りますから！",
     "existing_zh": "我一定會變得比覺者大人更強，一定會保護\n祢的！",
-    "zh_text": "我一定會變得比覺者大人更強，一定會保護\n祢的！",
+    "zh_text": "我一定會變得比覺者大人更強，一定會保護\n你的！",
     "id": "B-0798"
   },
   {
@@ -10396,7 +10396,7 @@
     "source_text": "Hmmm... something is fishy about this place...",
     "jp_text": "うーん、ここって何だかアヤシイなぁ～",
     "existing_zh": "嗯..――這裏感覺有點不太妙阿――",
-    "zh_text": "嗯..――這裏感覺有點不太妙阿――",
+    "zh_text": "嗯..――這裏感覺有點不太妙啊――",
     "id": "B-0800"
   },
   {
@@ -10409,7 +10409,7 @@
     "source_text": "Ah, this guy is a rare one!",
     "jp_text": "あっ、こいつ珍しいやつだ！",
     "existing_zh": "阿，這家夥真是稀奇！",
-    "zh_text": "阿，這家夥真是稀奇！",
+    "zh_text": "啊，這家夥真是稀奇！",
     "id": "B-0801"
   },
   {
@@ -10422,7 +10422,7 @@
     "source_text": "Hey Arisen! This is a rare enemy!",
     "jp_text": "ねぇ覚者さま！　\nこれって珍しい敵ですよ！",
     "existing_zh": "覺者大人！這可是稀有的敵人阿！",
-    "zh_text": "覺者大人！這可是稀有的敵人阿！",
+    "zh_text": "覺者大人！這可是稀有的敵人啊！",
     "id": "B-0802"
   },
   {
@@ -10448,7 +10448,7 @@
     "source_text": "I would like to learn more about you, , in\ntactical training!",
     "jp_text": "戦術育成でもっと覚者さまのこと、\n教えてほしいです！",
     "existing_zh": "希望祢能在戰術培訓中多教教覺者大人！",
-    "zh_text": "希望祢能在戰術培訓中多教教覺者大人！",
+    "zh_text": "希望你能在戰術培訓中多教教覺者大人！",
     "id": "B-0804"
   },
   {
@@ -10461,7 +10461,7 @@
     "source_text": "You are good friends with my mentor, aren't you?",
     "jp_text": "ぼくの覚者さまと仲、いいんですよね！",
     "existing_zh": "和我的覺者大人關係真好阿！",
-    "zh_text": "和我的覺者大人關係真好阿！",
+    "zh_text": "和我的覺者大人關係真好啊！",
     "id": "B-0805"
   },
   {
@@ -10474,7 +10474,7 @@
     "source_text": "Your friend, Arisen-- I'm glad you came!",
     "jp_text": "お友達の覚者さま――\n来てくださって嬉しいです！",
     "existing_zh": "朋友的覺者大人――很高興祢能來！",
-    "zh_text": "朋友的覺者大人――很高興祢能來！",
+    "zh_text": "朋友的覺者大人――很高興你能來！",
     "id": "B-0806"
   },
   {
@@ -10513,7 +10513,7 @@
     "source_text": "Where are we going? I'm looking forward to it.",
     "jp_text": "行き先はどこなんですか？　楽しみだな",
     "existing_zh": "目的地是何處呢？真讓人期待阿。",
-    "zh_text": "目的地是何處呢？真讓人期待阿。",
+    "zh_text": "目的地是何處呢？真讓人期待啊。",
     "id": "B-0809"
   },
   {
@@ -10591,7 +10591,7 @@
     "source_text": "Lightning is going to work!",
     "jp_text": "雷が効きそうですよ！",
     "existing_zh": "雷似乎有效阿！",
-    "zh_text": "雷似乎有效阿！",
+    "zh_text": "雷似乎有效啊！",
     "id": "B-0815"
   },
   {
@@ -10630,7 +10630,7 @@
     "source_text": "Let's find something good and go home!",
     "jp_text": "いいもの見つけて帰りましょうね！",
     "existing_zh": "我們找到好東西就回去巴！",
-    "zh_text": "我們找到好東西就回去巴！",
+    "zh_text": "我們找到好東西就回去吧！",
     "id": "B-0818"
   },
   {
@@ -10643,7 +10643,7 @@
     "source_text": "What a strange island!",
     "jp_text": "何ていうか、変わった島だなぁ",
     "existing_zh": "怎麼説呢，真是個奇怪的島阿。",
-    "zh_text": "怎麼説呢，真是個奇怪的島阿。",
+    "zh_text": "怎麼説呢，真是個奇怪的島啊。",
     "id": "B-0819"
   },
   {
@@ -10669,7 +10669,7 @@
     "source_text": "Dear Learner, I want to help you more and more.\nSo I have one request!",
     "jp_text": "覚者様、ボク、\nもっともっとお役に立ちたいんです\nだからひとつお願いがあります！　",
     "existing_zh": "覺者大人，我想要更多更多地幇助祢，所以\n我有一個請求！",
-    "zh_text": "覺者大人，我想要更多更多地幇助祢，所以\n我有一個請求！",
+    "zh_text": "覺者大人，我想要更多更多地幇助你，所以\n我有一個請求！",
     "id": "B-0821"
   },
   {
@@ -10682,7 +10682,7 @@
     "source_text": "Thank you very much, Arisen! We'll help you with\nthe power we've got!",
     "jp_text": "覚者さま、ありがとうございました！\n手に入れた力で\nとことんお助けしますからね！",
     "existing_zh": "覺者大人，非常感謝祢！\n我一定會用我所\n獲得的力量幇助祢的！",
-    "zh_text": "覺者大人，非常感謝祢！\n我一定會用我所\n獲得的力量幇助祢的！",
+    "zh_text": "覺者大人，非常感謝你！\n我一定會用我所\n獲得的力量幇助你的！",
     "id": "B-0822"
   },
   {
@@ -10695,7 +10695,7 @@
     "source_text": "Won't you go on an adventure with me, Master?\nI'll be most useful to you!",
     "jp_text": "冒険に行きませんか、覚者さま？\nぼくがいっちばん役に立ってみせますよ！",
     "existing_zh": "覺者大人，要去冒險嘛？\n我一定會幇上最\n大的忙！",
-    "zh_text": "覺者大人，要去冒險嘛？\n我一定會幇上最\n大的忙！",
+    "zh_text": "覺者大人，要去冒險嗎？\n我一定會幇上最\n大的忙！",
     "id": "B-0823"
   },
   {
@@ -10708,7 +10708,7 @@
     "source_text": "Ah! Look, it's the enemy!",
     "jp_text": "あっ！！　ほら、敵ですよ！",
     "existing_zh": "阿！！祢看，是敵人哦！",
-    "zh_text": "阿！！祢看，是敵人哦！",
+    "zh_text": "啊！！你看，是敵人哦！",
     "id": "B-0824"
   },
   {
@@ -10747,7 +10747,7 @@
     "source_text": "Wow! That looks so strong!",
     "jp_text": "わ！　あれ、すごく強そうですよ！？",
     "existing_zh": "哇！那個，看起來好強阿！？",
-    "zh_text": "哇！那個，看起來好強阿！？",
+    "zh_text": "哇！那個，看起來好強啊！？",
     "id": "B-0827"
   },
   {
@@ -10760,7 +10760,7 @@
     "source_text": "I'm looking forward to our adventure together!\nI'm so excited!",
     "jp_text": "一緒に冒険、楽しみです！　わくわくするなぁ",
     "existing_zh": "期待一起的冒險！真讓人興奮阿。",
-    "zh_text": "期待一起的冒險！真讓人興奮阿。",
+    "zh_text": "期待一起的冒險！真讓人興奮啊。",
     "id": "B-0828"
   },
   {
@@ -10773,7 +10773,7 @@
     "source_text": "Oh, Arisen, are you going to fight with that\nthing?",
     "jp_text": "覚者さま、あ、あんなのと戦うんですか？",
     "existing_zh": "覺者大人，祢、祢要和那種東西戰鬥嘛？",
-    "zh_text": "覺者大人，祢、祢要和那種東西戰鬥嘛？",
+    "zh_text": "覺者大人，你、你要和那種東西戰鬥嗎？",
     "id": "B-0829"
   },
   {
@@ -10851,7 +10851,7 @@
     "source_text": "Okay, I'll take care of it!",
     "jp_text": "よぉし、ぼくがやっつけます！",
     "existing_zh": "好吧，我來收拾祢！",
-    "zh_text": "好吧，我來收拾祢！",
+    "zh_text": "好吧，我來收拾你！",
     "id": "B-0835"
   },
   {
@@ -10864,7 +10864,7 @@
     "source_text": "Ah, the enemy is here!",
     "jp_text": "ああっ、敵が来ました！",
     "existing_zh": "阿，敵人來了！",
-    "zh_text": "阿，敵人來了！",
+    "zh_text": "啊，敵人來了！",
     "id": "B-0836"
   },
   {
@@ -10877,7 +10877,7 @@
     "source_text": "It was an easy win!",
     "jp_text": "楽勝でしたね！",
     "existing_zh": "真是輕鬆獲勝阿！",
-    "zh_text": "真是輕鬆獲勝阿！",
+    "zh_text": "真是輕鬆獲勝啊！",
     "id": "B-0837"
   },
   {
@@ -10890,7 +10890,7 @@
     "source_text": "It wasn't as strong as I thought it would be.",
     "jp_text": "思ったほど強くなかったなぁ",
     "existing_zh": "沒有想象中那麼強阿。",
-    "zh_text": "沒有想象中那麼強阿。",
+    "zh_text": "沒有想象中那麼強啊。",
     "id": "B-0838"
   },
   {
@@ -10903,7 +10903,7 @@
     "source_text": "Wow, you seem strong! Nice to meet you!",
     "jp_text": "わぁ、強そうですね！　よろしくお願いします！",
     "existing_zh": "哇，看起來好強阿！請多多指教！",
-    "zh_text": "哇，看起來好強阿！請多多指教！",
+    "zh_text": "哇，看起來好強啊！請多多指教！",
     "id": "B-0839"
   },
   {
@@ -10929,7 +10929,7 @@
     "source_text": "Now! Voila!",
     "jp_text": "今です！　ほらっ！！",
     "existing_zh": "就是現在！祢看！！",
-    "zh_text": "就是現在！祢看！！",
+    "zh_text": "就是現在！你看！！",
     "id": "B-0841"
   },
   {
@@ -10994,7 +10994,7 @@
     "source_text": "Oh, no--I'm gonna collapse--",
     "jp_text": "ああ、だめ――倒れそう――",
     "existing_zh": "阿，不行了――好像要倒下了――",
-    "zh_text": "阿，不行了――好像要倒下了――",
+    "zh_text": "啊，不行了――好像要倒下了――",
     "id": "B-0846"
   },
   {
@@ -11033,7 +11033,7 @@
     "source_text": "Ah! I'll fix it right away!",
     "jp_text": "あっ！　すぐに治します！",
     "existing_zh": "阿！我馬上就治好！",
-    "zh_text": "阿！我馬上就治好！",
+    "zh_text": "啊！我馬上就治好！",
     "id": "B-0849"
   },
   {
@@ -11072,7 +11072,7 @@
     "source_text": "I will assist you!",
     "jp_text": "支援しますね！",
     "existing_zh": "我會支援祢的！",
-    "zh_text": "我會支援祢的！",
+    "zh_text": "我會支援你的！",
     "id": "B-0852"
   },
   {
@@ -11111,7 +11111,7 @@
     "source_text": "Eiyaa! Take that!",
     "jp_text": "えいやーっ、とう！",
     "existing_zh": "阿呀，救命阿！",
-    "zh_text": "阿呀，救命阿！",
+    "zh_text": "啊呀，救命啊！",
     "id": "B-0855"
   },
   {
@@ -11124,7 +11124,7 @@
     "source_text": "This is going to hurt!",
     "jp_text": "これは痛いぞ！！",
     "existing_zh": "這可真疼阿！！",
-    "zh_text": "這可真疼阿！！",
+    "zh_text": "這可真疼啊！！",
     "id": "B-0856"
   },
   {
@@ -11176,7 +11176,7 @@
     "source_text": "What?! I can't do it for a minute!",
     "jp_text": "えぇ！？　ちょっと無理です！",
     "existing_zh": "納呢！？有點不行阿！",
-    "zh_text": "納呢！？有點不行阿！",
+    "zh_text": "納呢！？有點不行啊！",
     "id": "B-0860"
   },
   {
@@ -11189,7 +11189,7 @@
     "source_text": "Don't worry! I will protect you!",
     "jp_text": "安心してください！　ぼくが守りますから！",
     "existing_zh": "請放心！我會保護祢的！",
-    "zh_text": "請放心！我會保護祢的！",
+    "zh_text": "請放心！我會保護你的！",
     "id": "B-0861"
   },
   {
@@ -11202,7 +11202,7 @@
     "source_text": "Arisen, what are you doing?",
     "jp_text": "覚者さま、何してるんですか？",
     "existing_zh": "覺者大人，祢在做什麼呢？",
-    "zh_text": "覺者大人，祢在做什麼呢？",
+    "zh_text": "覺者大人，你在做什麼呢？",
     "id": "B-0862"
   },
   {
@@ -11215,7 +11215,7 @@
     "source_text": "Oh, are you ready to go out already?",
     "jp_text": "あっ、もうお出かけの準備ですか？",
     "existing_zh": "阿，祢已經準備出門了嘛？",
-    "zh_text": "阿，祢已經準備出門了嘛？",
+    "zh_text": "啊，你已經準備出門了嗎？",
     "id": "B-0863"
   },
   {
@@ -11228,7 +11228,7 @@
     "source_text": "If you're tired, let's take a rest, Ser Arisen?",
     "jp_text": "もしお疲れなら休んでいきましょう、覚者さま？",
     "existing_zh": "覺者大人，如果祢累了的話，我們就休息一\n下巴？",
-    "zh_text": "覺者大人，如果祢累了的話，我們就休息一\n下巴？",
+    "zh_text": "覺者大人，如果你累了的話，我們就休息一\n下吧？",
     "id": "B-0864"
   },
   {
@@ -11254,7 +11254,7 @@
     "source_text": "Good night. Here's a spell that will help you\nhave good dreams--",
     "jp_text": "おやすみなさい\nこれ、いい夢を見られるおまじないです――",
     "existing_zh": "晩安，這是一個能讓祢做好夢的咒語――",
-    "zh_text": "晩安，這是一個能讓祢做好夢的咒語――",
+    "zh_text": "晩安，這是一個能讓你做好夢的咒語――",
     "id": "B-0866"
   },
   {
@@ -11267,7 +11267,7 @@
     "source_text": "Sleep well and let's go on another adventure!",
     "jp_text": "ゆっくり寝て、また冒険に行きましょうね",
     "existing_zh": "好好睡一覺，再去冒險巴。",
-    "zh_text": "好好睡一覺，再去冒險巴。",
+    "zh_text": "好好睡一覺，再去冒險吧。",
     "id": "B-0867"
   },
   {
@@ -11332,7 +11332,7 @@
     "source_text": "Ah! Master Arisen, someone's here?",
     "jp_text": "あ！　覚者さま、誰か来ましたよ？",
     "existing_zh": "阿！覺者大人，有人來了哦？",
-    "zh_text": "阿！覺者大人，有人來了哦？",
+    "zh_text": "啊！覺者大人，有人來了哦？",
     "id": "B-0872"
   },
   {
@@ -11358,7 +11358,7 @@
     "source_text": "There's something in the garden! Hehe, how cute~!",
     "jp_text": "庭に何かいますよ！\nふふ、可愛いな～！",
     "existing_zh": "院子裏有什麼東西哦！\n呵呵，真可愛阿！",
-    "zh_text": "院子裏有什麼東西哦！\n呵呵，真可愛阿！",
+    "zh_text": "院子裏有什麼東西哦！\n呵呵，真可愛啊！",
     "id": "B-0874"
   },
   {
@@ -11371,7 +11371,7 @@
     "source_text": "Like this? I think I may have put too much in.",
     "jp_text": "こうかな？　あっ――入れ過ぎたかも――",
     "existing_zh": "是這樣嘛？阿――可能放得太多了――",
-    "zh_text": "是這樣嘛？阿――可能放得太多了――",
+    "zh_text": "是這樣嗎？啊――可能放得太多了――",
     "id": "B-0875"
   },
   {
@@ -11423,7 +11423,7 @@
     "source_text": "I guess I'll have to get the hang of this skill!",
     "jp_text": "このスキル、コツが要りそうだな～",
     "existing_zh": "這個技能看來需要一些竅門阿――",
-    "zh_text": "這個技能看來需要一些竅門阿――",
+    "zh_text": "這個技能看來需要一些竅門啊――",
     "id": "B-0879"
   },
   {
@@ -11436,7 +11436,7 @@
     "source_text": "Hey, Master Arisen, let's take it easy once in a\nwhile!",
     "jp_text": "ねぇ覚者さま、たまにはの～んびりしましょう",
     "existing_zh": "覺者大人，我們偶爾也放鬆一下巴。",
-    "zh_text": "覺者大人，我們偶爾也放鬆一下巴。",
+    "zh_text": "覺者大人，我們偶爾也放鬆一下吧。",
     "id": "B-0880"
   },
   {
@@ -11449,7 +11449,7 @@
     "source_text": "Hmm? Are you going somewhere?",
     "jp_text": "ん？ どっか行くんですか？",
     "existing_zh": "En..？祢要去何處嘛？",
-    "zh_text": "嗯？祢要去何處嘛？",
+    "zh_text": "嗯？你要去何處嗎？",
     "id": "B-0881"
   },
   {
@@ -11540,7 +11540,7 @@
     "source_text": "Oh, by the way, I got complimented on this outfit\nby another Arisen! Heh heh.",
     "jp_text": "あっ、そういえば、別の覚者さまにこの服を褒められちゃいました！　へへ",
     "existing_zh": "阿，説起來，其他覺者還稱讚了這件衣服\n呢！嘿嘿",
-    "zh_text": "阿，説起來，其他覺者還稱讚了這件衣服\n呢！嘿嘿",
+    "zh_text": "啊，説起來，其他覺者還稱讚了這件衣服\n呢！嘿嘿",
     "id": "B-0888"
   },
   {
@@ -11592,7 +11592,7 @@
     "source_text": "So you got a new family property! That's great,\namazing! It's going to be comfortable!",
     "jp_text": "新しい家財を手に入れたんですね！\nすごいすごい！　快適になりますね！",
     "existing_zh": "獲得了新的家産阿！\n太強大了太強大了！\n變得舒適了呢！",
-    "zh_text": "獲得了新的家産阿！\n太強大了太強大了！\n變得舒適了呢！",
+    "zh_text": "獲得了新的家産啊！\n太強大了太強大了！\n變得舒適了呢！",
     "id": "B-0892"
   },
   {
@@ -11644,7 +11644,7 @@
     "source_text": "I was so worried when you didn't come back.",
     "jp_text": "帰ってきてくださらなくて、ぼくずっと心配してたんです",
     "existing_zh": "祢一直沒有回來，我一直很擔心。",
-    "zh_text": "祢一直沒有回來，我一直很擔心。",
+    "zh_text": "你一直沒有回來，我一直很擔心。",
     "id": "B-0896"
   },
   {
@@ -11683,7 +11683,7 @@
     "source_text": "Arisen, let's take a break if you're tired",
     "jp_text": "覚者さま、疲れてたら一休みしていきましょう",
     "existing_zh": "覺者大人，如果祢累了的話，我們就休息一\n下巴。",
-    "zh_text": "覺者大人，如果祢累了的話，我們就休息一\n下巴。",
+    "zh_text": "覺者大人，如果你累了的話，我們就休息一\n下吧。",
     "id": "B-0899"
   },
   {
@@ -11709,7 +11709,7 @@
     "source_text": "Let's replenish the supplies and take a break!",
     "jp_text": "道具の補充とか、休憩とかしましょう！",
     "existing_zh": "我們來補充一下道具，或者休息一下巴！",
-    "zh_text": "我們來補充一下道具，或者休息一下巴！",
+    "zh_text": "我們來補充一下道具，或者休息一下吧！",
     "id": "B-0901"
   },
   {
@@ -11722,7 +11722,7 @@
     "source_text": "Ah, Arisen! I'm coming!",
     "jp_text": "あっ、覚者さま！　いま行きます！",
     "existing_zh": "阿，覺者大人！我這就去！",
-    "zh_text": "阿，覺者大人！我這就去！",
+    "zh_text": "啊，覺者大人！我這就去！",
     "id": "B-0902"
   },
   {
@@ -11787,7 +11787,7 @@
     "source_text": "Wow, he's angry! I have to be careful!",
     "jp_text": "うわっと、怒ってますよ！　気を付けなきゃ！",
     "existing_zh": "哇，他生氣了！要小心阿！",
-    "zh_text": "哇，他生氣了！要小心阿！",
+    "zh_text": "哇，他生氣了！要小心啊！",
     "id": "B-0907"
   },
   {
@@ -11865,7 +11865,7 @@
     "source_text": "I'll attack the weak point! This must be the spot\nit hates!",
     "jp_text": "弱点を攻撃します！　ここが嫌いなんだろっ！",
     "existing_zh": "我要攻撃祢的弱點！祢不是討厭這裏嘛！",
-    "zh_text": "我要攻撃祢的弱點！祢不是討厭這裏嘛！",
+    "zh_text": "我要攻撃你的弱點！你不是討厭這裏嘛！",
     "id": "B-0913"
   },
   {
@@ -11878,7 +11878,7 @@
     "source_text": "Ser Arisen, I will support you with this war\ntechnique!",
     "jp_text": "覚者さま――、この戦技で支援します！",
     "existing_zh": "覺者大人――我用這個戰技支援祢！",
-    "zh_text": "覺者大人――我用這個戰技支援祢！",
+    "zh_text": "覺者大人――我用這個戰技支援你！",
     "id": "B-0914"
   },
   {
@@ -11891,7 +11891,7 @@
     "source_text": "What a troublesome guy! How about this abnormal\nstate?!",
     "jp_text": "厄介なヤツだなぁ！ この状態異常でどうだ！？",
     "existing_zh": "真是個麻煩的家夥阿！在這種異常状態下怎\n麼搞！？",
-    "zh_text": "真是個麻煩的家夥阿！在這種異常状態下怎\n麼搞！？",
+    "zh_text": "真是個麻煩的家夥啊！在這種異常状態下怎\n麼搞！？",
     "id": "B-0915"
   },
   {
@@ -11930,7 +11930,7 @@
     "source_text": "Oh, I'm so bad at this. Oh, shit.",
     "jp_text": "あぁ、下手うっちまいましたね。こりゃ",
     "existing_zh": "阿，搞砸了呢。這可真是......",
-    "zh_text": "阿，搞砸了呢。這可真是......",
+    "zh_text": "啊，搞砸了呢。這可真是......",
     "id": "B-0918"
   },
   {
@@ -11956,7 +11956,7 @@
     "source_text": "I'll strike you with all my might!",
     "jp_text": "渾身の力で――喰らわすぜ――！",
     "existing_zh": "用盡全力――我要讓祢喫不了兜着走――!",
-    "zh_text": "用盡全力――我要讓祢喫不了兜着走――!",
+    "zh_text": "用盡全力――我要讓你喫不了兜着走――!",
     "id": "B-0920"
   },
   {
@@ -11969,7 +11969,7 @@
     "source_text": "I never thought I'd see the time to use this\ntechnique! Brace yourself!",
     "jp_text": "この技を使うときが来るとはな！　覚悟しろよ！",
     "existing_zh": "沒想到使用這個技能的時刻終於到來了！做\n好覺悟巴！",
-    "zh_text": "沒想到使用這個技能的時刻終於到來了！做\n好覺悟巴！",
+    "zh_text": "沒想到使用這個技能的時刻終於到來了！做\n好覺悟吧！",
     "id": "B-0921"
   },
   {
@@ -12073,7 +12073,7 @@
     "source_text": "Oh? That's not bad.",
     "jp_text": "お！？　悪くねぇ手ごたえだ",
     "existing_zh": "哦！？手感還不錯阿。",
-    "zh_text": "哦！？手感還不錯阿。",
+    "zh_text": "哦！？手感還不錯啊。",
     "id": "B-0929"
   },
   {
@@ -12164,7 +12164,7 @@
     "source_text": "<COL B6FF01>《Fearless》There are no true enemies\nto face!</COL>",
     "jp_text": "<COL B6FF01>《無恐》テメェらの攻撃なんぞ、全部耐えてやらぁ！</COL>",
     "existing_zh": "<COL B6FF01>《無畏》我要全部承受祢們的攻撃！</COL>",
-    "zh_text": "<COL B6FF01>《無畏》我要全部承受祢們的攻撃！</COL>",
+    "zh_text": "<COL B6FF01>《無畏》我要全部承受你們的攻撃！</COL>",
     "id": "B-0936"
   },
   {
@@ -12177,7 +12177,7 @@
     "source_text": "<COL B6FF01>《Fearless》There is no attack that\ncannot be endured!</COL>",
     "jp_text": "<COL B6FF01>《無恐》へっ――つまらねぇ攻撃なんぞ無視だ</COL>",
     "existing_zh": "<COL B6FF01>《無畏》嘿――無視無聊的攻撃巴</COL>",
-    "zh_text": "<COL B6FF01>《無畏》嘿――無視無聊的攻撃巴</COL>",
+    "zh_text": "<COL B6FF01>《無畏》嘿――無視無聊的攻撃吧</COL>",
     "id": "B-0937"
   },
   {
@@ -12190,7 +12190,7 @@
     "source_text": "<COL B6FF01>《Attraction》I'll take it all! Come\nand get me!</COL>",
     "jp_text": "<COL B6FF01>《集視》全員、俺の獲物だぁぁ！</COL>",
     "existing_zh": "<COL B6FF01>《集視》中的所有人，都是我的獵物阿！</COL>",
-    "zh_text": "<COL B6FF01>《集視》中的所有人，都是我的獵物阿！</COL>",
+    "zh_text": "<COL B6FF01>《集視》中的所有人，都是我的獵物啊！</COL>",
     "id": "B-0938"
   },
   {
@@ -12320,7 +12320,7 @@
     "source_text": "Hmm? Have you finished your training?",
     "jp_text": "ん？　修練が終わったんじゃねぇですかい",
     "existing_zh": "En..？修煉不是結束了嘛？",
-    "zh_text": "嗯？修煉不是結束了嘛？",
+    "zh_text": "嗯？修煉不是結束了嗎？",
     "id": "B-0948"
   },
   {
@@ -12346,7 +12346,7 @@
     "source_text": "Dear Arisen, Let's try searching for treasures\naround here.",
     "jp_text": "覚者さま、\nここらで宝でも探してみましょうや",
     "existing_zh": "覺者大人，讓我們在這裏尋找寶藏巴。",
-    "zh_text": "覺者大人，讓我們在這裏尋找寶藏巴。",
+    "zh_text": "覺者大人，讓我們在這裏尋找寶藏吧。",
     "id": "B-0950"
   },
   {
@@ -12398,7 +12398,7 @@
     "source_text": "This guy is a rarity. Thankfully, we can beat him\nup.",
     "jp_text": "こいつは珍しいヤツだ、\nありがたくぶちのめしましょうや",
     "existing_zh": "這家夥真是個稀奇的家夥，讓我心懷感激地\n狠狠教訓他一頓巴。",
-    "zh_text": "這家夥真是個稀奇的家夥，讓我心懷感激地\n狠狠教訓他一頓巴。",
+    "zh_text": "這家夥真是個稀奇的家夥，讓我心懷感激地\n狠狠教訓他一頓吧。",
     "id": "B-0954"
   },
   {
@@ -12411,7 +12411,7 @@
     "source_text": "Wow, that's an enemy you don't see very often.",
     "jp_text": "へぇ、なかなか見かけない敵だな",
     "existing_zh": "嘿，真是難得一見的敵人阿。",
-    "zh_text": "嘿，真是難得一見的敵人阿。",
+    "zh_text": "嘿，真是難得一見的敵人啊。",
     "id": "B-0955"
   },
   {
@@ -12437,7 +12437,7 @@
     "source_text": "How about some tactical training soon?",
     "jp_text": "そろそろ、戦術育成の方もどうですかね？",
     "existing_zh": "差不多該進行戰術培訓了巴？",
-    "zh_text": "差不多該進行戰術培訓了巴？",
+    "zh_text": "差不多該進行戰術培訓了吧？",
     "id": "B-0957"
   },
   {
@@ -12450,7 +12450,7 @@
     "source_text": "It's like my mentor is taking care of me.",
     "jp_text": "うちの覚者様がお世話になってるみてぇで",
     "existing_zh": "看來我們的覺者大人受到祢的照顧了。",
-    "zh_text": "看來我們的覺者大人受到祢的照顧了。",
+    "zh_text": "看來我們的覺者大人受到你的照顧了。",
     "id": "B-0958"
   },
   {
@@ -12528,7 +12528,7 @@
     "source_text": "Oops!",
     "jp_text": "おっと！",
     "existing_zh": "阿呀！",
-    "zh_text": "阿呀！",
+    "zh_text": "啊呀！",
     "id": "B-0964"
   },
   {
@@ -12541,7 +12541,7 @@
     "source_text": "Missed.",
     "jp_text": "外れたな",
     "existing_zh": "沒猜中阿。",
-    "zh_text": "沒猜中阿。",
+    "zh_text": "沒猜中啊。",
     "id": "B-0965"
   },
   {
@@ -12580,7 +12580,7 @@
     "source_text": "This guy is weak against lightning!",
     "jp_text": "こいつぁ雷に弱えぇ！",
     "existing_zh": "這家夥怕雷阿！",
-    "zh_text": "這家夥怕雷阿！",
+    "zh_text": "這家夥怕雷啊！",
     "id": "B-0968"
   },
   {
@@ -12606,7 +12606,7 @@
     "source_text": "This one is weak against darkness!",
     "jp_text": "こいつぁ闇に弱えぇ！",
     "existing_zh": "這家夥怕黒阿！",
-    "zh_text": "這家夥怕黒阿！",
+    "zh_text": "這家夥怕黒啊！",
     "id": "B-0970"
   },
   {
@@ -12645,7 +12645,7 @@
     "source_text": "Well, if something happens, we'll think about it\nthen.",
     "jp_text": "ま、何かあったらその時考えましょう",
     "existing_zh": "En..，如果有什麼事的話到時候再考慮巴。",
-    "zh_text": "嗯，如果有什麼事的話到時候再考慮巴。",
+    "zh_text": "嗯，如果有什麼事的話到時候再考慮吧。",
     "id": "B-0973"
   },
   {
@@ -12658,7 +12658,7 @@
     "source_text": "Hey, Master, in recognition of me, I wonder if\nyou could do me a favor... No, it's not a bad\nidea.",
     "jp_text": "なぁ覚者様、俺を見込んで\nひとつ頼まれてくださいませんかね――\nなに、悪い話じゃあありません　",
     "existing_zh": "吶，覺者大人，能不能看中我，拜託我一件\n事呢――――什麼阿，這又不是什麼壞事。",
-    "zh_text": "吶，覺者大人，能不能看中我，拜託我一件\n事呢――――什麼阿，這又不是什麼壞事。",
+    "zh_text": "吶，覺者大人，能不能看中我，拜託我一件\n事呢――――什麼啊，這又不是什麼壞事。",
     "id": "B-0974"
   },
   {
@@ -12671,7 +12671,7 @@
     "source_text": "Arisen, with the power I have obtained, I should\nbe able to be of more help than before―― Please\nentrust it to me.",
     "jp_text": "覚者様、手に入れたこの力で、\n今までよりもお力になれるはずです――\nお任せくだせぇ",
     "existing_zh": "覺者大人，憑藉獲得的這分力量，我應該能\n比以往任何時候都更加助祢一臂之力――請\n交給我吧！",
-    "zh_text": "覺者大人，憑藉獲得的這分力量，我應該能\n比以往任何時候都更加助祢一臂之力――請\n交給我吧！",
+    "zh_text": "覺者大人，憑藉獲得的這分力量，我應該能\n比以往任何時候都更加助你一臂之力――請\n交給我吧！",
     "id": "B-0975"
   },
   {
@@ -12684,7 +12684,7 @@
     "source_text": "You ready to get out of here? I'll take good care\nof you.",
     "jp_text": "そろそろ出掛けますか？\n俺がキッチリお支えしますぜ",
     "existing_zh": "差不多該出發了巴？\n我會好好支援祢的哦。\n",
-    "zh_text": "差不多該出發了巴？\n我會好好支援祢的哦。\n",
+    "zh_text": "差不多該出發了吧？\n我會好好支援你的哦。\n",
     "id": "B-0976"
   },
   {
@@ -12697,7 +12697,7 @@
     "source_text": "It's the target",
     "jp_text": "エモノですぜ",
     "existing_zh": "這可是怪物阿。",
-    "zh_text": "這可是怪物阿。",
+    "zh_text": "這可是怪物啊。",
     "id": "B-0977"
   },
   {
@@ -12710,7 +12710,7 @@
     "source_text": "Are they the enemy? Will you fight?",
     "jp_text": "敵ですよ、やりますか？",
     "existing_zh": "是敵人哦，要打嘛？",
-    "zh_text": "是敵人哦，要打嘛？",
+    "zh_text": "是敵人哦，要打嗎？",
     "id": "B-0978"
   },
   {
@@ -12723,7 +12723,7 @@
     "source_text": "Enemies? It can't be helped--",
     "jp_text": "敵か？　仕方ねぇ――！",
     "existing_zh": "是敵人嘛？沒法子――!",
-    "zh_text": "是敵人嘛？沒法子――!",
+    "zh_text": "是敵人嗎？沒法子――!",
     "id": "B-0979"
   },
   {
@@ -12736,7 +12736,7 @@
     "source_text": "If you underestimate me, you're in for a world of\nhurt. Well then...",
     "jp_text": "舐めてかかると、痛い目見そうだな。ありゃ",
     "existing_zh": "如果舔上去的話，看起來會很慘阿。那可真\n是......",
-    "zh_text": "如果舔上去的話，看起來會很慘阿。那可真\n是......",
+    "zh_text": "如果舔上去的話，看起來會很慘啊。那可真\n是......",
     "id": "B-0980"
   },
   {
@@ -12801,7 +12801,7 @@
     "source_text": "Kuh! Get off me, you son of a bitch!",
     "jp_text": "クッ！　離しやがれ、この！",
     "existing_zh": "可悪！放開我，祢這家夥！",
-    "zh_text": "可悪！放開我，祢這家夥！",
+    "zh_text": "可悪！放開我，你這家夥！",
     "id": "B-0985"
   },
   {
@@ -12866,7 +12866,7 @@
     "source_text": "Were you injured?",
     "jp_text": "お怪我ぁありませんでしたか？",
     "existing_zh": "祢沒受傷巴？",
-    "zh_text": "祢沒受傷巴？",
+    "zh_text": "你沒受傷吧？",
     "id": "B-0990"
   },
   {
@@ -12905,7 +12905,7 @@
     "source_text": "Don't get in the way of the Master of the Arisen!",
     "jp_text": "覚者様の邪魔してんじゃねぇぞ、おう！",
     "existing_zh": "別打擾覺者大人阿，喂！",
-    "zh_text": "別打擾覺者大人阿，喂！",
+    "zh_text": "別打擾覺者大人啊，喂！",
     "id": "B-0993"
   },
   {
@@ -12918,7 +12918,7 @@
     "source_text": "Okay, I got you!",
     "jp_text": "よし、捕まえたぜ！！",
     "existing_zh": "好，抓到祢了！！",
-    "zh_text": "好，抓到祢了！！",
+    "zh_text": "好，抓到你了！！",
     "id": "B-0994"
   },
   {
@@ -12931,7 +12931,7 @@
     "source_text": "Oh, it's nothing serious.",
     "jp_text": "あぁ、大した怪我じゃありません",
     "existing_zh": "阿，不是什麼大不了的傷。",
-    "zh_text": "阿，不是什麼大不了的傷。",
+    "zh_text": "啊，不是什麼大不了的傷。",
     "id": "B-0995"
   },
   {
@@ -12944,7 +12944,7 @@
     "source_text": "It's not going to be an easy win.",
     "jp_text": "楽勝ってわけにゃいきませんね",
     "existing_zh": "看來不能輕鬆獲勝阿。",
-    "zh_text": "看來不能輕鬆獲勝阿。",
+    "zh_text": "看來不能輕鬆獲勝啊。",
     "id": "B-0996"
   },
   {
@@ -12970,7 +12970,7 @@
     "source_text": "This is a tough one...",
     "jp_text": "さすがにこりゃ、きついな――",
     "existing_zh": "這可真是辛苦阿――",
-    "zh_text": "這可真是辛苦阿――",
+    "zh_text": "這可真是辛苦啊――",
     "id": "B-0998"
   },
   {
@@ -12996,7 +12996,7 @@
     "source_text": "Hey! No way, Ser Arisen!",
     "jp_text": "おい！！　嘘だろっ、覚者様！",
     "existing_zh": "喂！！騙人的巴，覺者大人！",
-    "zh_text": "喂！！騙人的巴，覺者大人！",
+    "zh_text": "喂！！騙人的吧，覺者大人！",
     "id": "B-1000"
   },
   {
@@ -13009,7 +13009,7 @@
     "source_text": "I'm gonna make you pay for this...",
     "jp_text": "食らわしてやる――",
     "existing_zh": "我要讓祢尝尝強大――",
-    "zh_text": "我要讓祢嘗嘗厲害――",
+    "zh_text": "我要讓你嘗嘗厲害――",
     "id": "B-1001"
   },
   {
@@ -13035,7 +13035,7 @@
     "source_text": "I'm ready. Shall we go?",
     "jp_text": "こっちの準備ぁできてます。行きますか",
     "existing_zh": "這邊已經準備好了。要走了嘛？",
-    "zh_text": "這邊已經準備好了。要走了嘛？",
+    "zh_text": "這邊已經準備好了。要走了嗎？",
     "id": "B-1003"
   },
   {
@@ -13048,7 +13048,7 @@
     "source_text": "Where are you looking, I'm your opponent!!",
     "jp_text": "どこ見てやがる、相手は俺だ！！",
     "existing_zh": "祢在看何處阿，對手可是我阿！！",
-    "zh_text": "祢在看何處阿，對手可是我阿！！",
+    "zh_text": "你在看何處啊，對手可是我啊！！",
     "id": "B-1004"
   },
   {
@@ -13074,7 +13074,7 @@
     "source_text": "That's not safe!",
     "jp_text": "あぶねぇな！",
     "existing_zh": "危險阿！",
-    "zh_text": "危險阿！",
+    "zh_text": "危險啊！",
     "id": "B-1006"
   },
   {
@@ -13087,7 +13087,7 @@
     "source_text": "Oh, ugh!",
     "jp_text": "おう、うらぁッ！！",
     "existing_zh": "哦，哇阿！！",
-    "zh_text": "哦，哇阿！！",
+    "zh_text": "哦，哇啊！！",
     "id": "B-1007"
   },
   {
@@ -13100,7 +13100,7 @@
     "source_text": "Take it!",
     "jp_text": "食らいやがれッ！！",
     "existing_zh": "被喫掉巴！！",
-    "zh_text": "被喫掉巴！！",
+    "zh_text": "被喫掉吧！！",
     "id": "B-1008"
   },
   {
@@ -13178,7 +13178,7 @@
     "source_text": "We will take good care of you, don't worry.",
     "jp_text": "きっちりお守りしますんで、ご安心を",
     "existing_zh": "我會好好保護祢的，請放心。",
-    "zh_text": "我會好好保護祢的，請放心。",
+    "zh_text": "我會好好保護你的，請放心。",
     "id": "B-1014"
   },
   {
@@ -13191,7 +13191,7 @@
     "source_text": "Oh, are you organizing your luggage?",
     "jp_text": "おっ、荷物の整理ですか？",
     "existing_zh": "哦，是在整理行李嘛？",
-    "zh_text": "哦，是在整理行李嘛？",
+    "zh_text": "哦，是在整理行李嗎？",
     "id": "B-1015"
   },
   {
@@ -13204,7 +13204,7 @@
     "source_text": "Are we about to leave? You can call me anytime.",
     "jp_text": "そろそろ出発ですかね？　いつでも呼んでくださいよ",
     "existing_zh": "差不多該出發了巴？随時歡迎叫我哦。",
-    "zh_text": "差不多該出發了巴？随時歡迎叫我哦。",
+    "zh_text": "差不多該出發了吧？随時歡迎叫我哦。",
     "id": "B-1016"
   },
   {
@@ -13243,7 +13243,7 @@
     "source_text": "Oops, heh--I'll be quiet--I'll be quiet.",
     "jp_text": "おっと、へへ――静かにしとくか――",
     "existing_zh": "阿呀，嘿嘿――安靜點好嘛――",
-    "zh_text": "阿呀，嘿嘿――安靜點好嘛――",
+    "zh_text": "啊呀，嘿嘿――安靜點好嘛――",
     "id": "B-1019"
   },
   {
@@ -13308,7 +13308,7 @@
     "source_text": "Dear Arisen, this exploration of the area has\nbeen a great success!",
     "jp_text": "覚者様、今回のエリア探索は大収穫ですぜ！",
     "existing_zh": "覺者大人，這次區域探索可是大收穫阿！",
-    "zh_text": "覺者大人，這次區域探索可是大收穫阿！",
+    "zh_text": "覺者大人，這次區域探索可是大收穫啊！",
     "id": "B-1024"
   },
   {
@@ -13321,7 +13321,7 @@
     "source_text": "Oh, this feeling. Has that person arrived?",
     "jp_text": "おっ、この感じ。あの方が来ましたか",
     "existing_zh": "哦，就是這種感覺。那位大人來了嘛？",
-    "zh_text": "哦，就是這種感覺。那位大人來了嘛？",
+    "zh_text": "哦，就是這種感覺。那位大人來了嗎？",
     "id": "B-1025"
   },
   {
@@ -13360,7 +13360,7 @@
     "source_text": "Alright, this should be enough--",
     "jp_text": "よし　これくらいか――",
     "existing_zh": "好，差不多就這樣巴――",
-    "zh_text": "好，差不多就這樣巴――",
+    "zh_text": "好，差不多就這樣吧――",
     "id": "B-1028"
   },
   {
@@ -13399,7 +13399,7 @@
     "source_text": "I can't wait to put these skills to use on the\nbattlefield!",
     "jp_text": "このスキル、はやく戦場で活かしたいもんです",
     "existing_zh": "真想盡快在戰場上活用這個技能阿。",
-    "zh_text": "真想盡快在戰場上活用這個技能阿。",
+    "zh_text": "真想盡快在戰場上活用這個技能啊。",
     "id": "B-1031"
   },
   {
@@ -13412,7 +13412,7 @@
     "source_text": "Wow, this should make for some interesting\nbattles.",
     "jp_text": "ほぉー、こりゃ面白い戦い方ができそうじゃないですか",
     "existing_zh": "哦，這樣不是可以用很有趣的方式戰鬥嘛？",
-    "zh_text": "哦，這樣不是可以用很有趣的方式戰鬥嘛？",
+    "zh_text": "哦，這樣不是可以用很有趣的方式戰鬥嗎？",
     "id": "B-1032"
   },
   {
@@ -13490,7 +13490,7 @@
     "source_text": "We will protect you no matter what comes your way!",
     "jp_text": "何が来たってお守りします！",
     "existing_zh": "無論發生什麼，我都會保護祢！",
-    "zh_text": "無論發生什麼，我都會保護祢！",
+    "zh_text": "無論發生什麼，我都會保護你！",
     "id": "B-1038"
   },
   {
@@ -13581,7 +13581,7 @@
     "source_text": "Dear Master, did you get new household goods?\nThat's good!",
     "jp_text": "覚者様、新しい家財を入手されたんですか！\nこりゃぁいいや！",
     "existing_zh": "覺者大人，祢獲得了新的家産嘛！\n這真是\n太好了！",
-    "zh_text": "覺者大人，祢獲得了新的家産嘛！\n這真是\n太好了！",
+    "zh_text": "覺者大人，你獲得了新的家産嘛！\n這真是\n太好了！",
     "id": "B-1045"
   },
   {
@@ -13594,7 +13594,7 @@
     "source_text": "Oh, Master! You are back!",
     "jp_text": "おっ、覚者様！　お帰りですか！",
     "existing_zh": "覺、覺者大人！祢回來了嘛！",
-    "zh_text": "覺、覺者大人！祢回來了嘛！",
+    "zh_text": "覺、覺者大人！你回來了嘛！",
     "id": "B-1046"
   },
   {
@@ -13633,7 +13633,7 @@
     "source_text": "I was worried because you didn't come back for a\nlong time",
     "jp_text": "長いことお戻りにならねぇんで、心配してたんですよ",
     "existing_zh": "祢很長時間都不回來，我都擔心死了。",
-    "zh_text": "祢很長時間都不回來，我都擔心死了。",
+    "zh_text": "你很長時間都不回來，我都擔心死了。",
     "id": "B-1049"
   },
   {
@@ -13659,7 +13659,7 @@
     "source_text": "It's nice to be at home, isn't it?",
     "jp_text": "やっぱ家ってのはいいもんですねぇ、力が抜けるや",
     "existing_zh": "果然家是個好地方阿，一旦放鬆下來就..\n....",
-    "zh_text": "果然家是個好地方阿，一旦放鬆下來就..\n....",
+    "zh_text": "果然家是個好地方啊，一旦放鬆下來就..\n....",
     "id": "B-1051"
   },
   {
@@ -13672,7 +13672,7 @@
     "source_text": "The enemy can't get in here. Shall we take a\nbreak?",
     "jp_text": "ここにゃ敵は入ってこれません、休憩していきますか？",
     "existing_zh": "這裏敵人進不來，要休息一下嘛？",
-    "zh_text": "這裏敵人進不來，要休息一下嘛？",
+    "zh_text": "這裏敵人進不來，要休息一下嗎？",
     "id": "B-1052"
   },
   {
@@ -13685,7 +13685,7 @@
     "source_text": "Let's look at all the board quests and requests.",
     "jp_text": "ボードクエストやら依頼やら、ぬかり無く見ときましょう",
     "existing_zh": "不管是布告欄任務還是委託，都讓我們一絲\n不苟地關注巴。",
-    "zh_text": "不管是布告欄任務還是委託，都讓我們一絲\n不苟地關注巴。",
+    "zh_text": "不管是布告欄任務還是委託，都讓我們一絲\n不苟地關注吧。",
     "id": "B-1053"
   },
   {
@@ -13724,7 +13724,7 @@
     "source_text": "Oh, Arisen! Please wait.",
     "jp_text": "おっと、覚者様！　待っててください",
     "existing_zh": "阿呀，覺者大人！請稍等一下。",
-    "zh_text": "阿呀，覺者大人！請稍等一下。",
+    "zh_text": "啊呀，覺者大人！請稍等一下。",
     "id": "B-1056"
   },
   {
@@ -13750,7 +13750,7 @@
     "source_text": "This is quite an achievement, I must say!",
     "jp_text": "結構な成果ですよ、こいつぁ！",
     "existing_zh": "這可是相當不錯的成果阿！",
-    "zh_text": "這可是相當不錯的成果阿！",
+    "zh_text": "這可是相當不錯的成果啊！",
     "id": "B-1058"
   },
   {
@@ -13776,7 +13776,7 @@
     "source_text": "He's angry! I gotta be careful!",
     "jp_text": "ふん、怒ってやがる！　気を付けねぇとな！",
     "existing_zh": "哼，他生氣了！得小心點阿！",
-    "zh_text": "哼，他生氣了！得小心點阿！",
+    "zh_text": "哼，他生氣了！得小心點啊！",
     "id": "B-1060"
   },
   {
@@ -13789,7 +13789,7 @@
     "source_text": "It looks agitated! Be careful of the attacks!",
     "jp_text": "興奮してるみてぇですね！　攻撃には注意してくださいよ！",
     "existing_zh": "祢看起來很興奮呢！攻撃時請注意哦！",
-    "zh_text": "祢看起來很興奮呢！攻撃時請注意哦！",
+    "zh_text": "你看起來很興奮呢！攻撃時請注意哦！",
     "id": "B-1061"
   },
   {
@@ -13828,7 +13828,7 @@
     "source_text": "Can you withstand my shaking?!",
     "jp_text": "俺の揺さぶりに耐えられるかぁ？！",
     "existing_zh": "祢能承受住我的搖晃嘛？！",
-    "zh_text": "祢能承受住我的搖晃嘛？！",
+    "zh_text": "你能承受住我的搖晃嗎？！",
     "id": "B-1064"
   },
   {
@@ -13854,7 +13854,7 @@
     "source_text": "Hitting the weak points is the basis of battle,\nyou know!",
     "jp_text": "弱点を叩くってのはな、戦いの基本だぜ！",
     "existing_zh": "打撃弱點阿，這可是戰鬥的基本哦！",
-    "zh_text": "打撃弱點阿，這可是戰鬥的基本哦！",
+    "zh_text": "打撃弱點啊，這可是戰鬥的基本哦！",
     "id": "B-1066"
   },
   {
@@ -13867,7 +13867,7 @@
     "source_text": "I'll support you with this technique! Let's\ncounterattack!",
     "jp_text": "この技で支援しますぜ！　反撃しましょうや！",
     "existing_zh": "我用這個技能支援祢！我們來反撃巴！",
-    "zh_text": "我用這個技能支援祢！我們來反撃巴！",
+    "zh_text": "我用這個技能支援你！我們來反撃吧！",
     "id": "B-1067"
   },
   {
@@ -13932,7 +13932,7 @@
     "source_text": "I'll improve your attributes! Let's go on the\noffensive!",
     "jp_text": "属性を付与するわ！　攻撃に出ましょう！",
     "existing_zh": "我要賦予屬性了！開始攻撃巴！",
-    "zh_text": "我要賦予屬性了！開始攻撃巴！",
+    "zh_text": "我要賦予屬性了！開始攻撃吧！",
     "id": "B-1072"
   },
   {
@@ -13958,7 +13958,7 @@
     "source_text": "Now, I'll give you a special technique.",
     "jp_text": "さぁ、特別な技をプレゼントするわね",
     "existing_zh": "來吧，我要送祢一個特別的技能哦。",
-    "zh_text": "來吧，我要送祢一個特別的技能哦。",
+    "zh_text": "來吧，我要送你一個特別的技能哦。",
     "id": "B-1074"
   },
   {
@@ -13971,7 +13971,7 @@
     "source_text": "<COL B6FF01>《Special Skill》I will show you the\npower beyond your limits!</COL>",
     "jp_text": "<COL B6FF01>《特技》限界を超えた力、お見せしますわ！</COL>",
     "existing_zh": "<COL B6FF01>《特技》讓祢見識超越極限的力量巴！</COL>",
-    "zh_text": "<COL B6FF01>《特技》讓祢見識超越極限的力量巴！</COL>",
+    "zh_text": "<COL B6FF01>《特技》讓你見識超越極限的力量吧！</COL>",
     "id": "B-1075"
   },
   {
@@ -13984,7 +13984,7 @@
     "source_text": "<COL B6FF01>《Special Skill》I'll show you what I\ncan do.</COL>",
     "jp_text": "<COL B6FF01>《特技》あたしの全力、見せてあげる</COL>",
     "existing_zh": "<COL B6FF01>《特技》讓祢看看我的全力</COL>",
-    "zh_text": "<COL B6FF01>《特技》讓祢看看我的全力</COL>",
+    "zh_text": "<COL B6FF01>《特技》讓你看看我的全力</COL>",
     "id": "B-1076"
   },
   {
@@ -13997,7 +13997,7 @@
     "source_text": "<COL B6FF01>《Special Skill》Hehe, it seems like there's \nnot enough excitement――</COL>",
     "jp_text": "<COL B6FF01>《特技》ふふ、刺激が足りないようね――</COL>",
     "existing_zh": "<COL B6FF01>《特技》呵呵，看來刺激還不足阿――-</COL>",
-    "zh_text": "<COL B6FF01>《特技》呵呵，看來刺激還不足阿――-</COL>",
+    "zh_text": "<COL B6FF01>《特技》呵呵，看來刺激還不足啊――-</COL>",
     "id": "B-1077"
   },
   {
@@ -14010,7 +14010,7 @@
     "source_text": "<COL B6FF01>《Harden》This attack, I will carve it\ninto your body!</COL>",
     "jp_text": "<COL B6FF01>《剛化》この攻撃、その身に刻んであげる！</COL>",
     "existing_zh": "<COL B6FF01>《剛化》這個攻撃，就刻在祢身上巴！</COL>",
-    "zh_text": "<COL B6FF01>《剛化》這個攻撃，就刻在祢身上巴！</COL>",
+    "zh_text": "<COL B6FF01>《剛化》這個攻撃，就刻在你身上吧！</COL>",
     "id": "B-1078"
   },
   {
@@ -14036,7 +14036,7 @@
     "source_text": "<COL B6FF01>《Heavy》 The way you fall suits\nyou!</COL>",
     "jp_text": "<COL B6FF01>《重化》倒れる姿が、あなたにはお似合いよ！</COL>",
     "existing_zh": "<COL B6FF01>《重化》倒下的樣子很適合祢哦！</COL>",
-    "zh_text": "<COL B6FF01>《重化》倒下的樣子很適合祢哦！</COL>",
+    "zh_text": "<COL B6FF01>《重化》倒下的樣子很適合你哦！</COL>",
     "id": "B-1080"
   },
   {
@@ -14049,7 +14049,7 @@
     "source_text": "<COL B6FF01>《Heavy》Let me make you limp</COL>",
     "jp_text": "<COL B6FF01>《重化》足腰立たなくしてあげる</COL>",
     "existing_zh": "<COL B6FF01>＜重化＞讓祢不用站着</COL>",
-    "zh_text": "<COL B6FF01>＜重化＞讓祢不用站着</COL>",
+    "zh_text": "<COL B6FF01>＜重化＞讓你不用站着</COL>",
     "id": "B-1081"
   },
   {
@@ -14075,7 +14075,7 @@
     "source_text": "<COL B6FF01>《Restoration》Healing blessings - give\nme strength!</COL>",
     "jp_text": "<COL B6FF01>《癒活》癒しの加護よ――あたしに力を！</COL>",
     "existing_zh": "<COL B6FF01>《愈活》治癒的加持阿――請賜予我力量！</COL>",
-    "zh_text": "<COL B6FF01>《愈活》治癒的加持阿――請賜予我力量！</COL>",
+    "zh_text": "<COL B6FF01>《愈活》治癒的加持啊――請賜予我力量！</COL>",
     "id": "B-1083"
   },
   {
@@ -14114,7 +14114,7 @@
     "source_text": "<COL B6FF01>《Weaken》I wonder who I should start\nweakening.</COL>",
     "jp_text": "<COL B6FF01>《柔化》ふふ、誰から弱らせてあげようかしら</COL>",
     "existing_zh": "<COL B6FF01>《柔化》呵呵，我該從誰開始削弱祢呢</COL>",
-    "zh_text": "<COL B6FF01>《柔化》呵呵，我該從誰開始削弱祢呢</COL>",
+    "zh_text": "<COL B6FF01>《柔化》呵呵，我該從誰開始削弱你呢</COL>",
     "id": "B-1086"
   },
   {
@@ -14127,7 +14127,7 @@
     "source_text": "<COL B6FF01>《Concentration》This heightened\nmagical power--I'll show you right away!</COL>",
     "jp_text": "<COL B6FF01>《集中》この魔力の高まり――すぐに見せてあげる！</COL>",
     "existing_zh": "<COL B6FF01>《集中》這個魔力的提昇――――馬上就讓祢看\n看！</COL>",
-    "zh_text": "<COL B6FF01>《集中》這個魔力的提昇――――馬上就讓祢看\n看！</COL>",
+    "zh_text": "<COL B6FF01>《集中》這個魔力的提昇――――馬上就讓你看\n看！</COL>",
     "id": "B-1087"
   },
   {
@@ -14192,7 +14192,7 @@
     "source_text": "<COL B6FF01>I'm going to make you stand out a\nlittle bit.</COL>",
     "jp_text": "<COL B6FF01>《集視》少しだけ、目立たせてもらうわね</COL>",
     "existing_zh": "<COL B6FF01>《集視》稍微引人注目一下巴</COL>",
-    "zh_text": "<COL B6FF01>《集視》稍微引人注目一下巴</COL>",
+    "zh_text": "<COL B6FF01>《集視》稍微引人注目一下吧</COL>",
     "id": "B-1092"
   },
   {
@@ -14218,7 +14218,7 @@
     "source_text": "<COL B6FF01>《Protection》I'm going to boost your\ndefenses, so you can all go on the\noffensive.</COL>",
     "jp_text": "<COL B6FF01>《守護》守りを高めるわ、みんな攻めてちょうだい</COL>",
     "existing_zh": "<COL B6FF01>《守護》加強防禦，大家一起攻撃巴</COL>",
-    "zh_text": "<COL B6FF01>《守護》加強防禦，大家一起攻撃巴</COL>",
+    "zh_text": "<COL B6FF01>《守護》加強防禦，大家一起攻撃吧</COL>",
     "id": "B-1094"
   },
   {
@@ -14244,7 +14244,7 @@
     "source_text": "<COL B6FF01>《Resurrection》 I won't forgive you\nfor collapsing now!</COL>",
     "jp_text": "<COL B6FF01>《蘇生》今倒れるなんて、あたしが許さないわ！</COL>",
     "existing_zh": "<COL B6FF01>《蘇生》我絶不允許祢現在倒下！</COL>",
-    "zh_text": "<COL B6FF01>《蘇生》我絶不允許祢現在倒下！</COL>",
+    "zh_text": "<COL B6FF01>《蘇生》我絶不允許你現在倒下！</COL>",
     "id": "B-1096"
   },
   {
@@ -14270,7 +14270,7 @@
     "source_text": "I've learned the special skill of the \npawn you hired too.",
     "jp_text": "お雇いになったポーンの特技\nあたしも覚えましたよ",
     "existing_zh": "我也學會了祢雇傭的隨從的特技哦。",
-    "zh_text": "我也學會了祢雇傭的隨從的特技哦。",
+    "zh_text": "我也學會了你雇傭的隨從的特技哦。",
     "id": "B-1098"
   },
   {
@@ -14283,7 +14283,7 @@
     "source_text": "Hey, there seems to be a job training enemy\naround here.",
     "jp_text": "ねぇ、この辺り、ジョブ修練敵がいるみたい",
     "existing_zh": "喂，這附近好像有職業修練的敵人阿。",
-    "zh_text": "喂，這附近好像有職業修練的敵人阿。",
+    "zh_text": "喂，這附近好像有職業修練的敵人啊。",
     "id": "B-1099"
   },
   {
@@ -14309,7 +14309,7 @@
     "source_text": "You've accomplished the ordeal! Congratulations,\nMaster!",
     "jp_text": "修練達成ね！　おめでとう、マスター！",
     "existing_zh": "修煉達成了呢！恭喜祢，主人！",
-    "zh_text": "修煉達成了呢！恭喜祢，主人！",
+    "zh_text": "修煉達成了呢！恭喜你，主人！",
     "id": "B-1101"
   },
   {
@@ -14348,7 +14348,7 @@
     "source_text": "Please keep me by your side forever.",
     "jp_text": "いつまでも、お傍に置いて下さいね",
     "existing_zh": "請永遠把我留在祢身邊哦。",
-    "zh_text": "請永遠把我留在祢身邊哦。",
+    "zh_text": "請永遠把我留在你身邊哦。",
     "id": "B-1104"
   },
   {
@@ -14387,7 +14387,7 @@
     "source_text": "Oh, a rare enemy!\nThis might be our chance.",
     "jp_text": "あら、珍しい敵じゃない！　\nチャンスかもしれませんよ",
     "existing_zh": "阿呀，這可不是什麼罕見的敵人阿！説不定\n是個機會哦。",
-    "zh_text": "阿呀，這可不是什麼罕見的敵人阿！説不定\n是個機會哦。",
+    "zh_text": "啊呀，這可不是什麼罕見的敵人啊！説不定\n是個機會哦。",
     "id": "B-1107"
   },
   {
@@ -14400,7 +14400,7 @@
     "source_text": "Haha―― An unexpected encounter, huh",
     "jp_text": "フフ――予想外の出会いね",
     "existing_zh": "呵呵――真是意想不到的相遇阿",
-    "zh_text": "呵呵――真是意想不到的相遇阿",
+    "zh_text": "呵呵――真是意想不到的相遇啊",
     "id": "B-1108"
   },
   {
@@ -14413,7 +14413,7 @@
     "source_text": "Oh, what's this?",
     "jp_text": "あら、なにかしらこれ",
     "existing_zh": "阿呀，這是怎麼回事？",
-    "zh_text": "阿呀，這是怎麼回事？",
+    "zh_text": "啊呀，這是怎麼回事？",
     "id": "B-1109"
   },
   {
@@ -14439,7 +14439,7 @@
     "source_text": "Ummm... I've been listening to your stories very\ncarefully.",
     "jp_text": "うふふ、あなたのお話、\nよく聞いてるんですよ",
     "existing_zh": "呵呵呵，祢的故事我聽得很清楚哦。",
-    "zh_text": "呵呵呵，祢的故事我聽得很清楚哦。",
+    "zh_text": "呵呵呵，你的故事我聽得很清楚哦。",
     "id": "B-1111"
   },
   {
@@ -14530,7 +14530,7 @@
     "source_text": "I won't let you get away with this!",
     "jp_text": "やらせないわよ！",
     "existing_zh": "我不會讓祢得逞的！",
-    "zh_text": "我不會讓祢得逞的！",
+    "zh_text": "我不會讓你得逞的！",
     "id": "B-1118"
   },
   {
@@ -14556,7 +14556,7 @@
     "source_text": "His weakness is ice.",
     "jp_text": "弱点は氷ね――",
     "existing_zh": "弱點是冰阿――",
-    "zh_text": "弱點是冰阿――",
+    "zh_text": "弱點是冰啊――",
     "id": "B-1120"
   },
   {
@@ -14569,7 +14569,7 @@
     "source_text": "His weakness is lightning.",
     "jp_text": "弱点は雷ね――",
     "existing_zh": "弱點是雷阿――",
-    "zh_text": "弱點是雷阿――",
+    "zh_text": "弱點是雷啊――",
     "id": "B-1121"
   },
   {
@@ -14595,7 +14595,7 @@
     "source_text": "His weakness is darkness.",
     "jp_text": "弱点は闇ね――",
     "existing_zh": "弱點是黒暗阿――",
-    "zh_text": "弱點是黒暗阿――",
+    "zh_text": "弱點是黒暗啊――",
     "id": "B-1123"
   },
   {
@@ -14647,7 +14647,7 @@
     "source_text": "Hey--could you do me a favor? I want to be of\nmore help to the master.",
     "jp_text": "あたし、もっとマスターのお役にたちたいの\nねぇ――\"お願い\"聞いてくれないかしら",
     "existing_zh": "我真想更多地爲主人效勞阿――能不能“拜\n託”一下呢？",
-    "zh_text": "我真想更多地爲主人效勞阿――能不能“拜\n託”一下呢？",
+    "zh_text": "我真想更多地爲主人效勞啊――能不能“拜\n託”一下呢？",
     "id": "B-1127"
   },
   {
@@ -14660,7 +14660,7 @@
     "source_text": "Master, with this new power\nI will serve you even better than before.\nYou can count on it!",
     "jp_text": "マスター、この新しい力で\nいままで以上にあなたに尽くすつもりよ\n期待しててね",
     "existing_zh": "主人，我打算用這種新的力量比以往任何時\n候都更加盡心盡力地爲祢服務，我期待着哦。\n",
-    "zh_text": "主人，我打算用這種新的力量比以往任何時\n候都更加盡心盡力地爲祢服務，我期待着哦。\n",
+    "zh_text": "主人，我打算用這種新的力量比以往任何時\n候都更加盡心盡力地爲你服務，我期待着哦。\n",
     "id": "B-1128"
   },
   {
@@ -14673,7 +14673,7 @@
     "source_text": "Invite me if you're going on an adventure.\nI'll help you everywhere, Master.",
     "jp_text": "冒険に行くなら誘ってね\nどこまでもお助けするわ、マスター",
     "existing_zh": "如果要去冒險的話就邀請我吧，我會一直幇\n助祢的，主人。",
-    "zh_text": "如果要去冒險的話就邀請我吧，我會一直幇\n助祢的，主人。",
+    "zh_text": "如果要去冒險的話就邀請我吧，我會一直幇\n助你的，主人。",
     "id": "B-1129"
   },
   {
@@ -14686,7 +14686,7 @@
     "source_text": "Oh, no. The enemy.",
     "jp_text": "あら、敵よ",
     "existing_zh": "阿呀，敵人阿。",
-    "zh_text": "阿呀，敵人阿。",
+    "zh_text": "啊呀，敵人啊。",
     "id": "B-1130"
   },
   {
@@ -14725,7 +14725,7 @@
     "source_text": "Master, are you going to deal with that?",
     "jp_text": "マスター、あれを相手にするの？",
     "existing_zh": "主人，祢要對付那個嘛？",
-    "zh_text": "主人，祢要對付那個嘛？",
+    "zh_text": "主人，你要對付那個嗎？",
     "id": "B-1133"
   },
   {
@@ -14751,7 +14751,7 @@
     "source_text": "Are you sure you're up for this? \nThey look pretty tough.",
     "jp_text": "戦って大丈夫？　かなり手ごわそうよ",
     "existing_zh": "戰鬥沒問題嘛？看起來相當棘手阿。",
-    "zh_text": "戰鬥沒問題嘛？看起來相當棘手阿。",
+    "zh_text": "戰鬥沒問題嗎？看起來相當棘手啊。",
     "id": "B-1135"
   },
   {
@@ -14777,7 +14777,7 @@
     "source_text": "Aah, help!",
     "jp_text": "あぁっ、助けて！！",
     "existing_zh": "阿阿，救命阿！！",
-    "zh_text": "阿阿，救命阿！！",
+    "zh_text": "啊啊，救命啊！！",
     "id": "B-1137"
   },
   {
@@ -14803,7 +14803,7 @@
     "source_text": "Oh, this isn't-- this isn't how it's supposed to\nbe.",
     "jp_text": "あぁ――こんなはずじゃ――",
     "existing_zh": "阿阿――不應該是這樣的――",
-    "zh_text": "阿阿――不應該是這樣的――",
+    "zh_text": "啊啊――不應該是這樣的――",
     "id": "B-1139"
   },
   {
@@ -14985,7 +14985,7 @@
     "source_text": "Hey, wait a minute!?\nNo, Master!",
     "jp_text": "ねぇちょっと！？　　だめよ、マスター！",
     "existing_zh": "喂，等等！？不行阿，主人！",
-    "zh_text": "喂，等等！？不行阿，主人！",
+    "zh_text": "喂，等等！？不行啊，主人！",
     "id": "B-1153"
   },
   {
@@ -15011,7 +15011,7 @@
     "source_text": "Don't worry, I'll heal you in no time.",
     "jp_text": "大丈夫、すぐに癒すわ",
     "existing_zh": "沒關係，我馬上就治癒祢。",
-    "zh_text": "沒關係，我馬上就治癒祢。",
+    "zh_text": "沒關係，我馬上就治癒你。",
     "id": "B-1155"
   },
   {
@@ -15024,7 +15024,7 @@
     "source_text": "I'll try to make sure you like it.",
     "jp_text": "気に入って頂けるよう努力するわ",
     "existing_zh": "我會努力讓祢喜歡的。",
-    "zh_text": "我會努力讓祢喜歡的。",
+    "zh_text": "我會努力讓你喜歡的。",
     "id": "B-1156"
   },
   {
@@ -15141,7 +15141,7 @@
     "source_text": "At your command",
     "jp_text": "仰せのままに",
     "existing_zh": "如祢所願。",
-    "zh_text": "如祢所願。",
+    "zh_text": "如你所願。",
     "id": "B-1165"
   },
   {
@@ -15180,7 +15180,7 @@
     "source_text": "Oh, are you organizing your belongings?",
     "jp_text": "あら、持ち物の整理ですか？",
     "existing_zh": "阿呀，是在整理随身物品嘛？",
-    "zh_text": "阿呀，是在整理随身物品嘛？",
+    "zh_text": "啊呀，是在整理随身物品嗎？",
     "id": "B-1168"
   },
   {
@@ -15310,7 +15310,7 @@
     "source_text": "Oh, my. Master, I think he's here.",
     "jp_text": "あら。マスター、あの方が来たみたい",
     "existing_zh": "阿呀，主人，那位好像來了。",
-    "zh_text": "阿呀，主人，那位好像來了。",
+    "zh_text": "啊呀，主人，那位好像來了。",
     "id": "B-1178"
   },
   {
@@ -15323,7 +15323,7 @@
     "source_text": "Hmmm--I see what you mean.",
     "jp_text": "うーん――なるほどねぇ",
     "existing_zh": "En..――――原來如此阿。",
-    "zh_text": "嗯――――原來如此阿。",
+    "zh_text": "嗯――――原來如此啊。",
     "id": "B-1179"
   },
   {
@@ -15349,7 +15349,7 @@
     "source_text": "Hmm, it smells good, even if I say so myself.",
     "jp_text": "ん、我ながら良い香りだわ――",
     "existing_zh": "En..，連我自己都覺得好香阿――",
-    "zh_text": "嗯，連我自己都覺得好香阿――",
+    "zh_text": "嗯，連我自己都覺得好香啊――",
     "id": "B-1181"
   },
   {
@@ -15362,7 +15362,7 @@
     "source_text": "Do I look good in my new gear?",
     "jp_text": "新しい装備、似合ってるかしら？",
     "existing_zh": "新裝備適合祢嘛？",
-    "zh_text": "新裝備適合祢嘛？",
+    "zh_text": "新裝備適合你嗎？",
     "id": "B-1182"
   },
   {
@@ -15401,7 +15401,7 @@
     "source_text": "I'll show you a different kind of performance \nfrom before, Master.",
     "jp_text": "今までとは一味違う働きをお見せするわ、マスター",
     "existing_zh": "讓祢見識一下與以往截然不同的表現巴，主\n人。",
-    "zh_text": "讓祢見識一下與以往截然不同的表現巴，主\n人。",
+    "zh_text": "讓你見識一下與以往截然不同的表現吧，主\n人。",
     "id": "B-1185"
   },
   {
@@ -15414,7 +15414,7 @@
     "source_text": "Wouldn't it be nice to live here all the time?\nMaster--",
     "jp_text": "ずーっと、ここで暮らすのもいいと思わない？　マスター",
     "existing_zh": "祢不覺得一直在這裏生活也不錯嘛？Master",
-    "zh_text": "祢不覺得一直在這裡生活也不錯嘛？主人",
+    "zh_text": "你不覺得一直在這裡生活也不錯嗎？主人",
     "id": "B-1186"
   },
   {
@@ -15479,7 +15479,7 @@
     "source_text": "I'm so happy to be by your side.",
     "jp_text": "お傍に居られて、あたしとっても幸せよ――",
     "existing_zh": "能在祢身邊，我感到無比幸福――",
-    "zh_text": "能在祢身邊，我感到無比幸福――",
+    "zh_text": "能在你身邊，我感到無比幸福――",
     "id": "B-1191"
   },
   {
@@ -15505,7 +15505,7 @@
     "source_text": "I recently assisted another Arisen lady \nwith her adventure.\nWhat do you think? I've been working hard!",
     "jp_text": "先日、別の覚者さまの冒険をサポートしてきたの\nどう？　頑張ってきたのよ",
     "existing_zh": "前幾天，祢一直在支持其他覺者大人的冒險，\n怎麼樣？我一直很努力哦。",
-    "zh_text": "前幾天，祢一直在支持其他覺者大人的冒險，\n怎麼樣？我一直很努力哦。",
+    "zh_text": "前幾天，你一直在支持其他覺者大人的冒險，\n怎麼樣？我一直很努力哦。",
     "id": "B-1193"
   },
   {
@@ -15544,7 +15544,7 @@
     "source_text": "Master, serving you has improved\nmy communication skills!",
     "jp_text": "マスター、あなたにお仕えしてきたおかげで\nあたしの意思疎通力が上がったわ！",
     "existing_zh": "主人，多虧了一直侍奉祢，我的溝通能力提\n昇了！",
-    "zh_text": "主人，多虧了一直侍奉祢，我的溝通能力提\n昇了！",
+    "zh_text": "主人，多虧了一直侍奉你，我的溝通能力提\n昇了！",
     "id": "B-1196"
   },
   {
@@ -15570,7 +15570,7 @@
     "source_text": "You've got new household goods.\nIt's going to be a lovely room--",
     "jp_text": "新しい家財を手に入れたのね\n素敵なお部屋になりそう――",
     "existing_zh": "祢得到了新的家當阿，看來會變成一個很棒\n的房間呢――",
-    "zh_text": "祢得到了新的家當阿，看來會變成一個很棒\n的房間呢――",
+    "zh_text": "你得到了新的家當啊，看來會變成一個很棒\n的房間呢――",
     "id": "B-1198"
   },
   {
@@ -15609,7 +15609,7 @@
     "source_text": "Master, I'm so glad you're okay.",
     "jp_text": "マスター、ご無事で良かったわ",
     "existing_zh": "主人，祢平安無事真是太好了",
-    "zh_text": "主人，祢平安無事真是太好了",
+    "zh_text": "主人，你平安無事真是太好了",
     "id": "B-1201"
   },
   {
@@ -15622,7 +15622,7 @@
     "source_text": "Oh, Master! You're back!",
     "jp_text": "ああ、マスター！　戻ってきてくれたのね！",
     "existing_zh": "阿，主人！祢回來了啊！",
-    "zh_text": "阿，主人！祢回來了啊！",
+    "zh_text": "啊，主人！你回來了啊！",
     "id": "B-1202"
   },
   {
@@ -15661,7 +15661,7 @@
     "source_text": "The journey is long. Let's take a break.",
     "jp_text": "旅は長いわ、一休みしていきましょう",
     "existing_zh": "旅途漫長，我們先休息一下巴。",
-    "zh_text": "旅途漫長，我們先休息一下巴。",
+    "zh_text": "旅途漫長，我們先休息一下吧。",
     "id": "B-1205"
   },
   {
@@ -15687,7 +15687,7 @@
     "source_text": "Master, can we check on the tools and requests?",
     "jp_text": "マスター、道具とか依頼の確認はいいの？",
     "existing_zh": "主人，道具和委託的確認可以嘛？",
-    "zh_text": "主人，道具和委託的確認可以嘛？",
+    "zh_text": "主人，道具和委託的確認可以嗎？",
     "id": "B-1207"
   },
   {
@@ -15713,7 +15713,7 @@
     "source_text": "Oh no, it's dangerous. \nPlease wait for me.",
     "jp_text": "やだ危ない、待っててくださいね",
     "existing_zh": "阿呀，危險，請等一下哦。",
-    "zh_text": "阿呀，危險，請等一下哦。",
+    "zh_text": "啊呀，危險，請等一下哦。",
     "id": "B-1209"
   },
   {
@@ -15739,7 +15739,7 @@
     "source_text": "These results, you're good.",
     "jp_text": "この結果、あなたの実力よ",
     "existing_zh": "這個結果，就是祢的實力哦。",
-    "zh_text": "這個結果，就是祢的實力哦。",
+    "zh_text": "這個結果，就是你的實力哦。",
     "id": "B-1211"
   },
   {
@@ -15765,7 +15765,7 @@
     "source_text": "Hmmm, you're getting riled up!",
     "jp_text": "ふふ、怒ってるのね！",
     "existing_zh": "呵呵，祢生氣了巴！",
-    "zh_text": "呵呵，祢生氣了巴！",
+    "zh_text": "呵呵，你生氣了吧！",
     "id": "B-1213"
   },
   {
@@ -15791,7 +15791,7 @@
     "source_text": "Look, it's tired, here's your chance!",
     "jp_text": "疲れてるわね、チャンスよ！",
     "existing_zh": "祢累了巴，機會來了！",
-    "zh_text": "祢累了巴，機會來了！",
+    "zh_text": "你累了吧，機會來了！",
     "id": "B-1215"
   },
   {
@@ -15817,7 +15817,7 @@
     "source_text": "I'm going to go shake things up!",
     "jp_text": "揺さぶりに行くわね！",
     "existing_zh": "我去搖晃祢了！",
-    "zh_text": "我去搖晃祢了！",
+    "zh_text": "我去搖晃你了！",
     "id": "B-1217"
   },
   {
@@ -15856,7 +15856,7 @@
     "source_text": "Let's counterattack, \nI'll support you with this technique!",
     "jp_text": "反撃に出ましょう、この戦技で支援するわ！",
     "existing_zh": "我們來反撃巴，用這個戰技支援祢！",
-    "zh_text": "我們來反撃巴，用這個戰技支援祢！",
+    "zh_text": "我們來反撃吧，用這個戰技支援你！",
     "id": "B-1220"
   },
   {

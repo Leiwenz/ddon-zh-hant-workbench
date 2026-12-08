@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Losslessly apply DDON Supplement (Batches A-G) onto upstream DDON-translation/Traditional Chinese/gmd.csv."""
+"""Losslessly apply DDON Supplement (Batches A-H) onto upstream DDON-translation/Traditional Chinese/gmd.csv."""
 
 from __future__ import annotations
 

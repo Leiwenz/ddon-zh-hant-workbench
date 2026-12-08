@@ -303,12 +303,12 @@ def verify_pack(root, pack_zip):
                 packed_rows = list(rows)
         validate_pack_csv_rows(packed_rows, dup_keys)
         if packed_rows != expected_packed_rows:
-            raise ValueError(f"Supplement CSV differs from the {len(expected_rows)} expanded A-G pack rows")
+            raise ValueError(f"Supplement CSV differs from the {len(expected_rows)} expanded A-H pack rows")
 
     protected = sum(bool(row["key"]) and not packed[1] for row, packed in zip(expected_rows, packed_rows))
     direct = {path.lower() for paths in targets.values() for path in paths}
     supplemental = {row["arc_path"].replace("\\", "/").strip("/").lower() for row in expected_rows}
-    print(f"[OK] {pack_zip} ({pack_zip.stat().st_size:,} bytes) | {len(expected_rows):,} A-G CSV rows")
+    print(f"[OK] {pack_zip} ({pack_zip.stat().st_size:,} bytes) | {len(expected_rows):,} A-H CSV rows")
     print(f"[OK] Pack CSV: {protected:,} duplicate-Key rows protected; 0 Key leaks, 0 duplicate ReadIndex values.")
     print(f"[OK] Manifest: {len(direct)} direct font ARCs (1 main, 30 UI, 1 stage); "
           f"{len(supplemental):,} GMD ARCs; {len(direct | supplemental):,} unique ARCs total")
