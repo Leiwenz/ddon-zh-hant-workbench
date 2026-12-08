@@ -2755,7 +2755,7 @@
 デカイ魔物に取りつくロマン！",打了就退，但最過癮的還是攀上巨大的魔物！,ui\00_message\npc\base\n4505.gmd,\npc\n4505.arc,n4505.arc,8
 0,,"私はクリスティーヌ
 ミスリウの、深き森のエリアマスターで
-ございます",我是克里斯蒂娜密斯里烏深邃森林的區域大師。,ui\00_message\npc\base\n4506.gmd,\npc\n4506.arc,n4506.arc,11
+ございます",我是克里斯蒂娜密蘇里深邃森林的區域大師。,ui\00_message\npc\base\n4506.gmd,\npc\n4506.arc,n4506.arc,11
 0,,"今はザンドラ禁域と呼ばれるこの地の
 エリアマスターを拝命しております
 ダイオンと申します","現在，我已被任命爲這片被稱爲贊徳拉禁區
@@ -14634,7 +14634,10 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 274,MANDRAGORA_SPECIES_NAME_718,【イエロー】マンドラローズ,【黃】曼德拉玫瑰,ui\00_message\mandragora\mandragora_species_name.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,274
 275,MANDRAGORA_SPECIES_NAME_719,【ホワイト】マンドラローズ,【白色】曼德拉玫瑰,ui\00_message\mandragora\mandragora_species_name.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,275
 287,MANDRAGORA_SPECIES_NAME_801,【青銅】マンドラプスフラワーブルー,【青銅】曼德拉花藍,ui\00_message\mandragora\mandragora_species_name.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,287
+13,MandraBook_msg014,生態を確認する,確認生態,ui\00_message\ui\MandraBook.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,13
 2,MandraBook_msg003,Category,分類,ui\00_message\ui\MandraBook.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,2
+4,MandraBook_msg005,No.,No.,ui\00_message\ui\MandraBook.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,4
+5,MandraBook_msg006,NEW,NEW,ui\00_message\ui\MandraBook.gmd,\ui\uGUIEncyclopedia.arc,uGUIEncyclopedia.arc,5
 64,entry_board_level_band,min<VAL>～max<VAL>,最小<VAL>～最大<VAL>,ui\00_message\ui\entry_board.gmd,\ui\uGUIEntryBoard.arc,uGUIEntryBoard.arc,64
 99,entry_board_ir_band,min<VAL>～,最小<VAL>～,ui\00_message\ui\entry_board.gmd,\ui\uGUIEntryBoard.arc,uGUIEntryBoard.arc,99
 18,eqenhance_limit_evolution,Fusion Bonus,融合獎勵,ui\00_message\ui\equip_enhance.gmd,\ui\uGUIEquipEnhance.arc,uGUIEquipEnhance.arc,18

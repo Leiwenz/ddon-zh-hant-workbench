@@ -17268,7 +17268,7 @@
     "reason": "term_align",
     "jp_text": "私はクリスティーヌ\nミスリウの、深き森のエリアマスターで\nございます",
     "source_text": "我是克里斯蒂娜密斯里烏深邃森林的區域主\n管。",
-    "zh_text": "我是克里斯蒂娜密斯里烏深邃森林的區域大師。",
+    "zh_text": "我是克里斯蒂娜密蘇里深邃森林的區域大師。",
     "refs": [
       {
         "arc_path": "\\npc\\n4506.arc",
@@ -24969,6 +24969,57 @@
         "index": 0,
         "key": "",
         "read_index": 28
+      }
+    ]
+  },
+  {
+    "id": "D-1115",
+    "gmd_path": "ui\\00_message\\ui\\MandraBook.gmd",
+    "reason": "mistranslation",
+    "jp_text": "No.",
+    "source_text": "不。",
+    "zh_text": "No.",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIEncyclopedia.arc",
+        "arc_name": "uGUIEncyclopedia.arc",
+        "index": 4,
+        "key": "MandraBook_msg005",
+        "read_index": 4
+      }
+    ]
+  },
+  {
+    "id": "D-1116",
+    "gmd_path": "ui\\00_message\\ui\\MandraBook.gmd",
+    "reason": "mistranslation",
+    "jp_text": "NEW",
+    "source_text": "新聞",
+    "zh_text": "NEW",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIEncyclopedia.arc",
+        "arc_name": "uGUIEncyclopedia.arc",
+        "index": 5,
+        "key": "MandraBook_msg006",
+        "read_index": 5
+      }
+    ]
+  },
+  {
+    "id": "D-1117",
+    "gmd_path": "ui\\00_message\\ui\\MandraBook.gmd",
+    "reason": "mistranslation",
+    "jp_text": "生態を確認する",
+    "source_text": "檢察生態",
+    "zh_text": "確認生態",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIEncyclopedia.arc",
+        "arc_name": "uGUIEncyclopedia.arc",
+        "index": 13,
+        "key": "MandraBook_msg014",
+        "read_index": 13
       }
     ]
   }

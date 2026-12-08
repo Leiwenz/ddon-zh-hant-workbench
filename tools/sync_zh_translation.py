@@ -24,8 +24,8 @@ from typing import Dict, Iterable, Tuple
 from build_jpn24_font import ensure_utf8_stdio
 from build_supplement_mod import (
     ALL_BATCHES, BATCH_FILES, CSV_HEADER, FONT_ENTRIES, OBSOLETE_MODS,
-    csv_row, font_sources, font_targets, load_json, make_manifest,
-    validate_batches, validate_font_payloads,
+    font_sources, font_targets, load_duplicate_key_groups, load_json, make_manifest,
+    pack_csv_rows, validate_batches, validate_font_payloads, validate_pack_csv_rows,
 )
 
 DEFAULT_ROOT = Path(__file__).resolve().parent.parent
@@ -277,6 +277,8 @@ def verify_pack(root, pack_zip):
     _, expected_rows, _, errors = validate_batches(data_dir, BATCH_FILES, charset)
     if errors:
         raise ValueError(f"Supplement source failed validation: {errors[0]}")
+    dup_keys = load_duplicate_key_groups(data_dir)
+    expected_packed_rows = pack_csv_rows(expected_rows, dup_keys)
     targets = font_targets(data_dir)
     expected_manifest = make_manifest(targets)
     payloads = {}
@@ -296,12 +298,18 @@ def verify_pack(root, pack_zip):
         with archive.open("gmd_supplement.csv") as stream:
             with io.TextIOWrapper(stream, encoding="utf-8", newline="") as decoded:
                 rows = csv.reader(decoded)
-                if next(rows, None) != CSV_HEADER or list(rows) != list(map(csv_row, expected_rows)):
-                    raise ValueError(f"Supplement CSV differs from the {len(expected_rows)} expanded A-G rows")
+                if next(rows, None) != CSV_HEADER:
+                    raise ValueError("Unexpected supplement CSV header")
+                packed_rows = list(rows)
+        validate_pack_csv_rows(packed_rows, dup_keys)
+        if packed_rows != expected_packed_rows:
+            raise ValueError(f"Supplement CSV differs from the {len(expected_rows)} expanded A-G pack rows")
 
+    protected = sum(bool(row["key"]) and not packed[1] for row, packed in zip(expected_rows, packed_rows))
     direct = {path.lower() for paths in targets.values() for path in paths}
     supplemental = {row["arc_path"].replace("\\", "/").strip("/").lower() for row in expected_rows}
     print(f"[OK] {pack_zip} ({pack_zip.stat().st_size:,} bytes) | {len(expected_rows):,} A-G CSV rows")
+    print(f"[OK] Pack CSV: {protected:,} duplicate-Key rows protected; 0 Key leaks, 0 duplicate ReadIndex values.")
     print(f"[OK] Manifest: {len(direct)} direct font ARCs (1 main, 30 UI, 1 stage); "
           f"{len(supplemental):,} GMD ARCs; {len(direct | supplemental):,} unique ARCs total")
     for folder in targets:

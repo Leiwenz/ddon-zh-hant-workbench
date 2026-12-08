@@ -3,6 +3,7 @@
 
 import argparse
 import csv
+import io
 import json
 import os
 import re
@@ -293,11 +294,47 @@ def csv_row(row):
     ]
 
 
-def write_csv(path, rows):
-    with path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle, quoting=csv.QUOTE_MINIMAL, lineterminator="\n")
-        writer.writerow(CSV_HEADER)
-        writer.writerows(map(csv_row, rows))
+def normalize_asset_path(path):
+    return path.replace("\\", "/").strip("/").lower()
+
+
+def load_duplicate_key_groups(data_dir):
+    """Load the portable list of ARC, GMD and case-sensitive Key groups."""
+    return {
+        (normalize_asset_path(group["arc_path"]), normalize_asset_path(group["gmd_path"]), group["key"])
+        for group in load_json(data_dir / "duplicate_key_groups.json")
+    }
+
+
+def pack_csv_row(row, dup_keys):
+    values = csv_row(row)
+    group = (normalize_asset_path(row["arc_path"]), normalize_asset_path(row["gmd_path"]), row["key"])
+    if group in dup_keys:
+        # A blank Key forces GmdActions.Pack to match this row by ReadIndex.
+        values[1] = ""
+    return values
+
+
+def pack_csv_rows(rows, dup_keys):
+    return [pack_csv_row(row, dup_keys) for row in rows]
+
+
+def validate_pack_csv_rows(rows, dup_keys):
+    seen_indices = set()
+    for _, key, _, _, gmd_path, arc_path, _, read_index in rows:
+        gmd = (normalize_asset_path(arc_path), normalize_asset_path(gmd_path))
+        slot = (*gmd, int(read_index))
+        if slot in seen_indices:
+            raise ValueError(f"Duplicate pack CSV ReadIndex: {slot!r}")
+        if key and (*gmd, key) in dup_keys:
+            raise ValueError(f"Duplicate Key leaked into pack CSV: {(*gmd, key)!r}")
+        seen_indices.add(slot)
+
+
+def write_csv(handle, rows):
+    writer = csv.writer(handle, quoting=csv.QUOTE_MINIMAL, lineterminator="\n")
+    writer.writerow(CSV_HEADER)
+    writer.writerows(rows)
 
 
 def load_main_font(root_dir):
@@ -434,11 +471,13 @@ def validate_font_payloads(payloads, charset, data_dir):
     return checked
 
 
-def write_zip(path, csv_path, manifest, font_payloads):
+def write_zip(path, packed_rows, manifest, font_payloads):
+    csv_buffer = io.StringIO(newline="")
+    write_csv(csv_buffer, packed_rows)
     tmp = path.with_suffix(".zip.tmp")
     with zipfile.ZipFile(tmp, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
         archive.writestr("manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
-        archive.write(csv_path, "gmd_supplement.csv")
+        archive.writestr("gmd_supplement.csv", csv_buffer.getvalue())
         for zpath, payload in font_payloads.items():
             archive.writestr(zpath, payload)
     tmp.replace(path)
@@ -507,7 +546,17 @@ def main():
             print("ERROR: " + error, file=sys.stderr)
         return 1
 
+    try:
+        dup_keys = load_duplicate_key_groups(data_dir)
+        packed_rows = pack_csv_rows(rows, dup_keys)
+        validate_pack_csv_rows(packed_rows, dup_keys)
+    except (OSError, ValueError, KeyError) as error:
+        print(f"ERROR: {error}", file=sys.stderr)
+        return 1
+
+    protected = sum(bool(row["key"]) and not packed[1] for row, packed in zip(rows, packed_rows))
     print(f"Expanded CSV rows: {len(rows)}")
+    print(f"Pack CSV: {protected:,} duplicate-Key rows protected; 0 Key leaks, 0 duplicate ReadIndex values.")
     targets = font_targets(data_dir)
     font_payloads = load_font_payloads(root_dir, data_dir)
     validate_font_payloads(font_payloads, charset, data_dir)
@@ -520,8 +569,9 @@ def main():
 
     csv_path = data_dir / "gmd_supplement.csv"
     zip_path = root_dir / "zh-hant-pack.zip"
-    write_csv(csv_path, rows)
-    write_zip(zip_path, csv_path, make_manifest(targets), font_payloads)
+    with csv_path.open("w", encoding="utf-8", newline="") as handle:
+        write_csv(handle, map(csv_row, rows))
+    write_zip(zip_path, packed_rows, make_manifest(targets), font_payloads)
     print(f"Wrote: {csv_path}")
     print(f"Wrote: {zip_path}")
     for obsolete in OBSOLETE_MODS:
