@@ -1,6 +1,6 @@
 # DDON 繁体中文汉化工作台（Season 3.1 / Revival）
 
-本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–G，共 5,646 组 / 7,629 行）、构建/同步/校验脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
+本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,146 组 / 28,190 行）、构建/同步/校验脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
 
 - 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（对应 PR #235）
 - 历史旧源（已于 2025-05-28 停更）：`Alex0920/DDON-Chinese`
@@ -13,7 +13,7 @@
 
 | 压缩包 | 适用场景 | 说明 |
 | --- | --- | --- |
-| `dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip` | **DDON Revival 启动器（推荐）** | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–G 全量补充译文（覆盖 1,310 个唯一 ARC，7,269 基础码点 0 缺字） |
+| `dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip` | **DDON Revival 启动器（推荐）** | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,541 个唯一 ARC，7,269 基础码点 0 缺字，1,038 条重名 Key 防覆写保护） |
 | `dist/DDON_Traditional_Chinese_fonts_mod.zip` | **其他服务器 / 纯字库需求** | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
 
 ### Dogma Rising（R 服）/ LegacyDDON 独立客户端安装步骤
