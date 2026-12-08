@@ -3,11 +3,12 @@
 import csv
 import json
 import re
-import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-from build_supplement_mod import BATCH_FILES, CSV_HEADER, TOKEN_RE as TOKEN, expand_record, identity, load_json
+from build_supplement_mod import (
+    BATCH_FILES, CSV_HEADER, TOKEN_RE as TOKEN, expand_record, has_stray_controls, identity, load_json,
+)
 from extract_missing_texts import EXCLUDED_GMDS, is_same_letter_ng
 
 
@@ -65,7 +66,7 @@ def translation_errors(source, target, font):
     errors = []
     if missing := missing_chars(target, font):
         errors.append("missing glyphs " + "".join(sorted(missing)))
-    if any(unicodedata.category(ch) in {"Cc", "Cf"} for ch in target):
+    if has_stray_controls(source, target):
         errors.append("control character")
     if TOKEN.findall(source) != TOKEN.findall(target):
         errors.append("format tokens differ")

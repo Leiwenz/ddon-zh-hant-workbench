@@ -144,6 +144,18 @@ def source_for(record):
     return record.get("source_text") or record.get("jp_text") or ""
 
 
+def has_stray_controls(source, target):
+    # Treat CRLF as one line break. A bare CR is only valid if it is in the source.
+    source_controls = {
+        ch for ch in source.replace("\r\n", "\n")
+        if unicodedata.category(ch) in {"Cc", "Cf"}
+    }
+    return any(
+        ch != "\n" and unicodedata.category(ch) in {"Cc", "Cf"} and ch not in source_controls
+        for ch in target.replace("\r\n", "\n")
+    )
+
+
 def validate_record(batch, record, charset):
     errors = []
     entry_id = str(record.get("id", "<unknown>"))
@@ -170,11 +182,7 @@ def validate_record(batch, record, charset):
                 f"TAG {prefix}: expected {expected_tokens!r}, got {translated_tokens!r}"
             )
 
-    # Older batches contain intentional message line breaks, including CRLF.
-    # Allow control characters already present in the original source text (e.g., 0x0B before <Say>).
-    text = zh_text if batch in ("f", "g") else zh_text.replace("\r\n", "\n").replace("\n", "")
-    source_ctrls = {ch for ch in source_for(record) if unicodedata.category(ch) in {"Cc", "Cf"}}
-    if any(unicodedata.category(ch) in {"Cc", "Cf"} and ch not in source_ctrls for ch in text):
+    if has_stray_controls(source_for(record), zh_text):
         errors.append(f"CONTROL {prefix}: stray control character in zh_text")
     return errors
 
