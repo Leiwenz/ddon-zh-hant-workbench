@@ -17,14 +17,17 @@ DATA_DIR = TOOLS_DIR / "supplement_data"
 BATCH_D_PATH = DATA_DIR / BATCH_FILES["d"]
 BATCH_H_PATH = DATA_DIR / BATCH_FILES["h"]
 
-BA_PUNCT_RE = re.compile(r'巴(?=[，,。！？!?\r\n―…\.」』）】\)"”\s]|</COL>|$)')
+BA_PUNCT_RE = re.compile(r'巴(?=[，,。！？!?―…\.」』）】\)"” \t]|</COL>|\r?\n(?![\u3400-\u9fff])|$)')
 BA_EXCLUDE_PREV2 = (
     "尾巴", "嘴巴", "泥巴", "啞巴", "鍋巴", "鹽巴",
     "乾巴", "皺巴", "淋巴", "巴巴", "歐巴", "茨巴", "塞巴",
 )
 MA_QUESTION_RE = re.compile(r"(?<![幹干])嘛(?=[？?]|！？|\?!|</COL>[？?])")
-A_END_RE = re.compile(r'阿+(?=[，,。！？!?\r\n―…\.」』）】\)"”\s]|</COL>|$)')
+A_END_RE = re.compile(r'阿+(?=[，,。！？!?―…\.」』）】\)"” \t]|</COL>|\r?\n(?![\u3400-\u9fff])|$)')
 A_LAUGH_RE = re.compile(r"阿(?=哈(?:[哈阿啊]|[，,。！？!?\r\n―…\s]|$))")
+A_YA_RE = re.compile(r"阿(\r?\n?)呀")
+HALF_FULL_ANGLE_RE = re.compile(r"<([^<>]+?)＞")
+FULL_HALF_ANGLE_RE = re.compile(r"＜([^＜＞<>]+?)>")
 
 MANUAL_D_FIXES = [
     {
@@ -103,8 +106,11 @@ def restore_legacy_chars(text: str) -> str:
 
     out = BA_PUNCT_RE.sub(_replace_ba, out)
     out = A_END_RE.sub(lambda m: "啊" * len(m.group(0)), out)
-    out = out.replace("阿呀", "啊呀")
+    out = A_YA_RE.sub(r"啊\1呀", out)
     out = A_LAUGH_RE.sub("啊", out)
+    out = HALF_FULL_ANGLE_RE.sub(r"＜\1＞", out)
+    out = FULL_HALF_ANGLE_RE.sub(r"＜\1＞", out)
+    out = out.replace("<KC TOUCH>>", "<KC TOUCH>")
     return out
 
 
