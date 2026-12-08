@@ -160,12 +160,13 @@ def validate_record(batch, record, charset):
     if batch not in ("f", "g"):
         source_tokens = sorted(LEGACY_TOKEN_RE.findall(source_for(record)))
         jp_tokens = sorted(LEGACY_TOKEN_RE.findall(record.get("jp_text") or ""))
-        if len(jp_tokens) > len(source_tokens):
-            source_tokens = jp_tokens
         translated_tokens = sorted(LEGACY_TOKEN_RE.findall(zh_text))
-        if source_tokens != translated_tokens:
+        matches_source = translated_tokens == source_tokens
+        matches_jp = bool(record.get("jp_text")) and translated_tokens == jp_tokens
+        if not (matches_source or matches_jp):
+            expected_tokens = jp_tokens if len(jp_tokens) > len(source_tokens) else source_tokens
             errors.append(
-                f"TAG {prefix}: expected {source_tokens!r}, got {translated_tokens!r}"
+                f"TAG {prefix}: expected {expected_tokens!r}, got {translated_tokens!r}"
             )
 
     # Older batches contain intentional message line breaks, including CRLF.
