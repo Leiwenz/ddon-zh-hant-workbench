@@ -9,56 +9,66 @@
 
 ## 玩家快速下载与安装
 
-不想自己运行构建脚本的玩家，可以直接下载仓库 `dist/` 目录或 [GitHub Releases（Latest）](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 中的成品包：
+不想自己运行构建脚本的玩家，请直接通过下方链接或前往 [GitHub Releases 最新版页面](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载对应成品包（不需从仓库目录中挑选）：
 
-| 压缩包 | 下载位置 | 适用场景 | 说明 |
+| 适用版本 / 用途 | 压缩包名称 | 下载方式 | 说明 |
 | --- | --- | --- | --- |
-| `dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip` | `dist/` & Releases | **DDON Revival 启动器（推荐）** | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,549 个唯一 ARC、28,333 行、1,039 条重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
-| `dist/DDON_Traditional_Chinese_fonts_mod.zip` | `dist/` & Releases | **其他服务器 / 纯字库需求** | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
-| `DDON_Traditional_Chinese_Standalone_Font_Installer_v*.zip` | Releases / Nexus | **Dogma Rising (R 服) / 独立客户端离线字库安装器** | 内置 `Install_Chinese_Fonts.cmd`、`tools/apply_fonts_for_rising.ps1` 与三套离线字库，无需 Python、无需联网即可一键注入/还原 |
-| `DDON_Traditional_Chinese_Full_GMD_v*.zip` | Releases / Nexus | **R 服 / 独立客户端离线文本包** | 最新的全量 `Traditional Chinese/gmd.csv` 文本快照，供无法直连 GitHub Raw 的玩家离线导入 |
+| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,549 个唯一 ARC、28,333 行、1,039 条重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
+| **其他服务器 / 纯字库需求** | 纯字库包 | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_fonts_mod.zip) | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
+| **Dogma Rising（R 服）/ 独立客户端离线字库安装器** | 文件名含 Standalone_Font_Installer | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 内置一键安装脚本与三套离线字库，无需安装 Python、无需联网即可注入与还原 |
+| **R 服 / 独立客户端离线文本包** | 文件名含 Full_GMD | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 最新的全量繁体中文文本快照（gmd.csv），供无法直连 GitHub Raw 的玩家离线导入 |
+
+### Revival 启动器安装步骤（推荐）
+
+1. [点击这里直接下载繁中完整包](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip)，下载后**请勿解压**。
+2. **最简加载方式**：直接打开 Revival 启动器（ddo_launcher.exe），切换到 **模组（Mods）** 页面，直接在启动器中导入并加载刚才下载好的 ZIP 压缩包。
+   - 如果你习惯手动放置模组文件，也可以把压缩包直接放入下方目录路径中（直接复制使用）：
+     ```text
+     %LOCALAPPDATA%\DdonRevival\mods\
+     ```
+3. 在模组列表中仅勾选 **繁中完整包（Traditional Chinese Pack）**，然后点击 **应用并重建**，等待重建完成后即可启动游戏。
+
+> **注意（互斥组与字体冲突排查）**：Revival 启动器会自动将修改相同归档文件（例如界面字库文件 gui_cmn.arc）的模组归入同一个互斥单选组。请勿同时启用其他修改界面或字库的模组，也不要混装旧版拆开的字体包和补充包，更不要把老版本 S3.0 的界面文件直接覆写到 S3.1 客户端中（会导致核心数据被覆盖而闪退）。如有异常，移出其他冲突压缩包并用本完整包重新执行一次 **应用并重建** 即可无损恢复。
 
 ### Dogma Rising（R 服）/ LegacyDDON 独立客户端安装步骤
 
-> 已实测 **Dogma Rising** 客户端完全兼容，Windows 10 / 11 开箱即用，**无需安装 Python**，可按网络环境任选在线或离线方式：
+> 已实测 **Dogma Rising** 客户端完全兼容，Windows 10 / 11 开箱即用，**无需安装 Python**。按以下两步即可完成汉化（请对照启动器上的英文原界面菜单点击）：
 
 1. **安装汉化文本**：
-   - **在线（推荐）**：打开 R 服启动器 **Settings → Translation → Custom link**，填入下方链接，点击 **INSTALL TRANSLATION** 等待应用完成：
+   - **在线（推荐）**：打开 R 服启动器，依次进入英文菜单 **Settings → Translation → Custom link**（对应中文意思是：设置 → 翻译 → 自定义链接），填入下方链接后，点击 **INSTALL TRANSLATION** 等待应用完成：
      ```text
      https://raw.githubusercontent.com/Leiwenz/DDON-translation/refs/heads/zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv
      ```
-   - **离线**：从 [GitHub Releases](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载 `DDON_Traditional_Chinese_Full_GMD_v*.zip`，解压取出 `gmd.csv` 按启动器说明导入。
+   - **离线**：前往 [GitHub Releases 最新版页面](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载文件名包含 Full_GMD 的压缩包，解压后取出里面的 gmd.csv，按启动器说明导入。
 
-2. **安装三套中文字库**：
-   - **在线脚本入口**：下载本仓库根目录的 [R服注入三套字库.cmd](https://github.com/Leiwenz/ddon-zh-hant-workbench/blob/main/R%E6%9C%8D%E6%B3%A8%E5%85%A5%E4%B8%89%E5%A5%97%E5%AD%97%E5%BA%93.cmd)（打开页面后点击右上角下载图标），双击运行（首次联网会自动拉取脚本与字库并备份原版）。
-   - **完全离线安装器**：从 [GitHub Releases](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载 `DDON_Traditional_Chinese_Standalone_Font_Installer_v*.zip`，完整解压后保持 `Install_Chinese_Fonts.cmd` 与 `tools\`、`fonts_pack\` 同目录结构，双击运行 `Install_Chinese_Fonts.cmd`。
-   - 运行后按提示操作：
-     - 输入 **`1`** 并按回车注入字库；
-     - 把你的 R 服游戏根目录文件夹（例如 `E:\Dogma Rising`）**直接拖进窗口**（**注意：拖入整个游戏文件夹，不要选到里面的 `DDO.exe` 或启动器 `.exe` 文件**），按回车即可完成。
+2. **安装三套中文字库（二选一）**：
+   - **方式一（在线脚本，最省事）**：点击打开本仓库根目录的 [R服注入三套字库.cmd](https://github.com/Leiwenz/ddon-zh-hant-workbench/blob/main/R%E6%9C%8D%E6%B3%A8%E5%85%A5%E4%B8%89%E5%A5%97%E5%AD%97%E5%BA%93.cmd)，点击页面右上角的下载图标保存到本地后双击运行（首次联网会自动拉取脚本与字库并备份原版）。
+   - **方式二（完全离线安装器）**：前往 [GitHub Releases 最新版页面](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载文件名包含 Standalone_Font_Installer 的压缩包，**完整解压到一个单独的新文件夹中**（不要直接在压缩软件的预览窗口里双击运行，也不要只单独拖出脚本文件），再双击解压目录里的 Install_Chinese_Fonts.cmd。
+   - **运行后按提示操作**：
+     - 输入数字 **1** 并按回车键，开始注入字库；
+     - 把你的 R 服游戏根目录文件夹（例如 E:\Dogma Rising）**直接拖进命令行窗口**（注意：要拖入整个游戏文件夹本身，不要选到里面的 DDO.exe 或启动器 exe 文件），按回车即可完成。
 
 > **小贴士**
-> - 若更新客户端后汉字变回方块，重新双击执行一次 **`1`** 即可；
-> - 随时可双击选 **`4`** 一键还原回原版字库；
-> - 如果是其他未测试过的私服，可先选 **`2`** 做只读兼容性检查，不兼容会自动拦截，绝不会改坏游戏文件。
+> - 若更新客户端后汉字变回方块，重新双击脚本并选 **1** 注入一次即可；
+> - 随时可双击脚本选 **4** 一键还原回原版字库；
+> - 如果是其他未测试过的私服，可先选 **2** 做只读兼容性检查，不兼容会自动拦截，绝不会改坏游戏文件。
 
 <details>
 <summary>进阶说明：离线使用、命令行参数与跨服兼容性检查机制（普通玩家无需展开）</summary>
 
-- **离线分发**：如自行基于仓库打包离线工具，将 `R服注入三套字库.cmd`、`tools/apply_fonts_for_rising.ps1` 与 `dist/DDON_Traditional_Chinese_fonts_mod.zip`（可与 `.cmd` 放同目录）按原结构打包即可全程离线执行，或直接使用 Releases 提供的 `DDON_Traditional_Chinese_Standalone_Font_Installer_v*.zip`。
-- **跨服兼容性拦截与诊断报告**：在暂存或改写任何游戏归档前，工具会全量检查清单内 32 个 `.arc` 是否齐全、ARC/ARCC v7 容器格式、目标字体成员、GFD/TEX 头文件参数及 13 张原版伴随字库贴图的 SHA256 指纹。任一不兼容都会零写入拦截（退出码 `2`），并在启动器同目录（不可写时回退系统临时目录）生成 `rising_font_compat_report.txt`；选 `[2]` 时也会产出此报告供反馈排查。
-- **备份与目录保护**：首次写入前的完整原版归档保存在游戏目录的 `_zh_font_backup/rom`，后续注入沿用首次备份，还原前会核对备份 SHA256。检测到 Revival 的目录默认禁止写入。
-- **PowerShell 命令行**：`powershell -NoProfile -ExecutionPolicy Bypass -File tools\apply_fonts_for_rising.ps1 -GameDir "D:\Dogma Rising" -DryRun`（去掉 `-DryRun` 即可注入；支持 `-Interactive` / `-Verify` / `-Restore` / `-ZipPath` / `-Download` / `-AllowMissingArchives` / `-ForceIncompatible` / `-AllowRevivalDir` / `-ReportPath`）。
-- **Python 命令行（跨平台备选）**：`python tools/apply_fonts_for_rising.py --game-dir "D:\Dogma Rising" --dry-run`（支持 `--verify` / `--restore` / `--zip` / `--download` / `--allow-missing-archives` / `--force-incompatible` / `--allow-revival-dir` / `--report`）。
+- **离线分发**：如自行基于仓库打包离线工具，将 R服注入三套字库.cmd、tools/apply_fonts_for_rising.ps1 与 dist/DDON_Traditional_Chinese_fonts_mod.zip 按原有结构或同目录打包即可全程离线执行，也可直接使用 Releases 提供的 Standalone_Font_Installer 离线安装器压缩包。
+- **跨服兼容性拦截与诊断报告**：在暂存或改写任何游戏归档前，工具会全量检查清单内 32 个归档是否齐全、ARC/ARCC v7 容器格式、目标字体成员、GFD/TEX 头文件参数及 13 张原版伴随字库贴图的 SHA256 指纹。任一不兼容都会零写入拦截（退出码 2），并在启动器同目录（不可写时回退系统临时目录）生成 rising_font_compat_report.txt；选 2 做兼容性检查时也会产出此报告供反馈排查。
+- **备份与目录保护**：首次写入前的完整原版归档保存在游戏目录的 _zh_font_backup/rom 中，后续注入沿用首次备份，还原前会核对备份 SHA256。检测到 Revival 的目录默认禁止写入。
+- **PowerShell 命令行**（支持 -Interactive / -Verify / -Restore / -ZipPath / -Download / -AllowMissingArchives / -ForceIncompatible / -AllowRevivalDir / -ReportPath）：
+  ```powershell
+  powershell -NoProfile -ExecutionPolicy Bypass -File tools\apply_fonts_for_rising.ps1 -GameDir "D:\Dogma Rising" -DryRun
+  ```
+- **Python 命令行**（跨平台备选，支持 --verify / --restore / --zip / --download / --allow-missing-archives / --force-incompatible / --allow-revival-dir / --report）：
+  ```bash
+  python tools/apply_fonts_for_rising.py --game-dir "D:\Dogma Rising" --dry-run
+  ```
 
 </details>
-
-### Revival 启动器安装步骤
-
-1. 从 `dist/` 或 [GitHub Releases](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载 `DDON_Traditional_Chinese_Revival_launcher_mod.zip`，放到 `%LOCALAPPDATA%\DdonRevival\mods\` 目录中（或通过启动器导入，请勿解压）。
-2. 打开 `ddo_launcher.exe`，进入 **模组（Mods）** 页面。
-3. 仅勾选 **「繁中完整包」**（`Traditional Chinese Pack`），然后点击 **「应用并重建」**。
-
-> **注意（互斥组与字体冲突排查）**：Revival 启动器会自动将修改相同 `.arc`（例如 `ui/gui_cmn.arc`）的 Mod 归入同一个互斥单选组。请勿同时启用多个修改 `gui_cmn.arc` 的 Mod，也不要混装旧版拆分的 `zh-hant-font.zip` / `zh-hant-supplement.zip` 或把旧版 S3.0 `gui_cmn.arc` 直接覆写到 S3.1 客户端（会覆盖 6 个 S3.1 核心数据文件导致闪退）。如有异常，移出其他冲突包并用本统一包重新「应用并重建」即可无损恢复。
 
 ### Mod 界面变化说明与 PS4 / Xbox 手柄按键图标加装教程
 
