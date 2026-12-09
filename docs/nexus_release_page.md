@@ -3,7 +3,7 @@
 > 将本仓库构建产物上传至 [Nexus Mods - Dragon's Dogma Online](https://www.nexusmods.com/games/dragonsdogmaonline) 时的后台逐栏对照模板。使用前先在仓库根目录运行：
 >
 > ```powershell
-> python tools\build_nexus_release.py --version 1.0.0
+> python tools\build_nexus_release.py --version 1.0.6
 > ```
 
 ---
@@ -15,13 +15,13 @@
 | **Game** | `Dragon's Dogma Online` |
 | **Mod Name** | `Traditional Chinese Full Pack and 3-Set Fonts (DDON 繁體中文完整漢化與三套字庫)` |
 | **Category** | `Miscellaneous` |
-| **Version** | `1.0.0` |
+| **Version** | `1.0.6` |
 | **Author / Credits Name** | 可填你的 N 网用户名或 `吃不瘦的大霖 / Leiwenz`（并在正文致谢社区贡献者） |
 
 ### Brief Overview (Summary)（实测 237 字符，严格满足 ≤ 255 字符限制）
 
 ```text
-3-set Traditional Chinese fonts (32px/24px/9-page, 1,486 Simplified aliases) + S3.1 Batches A-G translation for DDON Revival, Dogma Rising & LegacyDDON. 繁體中文三套字庫 + S3.1 全量補全漢化，適配 Revival / R服 / Legacy。完全免費，切勿付費。
+3-set Traditional Chinese fonts (32px/24px/9-page, 1,486 Simplified aliases) + S3.1 Batches A-H translation for DDON Revival, Dogma Rising & LegacyDDON. 繁體中文三套字庫 + S3.1 全量補全漢化，適配 Revival / R服 / Legacy。完全免費，切勿付費。
 ```
 
 ---
@@ -32,10 +32,10 @@
 
 | File Category | File Name（网页显示名） | Version | 本地对应文件（相对路径） | File Description（文件简述） |
 | :--- | :--- | :--- | :--- | :--- |
-| **Main files** | `DDON Traditional Chinese Pack - Revival Launcher` | `1.0.0` | `dist/nexus/DDON_Traditional_Chinese_Revival_Launcher_v1.0.0.zip` | For DDON Revival Launcher (`ddo_launcher.exe`). Includes 3-set Chinese fonts + Batches A-G supplemental gmd. Drop into `%LOCALAPPDATA%\DdonRevival\mods\`. |
-| **Main files** | `Standalone 3-Set Chinese Font Installer (Dogma Rising / LegacyDDON)` | `1.0.0` | `dist/nexus/DDON_Traditional_Chinese_Standalone_Font_Installer_v1.0.0.zip` | Offline 1-click font installer for Dogma Rising / LegacyDDON standalone clients (no Python required, auto-backup & compatibility check). |
-| **Optional files** | `Full Traditional Chinese gmd.csv (Offline)` | `1.0.0` | `dist/nexus/DDON_Traditional_Chinese_Full_GMD_v1.0.0.zip` | Offline snapshot of `Traditional Chinese/gmd.csv` for standalone clients when GitHub Raw is unreachable. |
-| **Optional files** | `3-Set Chinese Fonts Only (Manual / Modders)` | `1.0.0` | `dist/nexus/DDON_Traditional_Chinese_Fonts_Only_v1.0.0.zip` | Clean 3-set Traditional Chinese fonts (`32px + 24px + 9-page`) with `manifest.json` only, without supplemental text CSV. |
+| **Main files** | `DDON Traditional Chinese Pack - Revival Launcher` | `1.0.6` | `dist/nexus/DDON_Traditional_Chinese_Revival_Launcher_v1.0.6.zip` | For DDON Revival Launcher (`ddo_launcher.exe`). Includes 3-set Chinese fonts + Batches A-H supplemental gmd (28,333 rows, 1,039 duplicate-Key protections). Drop into `%LOCALAPPDATA%\DdonRevival\mods\`. |
+| **Main files** | `Standalone 3-Set Chinese Font Installer (Dogma Rising / LegacyDDON)` | `1.0.6` | `dist/nexus/DDON_Traditional_Chinese_Standalone_Font_Installer_v1.0.6.zip` | Offline 1-click font installer for Dogma Rising / LegacyDDON standalone clients (no Python required, auto-backup & compatibility check). |
+| **Optional files** | `Full Traditional Chinese gmd.csv (Offline)` | `1.0.6` | `dist/nexus/DDON_Traditional_Chinese_Full_GMD_v1.0.6.zip` | Offline snapshot of `Traditional Chinese/gmd.csv` for standalone clients when GitHub Raw is unreachable. |
+| **Optional files** | `3-Set Chinese Fonts Only (Manual / Modders)` | `1.0.6` | `dist/nexus/DDON_Traditional_Chinese_Fonts_Only_v1.0.6.zip` | Clean 3-set Traditional Chinese fonts (`32px + 24px + 9-page`) with `manifest.json` only, without supplemental text CSV. |
 
 > 上传提示：Revival 版与 Fonts Only 版的 `manifest.json` 均直接位于 ZIP 根目录，**切勿二次套壳压缩**。
 
@@ -68,7 +68,7 @@ A complete [b]Traditional Chinese (繁體中文)[/b] translation and 3-set font 
 [list]
 [*][b]3-Set Custom Chinese Fonts (三套繁中字庫)：[/b]Covers [code]ui/gui_cmn.arc[/code] (32px main, 10 pages), 30 [code]ui/*.arc[/code] files (24px shop/UI font, 5 pages), and [code]stage/st0151/st0151.arc[/code] (9-page compatible 32px font).
 [*][b]Zero Missing Glyphs + Simplified Aliases (零缺字 + 簡體兼容)：[/b]7,269 base codepoints fully covered; each GFD additionally maps [b]1,486 Simplified Chinese aliases[/b] to Traditional glyphs so [code]/lang cn[/code] system notices and Simplified Chinese player chat display cleanly without tofu boxes.
-[*][b]Batches A–G Supplemental Translations (S3.1 全量補全與清洗)：[/b]5,646 groups / 7,629 expanded lines across 1,310 unique ARC archives, restoring S3.1 quests, items, relic weapons, transmog tutorials, pawn dialogues ([code]pwtlk01~08[/code]), damaged [code]#NAME?[/code] lines, and mixed-language cleanup.
+[*][b]Batches A–H Supplemental Translations (S3.1 全量補全與深度清洗)：[/b]25,269 groups / 28,333 expanded lines across 3,549 unique ARC archives, restoring S3.1 quests, items, relic weapons, transmog tutorials, pawn dialogues ([code]pwtlk01~08[/code]), damaged [code]#NAME?[/code] lines, 47 mistranslation term groups, legacy JIS homophones ([code]祢/巴/阿/嘛[/code] -> [code]你/吧/啊/嗎[/code]), 1,536 stripped line breaks, 151 corrupted half-width [code]?[/code] symbols, and 1,039 duplicate-Key overwrite protections.
 [*][b]Safe & Reversible (安全可逆)：[/b]Revival builds cleanly from launcher backups; the standalone installer runs 6 compatibility checks before touching any file and creates an automatic [code]_zh_font_backup[/code] before patching.
 [/list]
 
@@ -76,7 +76,7 @@ A complete [b]Traditional Chinese (繁體中文)[/b] translation and 3-set font 
 
 [b]Option 1: DDON Revival Launcher (ddo_launcher.exe) / DDON Revival 啟動器用戶[/b]
 [list=1]
-[*]Download [b]Main File 1[/b]: [code]DDON_Traditional_Chinese_Revival_Launcher_v1.0.0.zip[/code] (do not unzip).
+[*]Download [b]Main File 1[/b]: [code]DDON_Traditional_Chinese_Revival_Launcher_v1.0.6.zip[/code] (do not unzip).
 [*]Put the ZIP file into [code]%LOCALAPPDATA%\DdonRevival\mods\[/code] (or import it inside the launcher).
 [*]Open [code]ddo_launcher.exe[/code] -> [b]Mods (模组)[/b], check [b]Traditional Chinese Pack (繁中完整包)[/b], and click [b]Apply & Rebuild (应用并重建)[/b].
 [/list]
@@ -87,7 +87,7 @@ A complete [b]Traditional Chinese (繁體中文)[/b] translation and 3-set font 
 [*][b]Install Chinese Text (安裝漢化文本):[/b] In Dogma Rising launcher, go to [b]Settings -> Translation -> Custom link[/b], paste the URL below and click [b]INSTALL TRANSLATION[/b]:
 [code]https://raw.githubusercontent.com/Leiwenz/DDON-translation/refs/heads/zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv[/code]
 [i](If GitHub Raw is unreachable, download Optional File [b]Full Traditional Chinese gmd.csv (Offline)[/b].)[/i]
-[*][b]Inject 3-Set Fonts (注入三套中文字庫):[/b] Download and extract [b]Main File 2[/b] ([code]DDON_Traditional_Chinese_Standalone_Font_Installer_v1.0.0.zip[/code]). Keep [code]Install_Chinese_Fonts.cmd[/code] alongside the [code]tools\[/code] and [code]fonts_pack\[/code] folders.
+[*][b]Inject 3-Set Fonts (注入三套中文字庫):[/b] Download and extract [b]Main File 2[/b] ([code]DDON_Traditional_Chinese_Standalone_Font_Installer_v1.0.6.zip[/code]). Keep [code]Install_Chinese_Fonts.cmd[/code] alongside the [code]tools\[/code] and [code]fonts_pack\[/code] folders.
 [*]Double-click [code]Install_Chinese_Fonts.cmd[/code] (no Python needed). Enter [b]1[/b] to inject fonts (or [b]2[/b] for a read-only compatibility check, [b]4[/b] to restore original backups).
 [*]Drag and drop your DDON game root folder (e.g. [code]E:\Dogma Rising[/code]) into the console window and press Enter.
 [/list]
@@ -113,14 +113,21 @@ A few strings are sent directly by the private server at runtime rather than rea
 
 ---
 
-## 5. 更新日志（Changelog `1.0.0`）
+## 5. 更新日志（Changelog `1.0.6`）
 
 ```text
-- Initial Nexus Mods release (v1.0.0).
-- Bundled 3-set Traditional Chinese fonts (32px gui_cmn, 24px UI/shop, 9-page st0151) with 7,269 base codepoints and 1,486 Simplified Chinese glyph aliases.
-- Included Season 3.1 Batches A-G supplemental translations (5,646 groups / 7,629 lines across 1,310 unique ARCs) for DDON Revival.
-- Added pure-ASCII offline Standalone Font Installer for Dogma Rising / LegacyDDON with 6-point compatibility guard and automatic backup/restore.
-- Added optional offline full Traditional Chinese gmd.csv package and fonts-only package.
+v1.0.6 (2026-12-09)
+- Fixed 151 corrupted half-width question marks (`・`/`≪`/`≫`/`■`/`♪` and garbled dialogue `?`), including `common_message.gmd` #138 (`戰甲蜥蜴人·輕裝`), `named_param.gmd` (14 boss prefixes), and `item_name.gmd` (54 crest/item names).
+
+v1.0.5 (2026-12-09)
+- Fixed missing line breaks across Batches D/F/G (1,536 entries, including `custom_skill_info_01.gmd` #13 盾影飛掠) without altering Chinese wording.
+
+v1.0.2 - v1.0.4 (2026-12-08)
+- Protected 1,039 duplicate-Key rows in Revival pack CSV (`0 Key leaks`, `0 duplicate ReadIndex`).
+- Applied 47 in-place mistranslation term fixes, deterministic runtime tag/bracket fixes (65 `<SQDI NUM>`, `<ITEM>`, `<STG>`, `<COL>`, 69 mismatched angle brackets), and safe Batch H restoration of legacy JIS homophones (`祢/巴/阿/嘛` -> `你/吧/啊/嗎`).
+
+v1.0.0 (2026-12-06)
+- Initial Nexus Mods release with 3-set Traditional Chinese fonts (7,269 base codepoints + 1,486 Simplified aliases), S3.1 Batches A-G supplemental translations, Standalone Font Installer, and offline GMD/Fonts packages.
 ```
 
 ---

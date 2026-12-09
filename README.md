@@ -1,34 +1,40 @@
 # DDON 繁体中文汉化工作台（Season 3.1 / Revival）
 
-本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,146 组 / 28,190 行）、构建/同步/校验脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
+本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,269 组 / 28,333 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
 
-- 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（对应 PR #235）
+- 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 已合并，PR #239 持续同步中）
 - 历史旧源（已于 2025-05-28 停更）：`Alex0920/DDON-Chinese`
 
 ---
 
 ## 玩家快速下载与安装
 
-不想自己运行构建脚本的玩家，可以直接使用仓库 `dist/` 目录或 GitHub Releases 中的成品 Mod 包：
+不想自己运行构建脚本的玩家，可以直接下载仓库 `dist/` 目录或 [GitHub Releases（Latest）](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 中的成品包：
 
-| 压缩包 | 适用场景 | 说明 |
-| --- | --- | --- |
-| `dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip` | **DDON Revival 启动器（推荐）** | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,541 个唯一 ARC，7,269 基础码点 0 缺字，1,038 条重名 Key 防覆写保护） |
-| `dist/DDON_Traditional_Chinese_fonts_mod.zip` | **其他服务器 / 纯字库需求** | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
+| 压缩包 | 下载位置 | 适用场景 | 说明 |
+| --- | --- | --- | --- |
+| `dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip` | `dist/` & Releases | **DDON Revival 启动器（推荐）** | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,549 个唯一 ARC、28,333 行、1,039 条重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
+| `dist/DDON_Traditional_Chinese_fonts_mod.zip` | `dist/` & Releases | **其他服务器 / 纯字库需求** | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
+| `DDON_Traditional_Chinese_Standalone_Font_Installer_v*.zip` | Releases / Nexus | **Dogma Rising (R 服) / 独立客户端离线字库安装器** | 内置 `Install_Chinese_Fonts.cmd`、`tools/apply_fonts_for_rising.ps1` 与三套离线字库，无需 Python、无需联网即可一键注入/还原 |
+| `DDON_Traditional_Chinese_Full_GMD_v*.zip` | Releases / Nexus | **R 服 / 独立客户端离线文本包** | 最新的全量 `Traditional Chinese/gmd.csv` 文本快照，供无法直连 GitHub Raw 的玩家离线导入 |
 
 ### Dogma Rising（R 服）/ LegacyDDON 独立客户端安装步骤
 
-> 已实测 **Dogma Rising** 客户端完全兼容，Windows 10 / 11 开箱即用，**无需安装 Python**，只需两步：
+> 已实测 **Dogma Rising** 客户端完全兼容，Windows 10 / 11 开箱即用，**无需安装 Python**，可按网络环境任选在线或离线方式：
 
-1. **安装汉化文本**：打开 R 服启动器 **Settings → Translation → Custom link**，填入下方链接，点击 **INSTALL TRANSLATION** 等待应用完成。
+1. **安装汉化文本**：
+   - **在线（推荐）**：打开 R 服启动器 **Settings → Translation → Custom link**，填入下方链接，点击 **INSTALL TRANSLATION** 等待应用完成：
+     ```text
+     https://raw.githubusercontent.com/Leiwenz/DDON-translation/refs/heads/zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv
+     ```
+   - **离线**：从 [GitHub Releases](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载 `DDON_Traditional_Chinese_Full_GMD_v*.zip`，解压取出 `gmd.csv` 按启动器说明导入。
 
-   ```text
-   https://raw.githubusercontent.com/Leiwenz/DDON-translation/refs/heads/zh-hant-s31-font-and-cleanup/Traditional%20Chinese/gmd.csv
-   ```
-
-2. **安装中文字库**：下载 [R服注入三套字库.cmd](https://github.com/Leiwenz/ddon-zh-hant-workbench/blob/main/R%E6%9C%8D%E6%B3%A8%E5%85%A5%E4%B8%89%E5%A5%97%E5%AD%97%E5%BA%93.cmd)（打开页面后点击右上角下载图标），双击运行：
-   - 输入 **`1`** 并按回车（首次联网会自动下载字库并备份原版）；
-   - 把你的 R 服游戏根目录文件夹（例如 `E:\Dogma Rising`）**直接拖进窗口**（**注意：拖入整个游戏文件夹，不要选到里面的 `DDO.exe` 或启动器 `.exe` 文件**），按回车即可完成。
+2. **安装三套中文字库**：
+   - **在线脚本入口**：下载本仓库根目录的 [R服注入三套字库.cmd](https://github.com/Leiwenz/ddon-zh-hant-workbench/blob/main/R%E6%9C%8D%E6%B3%A8%E5%85%A5%E4%B8%89%E5%A5%97%E5%AD%97%E5%BA%93.cmd)（打开页面后点击右上角下载图标），双击运行（首次联网会自动拉取脚本与字库并备份原版）。
+   - **完全离线安装器**：从 [GitHub Releases](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载 `DDON_Traditional_Chinese_Standalone_Font_Installer_v*.zip`，完整解压后保持 `Install_Chinese_Fonts.cmd` 与 `tools\`、`fonts_pack\` 同目录结构，双击运行 `Install_Chinese_Fonts.cmd`。
+   - 运行后按提示操作：
+     - 输入 **`1`** 并按回车注入字库；
+     - 把你的 R 服游戏根目录文件夹（例如 `E:\Dogma Rising`）**直接拖进窗口**（**注意：拖入整个游戏文件夹，不要选到里面的 `DDO.exe` 或启动器 `.exe` 文件**），按回车即可完成。
 
 > **小贴士**
 > - 若更新客户端后汉字变回方块，重新双击执行一次 **`1`** 即可；
@@ -38,7 +44,7 @@
 <details>
 <summary>进阶说明：离线使用、命令行参数与跨服兼容性检查机制（普通玩家无需展开）</summary>
 
-- **离线分发**：如需在无 GitHub 网络的电脑上运行，将 `R服注入三套字库.cmd`、`tools/apply_fonts_for_rising.ps1` 与 `dist/DDON_Traditional_Chinese_fonts_mod.zip`（可与 `.cmd` 放同目录）按原结构打包即可全程离线执行。
+- **离线分发**：如自行基于仓库打包离线工具，将 `R服注入三套字库.cmd`、`tools/apply_fonts_for_rising.ps1` 与 `dist/DDON_Traditional_Chinese_fonts_mod.zip`（可与 `.cmd` 放同目录）按原结构打包即可全程离线执行，或直接使用 Releases 提供的 `DDON_Traditional_Chinese_Standalone_Font_Installer_v*.zip`。
 - **跨服兼容性拦截与诊断报告**：在暂存或改写任何游戏归档前，工具会全量检查清单内 32 个 `.arc` 是否齐全、ARC/ARCC v7 容器格式、目标字体成员、GFD/TEX 头文件参数及 13 张原版伴随字库贴图的 SHA256 指纹。任一不兼容都会零写入拦截（退出码 `2`），并在启动器同目录（不可写时回退系统临时目录）生成 `rising_font_compat_report.txt`；选 `[2]` 时也会产出此报告供反馈排查。
 - **备份与目录保护**：首次写入前的完整原版归档保存在游戏目录的 `_zh_font_backup/rom`，后续注入沿用首次备份，还原前会核对备份 SHA256。检测到 Revival 的目录默认禁止写入。
 - **PowerShell 命令行**：`powershell -NoProfile -ExecutionPolicy Bypass -File tools\apply_fonts_for_rising.ps1 -GameDir "D:\Dogma Rising" -DryRun`（去掉 `-DryRun` 即可注入；支持 `-Interactive` / `-Verify` / `-Restore` / `-ZipPath` / `-Download` / `-AllowMissingArchives` / `-ForceIncompatible` / `-AllowRevivalDir` / `-ReportPath`）。
@@ -48,11 +54,11 @@
 
 ### Revival 启动器安装步骤
 
-1. 下载 `DDON_Traditional_Chinese_Revival_launcher_mod.zip`，放到 `%LOCALAPPDATA%\DdonRevival\mods\` 目录中（或通过启动器导入）。
+1. 从 `dist/` 或 [GitHub Releases](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载 `DDON_Traditional_Chinese_Revival_launcher_mod.zip`，放到 `%LOCALAPPDATA%\DdonRevival\mods\` 目录中（或通过启动器导入，请勿解压）。
 2. 打开 `ddo_launcher.exe`，进入 **模组（Mods）** 页面。
-3. 勾选 **「繁中完整包」**（`Traditional Chinese Pack`），然后点击 **「应用并重建」**。
+3. 仅勾选 **「繁中完整包」**（`Traditional Chinese Pack`），然后点击 **「应用并重建」**。
 
-> **注意（互斥组机制）**：Revival 启动器会自动将修改相同 `.arc`（例如 `ui/gui_cmn.arc`）的 Mod 归入同一个互斥单选组，因此请勿同时启用多个修改 `gui_cmn.arc` 的繁体中文 Mod，也不要把纯字库包和文本补全包拆开同时安装。
+> **注意（互斥组与字体冲突排查）**：Revival 启动器会自动将修改相同 `.arc`（例如 `ui/gui_cmn.arc`）的 Mod 归入同一个互斥单选组。请勿同时启用多个修改 `gui_cmn.arc` 的 Mod，也不要混装旧版拆分的 `zh-hant-font.zip` / `zh-hant-supplement.zip` 或把旧版 S3.0 `gui_cmn.arc` 直接覆写到 S3.1 客户端（会覆盖 6 个 S3.1 核心数据文件导致闪退）。如有异常，移出其他冲突包并用本统一包重新「应用并重建」即可无损恢复。
 
 ### Mod 界面变化说明与 PS4 / Xbox 手柄按键图标加装教程
 
@@ -179,30 +185,41 @@ print(f"已将 {layout.upper()} 按键贴图合并写入: {target_zip}")
 
 ```text
 ddon-zh-hant-workbench/
+├── AGENTS.md                                           # 工作台协作规范与检查基线
+├── README.md                                           # 项目主说明与玩家安装教程
+├── R服注入三套字库.cmd                                 # Dogma Rising (R服) 一键字库注入入口
 ├── dist/                                               # 成品启动器 Mod 压缩包
 │   ├── DDON_Traditional_Chinese_Revival_launcher_mod.zip
 │   └── DDON_Traditional_Chinese_fonts_mod.zip
-├── docs/                                               # 说明文档与术语审核归档
+├── docs/                                               # 说明文档、发布模板与术语审核归档
 │   ├── 汉化说明.md
+│   ├── nexus_release_page.md
 │   ├── 术语对齐逐条审核表.xlsx
 │   └── 新汉化自造词逐条审核表.xlsx
-├── tools/                                              # 构建、同步、提取与校验工具链
+├── tools/                                              # 构建、同步、修复与校验工具链
+│   ├── apply_fonts_for_rising.ps1                      # R 服字库注入与兼容性检查脚本（PowerShell）
+│   ├── apply_fonts_for_rising.py                       # R 服字库注入跨平台备选脚本（Python）
 │   ├── build_jpn24_font.py                             # 构建 32px / 24px / 9页 兼容 GFD（含 1,486 简体别名）
-│   ├── build_supplement_mod.py                         # 校验 Batch A–G 并打包 zh-hant-pack.zip
+│   ├── build_supplement_mod.py                         # 校验 Batch A–H、防护重名 Key 并打包 zh-hant-pack.zip
+│   ├── build_batch_h_legacy_chars.py                   # 生成 Batch H，全库安全还原旧代字 祢/巴/阿/嘛 及修复尖括号
+│   ├── restore_missing_newlines.py                     # 恢复 Batch D/F/G 丢失换行与超宽技能说明换行
+│   ├── fix_corrupted_question_marks.py                 # 修复全库因 ・/≪/≫/■/♪ 导致的异常半角问号
 │   ├── sync_zh_translation.py                          # 拉取上游 gmd.csv / gui_cmn.arc，同步并校验
-│   ├── export_upstream_pr.py                           # 无损将 Batch A–G 回写至上游 DDON-translation/Traditional Chinese/gmd.csv
+│   ├── export_upstream_pr.py                           # 无损将 Batch A–H 回写至上游 DDON-translation/Traditional Chinese/gmd.csv
+│   ├── build_nexus_release.py                          # 生成 Nexus Mods / Releases 四件套及 SHA256SUMS.txt
 │   ├── extract_missing_texts.py                        # 提取 A/B/C/D 批缺失与错误条目
 │   ├── extract_batch_e.py                              # 提取渠道服整包 GMD（Batch E）
 │   ├── extract_batch_f_missing_chars.py                # 提取残余缺字条目（Batch F）
 │   ├── extract_batch_g_mixed_cleanup.py                # 清洗中英混杂、罗马字与坏标签（Batch G）
-│   ├── job2_translation.py                             # Job 2 翻译辅助逻辑
-│   ├── verify_job2_translation.py                      # 对上游缓存与 A–G 叠加结果做 0 缺字验收
+│   ├── job2_translation.py                             # Job 2 翻译共享校验逻辑
+│   ├── verify_job2_translation.py                      # 对上游缓存与 A–G 叠加结果做 0 缺字及残留验收
 │   ├── scan_rom_fonts_and_texts.ps1                    # 只读扫描 ROM 字体与服务端边界审计
 │   ├── char_mapping_rules.json                         # 字符映射与简繁替换规则
 │   ├── mixed_cleanup_rules.json                        # 中英混杂/术语统一/格式修复规则
-│   └── supplement_data/                                # Batch A–G 数据、字库码点表、预构建字库与报告
-│       ├── batch_a_custom_new.json ~ batch_g_mixed_cleanup.json
+│   └── supplement_data/                                # Batch A–H 数据、重名 Key 清单、字库码点表与预构建字库
+│       ├── batch_a_custom_new.json ~ batch_h_legacy_char_restore.json
 │       ├── batch_g_audit.json
+│       ├── duplicate_key_groups.json                   # 2,088 组重名 Key 静默保护清单
 │       ├── gmd_supplement.csv
 │       ├── font_charset.json                           # 7,269 个基础允许码点
 │       ├── glossary.md
@@ -219,10 +236,10 @@ ddon-zh-hant-workbench/
 
 ### 1. 独立校验（无需游戏客户端文件）
 
-在仓库根目录直接运行即可校验全部 A–G 批次（7,269 码点覆盖、标签闭合与占位符序列、无重复/冲突引用）：
+在仓库根目录直接运行即可校验全部 A–H 批次（7,269 码点覆盖、标签闭合与占位符序列、无重复/冲突引用、重名 Key 防覆写保护）：
 
 ```powershell
-python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g
+python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
 ```
 
 ### 2. 在游戏目录同步上游与构建统一 Mod
@@ -239,13 +256,20 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g
   ```powershell
   python tools\build_jpn24_font.py
   ```
+- **数据后处理管线（仅在修改规则/上游缓存后按需重跑）**：
+  ```powershell
+  python tools\build_batch_h_legacy_chars.py
+  python tools\restore_missing_newlines.py
+  python tools\fix_corrupted_question_marks.py
+  python tools\verify_job2_translation.py
+  ```
 - **导出到上游 `DDON-translation` 仓库**：
   ```powershell
   python tools\export_upstream_pr.py --repo <DDON-translation路径>
   ```
-- **打包 Nexus Mods 发布件**（输出 4 个纯 ASCII ZIP 及 `SHA256SUMS.txt` 至 `dist/nexus/`，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
+- **打包 Nexus Mods / Releases 发布件**（输出 4 个纯 ASCII ZIP 及 `SHA256SUMS.txt` 至 `dist/nexus/`，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
   ```powershell
-  python tools\build_nexus_release.py --version 1.0.0
+  python tools\build_nexus_release.py --version 1.0.6
   ```
 
 ---
