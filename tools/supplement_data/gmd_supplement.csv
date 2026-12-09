@@ -2872,6 +2872,10 @@
 我々、おーく軍ニアケ渡シ
 物資ヤ戦利品、受ケ取ッテイタ！</COL>","<COL ff2600>我們已經收到了你們交給獸人軍隊的物資和
 戰利品！</COL>",ui\00_message\event\st0472\ev005.gmd,\event\st0472\st0472ev005.arc,st0472ev005.arc,272
+0,,"――メガドの功労者ナヴィド侯爵の
+明るみになっていない事実","――梅加徳的功臣納維徳侯爵
+那些不為
+人知的真相......",ui\00_message\event\st0472\ev005.gmd,\event\st0472\st0472ev005.arc,st0472ev005.arc,274
 0,,"まさか、下っ端と思われたオークの口から
 核心を聞き出すことができるとはな――
 さぁ、さらに話を聞いて行こう","沒想到，能從一個被認爲是下等人的獸人
@@ -8600,6 +8604,10 @@ LV.80了。雖然這樣會浪費掉昇級的效果，但你
 土，你要爲此積蓄力量哦。",ui\00_message\npc\base\n0613.gmd,\npc\n0613.arc,n0613.arc,2
 0,,"うん、ありがとう
 おかげで私も、もう一働きできたわ",嗯，謝謝你，我也又能工作了。,ui\00_message\npc\base\n0613.gmd,\npc\n0613.arc,n0613.arc,3
+0,,"――こういうの、本当は
+よその国の人に任せるべきじゃないと
+思うんだけどさ","――這種任務，其實本該交給外國人處理才
+對吧？……雖然這樣說有點那個...",ui\00_message\npc\base\n0613.gmd,\npc\n0613.arc,n0613.arc,4
 0,,"だけど、今戦うことができる覚者は
 あなたしかいない――
 だから、頼んだわね","但是，現在可以戰鬥的覺者只有你了――
@@ -8801,6 +8809,11 @@ LV.80了。雖然這樣會浪費掉昇級的效果，但你
 0,,何かご用でしょうか,請問有什麼事嗎？,ui\00_message\npc\base\n0684.gmd,\npc\n0684.arc,n0684.arc,0
 0,,牢に何かご用でしょうか？,你來牢房有什麼事嗎？,ui\00_message\npc\base\n0685.gmd,\npc\n0685.arc,n0685.arc,1
 0,,私は<NPC 681>様――あっ,我是<NPC 681>大人――――啊！,ui\00_message\npc\base\n0685.gmd,\npc\n0685.arc,n0685.arc,2
+0,,"囚人<NPC 681>・クルトの監視任務を
+与えられています！
+油断ならない人物だということですから――","被賦予了監視囚犯<NPC 681>·庫爾特的任務！
+因爲
+他是個不容小覷的人物――",ui\00_message\npc\base\n0685.gmd,\npc\n0685.arc,n0685.arc,3
 0,,"任務に私情は挟みません
 ですが――","雖然我不會在任務中混入個人情感，
 但是― ―",ui\00_message\npc\base\n0685.gmd,\npc\n0685.arc,n0685.arc,7
@@ -15156,7 +15169,19 @@ LV.80了。雖然這樣會浪費掉昇級的效果，但你
 0,,ここにいれば、もうこわくないんでしょ？,在這裏的話，就不會再害怕了吧？,ui\00_message\npc\base\n2958.gmd,\npc\n2958.arc,n2958.arc,6
 0,,ママ、ぼくのことみてる？,媽媽，你在看我嗎？,ui\00_message\npc\base\n2958.gmd,\npc\n2958.arc,n2958.arc,9
 0,,やあ・仮,啊呀，暫時的,ui\00_message\npc\base\n3000.gmd,\npc\n3000.arc,n3000.arc,0
+0,,雑談１・仮,雜談1·暫時,ui\00_message\npc\base\n3000.gmd,\npc\n3000.arc,n3000.arc,1
+0,,雑談２・仮,雜談2·暫定,ui\00_message\npc\base\n3000.gmd,\npc\n3000.arc,n3000.arc,2
+0,,雑談３・仮,閑聊3·暫定,ui\00_message\npc\base\n3000.gmd,\npc\n3000.arc,n3000.arc,3
 0,,こんにちは・仮,你好·暫時,ui\00_message\npc\base\n3001.gmd,\npc\n3001.arc,n3001.arc,0
+0,,雑談１・仮,雜談1·暫時,ui\00_message\npc\base\n3001.gmd,\npc\n3001.arc,n3001.arc,1
+0,,雑談２・仮,雜談2·暫定,ui\00_message\npc\base\n3001.gmd,\npc\n3001.arc,n3001.arc,2
+0,,雑談３・仮,閑聊3·暫定,ui\00_message\npc\base\n3001.gmd,\npc\n3001.arc,n3001.arc,3
+0,,雑談１・仮,雜談1·暫時,ui\00_message\npc\base\n3002.gmd,\npc\n3002.arc,n3002.arc,1
+0,,雑談２・仮,雜談2·暫定,ui\00_message\npc\base\n3002.gmd,\npc\n3002.arc,n3002.arc,2
+0,,雑談３・仮,閑聊3·暫定,ui\00_message\npc\base\n3002.gmd,\npc\n3002.arc,n3002.arc,3
+0,,雑談１・仮,雜談1·暫時,ui\00_message\npc\base\n3003.gmd,\npc\n3003.arc,n3003.arc,1
+0,,雑談２・仮,雜談2·暫定,ui\00_message\npc\base\n3003.gmd,\npc\n3003.arc,n3003.arc,2
+0,,雑談３・仮,閑聊3·暫定,ui\00_message\npc\base\n3003.gmd,\npc\n3003.arc,n3003.arc,3
 0,,"まぁ、覚者様
 フェルヤナ一帯についてのお話でしょうか？",嗯，是關於覺者大人費爾亞納一帶的事嗎？,ui\00_message\npc\base\n3050.gmd,\npc\n3050.arc,n3050.arc,0
 0,,"あら、どなたでしょうか？
@@ -15598,8 +15623,17 @@ LV.80了。雖然這樣會浪費掉昇級的效果，但你
 僕の居場所はあるのかな","接下來一定會很辛苦吧？畢竟要重建村莊，
 我還有容身之處嗎？",ui\00_message\npc\base\n3147.gmd,\npc\n3147.arc,n3147.arc,2
 0,,こんにちは・仮,你好·暫時,ui\00_message\npc\base\n3150.gmd,\npc\n3150.arc,n3150.arc,0
+0,,雑談１・仮,雜談1·暫時,ui\00_message\npc\base\n3150.gmd,\npc\n3150.arc,n3150.arc,1
+0,,雑談２・仮,雜談2·暫定,ui\00_message\npc\base\n3150.gmd,\npc\n3150.arc,n3150.arc,2
+0,,雑談３・仮,閑聊3·暫定,ui\00_message\npc\base\n3150.gmd,\npc\n3150.arc,n3150.arc,3
 0,,こんにちは・仮,你好·暫時,ui\00_message\npc\base\n3151.gmd,\npc\n3151.arc,n3151.arc,0
+0,,雑談１・仮,雜談1·暫時,ui\00_message\npc\base\n3151.gmd,\npc\n3151.arc,n3151.arc,1
+0,,雑談２・仮,雜談2·暫定,ui\00_message\npc\base\n3151.gmd,\npc\n3151.arc,n3151.arc,2
+0,,雑談３・仮,閑聊3·暫定,ui\00_message\npc\base\n3151.gmd,\npc\n3151.arc,n3151.arc,3
 0,,こんにちは・仮,你好·暫時,ui\00_message\npc\base\n3152.gmd,\npc\n3152.arc,n3152.arc,0
+0,,雑談１・仮,雜談1·暫時,ui\00_message\npc\base\n3152.gmd,\npc\n3152.arc,n3152.arc,1
+0,,雑談２・仮,雜談2·暫定,ui\00_message\npc\base\n3152.gmd,\npc\n3152.arc,n3152.arc,2
+0,,雑談３・仮,閑聊3·暫定,ui\00_message\npc\base\n3152.gmd,\npc\n3152.arc,n3152.arc,3
 0,,"覚者様のお噂、この北の地まで響いてまいりました
 王子を――ネド王子を救い出してくださったとのこと
 我々近衛隊一同、心よりの感謝を――","覺者大人的傳聞甚至傳到了北方，關於王子
@@ -20909,7 +20943,7 @@ LV.80了。雖然這樣會浪費掉昇級的效果，但你
 探訪吧。",ui\00_message\pawn\talk\stage\feature0006\persona05.gmd,\pw_talk\pt_feature0006_persona05.arc,pt_feature0006_persona05.arc,1
 0,,"――ふむ
 古の祭祀場は、この地にある遺跡群と
-何か関係があるのでしょうか",嗯……..??？古代祭祀場與這片遺跡群？？是否存在某種關聯呢？,ui\00_message\pawn\talk\stage\feature0006\persona05.gmd,\pw_talk\pt_feature0006_persona05.arc,pt_feature0006_persona05.arc,3
+何か関係があるのでしょうか",嗯……古代祭祀場與這片遺跡群，是否存在某種關聯呢？,ui\00_message\pawn\talk\stage\feature0006\persona05.gmd,\pw_talk\pt_feature0006_persona05.arc,pt_feature0006_persona05.arc,3
 0,,"イニアス湖――神秘の青き――ビリビリ水面
 ――あぁ、憎き電気トカゲさえいなければ、
 もっと美しい言葉が思いつきそうなのに！","伊尼亞斯湖――神祕的藍色――波光粼粼的
@@ -22851,6 +22885,12 @@ LV.80了。雖然這樣會浪費掉昇級的效果，但你
 ここでしっかり態勢を整えていきましょうや","在這種情況下，如果能休息的時候不休息，
 可能會後悔的。現在就讓我們好好調整一下
 状態吧。",ui\00_message\pawn\talk\stage\feature2009\persona07.gmd,\pw_talk\pt_feature2009_persona07.arc,pt_feature2009_persona07.arc,1
+0,,"――覚者様を全力で支えることが
+この地の人々ために繋がるってやつです
+気合入れてお供しますぜ","――全力支持覺者大人，
+就是為了這片土
+地的人們！
+我會幹勁十足地跟随的！",ui\00_message\pawn\talk\stage\feature2009\persona07.gmd,\pw_talk\pt_feature2009_persona07.arc,pt_feature2009_persona07.arc,2
 0,,"オークたちから逃げ延びた人たちは
 ここにいたのね――よかった――","從獸人手中逃脱的人原來在這裏啊――太
 好了――",ui\00_message\pawn\talk\stage\feature2009\persona08.gmd,\pw_talk\pt_feature2009_persona08.arc,pt_feature2009_persona08.arc,0
@@ -23789,6 +23829,8 @@ LV.80了。雖然這樣會浪費掉昇級的效果，但你
 這是
 ――-是精靈龍的龍力嗎？但是，給人一種
 非常混亂的印象。",ui\00_message\pawn\talk\stage\feature3021\persona03.gmd,\pw_talk\pt_feature3021_persona03.arc,pt_feature3021_persona03.arc,2
+0,,"――これは――精霊竜のものなのか
+混乱した波動を感じた",――這是...精靈龍的遺物……？我感受到了混亂的波動..,ui\00_message\pawn\talk\stage\feature3021\persona04.gmd,\pw_talk\pt_feature3021_persona04.arc,pt_feature3021_persona04.arc,2
 0,,"本来このような場にいて良いはずの
 無い魔物たち――
 精霊竜が健在であれば、近寄ることすら
@@ -26675,6 +26717,7 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 0,,立派立派、まだ生きてる！　やるねえ！,強大強大，還活着！真行啊！,ui\00_message\quest\q00000001.gmd,\quest\q00000001.arc,q00000001.arc,11
 0,,あのね――わたしの心配より自分の心配！,那個啊――比起擔心我，你更應該擔心自己！,ui\00_message\quest\q00000001.gmd,\quest\q00000001.arc,q00000001.arc,12
 0,,おい、どこへいく！,喂，你要去何處！,ui\00_message\quest\q00000001.gmd,\quest\q00000001.arc,q00000001.arc,16
+0,,こっちへ来い！,過來這邊！,ui\00_message\quest\q00000001.gmd,\quest\q00000001.arc,q00000001.arc,18
 0,,くそ――回復してくれ,該死――快點恢復啊。,ui\00_message\quest\q00000001.gmd,\quest\q00000001.arc,q00000001.arc,22
 0,,俺を見殺しにする気か！,你想對我見死不救嘛！,ui\00_message\quest\q00000001.gmd,\quest\q00000001.arc,q00000001.arc,24
 0,,ちゃんとついてきてよ！,好好跟上來啊！,ui\00_message\quest\q00000001.gmd,\quest\q00000001.arc,q00000001.arc,26
@@ -34383,6 +34426,12 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 隠れるための穴掘らないと！","啊......必須在那家夥來之前找個地
 方躲起來！",ui\00_message\quest\q10300300.gmd,\quest\q10300300.arc,q10300300.arc,34
 0,,…って、あっ！,......呃，啊！,ui\00_message\quest\q10300300.gmd,\quest\q10300300.arc,q10300300.arc,36
+0,,"これってアタシの大好物！
+ラッキー！
+もらっとこう♪","這是我最喜歡的東西！
+太幸運了！
+我就
+收下了♪",ui\00_message\quest\q10300300.gmd,\quest\q10300300.arc,q10300300.arc,37
 0,,もう少し右…かな,再往右一點......吧。,ui\00_message\quest\q10300300.gmd,\quest\q10300300.arc,q10300300.arc,41
 0,,う～ん　じゃあ気持ち左で！,嗯――那就心情左轉吧！,ui\00_message\quest\q10300300.gmd,\quest\q10300300.arc,q10300300.arc,42
 0,,"やっぱりこういう時は
@@ -38876,7 +38925,7 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 昔は王国軍の精鋭諜報員だったとか――
 なんてウワサよ、ウ・ワ・サ！","這話只能在這裏説，你最好小心一下<NPC 698>,據説
 他以前是王國軍的精鋭間諜――這是什麼傳
-聞啊，烏·瓦?沙！",ui\00_message\quest\q10320300.gmd,\quest\q10320300.arc,q10320300.arc,71
+聞啊，烏·瓦·沙！",ui\00_message\quest\q10320300.gmd,\quest\q10320300.arc,q10320300.arc,71
 0,,"ここだけの話、ジョウホウヤって
 なかなか太っ腹なのよね――",這話只能在這裡說，情報販子還真是挺大方的呢――,ui\00_message\quest\q10320300.gmd,\quest\q10320300.arc,q10320300.arc,72
 0,,"でも、だからってずっと使いっ走りで
@@ -39632,6 +39681,11 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 若要回去，就由我送你一程",ui\00_message\quest\q10320501.gmd,\quest\q10320501.arc,q10320501.arc,73
 0,,"遅かったな
 今日はどうだった？",真晩啊，今天怎麼樣？,ui\00_message\quest\q10320501.gmd,\quest\q10320501.arc,q10320501.arc,74
+0,,"――――
+――そうか
+これではっきりしたな","――――
+――原來如此。……這下總
+算弄清楚了。",ui\00_message\quest\q10320501.gmd,\quest\q10320501.arc,q10320501.arc,76
 0,,"しかしオーク共の行動が、目に余る
 ようになってきた――ってところか
 どこへ行っても憲兵が先回りしているのは
@@ -40414,7 +40468,7 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 不過別抱太大期望哦？",ui\00_message\quest\q10320601.gmd,\quest\q10320601.arc,q10320601.arc,265
 0,,"――だ、そうだ
 <NPC 3270>クンの邪魔をしないで
-大人しく待っていたまえ","――對…沒錯?？別妨礙<NPC 3270>?？乖乖等著
+大人しく待っていたまえ","――對…沒錯……別妨礙<NPC 3270>……乖乖等著
 吧。",ui\00_message\quest\q10320601.gmd,\quest\q10320601.arc,q10320601.arc,267
 0,,"――え？
 なんで彼女と知り合いなのかって？","――納呢？
@@ -59944,6 +59998,12 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 あなたに任せたいのだけれど、いいかしら",我想把收集<LQIM>個體<LQVA>的命令交給你，可以嗎？,ui\00_message\quest_info\q30200039_00.gmd,\quest\q30200039.arc,q30200039.arc,1
 1,q30200040_00_538,"<LQIM>を<LQVA>個集めよとの命令よ
 あなたに任せたいのだけれど、いいかしら",我想把收集<LQIM>個體<LQVA>的命令交給你，可以嗎？,ui\00_message\quest_info\q30200040_00.gmd,\quest\q30200040.arc,q30200040.arc,1
+1,q40000007_00_7,"緊急連絡！
+<LQEM>・<LQVA>体の目撃情報あり
+神殿付近出現した場合甚大な被害に繋がる恐れがあるため、急ぎ討伐にあたれ","緊急聯絡！
+<LQEM>·<LQVA>根據目撃情報，如果出現在
+神殿附近，可能會造成巨大損失，因此必須
+立即展開討伐。",ui\00_message\quest_info\q40000007_00.gmd,\quest\q40000007.arc,q40000007.arc,1
 1,q40000013_00_13,"ちょっとばかり商品の手入れに<LQIM>が要り用でね
 素材屋でも入荷がなかったんで、こっちで頼むことにしたんだよ。<LQVA>個ほど手に入れちゃくれないか？","稍微保養商品需要用到<LQIM>,材料店也沒有進貨，
 所以我決定來這裏拜託一下。能幇我弄到
@@ -63789,8 +63849,8 @@ the rewards.","溫馨的特別連動活動！
 0,,"――お洒落の秘訣ですか
 そうねぇ、やっぱり着合わせや
 流行のアクセサリ―かしら
-私のお洒落はサンダルやポーチなんかの小物よ","――時尚的秘訣嗎？??？這個嘛～果然
-還是穿搭搭配?？和流行飾品之類的吧?？我的時尚重點在涼鞋、收納包這些小配
+私のお洒落はサンダルやポーチなんかの小物よ","――時尚的秘訣嗎？……這個嘛～果然
+還是穿搭搭配，和流行飾品之類的吧。我的時尚重點在涼鞋、收納包這些小配
 件~",ui\00_message\quest\q60000015.gmd,\quest\q60000015.arc,q60000015.arc,9
 0,,まずソニアのところへ行って欲しいんだ,我希望你先去索尼亞那裏。,ui\00_message\quest\q60000016.gmd,\quest\q60000016.arc,q60000016.arc,10
 0,,"広場の階段の下に《クラフトルーム》の
@@ -63939,6 +63999,8 @@ the rewards.","溫馨的特別連動活動！
 　回避する事が重要である」","「當處於憤怒状態的敵人有時會採取行動將
 你拉開時，重要的是要從緊緊抓住的状態中
 掙脱並回避。」",ui\00_message\examine_message\quest\quest_examine_q60000017.gmd,\quest\q60000017.arc,q60000017.arc,15
+0,,ライドセイントオーラは敵にしがみつき中に攻撃できるぞ,"雷徳·聖·奧拉可以緊緊抓住敵人，在敵人
+中間發動攻撃哦。",ui\00_message\examine_message\quest\quest_examine_q60000017.gmd,\quest\q60000017.arc,q60000017.arc,22
 0,,今まで学んだ事を生かして敵を倒せ,活用你至今所學來打敗敵人,ui\00_message\examine_message\quest\quest_examine_q60000017.gmd,\quest\q60000017.arc,q60000017.arc,29
 0,,"おめでとう、覚者よ
 これにて戦術試練は完了だ！",恭喜你們，覺者們，戰術試煉已經結束！,ui\00_message\quest\q60000017.gmd,\quest\q60000017.arc,q60000017.arc,12
@@ -63975,6 +64037,7 @@ the rewards.","溫馨的特別連動活動！
 面對強大敵人時毫
 不畏懼的戰技，要與勇氣一起活用，回到神
 殿向倫廷報告吧，覺者啊！",ui\00_message\quest\q60000017.gmd,\quest\q60000017.arc,q60000017.arc,29
+3,q60000017_00_1221,敵にしがみつきライドセイントオーラを成功させよ,緊緊抓住敵人，讓雷徳·聖·奧拉成功,ui\00_message\quest_info\q60000017_00.gmd,\quest\q60000017.arc,q60000017.arc,3
 0,,"「怒り状態の敵にしがみつき中に
 　敵の体力ゲージ上にバーストアイコン（赤色）が
 　出たら<ICON UI_DECIDE>or<ICON UI_CANCEL>を押す」","「在緊緊抓住處於憤怒狀態的敵人時，如果
@@ -64908,6 +64971,10 @@ the rewards.","溫馨的特別連動活動！
 君の力を借りる事ができて
 本当に良かったよ","雖然不知道爲什麼，但心情很愉快，能借助
 你的力量真的太好了。",ui\00_message\quest\q60070002.gmd,\quest\q60070002.arc,q60070002.arc,12
+0,,"""白い災厄""が封じられているのは
+エルテ・ディナンの中にある区画
+《レ・カルバス・アーマ》だ","「白色災厄」被封印的地方是位於艾爾特·
+迪南内部的區域《雷·卡爾巴斯·阿瑪》。",ui\00_message\quest\q60070002.gmd,\quest\q60070002.arc,q60070002.arc,13
 0,,"そして、できるなら君の手で
 災厄そのものを――","然後，如果可以的話，請你親手將災難本身
 ――",ui\00_message\quest\q60070002.gmd,\quest\q60070002.arc,q60070002.arc,15
@@ -65948,7 +66015,7 @@ the rewards.","溫馨的特別連動活動！
 福，共同分享這段時光吧。",ui\00_message\quest\q60200019.gmd,\quest\q60200019.arc,q60200019.arc,0
 0,,"セネカさんのところに行って、
 この前お教えした<あいさつ・2>
-をしてください！　実践あるのみ！","去塞内卡那裏，做我之前教過你的＜問候?2＞
+をしてください！　実践あるのみ！","去塞内卡那裏，做我之前教過你的＜問候·2＞
 請去做！只有實踐！",ui\00_message\quest\q60200019.gmd,\quest\q60200019.arc,q60200019.arc,10
 0,,"あ、こんにちは覚者さま！
 見てくださいこの帽子！
@@ -65977,7 +66044,7 @@ the rewards.","溫馨的特別連動活動！
 0,,"セネカ殿に
 クリスマスの挨拶をSayで伝える
 ＜あいさつ・２＞のエモートをする
-そして、フォトモードでの記念撮影","用Say向塞内卡殿下傳達聖誕問候使用＜問候?2＞的
+そして、フォトモードでの記念撮影","用Say向塞内卡殿下傳達聖誕問候使用＜問候·2＞的
 表情包然後，用照片模式拍攝紀念照",ui\00_message\quest\q60200019.gmd,\quest\q60200019.arc,q60200019.arc,7
 0,,"この3つをしてきなさい
 なぁに、恥ずかしがることはない！",去做這三件事吧，沒什麼好害羞的！,ui\00_message\quest\q60200019.gmd,\quest\q60200019.arc,q60200019.arc,8
@@ -65986,7 +66053,7 @@ the rewards.","溫馨的特別連動活動！
 <メリークリスマス>で、ございますよ","你去過塞内卡大人那裏嗎？
 請你一定要記
 住我教給你的那句話。在＜聖誕快樂＞那裏哦。",ui\00_message\quest\q60200019.gmd,\quest\q60200019.arc,q60200019.arc,9
-3,q60200019_00_2742,セネカに＜あいさつ・２＞のエモートをする,向塞内加表達＜問候?2＞的情緒,ui\00_message\quest_info\q60200019_00.gmd,\quest\q60200019.arc,q60200019.arc,3
+3,q60200019_00_2742,セネカに＜あいさつ・２＞のエモートをする,向塞内加表達＜問候·2＞的情緒,ui\00_message\quest_info\q60200019_00.gmd,\quest\q60200019.arc,q60200019.arc,3
 0,,"メリークリスマス、覚者様
 個人的なお話で恐縮なのですが
 ご相談したいことがございまして――","聖誕快樂，覺者大人，不好意思打擾你，但
@@ -71840,6 +71907,11 @@ the rewards.","溫馨的特別連動活動！
 お待ちしておりました","――您就是解放王都梅嘉德的功臣
 來自雷斯塔尼亞大陸的覺者大人吧？
 恭候多時了",ui\00_message\quest\q60300032.gmd,\quest\q60300032.arc,q60300032.arc,0
+0,,"わたくしはクルト侯爵家当主
+<NPC 681>・クルトに仕えております
+<NPC 586>と申します","我是庫爾特侯爵家的當主
+<NPC 681>·我侍奉庫爾特
+我叫<NPC 586>",ui\00_message\quest\q60300032.gmd,\quest\q60300032.arc,q60300032.arc,1
 0,,"やぁやぁ、お初にお目にかかりますな
 私は<COL ff2600>ナヴィド・クルト</COL>
 このメガドの執政を担う
@@ -71908,6 +71980,10 @@ the rewards.","溫馨的特別連動活動！
 0,,"自己紹介が遅れたな
 俺はメフィス、ここのリーダーをやっている","自我介紹來晩了啊，我是梅菲斯，是這裏的
 領隊。",ui\00_message\quest\q60300032.gmd,\quest\q60300032.arc,q60300032.arc,29
+0,,"主人である<NPC 681>・クルトが
+覚者様に直接礼をしたいとのことで
+お迎えに上がりました","我的主人<NPC 681>·庫爾特説想親自向覺者大人致意，
+所以我去迎接他了。",ui\00_message\quest\q60300032.gmd,\quest\q60300032.arc,q60300032.arc,3
 0,,"お前がオークに襲われたのは偶然ではないだろう
 クルト侯爵はオークと関係しているという噂もある
 ナヴィド・クルト――
@@ -75304,6 +75380,11 @@ the rewards.","溫馨的特別連動活動！
 ゴメナサイ
 オカシ　ダイスキ
 ドウシテモ　タベタカタ",三葉，對不起，我不想説了，謝謝你。,ui\00_message\quest\q60301053.gmd,\quest\q60301053.arc,q60301053.arc,27
+0,,"サカバノ　オネエサン
+コドモタチガ
+トリクオアトリート
+テイッテ　オカシモラタ","薩卡瓦諾·奧内·埃桑科徳·莫塔蒂加特里
+克·阿特里特·泰特奧·卡西莫拉塔",ui\00_message\quest\q60301053.gmd,\quest\q60301053.arc,q60301053.arc,28
 0,,"ホシカタ
 デモ　チョクセツ　イエナイ
 ダカラ　イワナイデ　モラテキタ
@@ -80434,6 +80515,13 @@ Where should a Master Point go?","大師等級 - 能力專精 (1/2)
 亞的堡壘有什麼不同，請務必讓我去《<STG 443>》内的作
 戰室拍張照片，作爲參觀記録，你覺得怎麼
 樣？",ui\00_message\quest\q80301000.gmd,\quest\q80301000.arc,q80301000.arc,0
+0,,"アッカ―シェランの《<STG 443>》
+何か学べることがあるかもしれないし
+自分も、行ってみたいです
+それで《<STG 443>》の作戦室で記録として
+覚者さまと一緒に写真を撮れたら――と思います","阿卡謝蘭的《<STG 443>》可能會讓我學到一些東西，我
+也想去看看。如果能在《<STG 443>》的作戰室裏和覺者一
+起拍張照片作爲記録，我想――",ui\00_message\quest\q80301000.gmd,\quest\q80301000.arc,q80301000.arc,1
 0,,"アッカ―シェランの《<STG 443>》――
 レスタニアも防衛上、参考になることが
 あるかもしれません！
@@ -80442,6 +80530,13 @@ Where should a Master Point go?","大師等級 - 能力專精 (1/2)
 能也有參考價値！
 如果是這樣，讓我們一
 起去《<STG 443>》内的作戰室進行記録拍攝吧！",ui\00_message\quest\q80301000.gmd,\quest\q80301000.arc,q80301000.arc,2
+0,,"アッカ―シェランの《<STG 443>》
+レスタニア防衛上、参考になる点が見受けられる
+そのため、まずは足がかりとして
+《<STG 443>》内の作戦室へと訪れ
+記録撮影を行うべきかと","阿卡謝蘭的《<STG 443>》在雷斯塔尼亞防禦方面具有參
+考價値，因此我認爲首先應該作爲線索訪問
+《<STG 443>》内的作戰室進行記録拍攝。",ui\00_message\quest\q80301000.gmd,\quest\q80301000.arc,q80301000.arc,3
 0,,"アッカ―シェランの《<STG 443>》ですか
 レスタニアの砦を防衛するうえで
 何か参考にできる点があるやもしれません
@@ -80461,9 +80556,18 @@ Where should a Master Point go?","大師等級 - 能力專精 (1/2)
 レスタニアの砦を防衛するうえでの
 参考になるかもしれやせん
 ぜひ一度、《<STG 443>》の作戦室へ行って
-記録撮影しておくことをおすすめしますぜ","阿卡?謝蘭的《<STG 443>》可能會成為
+記録撮影しておくことをおすすめしますぜ","阿卡謝蘭的《<STG 443>》可能會成為
 防禦雷斯塔尼亞要塞的參考資料。
 建議你先去《<STG 443>》的作戰室拍攝一下記錄。",ui\00_message\quest\q80301000.gmd,\quest\q80301000.arc,q80301000.arc,6
+0,,"アッカ―シェランの《<STG 443>》って所
+防衛上、レスタニアの砦にも応用できる点は
+ないかしら？
+一度、《<STG 443>》の作戦室へ行ってみて
+記録撮影したほうが良いんじゃないかしら","阿卡謝蘭的《<STG 443>》在所在地防衛方面，有沒有什
+麼地方也適用於雷斯塔尼亞的要塞呢？
+是
+不是應該先去一趟《<STG 443>》的作戰室拍攝一下記録比
+較好呢？",ui\00_message\quest\q80301000.gmd,\quest\q80301000.arc,q80301000.arc,7
 0,,"覚者さま――《<STG 131>》に
 レスタニアとは異なる様式の""朽ちた礼拝堂""が
 あるんだそうです
@@ -83039,8 +83143,19 @@ LV.6時，重新輸入時的攻擊次數導致強化階段增加(1→2)",ui\00_m
 その力と志を示し、先へ進まんとする者よ","挑戰更大威脅的人啊，試圖打倒與王室爲敵
 的存在的人啊，展現你們的力量和意志，勇
 往直前的人啊。",ui\00_message\examine_message\stage\stage_examine_st1147.gmd,\stage\st1147\st1147.arc,st1147.arc,3
+105,common_enemy_transform_erosion_01,・軽度,·輕度,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,105
+106,common_enemy_transform_erosion_02,・重度,·重度,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,106
+117,common_nakaten,・,·,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,117
 130,common_unitname_hb,ハイオーブ,High Orb (HO),ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,130
+138,common_enemy_transform_armed_01,・軽装,·輕裝,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,138
+139,common_enemy_transform_armed_02,・重装,·重裝,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,139
+140,common_enemy_transform_armed_03,・神装,·神裝,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,140
+193,common_enemy_transform_division_01,・分身体,·分身,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,193
+194,common_enemy_transform_division_02,・分身体Ⅰ,·分身Ⅰ,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,194
+195,common_enemy_transform_division_03,・分身体Ⅱ,·分身Ⅱ,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,195
 25,common_unitname_jp,ジョブポイント,職業點,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,25
+27,common_clan_s_begin,≪,≪,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,27
+28,common_clan_s_end,≫,≫,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,28
 67,common_key_alt,Alt,Alt,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,67
 70,common_guide_set,セット,設定,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,70
 94,common_titlename_jp,ドラゴンズドグマ オンライン,龍族教義 Online,ui\00_message\ui\common_message.gmd,\systemFlow.arc,systemFlow.arc,94
@@ -83166,6 +83281,18 @@ PCの電源を切らないでください",正在創建新的保存數據請不�
 　　引き受けるのが主な役割です","《輸出》如戰士、獵人，主要負責對敵人造成傷害。
 《治療》如牧師，負責為隊友恢復體力並視戰況支援。
 《坦克》如盾之賢者，運用高防禦力吸引敵人並承受攻擊。",ui\00_message\tutorial_guide\steps\tutorial_guide_step110.gmd,\tguide\tutorial_guide_110.arc,tutorial_guide_110.arc,1
+3,TUTORIAL_STEP_73,"敵の注目度があがる主な要因は下記です
+　・敵に攻撃する、ダメージを与える
+　・回復魔法を使う
+　・敵との距離が近い
+　・敵にしがみつく （中～大型敵）
+　・挑発スキルを使う 
+敵に狙われたくない時、または自分に注目度を
+集めたい時は意識して立ち回りましょう","提高敵人注意力的主要因素如下：·攻撃敵
+人，給予傷害·使用恢復魔法·與敵人距離
+較近·緊緊抓住敵人(中型-大型敵人)？當不想被使用挑釁技能的敵人盯上時，或
+者想要將注意力集中在自己身上時，要有意
+識地行動。",ui\00_message\tutorial_guide\steps\tutorial_guide_step110.gmd,\tguide\tutorial_guide_110.arc,tutorial_guide_110.arc,3
 0,TUTORIAL_STEP_146,"<COL ffdc78>《オートラン》</COL>は、長距離移動を
 楽にするサポート機能です
 遠い場所への冒険時はぜひ使ってみましょう
@@ -83783,7 +83910,7 @@ R的金額，還可以從遊戲菜單的“異界転移”中選擇目的地。�
 　①黄色：《振り払いアクション合図》
 　　　　…【<KC TOUCH>押しっぱなし】で耐える
 　②赤色：《バーストアクション合図》
-　　　　…【<KC JUMP>】離れる","【其1?追記】但是，對於試圖抓住敵人進行
+　　　　…【<KC JUMP>】離れる","【其1·追記】但是，對於試圖抓住敵人進行
 “搖晃”的人，敵人會進行抵抗。
 當敵人計量表下方出現特殊圖標時，如果不立即應對，
 就會被甩開或受到傷害。1黃色：
@@ -84201,6 +84328,18 @@ R的金額，還可以從遊戲菜單的“異界転移”中選擇目的地。�
 情。随着感情的深化，伴侶可能會提出特別
 的情緒和髮型建議，或者以照片模式回應你
 的呼喚。",ui\00_message\tutorial_guide\steps\tutorial_guide_step258.gmd,\tguide\tutorial_guide_258.arc,tutorial_guide_258.arc,1
+0,TUTORIAL_STEP_430,"<COL ffdc78>≪鑑定ジュエリー≫</COL>とは
+冒険の中で手に入れることができる
+鑑定するまで性能がわからないジュエリーです
+冒険の中で運良く入手することができたら
+白竜神殿の商店区にいるグレゴリーに
+鑑定を依頼してみましょう
+特別なアビリティがセットされたジュエリーに
+出会えるかもしれません","<COL ffdc78>＜鑑定寶石＞</COL>是在冒險中獲得的寶石，在進行
+鑑定之前無法確定其性能。如果在冒險中幸
+運獲得，可以委託白龍神殿商店區的格雷戈
+裏進行鑑定。也許能遇到設置了特殊能力的
+寶石。",ui\00_message\tutorial_guide\steps\tutorial_guide_step261.gmd,\tguide\tutorial_guide_261.arc,tutorial_guide_261.arc,0
 0,TUTORIAL_STEP_435,"<COL ffdc78>《侵食状態異常》</COL>を与える敵が現れるようになりました
 侵食状態異常にかかると
 時間と共に体力が減少し動きも遅くなっていき
@@ -84668,6 +84807,9 @@ IRを上げるために装備を揃えていきましょう","主要武器、頭
 【 <KC UI_GAME_MENU>】可以嘗試在遊戲菜單<COL ffdc78>《網上商店》的《事件代碼輸
 入》</COL>中輸入。此外，關於通過代碼輸入獲取道具的方式，
 你也可以通過郵件在《道具郵件》中確認。",ui\00_message\tutorial_guide\steps\tutorial_guide_step337.gmd,\tguide\tutorial_guide_337.arc,tutorial_guide_337.arc,1
+0,TUTORIAL_STEP_542,"・食料が枯渇した砦の料理番キャリーに協力する
+・日々話しかけてことで様々なお願いを聞く","·協助食物枯竭的堡壘廚師凱莉·毎天通過
+搭話來接受各種請求",ui\00_message\tutorial_guide\steps\tutorial_guide_step338.gmd,\tguide\tutorial_guide_338.arc,tutorial_guide_338.arc,0
 1,TUTORIAL_STEP_697,"<COL ffdc78>《サブストーリーログ》</COL>では
 現在の使命の達成状況や、クエストのログを
 確認することができます",<COL ffdc78>《支線故事紀錄》</COL>可以察看當前任務的完成狀態和任務日誌。,ui\00_message\tutorial_guide\steps\tutorial_guide_step339.gmd,\tguide\tutorial_guide_339.arc,tutorial_guide_339.arc,1
@@ -84678,6 +84820,11 @@ IRを上げるために装備を揃えていきましょう","主要武器、頭
 離れ過ぎないように注意しましょう","<COL ffdc78>＜其他失敗因素＞</COL>
 離開凱莉太遠而跟捨的異界転移移動到其他地方這些行爲也會失敗，因
 此請注意不要離開凱莉太遠。",ui\00_message\tutorial_guide\steps\tutorial_guide_step340.gmd,\tguide\tutorial_guide_340.arc,tutorial_guide_340.arc,4
+0,TUTORIAL_STEP_550,"・NPCと一緒に行く専用のクエスト
+・全部で３つ
+・詳細未定","·與NPC一起執行的專用任務·總共3個·詳情未
+定",ui\00_message\tutorial_guide\steps\tutorial_guide_step345.gmd,\tguide\tutorial_guide_345.arc,tutorial_guide_345.arc,0
+0,TUTORIAL_STEP_551,・詳細未定,·詳細信息未定,ui\00_message\tutorial_guide\steps\tutorial_guide_step346.gmd,\tguide\tutorial_guide_346.arc,tutorial_guide_346.arc,0
 0,TUTORIAL_STEP_598,"<COL 78f5ff>《ウォーミッション》へ参加可能になりました！</COL>
 <COL ffdc78>《ウォーミッション》は
 期間限定で開催され、
@@ -85684,6 +85831,20 @@ NPC的委託
 深淵共有
 4層，是一條難度很高的路線。讓我們一起努
 力通關吧！",ui\00_message\tutorial_guide\steps\tutorial_guide_step425.gmd,\tguide\tutorial_guide_425.arc,tutorial_guide_425.arc,0
+0,TUTORIAL_STEP_810,"暗黒の大竜晶破壊戦では様々な<COL 78f5ff>《異変》</COL>が発生します
+その異変を調査・解決することがミッションとなります
+ミッションには大きく分けて5種類あります
+　<COL ffdc78>・異変を起こしている敵を討伐するミッション
+　・闇に呑まれ変異した敵を討伐するミッション
+　・《暗黒の竜晶》を破壊するミッション
+　・《祝福の結晶》を防衛するミッション
+　・《祝福の結晶》を修復するミッション
+　　（※パーティープレイ時専用）</COL>","黒暗的大龍晶破壞戰中會發生各種<COL 78f5ff>《異變》</COL>調察
+和解決這些異變就是任務。任務大致分爲五
+種類型<COL ffdc78>·討伐引發異變的敵人的任務·討伐
+被黒暗吞噬變異的敵人的任務·破壞＜黒暗的
+龍晶＞的任務·保護＜祝福的結晶＞的任務·修復
+＜祝福的結晶＞的任務(※團隊遊戲專用)</COL>",ui\00_message\tutorial_guide\steps\tutorial_guide_step427.gmd,\tguide\tutorial_guide_427.arc,tutorial_guide_427.arc,0
 2,TUTORIAL_STEP_812,"＜暗黒の竜晶を破壊するミッション＞
 ステージ上に、<COL 78f5ff>《暗黒の竜晶》</COL>が出現します
 周囲には竜晶の破壊を阻む敵が現れますが
@@ -86378,6 +86539,14 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 它至今仍保持着壯麗的姿態。之所以被遺
 棄，恐怕是因爲精靈龍本身比起神殿，更喜
 歡待在《心樹》的旁邊吧。",ui\00_message\loading\loading_message_017.gmd,\ui\00_message\loading\loading_message_017.arc,loading_message_017.arc,2
+16,BTL_CONTENT_RESET_SUCCESS_PROGRESS_REWARD_EX,"進行と報酬のリセットが完了しました
+黄金石リセットにより以下の効果が発動しました
+・初期装備品の性能アップ
+<COL d7b450>・レアアイテムの追加</COL>
+・探索結果の報告のクリア報酬アップ","進度和獎勵重置已完成黄金石重置触發以下
+效果·初始裝備品性能提昇
+<COL D7b450>·稀有道具追
+加</COL>？探索結果報告通關獎勵提昇",ui\00_message\ui\BtlContentReset_res.gmd,\ui\BtlContentReset.arc,BtlContentReset.arc,16
 5,BTL_CONTENT_RESET_CONF_RESET,"<UNTN KT> %d<UNIT KT>を使用して
 <COL d7b450>進行と報酬のリセット</COL>を行いますか？（残り%d<UNIT KT>）
 下記の内容がリセットされます
@@ -86447,6 +86616,7 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 0,,オーフリングガード【染】,奧爾弗林大盾【染】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,10022
 0,,オーフリングボウ【染】,奧爾弗林弓【染】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,10023
 0,,オーフリングケイン【染】,奧爾弗林法杖【染】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,10024
+0,,ブレイドオブレジェンド,布雷徳·奧·傳奇,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,10029
 0,,スタッフオブクラーケン,海怪的法杖,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,10046
 0,,スタッフオブレジェンド,傳説中的法杖,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,10047
 0,,スタッフオブアイスエイジ,冰齡法杖,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,10048
@@ -86605,6 +86775,7 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 0,,賢人の額当て,賢者的護額,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,12300
 0,,賢人の額当て,賢者的護額,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,12301
 0,,ウィルムズウィル【飾】,巨龍維爾【裝飾】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,12531
+0,,妖夜のジャック・オー・ヘルム,妖夜的傑克·奧·赫爾姆,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,12671
 0,,DDONミリオンデラックスヘルム【Ⅱ】,DDON百萬豪華頭護【II】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,12829
 0,,DDONミリオンデラックスヘルム【Ⅲ】,DDON百萬豪華頭護【III】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,12830
 0,,3.3_NPC用_Xマス_トナカイヘアバンド_男女共通,3.3_NPC用_聖誕_馴鹿髮帶_男女共通,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,12835
@@ -86982,11 +87153,13 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 0,,シルバーブレスト,銀胸甲,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15587
 0,,シルバーブレスト,銀胸甲,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15588
 0,,シルバーブレスト,銀胸甲,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15589
+0,,三耐のクレスト【眠・毒・遅】,三耐的頂點【睡眠·毒·遲緩】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1559
 0,,ヘヴンリーシルク,天堂絲綢,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15595
 0,,ヘヴンリーシルク,天堂絲綢,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15596
 0,,ヘヴンリーシルク,天堂絲綢,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15597
 0,,ヘヴンリーシルク,天堂絲綢,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15598
 0,,ヘヴンリーシルク,天堂絲綢,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15599
+0,,三耐のクレスト【絶・呪・封】,三耐之冠【絶·咒·封】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1560
 0,,ホーリーブレスト,聖潔胸甲,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15656
 0,,ホーリーブレスト,聖潔胸甲,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15657
 0,,ホーリーブレスト,聖潔胸甲,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,15658
@@ -87263,6 +87436,11 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 0,,ドゥールズアーム,杜爾斯臂甲,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17036
 0,,ドゥールズアーム,杜爾斯臂甲,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17037
 0,,ドゥールズアーム,杜爾斯臂甲,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17038
+0,,ケルススヴァンブレイス,凱爾斯·凡·布雷斯,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17054
+0,,ケルススヴァンブレイス,凱爾斯·凡·布雷斯,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17055
+0,,ケルススヴァンブレイス,凱爾斯·凡·布雷斯,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17056
+0,,ケルススヴァンブレイス,凱爾斯·凡·布雷斯,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17057
+0,,ケルススヴァンブレイス,凱爾斯·凡·布雷斯,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17058
 0,,キアーガントレット,奇亞鐵護手,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17059
 0,,キアーガントレット,奇亞鐵護手,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17060
 0,,キアーガントレット,奇亞鐵護手,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,17061
@@ -88267,11 +88445,49 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 0,,牙細工【大鯨】,牙雕【大鯨】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3775
 0,,牙細工【鳳凰】,牙雕【鳳凰】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3776
 0,,神殿薬園の竜綿花,神殿藥園的龍棉花,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3799
+0,,剛力のクレスト【延焼】・改,剛力之冠【延燒】·改良,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3809
+0,,剛力のクレスト【凍結】・改,剛力的聖吸【凍結】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3810
+0,,剛力のクレスト【感電】・改,剛力的凍結【触電】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3811
+0,,剛力のクレスト【聖吸】・改,剛力的凍結【聖吸】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3812
+0,,剛力のクレスト【闇霧】・改,剛力的聖吸【暗霧】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3813
+0,,剛力のクレスト【吹飛】・改,剛力聖吸【吹飛】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3814
+0,,剛力のクレスト【気絶】・改,剛力的遲延【昏厥】·修正,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3815
+0,,剛力のクレスト【遅延】・改,剛力的頂點【延遲】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3817
+0,,剛力のクレスト【睡眠】・改,剛力的頂點【睡眠】·改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3818
+0,,剛力のクレスト【石化】・改,【石化】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3819
+0,,剛力のクレスト【黄金化】・改,剛力之冠【黄金化】·修正,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3820
+0,,剛力のクレスト【物防低下】・改,剛力之冠【物防低下】·改良,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3821
+0,,覇魔のクレスト【延焼】・改,霸魔的睡眠【延燒】·改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3824
+0,,覇魔のクレスト【感電】・改,霸魔聖吸【感電】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3825
+0,,覇魔のクレスト【聖吸】・改,霸魔的感電【聖吸】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3826
+0,,覇魔のクレスト【吹飛】・改,霸魔的聖吸【吹飛】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3827
+0,,覇魔のクレスト【闇霧】・改,霸魔聖吸【暗霧】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3828
+0,,覇魔のクレスト【気絶】・改,霸魔的吹飛【昏厥】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3829
 0,,スキル習得_パイル・バインダ_技,技能習得：煉樁束縛·技,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,383
+0,,覇魔のクレスト【遅延】・改,霸魔的石化【延遲】·修正,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3831
+0,,覇魔のクレスト【睡眠】・改,霸魔的石化【睡眠】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3832
+0,,覇魔のクレスト【石化】・改,霸魔之冠【石化】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3833
+0,,覇魔のクレスト【黄金化】・改,霸魔之冠【黄金化】·改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3834
+0,,覇魔のクレスト【魔防低下】・改,霸魔之冠【魔防低下】·改版,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3835
+0,,火延焼のクレスト【炎防低下】・改,火災延燒的頂峯【消防水平下降】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3837
+0,,氷凍結のクレスト【氷防低下】・改,冰凍的雷電聖吸【冰防低下】·修正,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3839
 0,,スキル習得_パイル・バインダ_剛,技能習得：煉樁束縛·剛,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,384
+0,,雷感電のクレスト【雷防低下】・改,雷電的冰凍聖吸【雷防低下】·修正,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3841
+0,,白聖吸のクレスト【聖防低下】・改,白聖吸之冠【聖防低下】·修正,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3843
 0,,超物防激減のクレスト・改,大幅降低物防的紋章·改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3846
+0,,頑守のクレスト【体力】・改,頑固的睡眠【體力】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3869
+0,,頑守のクレスト【耐久】・改,頑固的石化【耐久】·改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3870
+0,,頑守のクレスト【生命力】・改,頑強的黄金化【生命力】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3871
+0,,頑守のクレスト【軽量化】・改,頑固的黄金化【輕量化】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3872
+0,,叡智のクレスト【体力】・改,【體力】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3876
+0,,叡智のクレスト【耐久】・改,睿智之冠【耐久】·改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3877
+0,,叡智のクレスト【生命力】・改,【生命力】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3878
+0,,叡智のクレスト【軽量化】・改,睿智的巔峯【輕量化】·修改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3879
 0,,スキル習得_ウォール・グラスタ_剛,技能習得：煉成壁·剛,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,388
 0,,絶油のクレスト・改,絕油紋章·改,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3911
+0,,双耐のクレスト【物攻・物防】・改,雙抗的聖吸【物攻·物防】·修正,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3917
+0,,双耐のクレスト【魔攻・魔防】・改,雙抗之冠【魔攻·魔防】·改良,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3918
+0,,覇魔のクレスト【凍結】・改,霸魔之冠【凍結】·修正,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3919
 0,,リムストーンの原石,異界原石,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3921
 0,,ストロングハチェット,強力大斧,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3983
 0,,ストロングハチェット,強力大斧,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3984
@@ -88537,6 +88753,11 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 0,,エヴァーランス,永恆之槍,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8104
 0,,エヴァーランス,永恆之槍,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8105
 0,,エヴァーランス,永恆之槍,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8106
+0,,イェクターカヴィ,葉卡特爾·卡維,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8142
+0,,イェクターカヴィ,葉卡特爾·卡維,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8143
+0,,イェクターカヴィ,葉卡特爾·卡維,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8144
+0,,イェクターカヴィ,葉卡特爾·卡維,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8145
+0,,イェクターカヴィ,葉卡特爾·卡維,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8146
 0,,ヌーリエセペフル,努里耶塞佩弗,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8232
 0,,ヌーリエセペフル,努里耶塞佩弗,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8233
 0,,ヌーリエセペフル,努里耶塞佩弗,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8234
@@ -88800,6 +89021,8 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 0,,至高・オーフリングソード【森】,至高·奧爾弗林劍【森】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9666
 0,,至高・オーフリングソード【森】,至高·奧爾弗林劍【森】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9667
 0,,至高・オーフリングソード【森】,至高·奧爾弗林劍【森】,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9668
+0,,３F・改,3F·改版,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9680
+0,,アインズ・ウール・ゴウン・改,安茲·烏爾·恭·修正,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9681
 0,,秘伝キノコシチュー,祕傳蘑菇燉菜,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,98
 0,,失われし大陸のローバースタッフ,失落大陸的漫遊者法杖,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9906
 0,,遺されし古代のミュートススタッフ,遺留下來的古代啞謬法杖,ui\00_message\common\item_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9907
@@ -88846,7 +89069,16 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 102,namedparam_226,セラー湖の水竜,塞拉湖的水龍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,102
 1506,namedparam_2098,不死の眷属ゾンビ,不死的眷屬活屍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1506
 1508,namedparam_2100,不死の眷属スクワイア・ゾンビ,不死的眷屬活屍先生,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1508
+161,namedparam_304,レイド・,雷徳·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,161
+1900,namedparam_2607,ヒュージ・,休吉·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1900
 196,namedparam_354,神花の,神之花,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,196
+2035,namedparam_2794,魔軍戦車・,魔軍坦克·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2035
+2045,namedparam_2804,いにしえの邪眼・,遠古的邪眼·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2045
+2060,namedparam_2819,力に呑まれし王者・,被力量吞噬的王者·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2060
+2070,namedparam_2829,賢竜・,賢龍·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2070
+2084,namedparam_2856,弱化した賢竜・,虚弱的賢龍·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2084
+212,namedparam_382,セラーケイブ・,塞拉凱夫·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,212
+213,namedparam_383,セラーケイブ・,塞拉凱夫·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,213
 217,namedparam_387,キーテイカー・,奪匙者·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,217
 218,namedparam_390,キーテイカー・,奪匙者·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,218
 219,namedparam_391,キーテイカー・,奪匙者·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,219
@@ -88858,6 +89090,7 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 2368,namedparam_3252, Archydra ,大九頭蛇,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2368
 2369,namedparam_3253, War-Ready Archydra (Heavy Armor) ,臨戰大九頭蛇（重裝甲）,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2369
 297,namedparam_500,テイムド・,被馴服的·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,297
+322,namedparam_531,ラウドネス・,勞徳呢斯·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,322
 352,namedparam_574,Cダンジョンボスドロップ,C迷宮頭目掉落,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,352
 366,namedparam_592,ディープミスト・ウィルム,深霧巨龍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,366
 384,namedparam_610,蒼氷のウィルム,蒼冰之巨龍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,384
@@ -88866,10 +89099,14 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 410,namedparam_637,ギガンブレイカー,巨像破壞者,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,410
 415,namedparam_642,霜竜フロストウィルム,霜龍·冰霜巨龍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,415
 552,namedparam_896,ディスターブ・,擾亂者·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,552
+561,namedparam_905,ルインズ・,路易斯·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,561
+563,namedparam_907,ボルディック・,波爾迪克·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,563
+796,namedparam_1173,ハイエロファント・,禿鷲·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,796
 797,namedparam_1175,マジシャン・,魔術師·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,797
 800,namedparam_1180,ＨＰ２倍だよ！,是HP的2倍啊！,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,800
 801,namedparam_1181,のけぞりぶっとび２倍だよ！,背部隆起的程度是平時的兩倍啊！,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,801
 803,namedparam_1183,のけぶ＆ゆさ２倍だよ！,這可是兩倍的威懾力啊！,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,803
+820,namedparam_1228,デビル・,悪魔·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,820
 11,FUNC_CLASS_NAME_14,クラン酒場,氏族酒館,ui\00_message\npc\func_class_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,11
 23,FUNC_CLASS_NAME_27,リムストーン,異界石,ui\00_message\npc\func_class_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,23
 28,FUNC_CLASS_NAME_32,クランクエストボード,氏族任務板,ui\00_message\npc\func_class_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,28
@@ -89183,16 +89420,31 @@ High Orb (HO)或Play Points (PP)獲取率提升 1%。
 勧誘を承認します。よろしいですか？",接受<NAME CLAN>的邀請。可以嗎？,ui\00_message\ui\common_dialog.gmd,\ui\gui_cmn.arc,gui_cmn.arc,91
 93,ana_clan_invite_ng_q,"<NAME CLAN>の
 勧誘を拒否します。よろしいですか？",拒絶<NAME CLAN>的邀請。可以嗎？,ui\00_message\ui\common_dialog.gmd,\ui\gui_cmn.arc,gui_cmn.arc,93
+105,common_enemy_transform_erosion_01,・軽度,·輕度,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,105
+106,common_enemy_transform_erosion_02,・重度,·重度,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,106
+117,common_nakaten,・,·,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,117
 129,common_none_nasi,なし,無,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,129
 130,common_unitname_hb,ハイオーブ,High Orb (HO),ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,130
+138,common_enemy_transform_armed_01,・軽装,·輕裝,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,138
+139,common_enemy_transform_armed_02,・重装,·重裝,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,139
+140,common_enemy_transform_armed_03,・神装,·神裝,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,140
+193,common_enemy_transform_division_01,・分身体,·分身,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,193
+194,common_enemy_transform_division_02,・分身体Ⅰ,·分身Ⅰ,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,194
+195,common_enemy_transform_division_03,・分身体Ⅱ,·分身Ⅱ,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,195
 196,common_unit_mxp,MXP,大師經驗值,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,196
 25,common_unitname_jp,ジョブポイント,職業點,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,25
+27,common_clan_s_begin,≪,≪,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,27
+28,common_clan_s_end,≫,≫,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,28
 66,common_indicator_lobby,World,世界,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,66
 67,common_key_alt,Alt,Alt,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,67
 70,common_guide_set,セット,設定,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,70
 94,common_titlename_jp,ドラゴンズドグマ オンライン,龍族教義 Online,ui\00_message\ui\common_message.gmd,\ui\gui_cmn.arc,gui_cmn.arc,94
+0,emote_text_853,あいさつ・１,問候語·1,ui\00_message\ui\emote_text.gmd,\ui\gui_cmn.arc,gui_cmn.arc,0
+13,emote_text_866,あいさつ・２,問候語·2,ui\00_message\ui\emote_text.gmd,\ui\gui_cmn.arc,gui_cmn.arc,13
 20,emote_text_873,すねる,鬧不自在,ui\00_message\ui\emote_text.gmd,\ui\gui_cmn.arc,gui_cmn.arc,20
 34,emote_text_887,掛け声,呼喊聲,ui\00_message\ui\emote_text.gmd,\ui\gui_cmn.arc,gui_cmn.arc,34
+48,emote_text_901,踊る・１,跳舞·1,ui\00_message\ui\emote_text.gmd,\ui\gui_cmn.arc,gui_cmn.arc,48
+49,emote_text_902,踊る・２,跳舞·2,ui\00_message\ui\emote_text.gmd,\ui\gui_cmn.arc,gui_cmn.arc,49
 27,menu_emote,エモート,表情動作,ui\00_message\ui\game_menu_win.gmd,\ui\gui_cmn.arc,gui_cmn.arc,27
 40,menu_confirm_go_title,"ゲームを中断してタイトル画面に戻ります
 よろしいですか？",我可以中斷遊戲回到標題畫面嗎？,ui\00_message\ui\game_menu_win.gmd,\ui\gui_cmn.arc,gui_cmn.arc,40
@@ -93264,6 +93516,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 71,QUEST_MSG_BONUS_REWARD_XP,経験値報酬が%2.1f倍（%s）,經驗値獎勵翻%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,71
 72,QUEST_MSG_BONUS_REWARD_AP,エリアポイント報酬が%2.1f倍（%s）,區域積分獎勵增加%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,72
 74,QUEST_MSG_BONUS_REWARD_GOLD,ゴールド報酬が%2.1f倍（%s）,黃金獎勵翻了%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,74
+140,OPTION_MSG_CHOICE_COLLER8,■ カラー８,■ 顏色8,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,140
 161,OPTION_MSG_EXIT_NOTION,"変更を適用していない項目があります
 このまま終了しますか？",有些項目還沒有應用變更，要就這樣結束嗎？,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,161
 176,OPTION_MSG_INIT_NOTION,"このカテゴリの設定を初期状態に戻します
@@ -93607,7 +93860,9 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 30,status_orb_class,Class,階級,ui\00_message\ui\equip_status_win.gmd,\ui\uGUIPopItemSelect.arc,uGUIPopItemSelect.arc,30
 54,status_craft_title,Craft,製作,ui\00_message\ui\equip_status_win.gmd,\ui\uGUIPopItemSelect.arc,uGUIPopItemSelect.arc,54
 13,pop_prof_job,Job,職業,ui\00_message\ui\pop_party_list_res.gmd,\ui\uGUIPopPartyList.arc,uGUIPopPartyList.arc,13
+0,emote_text_pawn_7506,あいさつ・１,問候語·1,ui\00_message\ui\emote_text_pawn.gmd,\ui\uGUIPopPawnList.arc,uGUIPopPawnList.arc,0
 16,emote_text_pawn_7522,すねる,鬧不自在,ui\00_message\ui\emote_text_pawn.gmd,\ui\uGUIPopPawnList.arc,uGUIPopPawnList.arc,16
+38,emote_text_pawn_9715,あいさつ・２,問候語·2,ui\00_message\ui\emote_text_pawn.gmd,\ui\uGUIPopPawnList.arc,uGUIPopPawnList.arc,38
 43,emote_text_pawn_11809,掛け声,呼喊聲,ui\00_message\ui\emote_text_pawn.gmd,\ui\uGUIPopPawnList.arc,uGUIPopPawnList.arc,43
 5,rsp_msg_005,"レンタルポイントの割り振りを行います
 よろしいですか？
