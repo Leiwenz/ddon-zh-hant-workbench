@@ -1,0 +1,382 @@
+﻿term_jp,term_en,term_zh,rationale,ids
+黒呪の迷宮 3.0,Bitterblack Maze 3.0,黒咒迷宮 3.0,沿用原版黒咒迷宮，保留版本號。未找到原版完整系列名。,"rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_447
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4016
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4017
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4018
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4019
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4020
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#1
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#3
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1200"
+ハードコア／ハードコアモード,Hardcore / Hardcore Mode,硬核,渠道模式，沿用現有補全的直譯。完整 UI 名稱為硬核模式。,"rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4001
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4002
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4003
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4004
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4005
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4006
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4007
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4008
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4009
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4010
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4011
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21530
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21530
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21561
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21562
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21563
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21564
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21565
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21566
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21567
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21568
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21569
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21570
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21571
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4001
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4002
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4003
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4004
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4005
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4006
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4007
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4008
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4009
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4010
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4011
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4012"
+雪だるま,Snowman,雪人,直接翻譯怪物名稱。,"rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21532
+rom\ui\gui_cmn.arc|ui\00_message\enemy\enemy_name.gmd|ENEMY_NAME_428
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21532
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_49
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2071
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2115
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2133
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#0
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#1
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#2
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#3
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_49
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2071
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2115
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2133
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#0
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#1
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#2
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#3"
+巨大な雪だるま,Giant Snowman,巨大雪人,以雪人為底，保留巨大體型。,"rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_49
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2071
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#1
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_49
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2071
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#1"
+輝く雪の結晶,Sparkling Snow,閃耀的雪之結晶,比照原版 item_name #542「閃耀的雪之大結晶」，新版名稱沒有「大」。,"rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_49
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_49"
+ハイドラ,Hydra,九頭蛇,沿用既有補全的神話怪物通稱。,"rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4013
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4013
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4014
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4015
+rom\ui\gui_cmn.arc|ui\00_message\enemy\enemy_name.gmd|ENEMY_NAME_429
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3252
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3253"
+アークハイドラ,Archydra,大九頭蛇,以九頭蛇為底，前綴按既有補全的大型命名。,"rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3252
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3253"
+戦備アークハイドラ（重装）,War-Ready Archydra (Heavy Armor),戰備大九頭蛇（重裝）,按日文戰備與重裝直譯，保留括號。,rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3253
+シャドウグリフィン,Shadow Griffin,暗影獅鷲,原版 ENEMY_NAME_84 為獅鷲，直接加暗影。,"rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3251
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_4
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#6"
+クリスマス,Christmas,聖誕,以繁中節日通稱表達。,"rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21584
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21585
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21596
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21597
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21598
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21599
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21532"
+聖夜,Holy Night,聖夜,系列武器與任務按日文保留聖夜前綴。,"rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21572
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21573
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21574
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21575
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21576
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21577
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21578
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21579
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21580
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21581
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21582
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21583
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21584
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21585
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21586
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21587
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21588
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21589
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21590
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21591
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21592
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21593
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21594
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21595
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_49
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21600
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21601
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21600
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21601"
+氷雪,Frost,冰霜,沿用 glossary.md 的既有系列後綴，恢復日文【】。,"rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21572
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21574
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21576
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21578
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21580
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21582
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21584
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21586
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21588
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21590
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21592
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21594
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21596
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21598
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21600"
+常緑,Evergreen,常青,沿用 glossary.md 的既有系列後綴，恢復日文【】。,"rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21573
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21575
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21577
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21579
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21581
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21583
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21585
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21587
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21589
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21591
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21593
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21595
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21597
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21599
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21601"
+蛇系にダメージ,Snake Slayer,對蛇系傷害,用日文的傷害屬性構詞，數值各自保留。,"rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21533
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21534
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21535
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21536
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21537
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21538
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21539
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21540
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21541
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21542
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21543
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21544
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21545
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21546
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21547
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21548
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21549
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21550
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21551
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21552
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21553
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21554
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21555
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21556
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21557
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21558
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21559
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21560"
+対敵特効【蛇】,Snake Slayer,對敵特效【蛇】,比照 parameter.gmd|weakness_attack_beast 的對敵特效【野獸】，指示目標種族。,"rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21533
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21534
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21535
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21536
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21537
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21538
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21539
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21540
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21541
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21542
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21543
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21544
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21545
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21546
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21547
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21548
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21549
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21550
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21551
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21552
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21553
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21554
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21555
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21556
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21557
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21558
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21559
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21560"
+不死王,Deathless King,不死王,依日文系列共用前綴，物品名採「不死王的…」。,"rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21561
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21562
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21563
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21564
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21565
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21566
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21567
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21568
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21569
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21570
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21571
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21561
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21562
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21563
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21564
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21565
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21566
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21567
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21568
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21569
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21570
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21571"
+ヴォイドクリスタル,Void Crystal,虛空結晶,依日文外來語及結晶直譯。保留既有補全中的虛空。,"rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#1
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#9
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21528
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21529"
+ヴォイドレスタニア,Void Lestania,虛空雷斯塔尼亞,以原版雷斯塔尼亞加渠道場景前綴虛空。,"rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_2
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_3
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#3
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#5
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#10
+rom\ui\gui_cmn.arc|ui\00_message\common\spot_name.gmd|SPOT_NAME_1322
+rom\ui\gui_cmn.arc|ui\00_message\common\stage_list.gmd|#561"
+レリックレベル,Relic Level,遺物等級,沿用已拍板的遺物詞根，按レベル直譯。,"rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21515
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21516
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21517
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21518
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21519
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21520
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21521
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21522
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21523
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21524
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21525"
+レリックポイント,Relic Points,遺物點數,沿用已拍板的遺物詞根及徽章點數的構詞。,"rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_point_name
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_confirm_level_up"
+マスターランク,Master Rank,大師等級,與任務及教程中的既有譯法統一，按職業等級系統構詞。,"rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_450
+rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_2
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#1
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#2
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#3
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#4
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#8
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1230"
+マスター経験値／MXP,Master Experience / MXP,大師經驗值,按大師等級與原版經驗值構詞。,"rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#1
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1230
+rom\ui\gui_cmn.arc|ui\00_message\ui\common_message.gmd|common_unit_mxp"
+マスターポイント,Master Point,大師點數,比照徽章點數，沿用任務及教程的寫法。,"rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#2
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#4
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1231"
+マスターパーク,Master Perks,大師專精,沿用現有補全選單名稱，待核對線上服實際選單。,"rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#5
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1231"
+Re:ゼロから始める異世界生活,Re:Zero,Re:從零開始的異世界生活,按作品慣用中文名，原文無包圍括號。,rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_40
+進撃の巨人,Attack on Titan,進擊的巨人,按作品慣用中文名。,rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_43
+ペルソナ,Persona,女神異聞錄,按作品慣用中文名。,rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_46
+オーバーロード,Overlord,OVERLORD,沿用作品原標題及既有補全寫法。,rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_48
+モンスターハンター,Monster Hunter,魔物獵人,按作品慣用中文名。,rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_49
+輸送番,Transport Guard,運輸守衛,按輸送及值守角色直譯。,"rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#1
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#2"
+シークレットボーナス,Secret Bonus,隱藏獎勵,沿用既有補全對活動隱藏獎勵的寫法。,"rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#3
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#6"
+亡者の主,Lord of the Dead,亡者之主,按日文原義直譯。,rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1701
+竜の印,Dragon Marks,龍之印,按原版 item_name #516、#519、#522 的共用構詞。,"rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#11
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1203"
+各層の主,Floor Master,層之主,沿用既有補全對每層首領的稱呼。,"rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#6
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1201"
+借り物,Loan,借用外觀,按日文借用語意，對應幻化功能中的裝備外觀。,rom\tguide\tutorial_guide_449.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step449.gmd|TUTORIAL_STEP_1221
+淀み,Stagnation,淤泥,沿用原版淀みの地的淤泥用詞。,"rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_49
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#0
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#2"
+ハードコアファイター,Hardcore Fighter,硬核戰士,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4001
+ハードコアシーカー,Hardcore Seeker,硬核追蹤者,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4002
+ハードコアハンター,Hardcore Hunter,硬核獵人,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4003
+ハードコアプリースト,Hardcore Priest,硬核牧師,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4004
+ハードコアシールドセージ,Hardcore Shield Sage,硬核盾之賢者,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4005
+ハードコアソーサラー,Hardcore Sorcerer,硬核巫師,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4006
+ハードコアウォリアー,Hardcore Warrior,硬核鬥士,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4007
+ハードコアエレメントアーチャー,Hardcore Element Archer,硬核元素弓手,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4008
+ハードコアアルケミスト,Hardcore Alchemist,硬核煉金術士,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4009
+ハードコアスピリットランサー,Hardcore Spirit Lancer,硬核霊槍手,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4010
+ハードコアハイセプター,Hardcore High Scepter,硬核魔法劍士,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4011
+レスタニアの覇者,Master of Lestania,雷斯塔尼亞的霸者,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4012
+ハイドラスレイヤー,Hydra Slayer,九頭蛇殺手,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4013
+大蛇の眼差し,Serpent's Gaze,巨蛇之眼,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4014
+首狩り,Head Hunter,獵首者,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4015
+混沌の初心者,Chaos Beginner,混沌新手,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4016
+混沌の扇動者,Chaos Instigator,混沌煽動者,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4017
+混沌の古強者,Chaos Veteran,混沌老手,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4018
+混沌の熟練者,Chaos Expert,混沌專家,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4019
+混沌の支配者,Chaos Master,混沌大師,渠道成就名。按照日文直譯，職業及怪物成分沿用本表對應譯名。,rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4020
+HCチケット,HC Ticket,硬核票券,渠道道具。採日文原義及原版同類道具構詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21530
+黒呪のリングボックス,Bitterblack Ring Chest,黒咒戒指寶箱,渠道道具。採日文原義及原版同類道具構詞。,"rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21531
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#12
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1203"
+雪だるまスーツ,Snowman Suit,雪人服裝,渠道道具。採日文原義及原版同類道具構詞。,"rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21532
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21532"
+不死王の聖剣,Deathless Kingsblade,不死王的聖劍,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21561
+不死王の断界剣,Deathless Worldsplitter,不死王的斷界劍,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21562
+不死王の城壁,Deathless Bastion,不死王的城壁,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21563
+不死王の双牙,Deathless Twin Fangs,不死王的雙牙,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21564
+不死王の星穿弓,Deathless Starpiercer,不死王的穿星弓,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21565
+不死王の巨神拳,Deathless Titan Fists,不死王的巨神拳,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21566
+不死王の陽光弓,Deathless Sunshot,不死王的陽光弓,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21567
+不死王の光輪杖,Deathless Halo,不死王的光輪杖,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21568
+不死王の蝕杖,Deathless Eclipse,不死王的蝕杖,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21569
+不死王の天槍,Deathless Skyspear,不死王的天槍,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21570
+不死王の月刃,Deathless Crescent,不死王的月刃,渠道武器。固定使用不死王的系列前綴，後半按日文武器名稱。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21571
+聖夜のホーリースティレット【氷雪】,Holy Night's Holly Stiletto (Frost),聖夜冬青短劍【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21572
+聖夜のホーリースティレット【常緑】,Holy Night's Holly Stiletto (Evergreen),聖夜冬青短劍【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21573
+聖夜のリースシールド【氷雪】,Holy Night's Wreath Shield (Frost),聖夜花環盾【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21574
+聖夜のリースシールド【常緑】,Holy Night's Wreath Shield (Evergreen),聖夜花環盾【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21575
+聖夜のキャンドルブレード【氷雪】,Holy Night's Candle Blade (Frost),聖夜燭光劍【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21576
+聖夜のキャンドルブレード【常緑】,Holy Night's Candle Blade (Evergreen),聖夜燭光劍【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21577
+聖夜のスレッドガード【氷雪】,Holy Night's Sled Guard (Frost),聖夜雪橇大盾【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21578
+聖夜のスレッドガード【常緑】,Holy Night's Sled Guard (Evergreen),聖夜雪橇大盾【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21579
+聖夜のスターロッド【氷雪】,Holy Night's Star Rod (Frost),聖夜星辰杖【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21580
+聖夜のスターロッド【常緑】,Holy Night's Star Rod (Evergreen),聖夜星辰杖【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21581
+聖夜のレッグスダガー【氷雪】,Holy Night's Leg Daggers (Frost),聖夜鹿腿匕首【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21582
+聖夜のレッグスダガー【常緑】,Holy Night's Leg Daggers (Evergreen),聖夜鹿腿匕首【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21583
+聖夜のタネンバウムボウ【氷雪】,Holy Night's Tannenbaum Bow (Frost),聖夜聖誕樹弓【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21584
+聖夜のタネンバウムボウ【常緑】,Holy Night's Tannenbaum Bow (Evergreen),聖夜聖誕樹弓【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21585
+聖夜のクロースガントレット【氷雪】,Holy Night's Claus Gauntlet (Frost),聖夜克勞斯拳套【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21586
+聖夜のクロースガントレット【常緑】,Holy Night's Claus Gauntlet (Evergreen),聖夜克勞斯拳套【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21587
+聖夜のファースペル【氷雪】,Holy Night's Fir Spell (Frost),聖夜冷杉魔導書【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21588
+聖夜のファースペル【常緑】,Holy Night's Fir Spell (Evergreen),聖夜冷杉魔導書【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21589
+聖夜のキャンディケイン【氷雪】,Holy Night's Candy Cane (Frost),聖夜糖果杖【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21590
+聖夜のキャンディケイン【常緑】,Holy Night's Candy Cane (Evergreen),聖夜糖果杖【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21591
+聖夜のブーツワンズ【氷雪】,Holy Night's Boot Wand (Frost),聖夜長靴魔杖【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21592
+聖夜のブーツワンズ【常緑】,Holy Night's Boot Wand (Evergreen),聖夜長靴魔杖【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21593
+聖夜のツリーランス【氷雪】,Holy Night's Tree Lance (Frost),聖夜樹木長槍【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21594
+聖夜のツリーランス【常緑】,Holy Night's Tree Lance (Evergreen),聖夜樹木長槍【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21595
+クリスマスオーナメントハット【氷雪】,Christmas Ornament Hat (Frost),聖誕飾球帽【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21596
+クリスマスオーナメントハット【常緑】,Christmas Ornament Hat (Evergreen),聖誕飾球帽【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21597
+サンタのローブコート【氷雪】,Santa's Robe Coat (Frost),聖誕老人長袍【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21598
+サンタのローブコート【常緑】,Santa's Robe Coat (Evergreen),聖誕老人長袍【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21599
+虚ろなる遺物,Relic of the Void,虛空遺物,渠道任務名。按日文原義選用簡短任務標題。,rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_0
+再誕の迷宮,The Maze Reborn,迷宮重生,渠道任務名。按日文原義選用簡短任務標題。,rom\quest\q60399003.arc|ui\00_message\quest_info\q60399003_00.gmd|q60399003_00_0
+新たな装い,A New Look,新的裝扮,渠道任務名。按日文原義選用簡短任務標題。,rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_0
+限界の先へ,Beyond the Limit,超越極限,渠道任務名。按日文原義選用簡短任務標題。,rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_0
+レートアップチケット【XP】,XP Rate Ticket,倍率提升票券【經驗值】,渠道消耗票券。依日文採共用前綴並在【】內放入加成種類。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21506
+レートアップチケット【ドロップ】,Item Drop Rate Ticket,倍率提升票券【道具掉落】,渠道消耗票券。依日文採共用前綴並在【】內放入加成種類。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21507
+レートアップチケット【ゴールド】,Gold Rate Ticket,倍率提升票券【金幣】,渠道消耗票券。依日文採共用前綴並在【】內放入加成種類。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21508
+レートアップチケット【BO】,BO Rate Ticket,倍率提升票券【血珠】,渠道消耗票券。依日文採共用前綴並在【】內放入加成種類。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21509
+レートアップチケット【HO】,HO Rate Ticket,倍率提升票券【HO】,渠道消耗票券。依日文採共用前綴並在【】內放入加成種類。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21510
+レートアップチケット【JP】,JP Rate Ticket,倍率提升票券【JP】,渠道消耗票券。依日文採共用前綴並在【】內放入加成種類。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21511
+レートアップチケット【AP】,AP Rate Ticket,倍率提升票券【區域點數】,渠道消耗票券。依日文採共用前綴並在【】內放入加成種類。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21512
+レートアップチケット【PP】,PP Rate Ticket,倍率提升票券【PP】,渠道消耗票券。依日文採共用前綴並在【】內放入加成種類。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21513
+レートアップチケット【リム】,Rift Rate Ticket,倍率提升票券【R】,渠道消耗票券。依日文採共用前綴並在【】內放入加成種類。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21514
+ヴォイドソード,Voidborn Sword,虛空之劍,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21515
+ヴォイドダガー,Voidborn Daggers,虛空雙匕首,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21516
+ヴォイドボウ,Voidborn Bow,虛空之弓,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21517
+ヴォイドスタッフ,Voidborn Staff,虛空法杖,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21518
+ヴォイドウォール,Voidborn Wall,虛空大盾,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21519
+ヴォイドワンズ,Voidborn Wand,虛空魔杖,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21520
+ヴォイドセイバー,Voidborn Saber,虛空軍刀,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21521
+ヴォイドスペル,Voidborn Spell,虛空魔導書,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21522
+ヴォイドアームズ,Voidborn Arm,虛空臂甲,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21523
+ヴォイドランス,Voidborn Lance,虛空長槍,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21524
+ヴォイドシミター,Voidborn Scimitar,虛空彎刀,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21525
+ヴォイドシールド,Voidborn Shield,虛空之盾,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21526
+ヴォイドトーチ,Voidborn Torch,虛空提燈,渠道武器。採虛空系列前綴及日文裝備類型。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21527
+ヴォイドスーパークリスタル,Void Super Crystal,高濃度虛空結晶,渠道道具。採日文原義及原版同類道具構詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21529
+聖夜のスノーフレークシミター【氷雪】,Holy Night's Snowflake Scimitar (Frost),聖夜雪花彎刀【冰霜】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21600
+聖夜のスノーフレークシミター【常緑】,Holy Night's Snowflake Scimitar (Evergreen),聖夜雪花彎刀【常青】,渠道聖夜／聖誕裝備。保留日文【】標記，字面採既有補全用詞。,rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21601

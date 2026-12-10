@@ -22,7 +22,7 @@
     "source_text": "Received a [Fruit of Inspiration] with a\r\nnever before seen, strange aura.",
     "jp_text": "見たこともない不思議な雰囲気の「閃きの果実」を貰った",
     "existing_zh": "獲得了從未見過的神奇氛圍的“閃電果實”",
-    "zh_text": "獲得了散發前所未見奇異氣息的\r\n【靈感果實】。",
+    "zh_text": "獲得了散發著從未見過的奇異氣息的「閃電果實」。",
     "id": "A-0002"
   },
   {
@@ -33,7 +33,7 @@
     "key": "TUTORIAL_447",
     "read_index": 267,
     "source_text": "Bitterblack Maze 3.0",
-    "jp_text": "",
+    "jp_text": "黒呪の迷宮 3.0",
     "existing_zh": "",
     "zh_text": "黒咒迷宮 3.0",
     "id": "A-0003"
@@ -46,7 +46,7 @@
     "key": "TUTORIAL_448",
     "read_index": 268,
     "source_text": "Relic Weapons",
-    "jp_text": "",
+    "jp_text": "レリックウェポン",
     "existing_zh": "",
     "zh_text": "遺物武器",
     "id": "A-0004"
@@ -59,7 +59,7 @@
     "key": "TUTORIAL_449",
     "read_index": 269,
     "source_text": "Transmog",
-    "jp_text": "",
+    "jp_text": "見た目コレクション",
     "existing_zh": "",
     "zh_text": "外觀幻化",
     "id": "A-0005"
@@ -72,9 +72,9 @@
     "key": "TUTORIAL_450",
     "read_index": 270,
     "source_text": "Master Rank",
-    "jp_text": "",
+    "jp_text": "マスターランク",
     "existing_zh": "",
-    "zh_text": "大師階級",
+    "zh_text": "大師等級",
     "id": "A-0006"
   },
   {
@@ -124,7 +124,7 @@
     "key": "ACHIEVEMENT_NAME_4001",
     "read_index": 1987,
     "source_text": "Hardcore Fighter",
-    "jp_text": "",
+    "jp_text": "ハードコアファイター",
     "existing_zh": "",
     "zh_text": "硬核戰士",
     "id": "A-0010"
@@ -137,7 +137,7 @@
     "key": "ACHIEVEMENT_NAME_4002",
     "read_index": 1988,
     "source_text": "Hardcore Seeker",
-    "jp_text": "",
+    "jp_text": "ハードコアシーカー",
     "existing_zh": "",
     "zh_text": "硬核追蹤者",
     "id": "A-0011"
@@ -150,7 +150,7 @@
     "key": "ACHIEVEMENT_NAME_4003",
     "read_index": 1989,
     "source_text": "Hardcore Hunter",
-    "jp_text": "",
+    "jp_text": "ハードコアハンター",
     "existing_zh": "",
     "zh_text": "硬核獵人",
     "id": "A-0012"
@@ -163,7 +163,7 @@
     "key": "ACHIEVEMENT_NAME_4004",
     "read_index": 1990,
     "source_text": "Hardcore Priest",
-    "jp_text": "",
+    "jp_text": "ハードコアプリースト",
     "existing_zh": "",
     "zh_text": "硬核牧師",
     "id": "A-0013"
@@ -176,7 +176,7 @@
     "key": "ACHIEVEMENT_NAME_4005",
     "read_index": 1991,
     "source_text": "Hardcore Shield Sage",
-    "jp_text": "",
+    "jp_text": "ハードコアシールドセージ",
     "existing_zh": "",
     "zh_text": "硬核盾之賢者",
     "id": "A-0014"
@@ -189,7 +189,7 @@
     "key": "ACHIEVEMENT_NAME_4006",
     "read_index": 1992,
     "source_text": "Hardcore Sorcerer",
-    "jp_text": "",
+    "jp_text": "ハードコアソーサラー",
     "existing_zh": "",
     "zh_text": "硬核巫師",
     "id": "A-0015"
@@ -202,7 +202,7 @@
     "key": "ACHIEVEMENT_NAME_4007",
     "read_index": 1993,
     "source_text": "Hardcore Warrior",
-    "jp_text": "",
+    "jp_text": "ハードコアウォリアー",
     "existing_zh": "",
     "zh_text": "硬核鬥士",
     "id": "A-0016"
@@ -215,7 +215,7 @@
     "key": "ACHIEVEMENT_NAME_4008",
     "read_index": 1994,
     "source_text": "Hardcore Element Archer",
-    "jp_text": "",
+    "jp_text": "ハードコアエレメントアーチャー",
     "existing_zh": "",
     "zh_text": "硬核元素弓手",
     "id": "A-0017"
@@ -228,7 +228,7 @@
     "key": "ACHIEVEMENT_NAME_4009",
     "read_index": 1995,
     "source_text": "Hardcore Alchemist",
-    "jp_text": "",
+    "jp_text": "ハードコアアルケミスト",
     "existing_zh": "",
     "zh_text": "硬核煉金術士",
     "id": "A-0018"
@@ -241,7 +241,7 @@
     "key": "ACHIEVEMENT_NAME_4010",
     "read_index": 1996,
     "source_text": "Hardcore Spirit Lancer",
-    "jp_text": "",
+    "jp_text": "ハードコアスピリットランサー",
     "existing_zh": "",
     "zh_text": "硬核霊槍手",
     "id": "A-0019"
@@ -254,7 +254,7 @@
     "key": "ACHIEVEMENT_NAME_4011",
     "read_index": 1997,
     "source_text": "Hardcore High Scepter",
-    "jp_text": "",
+    "jp_text": "ハードコアハイセプター",
     "existing_zh": "",
     "zh_text": "硬核魔法劍士",
     "id": "A-0020"
@@ -267,9 +267,9 @@
     "key": "ACHIEVEMENT_NAME_4012",
     "read_index": 1998,
     "source_text": "Master of Lestania",
-    "jp_text": "",
+    "jp_text": "レスタニアの覇者",
     "existing_zh": "",
-    "zh_text": "雷斯塔尼亞大師",
+    "zh_text": "雷斯塔尼亞的霸者",
     "id": "A-0021"
   },
   {
@@ -280,7 +280,7 @@
     "key": "ACHIEVEMENT_NAME_4013",
     "read_index": 1999,
     "source_text": "Hydra Slayer",
-    "jp_text": "",
+    "jp_text": "ハイドラスレイヤー",
     "existing_zh": "",
     "zh_text": "九頭蛇殺手",
     "id": "A-0022"
@@ -293,7 +293,7 @@
     "key": "ACHIEVEMENT_NAME_4014",
     "read_index": 2000,
     "source_text": "Serpent's Gaze",
-    "jp_text": "",
+    "jp_text": "大蛇の眼差し",
     "existing_zh": "",
     "zh_text": "巨蛇之眼",
     "id": "A-0023"
@@ -306,7 +306,7 @@
     "key": "ACHIEVEMENT_NAME_4015",
     "read_index": 2001,
     "source_text": "Head Hunter",
-    "jp_text": "",
+    "jp_text": "首狩り",
     "existing_zh": "",
     "zh_text": "獵首者",
     "id": "A-0024"
@@ -319,7 +319,7 @@
     "key": "ACHIEVEMENT_NAME_4016",
     "read_index": 2002,
     "source_text": "Chaos Beginner",
-    "jp_text": "",
+    "jp_text": "混沌の初心者",
     "existing_zh": "",
     "zh_text": "混沌新手",
     "id": "A-0025"
@@ -332,7 +332,7 @@
     "key": "ACHIEVEMENT_NAME_4017",
     "read_index": 2003,
     "source_text": "Chaos Instigator",
-    "jp_text": "",
+    "jp_text": "混沌の扇動者",
     "existing_zh": "",
     "zh_text": "混沌煽動者",
     "id": "A-0026"
@@ -345,7 +345,7 @@
     "key": "ACHIEVEMENT_NAME_4018",
     "read_index": 2004,
     "source_text": "Chaos Veteran",
-    "jp_text": "",
+    "jp_text": "混沌の古強者",
     "existing_zh": "",
     "zh_text": "混沌老手",
     "id": "A-0027"
@@ -358,7 +358,7 @@
     "key": "ACHIEVEMENT_NAME_4019",
     "read_index": 2005,
     "source_text": "Chaos Expert",
-    "jp_text": "",
+    "jp_text": "混沌の熟練者",
     "existing_zh": "",
     "zh_text": "混沌專家",
     "id": "A-0028"
@@ -371,7 +371,7 @@
     "key": "ACHIEVEMENT_NAME_4020",
     "read_index": 2006,
     "source_text": "Chaos Master",
-    "jp_text": "",
+    "jp_text": "混沌の支配者",
     "existing_zh": "",
     "zh_text": "混沌大師",
     "id": "A-0029"
@@ -917,7 +917,7 @@
     "key": "",
     "read_index": 21505,
     "source_text": "Relict Weapon",
-    "jp_text": "",
+    "jp_text": "Relict Weapon",
     "existing_zh": "",
     "zh_text": "遺物武器",
     "id": "A-0071"
@@ -930,9 +930,9 @@
     "key": "",
     "read_index": 21506,
     "source_text": "XP Rate Ticket",
-    "jp_text": "",
+    "jp_text": "レートアップチケット【XP】",
     "existing_zh": "",
-    "zh_text": "經驗值倍率票券",
+    "zh_text": "倍率提升票券【經驗值】",
     "id": "A-0072"
   },
   {
@@ -943,9 +943,9 @@
     "key": "",
     "read_index": 21507,
     "source_text": "Item Drop Rate Ticket",
-    "jp_text": "",
+    "jp_text": "レートアップチケット【ドロップ】",
     "existing_zh": "",
-    "zh_text": "道具掉落倍率票券",
+    "zh_text": "倍率提升票券【道具掉落】",
     "id": "A-0073"
   },
   {
@@ -956,9 +956,9 @@
     "key": "",
     "read_index": 21508,
     "source_text": "Gold Rate Ticket",
-    "jp_text": "",
+    "jp_text": "レートアップチケット【ゴールド】",
     "existing_zh": "",
-    "zh_text": "金幣倍率票券",
+    "zh_text": "倍率提升票券【金幣】",
     "id": "A-0074"
   },
   {
@@ -969,9 +969,9 @@
     "key": "",
     "read_index": 21509,
     "source_text": "BO Rate Ticket",
-    "jp_text": "",
+    "jp_text": "レートアップチケット【BO】",
     "existing_zh": "",
-    "zh_text": "血珠倍率票券",
+    "zh_text": "倍率提升票券【血珠】",
     "id": "A-0075"
   },
   {
@@ -982,9 +982,9 @@
     "key": "",
     "read_index": 21510,
     "source_text": "HO Rate Ticket",
-    "jp_text": "",
+    "jp_text": "レートアップチケット【HO】",
     "existing_zh": "",
-    "zh_text": "High Orb (HO)倍率票券",
+    "zh_text": "倍率提升票券【HO】",
     "id": "A-0076"
   },
   {
@@ -995,9 +995,9 @@
     "key": "",
     "read_index": 21511,
     "source_text": "JP Rate Ticket",
-    "jp_text": "",
+    "jp_text": "レートアップチケット【JP】",
     "existing_zh": "",
-    "zh_text": "Job Point (JP)倍率票券",
+    "zh_text": "倍率提升票券【JP】",
     "id": "A-0077"
   },
   {
@@ -1008,9 +1008,9 @@
     "key": "",
     "read_index": 21512,
     "source_text": "AP Rate Ticket",
-    "jp_text": "",
+    "jp_text": "レートアップチケット【AP】",
     "existing_zh": "",
-    "zh_text": "區域點數倍率票券",
+    "zh_text": "倍率提升票券【區域點數】",
     "id": "A-0078"
   },
   {
@@ -1021,9 +1021,9 @@
     "key": "",
     "read_index": 21513,
     "source_text": "PP Rate Ticket",
-    "jp_text": "",
+    "jp_text": "レートアップチケット【PP】",
     "existing_zh": "",
-    "zh_text": "Play Points (PP)倍率票券",
+    "zh_text": "倍率提升票券【PP】",
     "id": "A-0079"
   },
   {
@@ -1034,9 +1034,9 @@
     "key": "",
     "read_index": 21514,
     "source_text": "Rift Rate Ticket",
-    "jp_text": "",
+    "jp_text": "レートアップチケット【リム】",
     "existing_zh": "",
-    "zh_text": "R倍率票券",
+    "zh_text": "倍率提升票券【R】",
     "id": "A-0080"
   },
   {
@@ -1047,7 +1047,7 @@
     "key": "",
     "read_index": 21515,
     "source_text": "Voidborn Sword",
-    "jp_text": "",
+    "jp_text": "ヴォイドソード",
     "existing_zh": "",
     "zh_text": "虛空之劍",
     "id": "A-0081"
@@ -1060,7 +1060,7 @@
     "key": "",
     "read_index": 21516,
     "source_text": "Voidborn Daggers",
-    "jp_text": "",
+    "jp_text": "ヴォイドダガー",
     "existing_zh": "",
     "zh_text": "虛空雙匕首",
     "id": "A-0082"
@@ -1073,7 +1073,7 @@
     "key": "",
     "read_index": 21517,
     "source_text": "Voidborn Bow",
-    "jp_text": "",
+    "jp_text": "ヴォイドボウ",
     "existing_zh": "",
     "zh_text": "虛空之弓",
     "id": "A-0083"
@@ -1086,7 +1086,7 @@
     "key": "",
     "read_index": 21518,
     "source_text": "Voidborn Staff",
-    "jp_text": "",
+    "jp_text": "ヴォイドスタッフ",
     "existing_zh": "",
     "zh_text": "虛空法杖",
     "id": "A-0084"
@@ -1099,7 +1099,7 @@
     "key": "",
     "read_index": 21519,
     "source_text": "Voidborn Wall",
-    "jp_text": "",
+    "jp_text": "ヴォイドウォール",
     "existing_zh": "",
     "zh_text": "虛空大盾",
     "id": "A-0085"
@@ -1112,7 +1112,7 @@
     "key": "",
     "read_index": 21520,
     "source_text": "Voidborn Wand",
-    "jp_text": "",
+    "jp_text": "ヴォイドワンズ",
     "existing_zh": "",
     "zh_text": "虛空魔杖",
     "id": "A-0086"
@@ -1125,7 +1125,7 @@
     "key": "",
     "read_index": 21521,
     "source_text": "Voidborn Saber",
-    "jp_text": "",
+    "jp_text": "ヴォイドセイバー",
     "existing_zh": "",
     "zh_text": "虛空軍刀",
     "id": "A-0087"
@@ -1138,7 +1138,7 @@
     "key": "",
     "read_index": 21522,
     "source_text": "Voidborn Spell",
-    "jp_text": "",
+    "jp_text": "ヴォイドスペル",
     "existing_zh": "",
     "zh_text": "虛空魔導書",
     "id": "A-0088"
@@ -1151,7 +1151,7 @@
     "key": "",
     "read_index": 21523,
     "source_text": "Voidborn Arm",
-    "jp_text": "",
+    "jp_text": "ヴォイドアームズ",
     "existing_zh": "",
     "zh_text": "虛空臂甲",
     "id": "A-0089"
@@ -1164,7 +1164,7 @@
     "key": "",
     "read_index": 21524,
     "source_text": "Voidborn Lance",
-    "jp_text": "",
+    "jp_text": "ヴォイドランス",
     "existing_zh": "",
     "zh_text": "虛空長槍",
     "id": "A-0090"
@@ -1177,7 +1177,7 @@
     "key": "",
     "read_index": 21525,
     "source_text": "Voidborn Scimitar",
-    "jp_text": "",
+    "jp_text": "ヴォイドシミター",
     "existing_zh": "",
     "zh_text": "虛空彎刀",
     "id": "A-0091"
@@ -1190,7 +1190,7 @@
     "key": "",
     "read_index": 21526,
     "source_text": "Voidborn Shield",
-    "jp_text": "",
+    "jp_text": "ヴォイドシールド",
     "existing_zh": "",
     "zh_text": "虛空之盾",
     "id": "A-0092"
@@ -1203,7 +1203,7 @@
     "key": "",
     "read_index": 21527,
     "source_text": "Voidborn Torch",
-    "jp_text": "",
+    "jp_text": "ヴォイドトーチ",
     "existing_zh": "",
     "zh_text": "虛空提燈",
     "id": "A-0093"
@@ -1216,7 +1216,7 @@
     "key": "",
     "read_index": 21528,
     "source_text": "Void Crystal",
-    "jp_text": "",
+    "jp_text": "ヴォイドクリスタル",
     "existing_zh": "",
     "zh_text": "虛空結晶",
     "id": "A-0094"
@@ -1229,9 +1229,9 @@
     "key": "",
     "read_index": 21529,
     "source_text": "Void Super Crystal",
-    "jp_text": "",
+    "jp_text": "ヴォイドスーパークリスタル",
     "existing_zh": "",
-    "zh_text": "高純度虛空結晶",
+    "zh_text": "高濃度虛空結晶",
     "id": "A-0095"
   },
   {
@@ -1242,7 +1242,7 @@
     "key": "",
     "read_index": 21530,
     "source_text": "HC Ticket",
-    "jp_text": "",
+    "jp_text": "HCチケット",
     "existing_zh": "",
     "zh_text": "硬核票券",
     "id": "A-0096"
@@ -1255,7 +1255,7 @@
     "key": "",
     "read_index": 21531,
     "source_text": "Bitterblack Ring Chest",
-    "jp_text": "",
+    "jp_text": "黒呪のリングボックス",
     "existing_zh": "",
     "zh_text": "黒咒戒指寶箱",
     "id": "A-0097"
@@ -1268,7 +1268,7 @@
     "key": "",
     "read_index": 21532,
     "source_text": "Snowman Suit",
-    "jp_text": "",
+    "jp_text": "雪だるまスーツ",
     "existing_zh": "",
     "zh_text": "雪人服裝",
     "id": "A-0098"
@@ -1281,9 +1281,9 @@
     "key": "",
     "read_index": 21533,
     "source_text": "Snake Slayer +9",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+9",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +9",
+    "zh_text": "對蛇系傷害+9",
     "id": "A-0099"
   },
   {
@@ -1294,9 +1294,9 @@
     "key": "",
     "read_index": 21534,
     "source_text": "Snake Slayer +12",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+12",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +12",
+    "zh_text": "對蛇系傷害+12",
     "id": "A-0100"
   },
   {
@@ -1307,9 +1307,9 @@
     "key": "",
     "read_index": 21535,
     "source_text": "Snake Slayer +15",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+15",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +15",
+    "zh_text": "對蛇系傷害+15",
     "id": "A-0101"
   },
   {
@@ -1320,9 +1320,9 @@
     "key": "",
     "read_index": 21536,
     "source_text": "Snake Slayer +18",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+18",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +18",
+    "zh_text": "對蛇系傷害+18",
     "id": "A-0102"
   },
   {
@@ -1333,9 +1333,9 @@
     "key": "",
     "read_index": 21537,
     "source_text": "Snake Slayer +21",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+21",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +21",
+    "zh_text": "對蛇系傷害+21",
     "id": "A-0103"
   },
   {
@@ -1346,9 +1346,9 @@
     "key": "",
     "read_index": 21538,
     "source_text": "Snake Slayer +24",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+24",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +24",
+    "zh_text": "對蛇系傷害+24",
     "id": "A-0104"
   },
   {
@@ -1359,9 +1359,9 @@
     "key": "",
     "read_index": 21539,
     "source_text": "Snake Slayer +27",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+27",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +27",
+    "zh_text": "對蛇系傷害+27",
     "id": "A-0105"
   },
   {
@@ -1372,9 +1372,9 @@
     "key": "",
     "read_index": 21540,
     "source_text": "Snake Slayer +30",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+30",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +30",
+    "zh_text": "對蛇系傷害+30",
     "id": "A-0106"
   },
   {
@@ -1385,9 +1385,9 @@
     "key": "",
     "read_index": 21541,
     "source_text": "Snake Slayer +33",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+33",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +33",
+    "zh_text": "對蛇系傷害+33",
     "id": "A-0107"
   },
   {
@@ -1398,9 +1398,9 @@
     "key": "",
     "read_index": 21542,
     "source_text": "Snake Slayer +36",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+36",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +36",
+    "zh_text": "對蛇系傷害+36",
     "id": "A-0108"
   },
   {
@@ -1411,9 +1411,9 @@
     "key": "",
     "read_index": 21543,
     "source_text": "Snake Slayer +39",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+39",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +39",
+    "zh_text": "對蛇系傷害+39",
     "id": "A-0109"
   },
   {
@@ -1424,9 +1424,9 @@
     "key": "",
     "read_index": 21544,
     "source_text": "Snake Slayer +42",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+42",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +42",
+    "zh_text": "對蛇系傷害+42",
     "id": "A-0110"
   },
   {
@@ -1437,9 +1437,9 @@
     "key": "",
     "read_index": 21545,
     "source_text": "Snake Slayer +45",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+45",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +45",
+    "zh_text": "對蛇系傷害+45",
     "id": "A-0111"
   },
   {
@@ -1450,9 +1450,9 @@
     "key": "",
     "read_index": 21546,
     "source_text": "Snake Slayer +48",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+48",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +48",
+    "zh_text": "對蛇系傷害+48",
     "id": "A-0112"
   },
   {
@@ -1463,9 +1463,9 @@
     "key": "",
     "read_index": 21547,
     "source_text": "Snake Slayer +51",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+51",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +51",
+    "zh_text": "對蛇系傷害+51",
     "id": "A-0113"
   },
   {
@@ -1476,9 +1476,9 @@
     "key": "",
     "read_index": 21548,
     "source_text": "Snake Slayer +54",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+54",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +54",
+    "zh_text": "對蛇系傷害+54",
     "id": "A-0114"
   },
   {
@@ -1489,9 +1489,9 @@
     "key": "",
     "read_index": 21549,
     "source_text": "Snake Slayer +57",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+57",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +57",
+    "zh_text": "對蛇系傷害+57",
     "id": "A-0115"
   },
   {
@@ -1502,9 +1502,9 @@
     "key": "",
     "read_index": 21550,
     "source_text": "Snake Slayer +60",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+60",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +60",
+    "zh_text": "對蛇系傷害+60",
     "id": "A-0116"
   },
   {
@@ -1515,9 +1515,9 @@
     "key": "",
     "read_index": 21551,
     "source_text": "Snake Slayer +63",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+63",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +63",
+    "zh_text": "對蛇系傷害+63",
     "id": "A-0117"
   },
   {
@@ -1528,9 +1528,9 @@
     "key": "",
     "read_index": 21552,
     "source_text": "Snake Slayer +66",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+66",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +66",
+    "zh_text": "對蛇系傷害+66",
     "id": "A-0118"
   },
   {
@@ -1541,9 +1541,9 @@
     "key": "",
     "read_index": 21553,
     "source_text": "Snake Slayer +69",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+69",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +69",
+    "zh_text": "對蛇系傷害+69",
     "id": "A-0119"
   },
   {
@@ -1554,9 +1554,9 @@
     "key": "",
     "read_index": 21554,
     "source_text": "Snake Slayer +72",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+72",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +72",
+    "zh_text": "對蛇系傷害+72",
     "id": "A-0120"
   },
   {
@@ -1567,9 +1567,9 @@
     "key": "",
     "read_index": 21555,
     "source_text": "Snake Slayer +75",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+75",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +75",
+    "zh_text": "對蛇系傷害+75",
     "id": "A-0121"
   },
   {
@@ -1580,9 +1580,9 @@
     "key": "",
     "read_index": 21556,
     "source_text": "Snake Slayer +78",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+78",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +78",
+    "zh_text": "對蛇系傷害+78",
     "id": "A-0122"
   },
   {
@@ -1593,9 +1593,9 @@
     "key": "",
     "read_index": 21557,
     "source_text": "Snake Slayer +81",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+81",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +81",
+    "zh_text": "對蛇系傷害+81",
     "id": "A-0123"
   },
   {
@@ -1606,9 +1606,9 @@
     "key": "",
     "read_index": 21558,
     "source_text": "Snake Slayer +84",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+84",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +84",
+    "zh_text": "對蛇系傷害+84",
     "id": "A-0124"
   },
   {
@@ -1619,9 +1619,9 @@
     "key": "",
     "read_index": 21559,
     "source_text": "Snake Slayer +87",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+87",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +87",
+    "zh_text": "對蛇系傷害+87",
     "id": "A-0125"
   },
   {
@@ -1632,9 +1632,9 @@
     "key": "",
     "read_index": 21560,
     "source_text": "Snake Slayer +90",
-    "jp_text": "",
+    "jp_text": "蛇系にダメージ+90",
     "existing_zh": "",
-    "zh_text": "巨蛇殺手 +90",
+    "zh_text": "對蛇系傷害+90",
     "id": "A-0126"
   },
   {
@@ -1645,9 +1645,9 @@
     "key": "",
     "read_index": 21561,
     "source_text": "Deathless Kingsblade",
-    "jp_text": "",
+    "jp_text": "不死王の聖剣",
     "existing_zh": "",
-    "zh_text": "不死王之刃",
+    "zh_text": "不死王的聖劍",
     "id": "A-0127"
   },
   {
@@ -1658,9 +1658,9 @@
     "key": "",
     "read_index": 21562,
     "source_text": "Deathless Worldsplitter",
-    "jp_text": "",
+    "jp_text": "不死王の断界剣",
     "existing_zh": "",
-    "zh_text": "不死裂界劍",
+    "zh_text": "不死王的斷界劍",
     "id": "A-0128"
   },
   {
@@ -1671,9 +1671,9 @@
     "key": "",
     "read_index": 21563,
     "source_text": "Deathless Bastion",
-    "jp_text": "",
+    "jp_text": "不死王の城壁",
     "existing_zh": "",
-    "zh_text": "不死堡壘盾",
+    "zh_text": "不死王的城壁",
     "id": "A-0129"
   },
   {
@@ -1684,9 +1684,9 @@
     "key": "",
     "read_index": 21564,
     "source_text": "Deathless Twin Fangs",
-    "jp_text": "",
+    "jp_text": "不死王の双牙",
     "existing_zh": "",
-    "zh_text": "不死雙牙",
+    "zh_text": "不死王的雙牙",
     "id": "A-0130"
   },
   {
@@ -1697,9 +1697,9 @@
     "key": "",
     "read_index": 21565,
     "source_text": "Deathless Starpiercer",
-    "jp_text": "",
+    "jp_text": "不死王の星穿弓",
     "existing_zh": "",
-    "zh_text": "不死穿星弓",
+    "zh_text": "不死王的穿星弓",
     "id": "A-0131"
   },
   {
@@ -1710,9 +1710,9 @@
     "key": "",
     "read_index": 21566,
     "source_text": "Deathless Titan Fists",
-    "jp_text": "",
+    "jp_text": "不死王の巨神拳",
     "existing_zh": "",
-    "zh_text": "不死泰坦拳",
+    "zh_text": "不死王的巨神拳",
     "id": "A-0132"
   },
   {
@@ -1723,9 +1723,9 @@
     "key": "",
     "read_index": 21567,
     "source_text": "Deathless Sunshot",
-    "jp_text": "",
+    "jp_text": "不死王の陽光弓",
     "existing_zh": "",
-    "zh_text": "不死日輪弓",
+    "zh_text": "不死王的陽光弓",
     "id": "A-0133"
   },
   {
@@ -1736,9 +1736,9 @@
     "key": "",
     "read_index": 21568,
     "source_text": "Deathless Halo",
-    "jp_text": "",
+    "jp_text": "不死王の光輪杖",
     "existing_zh": "",
-    "zh_text": "不死光環杖",
+    "zh_text": "不死王的光輪杖",
     "id": "A-0134"
   },
   {
@@ -1749,9 +1749,9 @@
     "key": "",
     "read_index": 21569,
     "source_text": "Deathless Eclipse",
-    "jp_text": "",
+    "jp_text": "不死王の蝕杖",
     "existing_zh": "",
-    "zh_text": "不死蝕日書",
+    "zh_text": "不死王的蝕杖",
     "id": "A-0135"
   },
   {
@@ -1762,9 +1762,9 @@
     "key": "",
     "read_index": 21570,
     "source_text": "Deathless Skyspear",
-    "jp_text": "",
+    "jp_text": "不死王の天槍",
     "existing_zh": "",
-    "zh_text": "不死天穹槍",
+    "zh_text": "不死王的天槍",
     "id": "A-0136"
   },
   {
@@ -1775,9 +1775,9 @@
     "key": "",
     "read_index": 21571,
     "source_text": "Deathless Crescent",
-    "jp_text": "",
+    "jp_text": "不死王の月刃",
     "existing_zh": "",
-    "zh_text": "不死新月刃",
+    "zh_text": "不死王的月刃",
     "id": "A-0137"
   },
   {
@@ -1788,9 +1788,9 @@
     "key": "",
     "read_index": 21572,
     "source_text": "Holy Night's Holly Stiletto (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のホーリースティレット【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜冬青短劍（冰霜）",
+    "zh_text": "聖夜冬青短劍【冰霜】",
     "id": "A-0138"
   },
   {
@@ -1801,9 +1801,9 @@
     "key": "",
     "read_index": 21573,
     "source_text": "Holy Night's Holly Stiletto (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のホーリースティレット【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜冬青短劍（常青）",
+    "zh_text": "聖夜冬青短劍【常青】",
     "id": "A-0139"
   },
   {
@@ -1814,9 +1814,9 @@
     "key": "",
     "read_index": 21574,
     "source_text": "Holy Night's Wreath Shield (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のリースシールド【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜花環盾（冰霜）",
+    "zh_text": "聖夜花環盾【冰霜】",
     "id": "A-0140"
   },
   {
@@ -1827,9 +1827,9 @@
     "key": "",
     "read_index": 21575,
     "source_text": "Holy Night's Wreath Shield (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のリースシールド【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜花環盾（常青）",
+    "zh_text": "聖夜花環盾【常青】",
     "id": "A-0141"
   },
   {
@@ -1840,9 +1840,9 @@
     "key": "",
     "read_index": 21576,
     "source_text": "Holy Night's Candle Blade (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のキャンドルブレード【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜燭光劍（冰霜）",
+    "zh_text": "聖夜燭光劍【冰霜】",
     "id": "A-0142"
   },
   {
@@ -1853,9 +1853,9 @@
     "key": "",
     "read_index": 21577,
     "source_text": "Holy Night's Candle Blade (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のキャンドルブレード【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜燭光劍（常青）",
+    "zh_text": "聖夜燭光劍【常青】",
     "id": "A-0143"
   },
   {
@@ -1866,9 +1866,9 @@
     "key": "",
     "read_index": 21578,
     "source_text": "Holy Night's Sled Guard (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のスレッドガード【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜雪橇大盾（冰霜）",
+    "zh_text": "聖夜雪橇大盾【冰霜】",
     "id": "A-0144"
   },
   {
@@ -1879,9 +1879,9 @@
     "key": "",
     "read_index": 21579,
     "source_text": "Holy Night's Sled Guard (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のスレッドガード【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜雪橇大盾（常青）",
+    "zh_text": "聖夜雪橇大盾【常青】",
     "id": "A-0145"
   },
   {
@@ -1892,9 +1892,9 @@
     "key": "",
     "read_index": 21580,
     "source_text": "Holy Night's Star Rod (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のスターロッド【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜星辰杖（冰霜）",
+    "zh_text": "聖夜星辰杖【冰霜】",
     "id": "A-0146"
   },
   {
@@ -1905,9 +1905,9 @@
     "key": "",
     "read_index": 21581,
     "source_text": "Holy Night's Star Rod (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のスターロッド【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜星辰杖（常青）",
+    "zh_text": "聖夜星辰杖【常青】",
     "id": "A-0147"
   },
   {
@@ -1918,9 +1918,9 @@
     "key": "",
     "read_index": 21582,
     "source_text": "Holy Night's Leg Daggers (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のレッグスダガー【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜鹿腿匕首（冰霜）",
+    "zh_text": "聖夜鹿腿匕首【冰霜】",
     "id": "A-0148"
   },
   {
@@ -1931,9 +1931,9 @@
     "key": "",
     "read_index": 21583,
     "source_text": "Holy Night's Leg Daggers (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のレッグスダガー【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜鹿腿匕首（常青）",
+    "zh_text": "聖夜鹿腿匕首【常青】",
     "id": "A-0149"
   },
   {
@@ -1944,9 +1944,9 @@
     "key": "",
     "read_index": 21584,
     "source_text": "Holy Night's Tannenbaum Bow (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のタネンバウムボウ【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜聖誕樹弓（冰霜）",
+    "zh_text": "聖夜聖誕樹弓【冰霜】",
     "id": "A-0150"
   },
   {
@@ -1957,9 +1957,9 @@
     "key": "",
     "read_index": 21585,
     "source_text": "Holy Night's Tannenbaum Bow (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のタネンバウムボウ【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜聖誕樹弓（常青）",
+    "zh_text": "聖夜聖誕樹弓【常青】",
     "id": "A-0151"
   },
   {
@@ -1970,9 +1970,9 @@
     "key": "",
     "read_index": 21586,
     "source_text": "Holy Night's Claus Gauntlet (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のクロースガントレット【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜克勞斯拳套（冰霜）",
+    "zh_text": "聖夜克勞斯拳套【冰霜】",
     "id": "A-0152"
   },
   {
@@ -1983,9 +1983,9 @@
     "key": "",
     "read_index": 21587,
     "source_text": "Holy Night's Claus Gauntlet (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のクロースガントレット【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜克勞斯拳套（常青）",
+    "zh_text": "聖夜克勞斯拳套【常青】",
     "id": "A-0153"
   },
   {
@@ -1996,9 +1996,9 @@
     "key": "",
     "read_index": 21588,
     "source_text": "Holy Night's Fir Spell (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のファースペル【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜冷杉魔導書（冰霜）",
+    "zh_text": "聖夜冷杉魔導書【冰霜】",
     "id": "A-0154"
   },
   {
@@ -2009,9 +2009,9 @@
     "key": "",
     "read_index": 21589,
     "source_text": "Holy Night's Fir Spell (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のファースペル【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜冷杉魔導書（常青）",
+    "zh_text": "聖夜冷杉魔導書【常青】",
     "id": "A-0155"
   },
   {
@@ -2022,9 +2022,9 @@
     "key": "",
     "read_index": 21590,
     "source_text": "Holy Night's Candy Cane (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のキャンディケイン【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜糖果杖（冰霜）",
+    "zh_text": "聖夜糖果杖【冰霜】",
     "id": "A-0156"
   },
   {
@@ -2035,9 +2035,9 @@
     "key": "",
     "read_index": 21591,
     "source_text": "Holy Night's Candy Cane (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のキャンディケイン【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜糖果杖（常青）",
+    "zh_text": "聖夜糖果杖【常青】",
     "id": "A-0157"
   },
   {
@@ -2048,9 +2048,9 @@
     "key": "",
     "read_index": 21592,
     "source_text": "Holy Night's Boot Wand (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のブーツワンズ【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜長靴魔杖（冰霜）",
+    "zh_text": "聖夜長靴魔杖【冰霜】",
     "id": "A-0158"
   },
   {
@@ -2061,9 +2061,9 @@
     "key": "",
     "read_index": 21593,
     "source_text": "Holy Night's Boot Wand (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のブーツワンズ【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜長靴魔杖（常青）",
+    "zh_text": "聖夜長靴魔杖【常青】",
     "id": "A-0159"
   },
   {
@@ -2074,9 +2074,9 @@
     "key": "",
     "read_index": 21594,
     "source_text": "Holy Night's Tree Lance (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のツリーランス【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜樹木長槍（冰霜）",
+    "zh_text": "聖夜樹木長槍【冰霜】",
     "id": "A-0160"
   },
   {
@@ -2087,9 +2087,9 @@
     "key": "",
     "read_index": 21595,
     "source_text": "Holy Night's Tree Lance (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のツリーランス【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜樹木長槍（常青）",
+    "zh_text": "聖夜樹木長槍【常青】",
     "id": "A-0161"
   },
   {
@@ -2100,9 +2100,9 @@
     "key": "",
     "read_index": 21596,
     "source_text": "Christmas Ornament Hat (Frost)",
-    "jp_text": "",
+    "jp_text": "クリスマスオーナメントハット【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖誕飾球帽（冰霜）",
+    "zh_text": "聖誕飾球帽【冰霜】",
     "id": "A-0162"
   },
   {
@@ -2113,9 +2113,9 @@
     "key": "",
     "read_index": 21597,
     "source_text": "Christmas Ornament Hat (Evergreen)",
-    "jp_text": "",
+    "jp_text": "クリスマスオーナメントハット【常緑】",
     "existing_zh": "",
-    "zh_text": "聖誕飾球帽（常青）",
+    "zh_text": "聖誕飾球帽【常青】",
     "id": "A-0163"
   },
   {
@@ -2126,9 +2126,9 @@
     "key": "",
     "read_index": 21598,
     "source_text": "Santa's Robe Coat (Frost)",
-    "jp_text": "",
+    "jp_text": "サンタのローブコート【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖誕老人長袍（冰霜）",
+    "zh_text": "聖誕老人長袍【冰霜】",
     "id": "A-0164"
   },
   {
@@ -2139,9 +2139,9 @@
     "key": "",
     "read_index": 21599,
     "source_text": "Santa's Robe Coat (Evergreen)",
-    "jp_text": "",
+    "jp_text": "サンタのローブコート【常緑】",
     "existing_zh": "",
-    "zh_text": "聖誕老人長袍（常青）",
+    "zh_text": "聖誕老人長袍【常青】",
     "id": "A-0165"
   },
   {
@@ -2152,9 +2152,9 @@
     "key": "",
     "read_index": 21600,
     "source_text": "Holy Night's Snowflake Scimitar (Frost)",
-    "jp_text": "",
+    "jp_text": "聖夜のスノーフレークシミター【氷雪】",
     "existing_zh": "",
-    "zh_text": "聖夜雪花彎刀（冰霜）",
+    "zh_text": "聖夜雪花彎刀【冰霜】",
     "id": "A-0166"
   },
   {
@@ -2165,9 +2165,9 @@
     "key": "",
     "read_index": 21601,
     "source_text": "Holy Night's Snowflake Scimitar (Evergreen)",
-    "jp_text": "",
+    "jp_text": "聖夜のスノーフレークシミター【常緑】",
     "existing_zh": "",
-    "zh_text": "聖夜雪花彎刀（常青）",
+    "zh_text": "聖夜雪花彎刀【常青】",
     "id": "A-0167"
   },
   {
@@ -2828,7 +2828,7 @@
     "key": "SPOT_NAME_1322",
     "read_index": 782,
     "source_text": "Void Lestania",
-    "jp_text": "",
+    "jp_text": "ヴォイドレスタニア",
     "existing_zh": "",
     "zh_text": "虛空雷斯塔尼亞",
     "id": "A-0218"
@@ -2841,7 +2841,7 @@
     "key": "",
     "read_index": 561,
     "source_text": "Void Lestania",
-    "jp_text": "",
+    "jp_text": "ヴォイドレスタニア",
     "existing_zh": "",
     "zh_text": "虛空雷斯塔尼亞",
     "id": "A-0219"
@@ -2854,7 +2854,7 @@
     "key": "ENEMY_NAME_428",
     "read_index": 395,
     "source_text": "Snowman",
-    "jp_text": "",
+    "jp_text": "雪だるま",
     "existing_zh": "",
     "zh_text": "雪人",
     "id": "A-0220"
@@ -2867,7 +2867,7 @@
     "key": "ENEMY_NAME_429",
     "read_index": 396,
     "source_text": "Hydra",
-    "jp_text": "",
+    "jp_text": "ハイドラ",
     "existing_zh": "",
     "zh_text": "九頭蛇",
     "id": "A-0221"
@@ -2893,7 +2893,7 @@
     "key": "namedparam_3251",
     "read_index": 2367,
     "source_text": " Shadow Griffin ",
-    "jp_text": "",
+    "jp_text": "シャドウグリフィン",
     "existing_zh": "",
     "zh_text": "暗影獅鷲",
     "id": "A-0223"
@@ -2906,7 +2906,7 @@
     "key": "namedparam_3252",
     "read_index": 2368,
     "source_text": " Archydra ",
-    "jp_text": "",
+    "jp_text": " アークハイドラ ",
     "existing_zh": "",
     "zh_text": "大九頭蛇",
     "id": "A-0224"
@@ -2919,9 +2919,9 @@
     "key": "namedparam_3253",
     "read_index": 2369,
     "source_text": " War-Ready Archydra (Heavy Armor) ",
-    "jp_text": "",
+    "jp_text": " 戦備アークハイドラ（重装） ",
     "existing_zh": "",
-    "zh_text": "臨戰大九頭蛇（重裝甲）",
+    "zh_text": "戰備大九頭蛇（重裝）",
     "id": "A-0225"
   },
   {
@@ -3023,7 +3023,7 @@
     "key": "common_unit_mxp",
     "read_index": 196,
     "source_text": "MXP",
-    "jp_text": "",
+    "jp_text": "MXP",
     "existing_zh": "",
     "zh_text": "大師經驗值",
     "id": "A-0233"
@@ -3036,9 +3036,9 @@
     "key": "",
     "read_index": 21506,
     "source_text": "A ticket that doubles the experience earned\non the whole server for 10 minutes.\nUsing more tickets extends the duration.",
-    "jp_text": "",
+    "jp_text": "サーバー全体で獲得できる経験値を\n10分間2倍にするチケット\n使用する枚数により\n時間を延長することができる",
     "existing_zh": "",
-    "zh_text": "使全伺服器獲得的經驗值加倍，\n效果持續10分鐘的票券。\n使用更多票券可延長持續時間。",
+    "zh_text": "全伺服器獲得的經驗值\n在10分鐘內加倍的票券。\n可依使用張數\n延長效果時間。",
     "id": "A-0234"
   },
   {
@@ -3049,9 +3049,9 @@
     "key": "",
     "read_index": 21507,
     "source_text": "A ticket that adds one more item to every\nconsumable and material drop on the whole server\nfor 10 minutes. Using more tickets extends the duration.",
-    "jp_text": "",
+    "jp_text": "サーバー全体で消費アイテムと素材の\nドロップ数を10分間1個増やすチケット\n使用する枚数により\n時間を延長することができる",
     "existing_zh": "",
-    "zh_text": "使全伺服器每次掉落的消耗品與素材\n數量增加1個，效果持續10分鐘的票券。\n使用更多票券可延長持續時間。",
+    "zh_text": "全伺服器的消耗道具與素材\n掉落數在10分鐘內增加1個的票券。\n可依使用張數\n延長效果時間。",
     "id": "A-0235"
   },
   {
@@ -3062,9 +3062,9 @@
     "key": "",
     "read_index": 21508,
     "source_text": "A ticket that doubles the Gold earned\non the whole server for 10 minutes.\nUsing more tickets extends the duration.",
-    "jp_text": "",
+    "jp_text": "サーバー全体で獲得できるゴールドを\n10分間2倍にするチケット\n使用する枚数により\n時間を延長することができる",
     "existing_zh": "",
-    "zh_text": "使全伺服器獲得的金幣加倍，\n效果持續10分鐘的票券。\n使用更多票券可延長持續時間。",
+    "zh_text": "全伺服器獲得的金幣\n在10分鐘內加倍的票券。\n可依使用張數\n延長效果時間。",
     "id": "A-0236"
   },
   {
@@ -3075,9 +3075,9 @@
     "key": "",
     "read_index": 21509,
     "source_text": "A ticket that doubles the Blood Orbs earned\non the whole server for 10 minutes.\nUsing more tickets extends the duration.",
-    "jp_text": "",
+    "jp_text": "サーバー全体で獲得できるブラッドオーブを\n10分間2倍にするチケット\n使用する枚数により\n時間を延長することができる",
     "existing_zh": "",
-    "zh_text": "使全伺服器獲得的血珠加倍，\n效果持續10分鐘的票券。\n使用更多票券可延長持續時間。",
+    "zh_text": "全伺服器獲得的血珠\n在10分鐘內加倍的票券。\n可依使用張數\n延長效果時間。",
     "id": "A-0237"
   },
   {
@@ -3088,9 +3088,9 @@
     "key": "",
     "read_index": 21510,
     "source_text": "A ticket that doubles the High Orbs earned\non the whole server for 10 minutes.\nUsing more tickets extends the duration.",
-    "jp_text": "",
+    "jp_text": "サーバー全体で獲得できるハイオーブを\n10分間2倍にするチケット\n使用する枚数により\n時間を延長することができる",
     "existing_zh": "",
-    "zh_text": "使全伺服器獲得的High Orb (HO)加倍，\n效果持續10分鐘的票券。\n使用更多票券可延長持續時間。",
+    "zh_text": "全伺服器獲得的High Orb (HO)\n在10分鐘內加倍的票券。\n可依使用張數\n延長效果時間。",
     "id": "A-0238"
   },
   {
@@ -3101,9 +3101,9 @@
     "key": "",
     "read_index": 21511,
     "source_text": "A ticket that doubles the Job Points earned\non the whole server for 10 minutes.\nUsing more tickets extends the duration.",
-    "jp_text": "",
+    "jp_text": "サーバー全体で獲得できるジョブポイントを\n10分間2倍にするチケット\n使用する枚数により\n時間を延長することができる",
     "existing_zh": "",
-    "zh_text": "使全伺服器獲得的Job Point (JP)加倍，\n效果持續10分鐘的票券。\n使用更多票券可延長持續時間。",
+    "zh_text": "全伺服器獲得的Job Point (JP)\n在10分鐘內加倍的票券。\n可依使用張數\n延長效果時間。",
     "id": "A-0239"
   },
   {
@@ -3114,9 +3114,9 @@
     "key": "",
     "read_index": 21512,
     "source_text": "A ticket that doubles the Area Points earned\non the whole server for 10 minutes.\nUsing more tickets extends the duration.",
-    "jp_text": "",
+    "jp_text": "サーバー全体で獲得できるエリアポイントを\n10分間2倍にするチケット\n使用する枚数により\n時間を延長することができる",
     "existing_zh": "",
-    "zh_text": "使全伺服器獲得的區域點數加倍，\n效果持續10分鐘的票券。\n使用更多票券可延長持續時間。",
+    "zh_text": "全伺服器獲得的區域點數\n在10分鐘內加倍的票券。\n可依使用張數\n延長效果時間。",
     "id": "A-0240"
   },
   {
@@ -3127,9 +3127,9 @@
     "key": "",
     "read_index": 21513,
     "source_text": "A ticket that doubles the Play Points earned\non the whole server for 10 minutes.\nUsing more tickets extends the duration.",
-    "jp_text": "",
+    "jp_text": "サーバー全体で獲得できるプレイポイントを\n10分間2倍にするチケット\n使用する枚数により\n時間を延長することができる",
     "existing_zh": "",
-    "zh_text": "使全伺服器獲得的Play Points (PP)加倍，\n效果持續10分鐘的票券。\n使用更多票券可延長持續時間。",
+    "zh_text": "全伺服器獲得的Play Points (PP)\n在10分鐘內加倍的票券。\n可依使用張數\n延長效果時間。",
     "id": "A-0241"
   },
   {
@@ -3140,9 +3140,9 @@
     "key": "",
     "read_index": 21514,
     "source_text": "A ticket that doubles the Rift Points earned\non the whole server for 10 minutes.\nUsing more tickets extends the duration.",
-    "jp_text": "",
+    "jp_text": "サーバー全体で獲得できるリムを\n10分間2倍にするチケット\n使用する枚数により\n時間を延長することができる",
     "existing_zh": "",
-    "zh_text": "使全伺服器獲得的R加倍，\n效果持續10分鐘的票券。\n使用更多票券可延長持續時間。",
+    "zh_text": "全伺服器獲得的R\n在10分鐘內加倍的票券。\n可依使用張數\n延長效果時間。",
     "id": "A-0242"
   },
   {
@@ -3153,9 +3153,9 @@
     "key": "",
     "read_index": 21515,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0243"
   },
   {
@@ -3166,9 +3166,9 @@
     "key": "",
     "read_index": 21516,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0244"
   },
   {
@@ -3179,9 +3179,9 @@
     "key": "",
     "read_index": 21517,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0245"
   },
   {
@@ -3192,9 +3192,9 @@
     "key": "",
     "read_index": 21518,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0246"
   },
   {
@@ -3205,9 +3205,9 @@
     "key": "",
     "read_index": 21519,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0247"
   },
   {
@@ -3218,9 +3218,9 @@
     "key": "",
     "read_index": 21520,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0248"
   },
   {
@@ -3231,9 +3231,9 @@
     "key": "",
     "read_index": 21521,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0249"
   },
   {
@@ -3244,9 +3244,9 @@
     "key": "",
     "read_index": 21522,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0250"
   },
   {
@@ -3257,9 +3257,9 @@
     "key": "",
     "read_index": 21523,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0251"
   },
   {
@@ -3270,9 +3270,9 @@
     "key": "",
     "read_index": 21524,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0252"
   },
   {
@@ -3283,9 +3283,9 @@
     "key": "",
     "read_index": 21525,
     "source_text": "A relic weapon born of the Void.\nRaise its relic level at the Trainer\nto make it stronger.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしレリックウェポン\n訓練官のもとでレリックレベルを上げると\n強くなる",
     "existing_zh": "",
-    "zh_text": "誕生自虛空的遺物武器。\n在訓練師處提升遺物等級，\n即可使其變得更強。",
+    "zh_text": "誕生於虛空的遺物武器。\n在訓練官處提升遺物等級，\n即可使其變得更強。",
     "id": "A-0253"
   },
   {
@@ -3296,7 +3296,7 @@
     "key": "",
     "read_index": 21526,
     "source_text": "A shield born of the Void.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれし盾",
     "existing_zh": "",
     "zh_text": "誕生自虛空的盾。",
     "id": "A-0254"
@@ -3309,7 +3309,7 @@
     "key": "",
     "read_index": 21527,
     "source_text": "A torch born of the Void.",
-    "jp_text": "",
+    "jp_text": "ヴォイドより生まれしトーチ",
     "existing_zh": "",
     "zh_text": "誕生自虛空的提燈。",
     "id": "A-0255"
@@ -3322,7 +3322,7 @@
     "key": "",
     "read_index": 21528,
     "source_text": "A crystal steeped in the power of the Void.\nUsed to raise the level of relic weapons.",
-    "jp_text": "",
+    "jp_text": "ヴォイドの力を宿した結晶\nレリックウェポンのレベルを上げるのに使う",
     "existing_zh": "",
     "zh_text": "浸透虛空之力的結晶。\n用於提升遺物武器的等級。",
     "id": "A-0256"
@@ -3335,7 +3335,7 @@
     "key": "",
     "read_index": 21529,
     "source_text": "A highly concentrated crystal of Void power.\nUsed to raise relic weapons to higher levels.",
-    "jp_text": "",
+    "jp_text": "ヴォイドの力が凝縮された結晶\nレリックウェポンを高いレベルへ上げるのに使う",
     "existing_zh": "",
     "zh_text": "高度濃縮虛空之力的結晶。\n用於將遺物武器提升至更高等級。",
     "id": "A-0257"
@@ -3348,7 +3348,7 @@
     "key": "",
     "read_index": 21530,
     "source_text": "A proof of survival earned in Hardcore Mode.\nUsed as a material for special crafts.",
-    "jp_text": "",
+    "jp_text": "ハードコアモードで生き抜いた証\n特別な生産の素材として使われる",
     "existing_zh": "",
     "zh_text": "在硬核模式中生還的證明。\n可作為特殊製作的素材。",
     "id": "A-0258"
@@ -3361,7 +3361,7 @@
     "key": "",
     "read_index": 21531,
     "source_text": "An item that can only be obtained in the\nBitterblack Maze.\nA sturdy box with a strong seal.\nSpecial techniques are required to open it.",
-    "jp_text": "",
+    "jp_text": "黒呪の迷宮でのみ入手できるアイテム\n頑丈な造りに強固な封印が施された箱\n開けるには特殊な技術が必要",
     "existing_zh": "",
     "zh_text": "只能在黒咒迷宮取得的道具。\n封印牢固的堅硬寶箱。\n需要特殊技巧才能開啟。",
     "id": "A-0259"
@@ -3374,7 +3374,7 @@
     "key": "",
     "read_index": 21532,
     "source_text": "A full-body snowman costume.\nComes with a top hat, carrot nose\nand a warm Christmas scarf.",
-    "jp_text": "",
+    "jp_text": "全身を雪だるまに変える着ぐるみ\nシルクハットとにんじんの鼻\nあたたかいクリスマスのマフラー付き",
     "existing_zh": "",
     "zh_text": "覆蓋全身的雪人服裝。\n配有高帽、胡蘿蔔鼻子\n以及溫暖的聖誕圍巾。",
     "id": "A-0260"
@@ -3387,9 +3387,9 @@
     "key": "",
     "read_index": 21533,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0261"
   },
   {
@@ -3400,9 +3400,9 @@
     "key": "",
     "read_index": 21534,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0262"
   },
   {
@@ -3413,9 +3413,9 @@
     "key": "",
     "read_index": 21535,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0263"
   },
   {
@@ -3426,9 +3426,9 @@
     "key": "",
     "read_index": 21536,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0264"
   },
   {
@@ -3439,9 +3439,9 @@
     "key": "",
     "read_index": 21537,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0265"
   },
   {
@@ -3452,9 +3452,9 @@
     "key": "",
     "read_index": 21538,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0266"
   },
   {
@@ -3465,9 +3465,9 @@
     "key": "",
     "read_index": 21539,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0267"
   },
   {
@@ -3478,9 +3478,9 @@
     "key": "",
     "read_index": 21540,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0268"
   },
   {
@@ -3491,9 +3491,9 @@
     "key": "",
     "read_index": 21541,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0269"
   },
   {
@@ -3504,9 +3504,9 @@
     "key": "",
     "read_index": 21542,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0270"
   },
   {
@@ -3517,9 +3517,9 @@
     "key": "",
     "read_index": 21543,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0271"
   },
   {
@@ -3530,9 +3530,9 @@
     "key": "",
     "read_index": 21544,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0272"
   },
   {
@@ -3543,9 +3543,9 @@
     "key": "",
     "read_index": 21545,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0273"
   },
   {
@@ -3556,9 +3556,9 @@
     "key": "",
     "read_index": 21546,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0274"
   },
   {
@@ -3569,9 +3569,9 @@
     "key": "",
     "read_index": 21547,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0275"
   },
   {
@@ -3582,9 +3582,9 @@
     "key": "",
     "read_index": 21548,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0276"
   },
   {
@@ -3595,9 +3595,9 @@
     "key": "",
     "read_index": 21549,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0277"
   },
   {
@@ -3608,9 +3608,9 @@
     "key": "",
     "read_index": 21550,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0278"
   },
   {
@@ -3621,9 +3621,9 @@
     "key": "",
     "read_index": 21551,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0279"
   },
   {
@@ -3634,9 +3634,9 @@
     "key": "",
     "read_index": 21552,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0280"
   },
   {
@@ -3647,9 +3647,9 @@
     "key": "",
     "read_index": 21553,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0281"
   },
   {
@@ -3660,9 +3660,9 @@
     "key": "",
     "read_index": 21554,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0282"
   },
   {
@@ -3673,9 +3673,9 @@
     "key": "",
     "read_index": 21555,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0283"
   },
   {
@@ -3686,9 +3686,9 @@
     "key": "",
     "read_index": 21556,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0284"
   },
   {
@@ -3699,9 +3699,9 @@
     "key": "",
     "read_index": 21557,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0285"
   },
   {
@@ -3712,9 +3712,9 @@
     "key": "",
     "read_index": 21558,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0286"
   },
   {
@@ -3725,9 +3725,9 @@
     "key": "",
     "read_index": 21559,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0287"
   },
   {
@@ -3738,9 +3738,9 @@
     "key": "",
     "read_index": 21560,
     "source_text": "\"Snake Slayer\" added.",
-    "jp_text": "",
+    "jp_text": "対敵特効【蛇】を付加する",
     "existing_zh": "",
-    "zh_text": "已附加「巨蛇殺手」。",
+    "zh_text": "附加對敵特效【蛇】。",
     "id": "A-0288"
   },
   {
@@ -3751,9 +3751,9 @@
     "key": "",
     "read_index": 21561,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0289"
   },
   {
@@ -3764,9 +3764,9 @@
     "key": "",
     "read_index": 21562,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0290"
   },
   {
@@ -3777,9 +3777,9 @@
     "key": "",
     "read_index": 21563,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0291"
   },
   {
@@ -3790,9 +3790,9 @@
     "key": "",
     "read_index": 21564,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0292"
   },
   {
@@ -3803,9 +3803,9 @@
     "key": "",
     "read_index": 21565,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0293"
   },
   {
@@ -3816,9 +3816,9 @@
     "key": "",
     "read_index": 21566,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0294"
   },
   {
@@ -3829,9 +3829,9 @@
     "key": "",
     "read_index": 21567,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0295"
   },
   {
@@ -3842,9 +3842,9 @@
     "key": "",
     "read_index": 21568,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0296"
   },
   {
@@ -3855,9 +3855,9 @@
     "key": "",
     "read_index": 21569,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0297"
   },
   {
@@ -3868,9 +3868,9 @@
     "key": "",
     "read_index": 21570,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0298"
   },
   {
@@ -3881,9 +3881,9 @@
     "key": "",
     "read_index": 21571,
     "source_text": "Forged for those who never fell.\nOnly the Deathless who conquered\nHardcore mode may wield this gold.\nIt bears no power, only glory.",
-    "jp_text": "",
+    "jp_text": "一度も倒れなかった者のために鍛えられた\nハードコアを制した不死王だけが持つ黄金\n力は宿らず、ただ栄光のみを宿す",
     "existing_zh": "",
-    "zh_text": "為從未倒下之人鍛造。\n唯有征服硬核模式的\n不死者才有資格持有這份榮耀。\n它不具力量，只有榮光。",
+    "zh_text": "為從未倒下的人鍛造的武器。\n只有稱霸硬核模式的不死王才擁有的黃金。\n其中並無力量，只有榮耀。",
     "id": "A-0299"
   },
   {
@@ -3894,7 +3894,7 @@
     "key": "",
     "read_index": 21600,
     "source_text": "A crystal scimitar that glitters like\nfresh snow on the holy night. Its edge\ncarries no power, only festive cheer.",
-    "jp_text": "",
+    "jp_text": "聖夜の新雪のように輝く結晶のシミター\nその刃に力は宿らず\nただ祝祭の喜びを宿す",
     "existing_zh": "",
     "zh_text": "在聖夜如新雪般閃耀的\n水晶彎刀。刀刃不具力量，\n只洋溢著節慶喜悅。",
     "id": "A-0300"
@@ -3907,7 +3907,7 @@
     "key": "",
     "read_index": 21601,
     "source_text": "A crystal scimitar that glitters like\nfresh snow on the holy night. Its edge\ncarries no power, only festive cheer.",
-    "jp_text": "",
+    "jp_text": "聖夜の新雪のように輝く結晶のシミター\nその刃に力は宿らず\nただ祝祭の喜びを宿す",
     "existing_zh": "",
     "zh_text": "在聖夜如新雪般閃耀的\n水晶彎刀。刀刃不具力量，\n只洋溢著節慶喜悅。",
     "id": "A-0301"
@@ -3920,9 +3920,9 @@
     "key": "ACHIEVEMENT_INFO_4001",
     "read_index": 1987,
     "source_text": "Reach Lv 95 as Fighter in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでファイターのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓戰士達到 Lv 95",
+    "zh_text": "在硬核模式中以戰士達到Lv.95",
     "id": "A-0302"
   },
   {
@@ -3933,9 +3933,9 @@
     "key": "ACHIEVEMENT_INFO_4002",
     "read_index": 1988,
     "source_text": "Reach Lv 95 as Seeker in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでシーカーのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓追蹤者達到 Lv 95",
+    "zh_text": "在硬核模式中以追蹤者達到Lv.95",
     "id": "A-0303"
   },
   {
@@ -3946,9 +3946,9 @@
     "key": "ACHIEVEMENT_INFO_4003",
     "read_index": 1989,
     "source_text": "Reach Lv 95 as Hunter in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでハンターのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓獵人達到 Lv 95",
+    "zh_text": "在硬核模式中以獵人達到Lv.95",
     "id": "A-0304"
   },
   {
@@ -3959,9 +3959,9 @@
     "key": "ACHIEVEMENT_INFO_4004",
     "read_index": 1990,
     "source_text": "Reach Lv 95 as Priest in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでプリーストのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓牧師達到 Lv 95",
+    "zh_text": "在硬核模式中以牧師達到Lv.95",
     "id": "A-0305"
   },
   {
@@ -3972,9 +3972,9 @@
     "key": "ACHIEVEMENT_INFO_4005",
     "read_index": 1991,
     "source_text": "Reach Lv 95 as Shield Sage in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでシールドセージのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓盾之賢者達到 Lv 95",
+    "zh_text": "在硬核模式中以盾之賢者達到Lv.95",
     "id": "A-0306"
   },
   {
@@ -3985,9 +3985,9 @@
     "key": "ACHIEVEMENT_INFO_4006",
     "read_index": 1992,
     "source_text": "Reach Lv 95 as Sorcerer in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでソーサラーのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓巫師達到 Lv 95",
+    "zh_text": "在硬核模式中以巫師達到Lv.95",
     "id": "A-0307"
   },
   {
@@ -3998,9 +3998,9 @@
     "key": "ACHIEVEMENT_INFO_4007",
     "read_index": 1993,
     "source_text": "Reach Lv 95 as Warrior in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでウォリアーのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓鬥士達到 Lv 95",
+    "zh_text": "在硬核模式中以鬥士達到Lv.95",
     "id": "A-0308"
   },
   {
@@ -4011,9 +4011,9 @@
     "key": "ACHIEVEMENT_INFO_4008",
     "read_index": 1994,
     "source_text": "Reach Lv 95 as Element Archer in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでエレメントアーチャーのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓元素弓手達到 Lv 95",
+    "zh_text": "在硬核模式中以元素弓手達到Lv.95",
     "id": "A-0309"
   },
   {
@@ -4024,9 +4024,9 @@
     "key": "ACHIEVEMENT_INFO_4009",
     "read_index": 1995,
     "source_text": "Reach Lv 95 as Alchemist in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでアルケミストのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓煉金術士達到 Lv 95",
+    "zh_text": "在硬核模式中以煉金術士達到Lv.95",
     "id": "A-0310"
   },
   {
@@ -4037,9 +4037,9 @@
     "key": "ACHIEVEMENT_INFO_4010",
     "read_index": 1996,
     "source_text": "Reach Lv 95 as Spirit Lancer in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでスピリットランサーのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓霊槍手達到 Lv 95",
+    "zh_text": "在硬核模式中以霊槍手達到Lv.95",
     "id": "A-0311"
   },
   {
@@ -4050,9 +4050,9 @@
     "key": "ACHIEVEMENT_INFO_4011",
     "read_index": 1997,
     "source_text": "Reach Lv 95 as High Scepter in Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードでハイセプターのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓魔法劍士達到 Lv 95",
+    "zh_text": "在硬核模式中以魔法劍士達到Lv.95",
     "id": "A-0312"
   },
   {
@@ -4063,9 +4063,9 @@
     "key": "ACHIEVEMENT_INFO_4012",
     "read_index": 1998,
     "source_text": "Reach Lv 95 with every vocation\nin Hardcore Mode",
-    "jp_text": "",
+    "jp_text": "ハードコアモードで全てのジョブの\nレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中讓所有職業\n達到 Lv 95",
+    "zh_text": "在硬核模式中讓所有職業\n達到Lv.95",
     "id": "A-0313"
   },
   {
@@ -4076,7 +4076,7 @@
     "key": "ACHIEVEMENT_INFO_4013",
     "read_index": 1999,
     "source_text": "Defeat 50 Hydras",
-    "jp_text": "",
+    "jp_text": "ハイドラを50体討伐する",
     "existing_zh": "",
     "zh_text": "討伐50隻九頭蛇",
     "id": "A-0314"
@@ -4089,7 +4089,7 @@
     "key": "ACHIEVEMENT_INFO_4014",
     "read_index": 2000,
     "source_text": "Defeat 200 Hydras",
-    "jp_text": "",
+    "jp_text": "ハイドラを200体討伐する",
     "existing_zh": "",
     "zh_text": "討伐200隻九頭蛇",
     "id": "A-0315"
@@ -4102,7 +4102,7 @@
     "key": "ACHIEVEMENT_INFO_4015",
     "read_index": 2001,
     "source_text": "Defeat 500 Hydras",
-    "jp_text": "",
+    "jp_text": "ハイドラを500体討伐する",
     "existing_zh": "",
     "zh_text": "討伐500隻九頭蛇",
     "id": "A-0316"
@@ -4115,7 +4115,7 @@
     "key": "ACHIEVEMENT_INFO_4016",
     "read_index": 2002,
     "source_text": "Clear 100 floors\nin Bitterblack Maze 3.0",
-    "jp_text": "",
+    "jp_text": "ビターブラックメイズ3.0で\n100フロアを踏破する",
     "existing_zh": "",
     "zh_text": "在黒咒迷宮 3.0\n通過100層",
     "id": "A-0317"
@@ -4128,7 +4128,7 @@
     "key": "ACHIEVEMENT_INFO_4017",
     "read_index": 2003,
     "source_text": "Clear 500 floors\nin Bitterblack Maze 3.0",
-    "jp_text": "",
+    "jp_text": "ビターブラックメイズ3.0で\n500フロアを踏破する",
     "existing_zh": "",
     "zh_text": "在黒咒迷宮 3.0\n通過500層",
     "id": "A-0318"
@@ -4141,7 +4141,7 @@
     "key": "ACHIEVEMENT_INFO_4018",
     "read_index": 2004,
     "source_text": "Clear 2000 floors\nin Bitterblack Maze 3.0",
-    "jp_text": "",
+    "jp_text": "ビターブラックメイズ3.0で\n2000フロアを踏破する",
     "existing_zh": "",
     "zh_text": "在黒咒迷宮 3.0\n通過2000層",
     "id": "A-0319"
@@ -4154,7 +4154,7 @@
     "key": "ACHIEVEMENT_INFO_4019",
     "read_index": 2005,
     "source_text": "Clear 5000 floors\nin Bitterblack Maze 3.0",
-    "jp_text": "",
+    "jp_text": "ビターブラックメイズ3.0で\n5000フロアを踏破する",
     "existing_zh": "",
     "zh_text": "在黒咒迷宮 3.0\n通過5000層",
     "id": "A-0320"
@@ -4167,7 +4167,7 @@
     "key": "ACHIEVEMENT_INFO_4020",
     "read_index": 2006,
     "source_text": "Clear 10000 floors\nin Bitterblack Maze 3.0",
-    "jp_text": "",
+    "jp_text": "ビターブラックメイズ3.0で\n10000フロアを踏破する",
     "existing_zh": "",
     "zh_text": "在黒咒迷宮 3.0\n通過10000層",
     "id": "A-0321"
@@ -4180,7 +4180,7 @@
     "key": "relic_break_confirm",
     "read_index": 74,
     "source_text": "Are you sure you want to destroy\nthe crest in this slot?",
-    "jp_text": "",
+    "jp_text": "選択したスロットのクレストを破壊します\nよろしいですか？",
     "existing_zh": "",
     "zh_text": "確定要破壞此欄位中的\n紋章嗎？",
     "id": "A-0322"
@@ -4193,7 +4193,7 @@
     "key": "relic_break_notice",
     "read_index": 75,
     "source_text": "The crest has been broken.",
-    "jp_text": "",
+    "jp_text": "クレストを破壊しました",
     "existing_zh": "",
     "zh_text": "紋章已被破壞。",
     "id": "A-0323"
@@ -4206,7 +4206,7 @@
     "key": "relic_choice_reset_title",
     "read_index": 53,
     "source_text": "Please select a reset method.",
-    "jp_text": "",
+    "jp_text": "リセット方法を選択してください",
     "existing_zh": "",
     "zh_text": "請選擇重置方式。",
     "id": "A-0324"
@@ -4219,7 +4219,7 @@
     "key": "relic_confirm_level_up",
     "read_index": 48,
     "source_text": "Upgrade this relic weapon?\nCost: <VAL> {U}\nRelic Points gained: <VAL EP>",
-    "jp_text": "",
+    "jp_text": "レリックウェポンを強化します。よろしいですか？\n　消費：<VAL> {U}\n　獲得レリックポイント：<VAL EP>",
     "existing_zh": "",
     "zh_text": "要強化此遺物武器嗎？\n費用：<VAL> {U}\n獲得的遺物點數：<VAL EP>",
     "id": "A-0325"
@@ -4232,9 +4232,9 @@
     "key": "relic_confirm_reset_gs",
     "read_index": 58,
     "source_text": "Do you want to reset the allocated points by\nconsuming<COL ffdc78><VAL GS> Golden\nGemstone?</COL>",
-    "jp_text": "",
+    "jp_text": "<COL ffdc78>黄金石<VAL GS></COL>を消費して\n割り振ったポイントをリセットしますか？",
     "existing_zh": "",
-    "zh_text": "要消耗<COL ffdc78><VAL GS> 黃金\n石</COL>來重置已分配的點數嗎？",
+    "zh_text": "確定要消耗<COL ffdc78>黃金石<VAL GS></COL>，\n重置已分配的點數嗎？",
     "id": "A-0326"
   },
   {
@@ -4245,7 +4245,7 @@
     "key": "relic_confirm_reset_pp",
     "read_index": 56,
     "source_text": "Do you want to reset the allocated points by\nconsuming <COL ffdc78><VAL PP></COL>?",
-    "jp_text": "",
+    "jp_text": "<COL ffdc78><VAL PP></COL>を消費して\n割り振ったポイントをリセットしますか？",
     "existing_zh": "",
     "zh_text": "要消耗 <COL ffdc78><VAL PP></COL>\n來重置已分配的點數嗎？",
     "id": "A-0327"
@@ -4258,7 +4258,7 @@
     "key": "relic_confirm_update_param",
     "read_index": 51,
     "source_text": "Apply the current point allocation?",
-    "jp_text": "",
+    "jp_text": "現在のポイント割り振りを適用しますか？",
     "existing_zh": "",
     "zh_text": "要套用目前的點數分配嗎？",
     "id": "A-0328"
@@ -4271,9 +4271,9 @@
     "key": "relic_crest_confirm_gs",
     "read_index": 70,
     "source_text": "Do you want to Augment a Crest onto the selected\nslot by destroying the jewelry?\nJewelry: <VAL>\nAugmentation Success Rate: <VAL>％\nIn case of failure: <COL ffdc78>The jewelry will\nnot be lost</COL>\n<COL ffdc78>You will consume <VAL GS> <UNTN GS>\n</COL> (Current amount: <HAVE GS>)\nOne of the following Crests will be inherited:",
-    "jp_text": "",
+    "jp_text": "ジュエリーを破壊して選択したスロットに\nクレストを<COL ffdc78>黄金石継承</COL>しますか？\nジュエリー：<VAL>\n継承成功率：<VAL>％\n継承失敗時：<COL ffdc78>失敗してもジュエリーは失われません</COL>\n<COL ffdc78><UNTN GS> <VAL GS></COL>を消費します（所持数：<HAVE GS>）\n以下のいずれかのクレストが継承されます",
     "existing_zh": "",
-    "zh_text": "要破壞珠寶，將紋章強化至所選\n欄位嗎？\n珠寶：<VAL>\n強化成功率：<VAL>％\n失敗時：<COL ffdc78>珠寶\n不會消失</COL>\n<COL ffdc78>將消耗 <VAL GS> <UNTN GS>\n</COL>（目前持有：<HAVE GS>）\n將繼承以下其中一個紋章：",
+    "zh_text": "要銷毀珠寶，透過<COL ffdc78>黃金石的繼承</COL>\n將紋章繼承至所選欄位嗎？\n珠寶：<VAL>\n繼承成功率：<VAL>％\n繼承失敗時：<COL ffdc78>珠寶不會消失</COL>\n將消耗<COL ffdc78><UNTN GS> <VAL GS></COL>（持有數：<HAVE GS>）\n將繼承下列紋章之一。",
     "id": "A-0329"
   },
   {
@@ -4284,9 +4284,9 @@
     "key": "relic_crest_confirm_normal",
     "read_index": 69,
     "source_text": "Do you want to augment a Crest to the selected\nslot by destroying the jewelry?\nJewelry: <VAL>\nAugmentation Success Rate: <VAL>％\nIn case of failure: <COL aa1414>You will lose the\njewelry</COL>\nOne of the following Crests will be inherited:",
-    "jp_text": "",
+    "jp_text": "ジュエリーを破壊して選択したスロットに\nクレストを通常継承しますか？\nジュエリー：<VAL>\n継承成功率：<VAL>％\n継承失敗時：<COL AA1414>失敗するとジュエリーを失います</COL>\n以下のいずれかのクレストが継承されます",
     "existing_zh": "",
-    "zh_text": "要破壞珠寶，將紋章強化至所選\n欄位嗎？\n珠寶：<VAL>\n強化成功率：<VAL>％\n失敗時：<COL aa1414>將失去\n珠寶</COL>\n將繼承以下其中一個紋章：",
+    "zh_text": "要銷毀珠寶，透過正常繼承\n將紋章繼承至所選欄位嗎？\n珠寶：<VAL>\n繼承成功率：<VAL>％\n繼承失敗時：<COL AA1414>將失去該珠寶</COL>\n將繼承下列紋章之一。",
     "id": "A-0330"
   },
   {
@@ -4297,9 +4297,9 @@
     "key": "relic_crest_confirm_retry",
     "read_index": 73,
     "source_text": "The Augmentation failed.\nThe jewelry was not lost.\nWould you like to attempt the Augmentation again\nwith the same jewelry?",
-    "jp_text": "",
+    "jp_text": "継承に失敗しました\nジュエリーは失われませんでした\nもう一度、同じジュエリーで継承を試みますか？",
     "existing_zh": "",
-    "zh_text": "強化失敗。\n珠寶並未消失。\n要使用相同珠寶再次嘗試\n強化嗎？",
+    "zh_text": "繼承失敗了。\n珠寶並未消失。\n要用同一件珠寶再次嘗試繼承嗎？",
     "id": "A-0331"
   },
   {
@@ -4310,9 +4310,9 @@
     "key": "relic_crest_failed_notice",
     "read_index": 72,
     "source_text": "Augmentation failed",
-    "jp_text": "",
+    "jp_text": "継承に失敗しました",
     "existing_zh": "",
-    "zh_text": "強化失敗",
+    "zh_text": "繼承失敗",
     "id": "A-0332"
   },
   {
@@ -4323,7 +4323,7 @@
     "key": "relic_crest_open_lv",
     "read_index": 49,
     "source_text": "Expansion at Relic <UNIT LV><VAL>",
-    "jp_text": "",
+    "jp_text": "レリック<UNIT LV><VAL>で拡張可能",
     "existing_zh": "",
     "zh_text": "遺物 <UNIT LV><VAL> 時擴充",
     "id": "A-0333"
@@ -4336,9 +4336,9 @@
     "key": "relic_crest_select_kind",
     "read_index": 66,
     "source_text": "Please select your augmentation method",
-    "jp_text": "",
+    "jp_text": "継承方法を選択してください",
     "existing_zh": "",
-    "zh_text": "請選擇強化方式",
+    "zh_text": "請選擇繼承方式",
     "id": "A-0334"
   },
   {
@@ -4349,9 +4349,9 @@
     "key": "relic_crest_select_kind_gs",
     "read_index": 68,
     "source_text": "Golden Gemstone augmentation",
-    "jp_text": "",
+    "jp_text": "黄金石継承",
     "existing_zh": "",
-    "zh_text": "黃金石強化",
+    "zh_text": "黃金石的繼承",
     "id": "A-0335"
   },
   {
@@ -4362,9 +4362,9 @@
     "key": "relic_crest_select_kind_normal",
     "read_index": 67,
     "source_text": "Normal augmentation",
-    "jp_text": "",
+    "jp_text": "通常継承",
     "existing_zh": "",
-    "zh_text": "一般強化",
+    "zh_text": "正常繼承",
     "id": "A-0336"
   },
   {
@@ -4375,9 +4375,9 @@
     "key": "relic_crest_success_notice",
     "read_index": 71,
     "source_text": "Augmentation succeeded",
-    "jp_text": "",
+    "jp_text": "継承に成功しました",
     "existing_zh": "",
-    "zh_text": "強化成功",
+    "zh_text": "繼承成功",
     "id": "A-0337"
   },
   {
@@ -4388,7 +4388,7 @@
     "key": "relic_empty",
     "read_index": 50,
     "source_text": "Empty",
-    "jp_text": "",
+    "jp_text": "空き",
     "existing_zh": "",
     "zh_text": "空",
     "id": "A-0338"
@@ -4401,7 +4401,7 @@
     "key": "relic_err_level_max",
     "read_index": 46,
     "source_text": "Can't level up any more than this",
-    "jp_text": "",
+    "jp_text": "これ以上レベルアップできません",
     "existing_zh": "",
     "zh_text": "無法再提升等級",
     "id": "A-0339"
@@ -4414,7 +4414,7 @@
     "key": "relic_err_not_release",
     "read_index": 62,
     "source_text": "Not unlocked yet.",
-    "jp_text": "",
+    "jp_text": "まだ解放されていません",
     "existing_zh": "",
     "zh_text": "尚未解鎖。",
     "id": "A-0340"
@@ -4427,7 +4427,7 @@
     "key": "relic_err_pp_shortage",
     "read_index": 47,
     "source_text": "You do not have enough {U} or materials.",
-    "jp_text": "",
+    "jp_text": "所持{U}または素材が不足しています",
     "existing_zh": "",
     "zh_text": "{U}或素材不足。",
     "id": "A-0341"
@@ -4440,7 +4440,7 @@
     "key": "relic_err_reset_gs_shortage",
     "read_index": 59,
     "source_text": "You are running out of golden stones\n(number in possession：<VAL>)",
-    "jp_text": "",
+    "jp_text": "黄金石が不足しています\n（所持数：<VAL>）",
     "existing_zh": "",
     "zh_text": "黃金石不足\n（持有數量：<VAL>）",
     "id": "A-0342"
@@ -4453,7 +4453,7 @@
     "key": "relic_err_reset_pp_shortage",
     "read_index": 57,
     "source_text": "You do not have enough <UNIT PP>.\n(Current amount: <VAL>)",
-    "jp_text": "",
+    "jp_text": "<UNIT PP>が不足しています\n（所持数：<VAL>）",
     "existing_zh": "",
     "zh_text": "<UNIT PP>不足。\n（目前持有：<VAL>）",
     "id": "A-0343"
@@ -4466,7 +4466,7 @@
     "key": "relic_guide_add",
     "read_index": 63,
     "source_text": "Add",
-    "jp_text": "",
+    "jp_text": "足す",
     "existing_zh": "",
     "zh_text": "增加",
     "id": "A-0344"
@@ -4479,7 +4479,7 @@
     "key": "relic_guide_sub",
     "read_index": 64,
     "source_text": "Reduce",
-    "jp_text": "",
+    "jp_text": "減らす",
     "existing_zh": "",
     "zh_text": "減少",
     "id": "A-0345"
@@ -4492,7 +4492,7 @@
     "key": "relic_header_base",
     "read_index": 41,
     "source_text": "Base",
-    "jp_text": "",
+    "jp_text": "ベース",
     "existing_zh": "",
     "zh_text": "基礎",
     "id": "A-0346"
@@ -4505,7 +4505,7 @@
     "key": "relic_header_status",
     "read_index": 42,
     "source_text": "Status",
-    "jp_text": "",
+    "jp_text": "ステータス",
     "existing_zh": "",
     "zh_text": "狀態",
     "id": "A-0347"
@@ -4518,7 +4518,7 @@
     "key": "relic_item_sel_title",
     "read_index": 65,
     "source_text": "Please choose a jewelry",
-    "jp_text": "",
+    "jp_text": "ジュエリーを選択してください",
     "existing_zh": "",
     "zh_text": "請選擇珠寶",
     "id": "A-0348"
@@ -4531,7 +4531,7 @@
     "key": "relic_notice_reset",
     "read_index": 61,
     "source_text": "Allocated points reset",
-    "jp_text": "",
+    "jp_text": "割り振ったポイントをリセットしました",
     "existing_zh": "",
     "zh_text": "已重置分配點數",
     "id": "A-0349"
@@ -4544,7 +4544,7 @@
     "key": "relic_notice_update_param",
     "read_index": 52,
     "source_text": "Point allocation applied.",
-    "jp_text": "",
+    "jp_text": "ポイント割り振りを適用しました",
     "existing_zh": "",
     "zh_text": "已套用點數分配。",
     "id": "A-0350"
@@ -4557,9 +4557,9 @@
     "key": "relic_not_have_emblem",
     "read_index": 43,
     "source_text": "Can't set because the relic weapon is not equipped\nor it is not in the item bag or storage box.",
-    "jp_text": "",
+    "jp_text": "レリックウェポンを装備していない\nまたはアイテムバッグ、保管ボックスにないため\n設定できません",
     "existing_zh": "",
-    "zh_text": "遺物武器未裝備，或不在道具袋及\n收納箱中，因此無法設定。",
+    "zh_text": "未裝備遺物武器，或武器不在\n道具包、保管箱中，\n無法設定。",
     "id": "A-0351"
   },
   {
@@ -4570,7 +4570,7 @@
     "key": "relic_open_online_shop",
     "read_index": 60,
     "source_text": "Open online shop",
-    "jp_text": "",
+    "jp_text": "オンラインショップを開く",
     "existing_zh": "",
     "zh_text": "開啟網上商店",
     "id": "A-0352"
@@ -4583,7 +4583,7 @@
     "key": "relic_point_name",
     "read_index": 44,
     "source_text": "RELIC POINTS",
-    "jp_text": "",
+    "jp_text": "RELIC POINTS",
     "existing_zh": "",
     "zh_text": "遺物點數",
     "id": "A-0353"
@@ -4596,7 +4596,7 @@
     "key": "relic_reset",
     "read_index": 38,
     "source_text": "Reset",
-    "jp_text": "",
+    "jp_text": "リセット",
     "existing_zh": "",
     "zh_text": "重置",
     "id": "A-0354"
@@ -4609,7 +4609,7 @@
     "key": "relic_reset_gs",
     "read_index": 55,
     "source_text": "Reset by consuming Golden Gemstone",
-    "jp_text": "",
+    "jp_text": "黄金石を消費してリセット",
     "existing_zh": "",
     "zh_text": "消耗黃金石重置",
     "id": "A-0355"
@@ -4622,7 +4622,7 @@
     "key": "relic_reset_pp",
     "read_index": 54,
     "source_text": "Reset by consuming <UNIT PP>",
-    "jp_text": "",
+    "jp_text": "<UNIT PP>を消費してリセット",
     "existing_zh": "",
     "zh_text": "消耗 <UNIT PP> 重置",
     "id": "A-0356"
@@ -4635,7 +4635,7 @@
     "key": "relic_sub_title",
     "read_index": 40,
     "source_text": "Relic Weapon",
-    "jp_text": "",
+    "jp_text": "レリックウェポンメニュー",
     "existing_zh": "",
     "zh_text": "遺物武器",
     "id": "A-0357"
@@ -4648,7 +4648,7 @@
     "key": "relic_title",
     "read_index": 39,
     "source_text": "Relic Weapon",
-    "jp_text": "",
+    "jp_text": "Relic Weapon",
     "existing_zh": "",
     "zh_text": "遺物武器",
     "id": "A-0358"
@@ -4661,7 +4661,7 @@
     "key": "relic_update_param",
     "read_index": 45,
     "source_text": "Assign",
-    "jp_text": "",
+    "jp_text": "割り振る",
     "existing_zh": "",
     "zh_text": "分配",
     "id": "A-0359"

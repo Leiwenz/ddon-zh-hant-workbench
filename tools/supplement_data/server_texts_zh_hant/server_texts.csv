@@ -1,0 +1,1355 @@
+﻿id,japanese,english,translation
+rom\quest\q60301055.arc|ui\00_message\examine_message\quest\quest_examine_q60301055.gmd|#0,エントの去った跡に沢山の木が転がっている,Trees are scattered in the Ent's wake.,在樹人離開的地方，有許多樹木倒在地上。
+rom\quest\q60301056.arc|ui\00_message\examine_message\quest\quest_examine_q60301056.gmd|#0,見たこともない不思議な雰囲気の「閃きの果実」を貰った,"Received a [Fruit of Inspiration] with a
+never before seen, strange aura.",獲得了散發著從未見過的奇異氣息的「閃電果實」。
+rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_447,黒呪の迷宮 3.0,Bitterblack Maze 3.0,黒咒迷宮 3.0
+rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_448,レリックウェポン,Relic Weapons,遺物武器
+rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_449,見た目コレクション,Transmog,外觀幻化
+rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_450,マスターランク,Master Rank,大師等級
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4001,ハードコアファイター,Hardcore Fighter,硬核戰士
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4002,ハードコアシーカー,Hardcore Seeker,硬核追蹤者
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4003,ハードコアハンター,Hardcore Hunter,硬核獵人
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4004,ハードコアプリースト,Hardcore Priest,硬核牧師
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4005,ハードコアシールドセージ,Hardcore Shield Sage,硬核盾之賢者
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4006,ハードコアソーサラー,Hardcore Sorcerer,硬核巫師
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4007,ハードコアウォリアー,Hardcore Warrior,硬核鬥士
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4008,ハードコアエレメントアーチャー,Hardcore Element Archer,硬核元素弓手
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4009,ハードコアアルケミスト,Hardcore Alchemist,硬核煉金術士
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4010,ハードコアスピリットランサー,Hardcore Spirit Lancer,硬核霊槍手
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4011,ハードコアハイセプター,Hardcore High Scepter,硬核魔法劍士
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4012,レスタニアの覇者,Master of Lestania,雷斯塔尼亞的霸者
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4013,ハイドラスレイヤー,Hydra Slayer,九頭蛇殺手
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4014,大蛇の眼差し,Serpent's Gaze,巨蛇之眼
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4015,首狩り,Head Hunter,獵首者
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4016,混沌の初心者,Chaos Beginner,混沌新手
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4017,混沌の扇動者,Chaos Instigator,混沌煽動者
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4018,混沌の古強者,Chaos Veteran,混沌老手
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4019,混沌の熟練者,Chaos Expert,混沌專家
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4020,混沌の支配者,Chaos Master,混沌大師
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21530,HCチケット,HC Ticket,硬核票券
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21531,黒呪のリングボックス,Bitterblack Ring Chest,黒咒戒指寶箱
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21532,雪だるまスーツ,Snowman Suit,雪人服裝
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21533,蛇系にダメージ+9,Snake Slayer +9,對蛇系傷害+9
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21534,蛇系にダメージ+12,Snake Slayer +12,對蛇系傷害+12
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21535,蛇系にダメージ+15,Snake Slayer +15,對蛇系傷害+15
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21536,蛇系にダメージ+18,Snake Slayer +18,對蛇系傷害+18
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21537,蛇系にダメージ+21,Snake Slayer +21,對蛇系傷害+21
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21538,蛇系にダメージ+24,Snake Slayer +24,對蛇系傷害+24
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21539,蛇系にダメージ+27,Snake Slayer +27,對蛇系傷害+27
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21540,蛇系にダメージ+30,Snake Slayer +30,對蛇系傷害+30
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21541,蛇系にダメージ+33,Snake Slayer +33,對蛇系傷害+33
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21542,蛇系にダメージ+36,Snake Slayer +36,對蛇系傷害+36
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21543,蛇系にダメージ+39,Snake Slayer +39,對蛇系傷害+39
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21544,蛇系にダメージ+42,Snake Slayer +42,對蛇系傷害+42
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21545,蛇系にダメージ+45,Snake Slayer +45,對蛇系傷害+45
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21546,蛇系にダメージ+48,Snake Slayer +48,對蛇系傷害+48
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21547,蛇系にダメージ+51,Snake Slayer +51,對蛇系傷害+51
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21548,蛇系にダメージ+54,Snake Slayer +54,對蛇系傷害+54
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21549,蛇系にダメージ+57,Snake Slayer +57,對蛇系傷害+57
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21550,蛇系にダメージ+60,Snake Slayer +60,對蛇系傷害+60
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21551,蛇系にダメージ+63,Snake Slayer +63,對蛇系傷害+63
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21552,蛇系にダメージ+66,Snake Slayer +66,對蛇系傷害+66
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21553,蛇系にダメージ+69,Snake Slayer +69,對蛇系傷害+69
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21554,蛇系にダメージ+72,Snake Slayer +72,對蛇系傷害+72
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21555,蛇系にダメージ+75,Snake Slayer +75,對蛇系傷害+75
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21556,蛇系にダメージ+78,Snake Slayer +78,對蛇系傷害+78
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21557,蛇系にダメージ+81,Snake Slayer +81,對蛇系傷害+81
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21558,蛇系にダメージ+84,Snake Slayer +84,對蛇系傷害+84
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21559,蛇系にダメージ+87,Snake Slayer +87,對蛇系傷害+87
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21560,蛇系にダメージ+90,Snake Slayer +90,對蛇系傷害+90
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21561,不死王の聖剣,Deathless Kingsblade,不死王的聖劍
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21562,不死王の断界剣,Deathless Worldsplitter,不死王的斷界劍
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21563,不死王の城壁,Deathless Bastion,不死王的城壁
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21564,不死王の双牙,Deathless Twin Fangs,不死王的雙牙
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21565,不死王の星穿弓,Deathless Starpiercer,不死王的穿星弓
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21566,不死王の巨神拳,Deathless Titan Fists,不死王的巨神拳
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21567,不死王の陽光弓,Deathless Sunshot,不死王的陽光弓
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21568,不死王の光輪杖,Deathless Halo,不死王的光輪杖
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21569,不死王の蝕杖,Deathless Eclipse,不死王的蝕杖
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21570,不死王の天槍,Deathless Skyspear,不死王的天槍
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21571,不死王の月刃,Deathless Crescent,不死王的月刃
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21572,聖夜のホーリースティレット【氷雪】,Holy Night's Holly Stiletto (Frost),聖夜冬青短劍【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21573,聖夜のホーリースティレット【常緑】,Holy Night's Holly Stiletto (Evergreen),聖夜冬青短劍【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21574,聖夜のリースシールド【氷雪】,Holy Night's Wreath Shield (Frost),聖夜花環盾【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21575,聖夜のリースシールド【常緑】,Holy Night's Wreath Shield (Evergreen),聖夜花環盾【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21576,聖夜のキャンドルブレード【氷雪】,Holy Night's Candle Blade (Frost),聖夜燭光劍【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21577,聖夜のキャンドルブレード【常緑】,Holy Night's Candle Blade (Evergreen),聖夜燭光劍【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21578,聖夜のスレッドガード【氷雪】,Holy Night's Sled Guard (Frost),聖夜雪橇大盾【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21579,聖夜のスレッドガード【常緑】,Holy Night's Sled Guard (Evergreen),聖夜雪橇大盾【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21580,聖夜のスターロッド【氷雪】,Holy Night's Star Rod (Frost),聖夜星辰杖【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21581,聖夜のスターロッド【常緑】,Holy Night's Star Rod (Evergreen),聖夜星辰杖【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21582,聖夜のレッグスダガー【氷雪】,Holy Night's Leg Daggers (Frost),聖夜鹿腿匕首【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21583,聖夜のレッグスダガー【常緑】,Holy Night's Leg Daggers (Evergreen),聖夜鹿腿匕首【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21584,聖夜のタネンバウムボウ【氷雪】,Holy Night's Tannenbaum Bow (Frost),聖夜聖誕樹弓【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21585,聖夜のタネンバウムボウ【常緑】,Holy Night's Tannenbaum Bow (Evergreen),聖夜聖誕樹弓【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21586,聖夜のクロースガントレット【氷雪】,Holy Night's Claus Gauntlet (Frost),聖夜克勞斯拳套【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21587,聖夜のクロースガントレット【常緑】,Holy Night's Claus Gauntlet (Evergreen),聖夜克勞斯拳套【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21588,聖夜のファースペル【氷雪】,Holy Night's Fir Spell (Frost),聖夜冷杉魔導書【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21589,聖夜のファースペル【常緑】,Holy Night's Fir Spell (Evergreen),聖夜冷杉魔導書【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21590,聖夜のキャンディケイン【氷雪】,Holy Night's Candy Cane (Frost),聖夜糖果杖【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21591,聖夜のキャンディケイン【常緑】,Holy Night's Candy Cane (Evergreen),聖夜糖果杖【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21592,聖夜のブーツワンズ【氷雪】,Holy Night's Boot Wand (Frost),聖夜長靴魔杖【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21593,聖夜のブーツワンズ【常緑】,Holy Night's Boot Wand (Evergreen),聖夜長靴魔杖【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21594,聖夜のツリーランス【氷雪】,Holy Night's Tree Lance (Frost),聖夜樹木長槍【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21595,聖夜のツリーランス【常緑】,Holy Night's Tree Lance (Evergreen),聖夜樹木長槍【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21596,クリスマスオーナメントハット【氷雪】,Christmas Ornament Hat (Frost),聖誕飾球帽【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21597,クリスマスオーナメントハット【常緑】,Christmas Ornament Hat (Evergreen),聖誕飾球帽【常青】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21598,サンタのローブコート【氷雪】,Santa's Robe Coat (Frost),聖誕老人長袍【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21599,サンタのローブコート【常緑】,Santa's Robe Coat (Evergreen),聖誕老人長袍【常青】
+rom\ui\gui_cmn.arc|ui\00_message\enemy\enemy_name.gmd|ENEMY_NAME_428,雪だるま,Snowman,雪人
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3251,シャドウグリフィン, Shadow Griffin ,暗影獅鷲
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21506,"サーバー全体で獲得できる経験値を
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the experience earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","全伺服器獲得的經驗值
+在10分鐘內加倍的票券。
+可依使用張數
+延長效果時間。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21507,"サーバー全体で消費アイテムと素材の
+ドロップ数を10分間1個増やすチケット
+使用する枚数により
+時間を延長することができる","A ticket that adds one more item to every
+consumable and material drop on the whole server
+for 10 minutes. Using more tickets extends the duration.","全伺服器的消耗道具與素材
+掉落數在10分鐘內增加1個的票券。
+可依使用張數
+延長效果時間。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21508,"サーバー全体で獲得できるゴールドを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Gold earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","全伺服器獲得的金幣
+在10分鐘內加倍的票券。
+可依使用張數
+延長效果時間。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21509,"サーバー全体で獲得できるブラッドオーブを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Blood Orbs earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","全伺服器獲得的血珠
+在10分鐘內加倍的票券。
+可依使用張數
+延長效果時間。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21510,"サーバー全体で獲得できるハイオーブを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the High Orbs earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","全伺服器獲得的High Orb (HO)
+在10分鐘內加倍的票券。
+可依使用張數
+延長效果時間。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21511,"サーバー全体で獲得できるジョブポイントを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Job Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","全伺服器獲得的Job Point (JP)
+在10分鐘內加倍的票券。
+可依使用張數
+延長效果時間。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21512,"サーバー全体で獲得できるエリアポイントを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Area Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","全伺服器獲得的區域點數
+在10分鐘內加倍的票券。
+可依使用張數
+延長效果時間。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21513,"サーバー全体で獲得できるプレイポイントを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Play Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","全伺服器獲得的Play Points (PP)
+在10分鐘內加倍的票券。
+可依使用張數
+延長效果時間。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21514,"サーバー全体で獲得できるリムを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Rift Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","全伺服器獲得的R
+在10分鐘內加倍的票券。
+可依使用張數
+延長效果時間。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21515,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21516,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21517,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21518,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21519,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21520,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21521,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21522,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21523,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21524,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21525,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","誕生於虛空的遺物武器。
+在訓練官處提升遺物等級，
+即可使其變得更強。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21526,ヴォイドより生まれし盾,A shield born of the Void.,誕生自虛空的盾。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21527,ヴォイドより生まれしトーチ,A torch born of the Void.,誕生自虛空的提燈。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21528,"ヴォイドの力を宿した結晶
+レリックウェポンのレベルを上げるのに使う","A crystal steeped in the power of the Void.
+Used to raise the level of relic weapons.","浸透虛空之力的結晶。
+用於提升遺物武器的等級。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21529,"ヴォイドの力が凝縮された結晶
+レリックウェポンを高いレベルへ上げるのに使う","A highly concentrated crystal of Void power.
+Used to raise relic weapons to higher levels.","高度濃縮虛空之力的結晶。
+用於將遺物武器提升至更高等級。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21530,"ハードコアモードで生き抜いた証
+特別な生産の素材として使われる","A proof of survival earned in Hardcore Mode.
+Used as a material for special crafts.","在硬核模式中生還的證明。
+可作為特殊製作的素材。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21531,"黒呪の迷宮でのみ入手できるアイテム
+頑丈な造りに強固な封印が施された箱
+開けるには特殊な技術が必要","An item that can only be obtained in the
+Bitterblack Maze.
+A sturdy box with a strong seal.
+Special techniques are required to open it.","只能在黒咒迷宮取得的道具。
+封印牢固的堅硬寶箱。
+需要特殊技巧才能開啟。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21532,"全身を雪だるまに変える着ぐるみ
+シルクハットとにんじんの鼻
+あたたかいクリスマスのマフラー付き","A full-body snowman costume.
+Comes with a top hat, carrot nose
+and a warm Christmas scarf.","覆蓋全身的雪人服裝。
+配有高帽、胡蘿蔔鼻子
+以及溫暖的聖誕圍巾。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21533,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21534,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21535,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21536,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21537,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21538,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21539,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21540,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21541,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21542,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21543,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21544,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21545,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21546,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21547,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21548,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21549,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21550,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21551,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21552,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21553,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21554,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21555,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21556,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21557,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21558,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21559,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21560,対敵特効【蛇】を付加する,"""Snake Slayer"" added.",附加對敵特效【蛇】。
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21561,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21562,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21563,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21564,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21565,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21566,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21567,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21568,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21569,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21570,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21571,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","為從未倒下的人鍛造的武器。
+只有稱霸硬核模式的不死王才擁有的黃金。
+其中並無力量，只有榮耀。"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4001,ハードコアモードでファイターのレベルを95にする,Reach Lv 95 as Fighter in Hardcore Mode,在硬核模式中以戰士達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4002,ハードコアモードでシーカーのレベルを95にする,Reach Lv 95 as Seeker in Hardcore Mode,在硬核模式中以追蹤者達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4003,ハードコアモードでハンターのレベルを95にする,Reach Lv 95 as Hunter in Hardcore Mode,在硬核模式中以獵人達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4004,ハードコアモードでプリーストのレベルを95にする,Reach Lv 95 as Priest in Hardcore Mode,在硬核模式中以牧師達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4005,ハードコアモードでシールドセージのレベルを95にする,Reach Lv 95 as Shield Sage in Hardcore Mode,在硬核模式中以盾之賢者達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4006,ハードコアモードでソーサラーのレベルを95にする,Reach Lv 95 as Sorcerer in Hardcore Mode,在硬核模式中以巫師達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4007,ハードコアモードでウォリアーのレベルを95にする,Reach Lv 95 as Warrior in Hardcore Mode,在硬核模式中以鬥士達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4008,ハードコアモードでエレメントアーチャーのレベルを95にする,Reach Lv 95 as Element Archer in Hardcore Mode,在硬核模式中以元素弓手達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4009,ハードコアモードでアルケミストのレベルを95にする,Reach Lv 95 as Alchemist in Hardcore Mode,在硬核模式中以煉金術士達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4010,ハードコアモードでスピリットランサーのレベルを95にする,Reach Lv 95 as Spirit Lancer in Hardcore Mode,在硬核模式中以霊槍手達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4011,ハードコアモードでハイセプターのレベルを95にする,Reach Lv 95 as High Scepter in Hardcore Mode,在硬核模式中以魔法劍士達到Lv.95
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4012,"ハードコアモードで全てのジョブの
+レベルを95にする","Reach Lv 95 with every vocation
+in Hardcore Mode","在硬核模式中讓所有職業
+達到Lv.95"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4013,ハイドラを50体討伐する,Defeat 50 Hydras,討伐50隻九頭蛇
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4014,ハイドラを200体討伐する,Defeat 200 Hydras,討伐200隻九頭蛇
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4015,ハイドラを500体討伐する,Defeat 500 Hydras,討伐500隻九頭蛇
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4016,"ビターブラックメイズ3.0で
+100フロアを踏破する","Clear 100 floors
+in Bitterblack Maze 3.0","在黒咒迷宮 3.0
+通過100層"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4017,"ビターブラックメイズ3.0で
+500フロアを踏破する","Clear 500 floors
+in Bitterblack Maze 3.0","在黒咒迷宮 3.0
+通過500層"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4018,"ビターブラックメイズ3.0で
+2000フロアを踏破する","Clear 2000 floors
+in Bitterblack Maze 3.0","在黒咒迷宮 3.0
+通過2000層"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4019,"ビターブラックメイズ3.0で
+5000フロアを踏破する","Clear 5000 floors
+in Bitterblack Maze 3.0","在黒咒迷宮 3.0
+通過5000層"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4020,"ビターブラックメイズ3.0で
+10000フロアを踏破する","Clear 10000 floors
+in Bitterblack Maze 3.0","在黒咒迷宮 3.0
+通過10000層"
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_49,"いたずら好きの雪だるまたちが
+淀みの地にあふれ、巨大な雪だるまが率いている
+群れを打ち払い、輝く雪の結晶を手に入れよ","Mischievous snowmen have overrun the
+stagnant land and a giant one leads them.
+Melt their ranks and claim the
+Sparkling Snow they carry.","調皮的雪人遍布淤泥之地，
+由巨大雪人率領。
+打倒雪人群，取得閃耀的雪之結晶吧！"
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2071,制限時間内に巨大な雪だるまを討伐する,"Defeat the Giant Snowman
+within the time limit",在限制時間內討伐巨大雪人
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2115,現れた雪だるまの妨害を排除する,Eliminate the interfering snowmen,清除阻礙的雪人
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2133,雪だるまの群れを討伐する,Defeat the snowman horde,討伐雪人群
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#0,雪の吹きだまりから雪だるまが現れる――,Snowmen emerge from the snowdrifts...,雪堆中冒出了雪人……
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#1,冷気が集い 巨大な雪だるまが力を増す――！,The cold gathers and the Giant Snowman grows!,寒氣匯聚，巨大雪人的力量增強了！
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#2,雪の吹きだまりから新たな雪だるまが現れる――,More snowmen emerge from the snowdrifts...,更多的雪人從雪堆中現身了……
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#3,強力な雪だるまが現れる――！,Powerful snowmen are emerging!,強大的雪人出現了！
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_49,"聖夜の寒さで雪だるまたちが力を増した
+歴戦の覚者だけが巨大な雪だるまを倒し
+輝く雪の結晶を手にできる","The snowmen have grown stronger in the
+holy night cold. Only seasoned Arisen
+can topple the giant snowman and
+claim the Sparkling Snow.","聖夜的寒氣使雪人變強了。
+只有身經百戰的覺者能打倒巨大雪人，
+取得閃耀的雪之結晶。"
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2071,制限時間内に巨大な雪だるまを討伐する,"Defeat the Giant Snowman
+within the time limit",在限制時間內討伐巨大雪人
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2115,現れた雪だるまの妨害を排除する,Eliminate the interfering snowmen,清除阻礙的雪人
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2133,雪だるまの群れを討伐する,Defeat the snowman horde,討伐雪人群
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#0,雪の吹きだまりから雪だるまが現れる――,Snowmen emerge from the snowdrifts...,雪堆中冒出了雪人……
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#1,冷気が集い 巨大な雪だるまが力を増す――！,The cold gathers and the Giant Snowman grows!,寒氣匯聚，巨大雪人的力量增強了！
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#2,雪の吹きだまりから新たな雪だるまが現れる――,More snowmen emerge from the snowdrifts...,更多的雪人從雪堆中現身了……
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#3,強力な雪だるまが現れる――！,Powerful snowmen are emerging!,強大的雪人出現了！
+rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_40,"Re:ゼロから始める異世界生活とのコラボ！
+地下墓場が再びうごめき出した
+亡者を退け、コラボ報酬を手に入れよ","A collaboration with Re:Zero!
+The catacombs stir once more.
+Fight through the dead and claim
+the collaboration rewards.","與Re:從零開始的異世界生活的連動活動！
+地下墓地再度有了動靜。
+擊退亡者，取得連動報酬吧！"
+rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1699,制限時間内にダンジョンの奥に潜む敵を討伐する,"Defeat the enemy lurking inside the dungeon
+within the time limit",在限制時間內討伐潛伏在迷宮深處的敵人
+rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1700,扉を守る魔物を討伐する,Defeat the demons guarding the door,討伐守門的魔物
+rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1701,亡者の主を討伐する,Defeat the Lord of the Dead,討伐亡者之主
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#0,閉ざされていた道が開けた,A path that was closed is now open.,原本封閉的道路已經開啟。
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#1,《輸送番》の気配がする― 護衛隊を討伐して誘い出せ,"The Transport is nearby, 
+Defeat the escort team to lure it out.",察覺到《運輸守衛》的氣息――討伐護衛隊以引它現身。
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#2,《輸送番》が出現！討伐でアイテムドロップ,Transport Guard found! Defeat it to get items!,《運輸守衛》出現了！討伐後會掉落道具！
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#3,シークレットボーナス！　残り時間《3分》追加！,"Secret Bonus! 
+3 minutes have been added to the remaining time",隱藏獎勵！剩餘時間延長《3分鐘》！
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#4,目標達成！　アイテムを回収しよう,Objective Complete! Claim your items!,目標達成！領取你的戰利品吧！
+rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_43,"進撃の巨人とのコラボ！
+古き地に巨人たちがうろつく
+調査兵団のように戦い、報酬を手に入れよ","A collaboration with Attack on Titan!
+Giants roam the ancient grounds.
+Fight like the Survey Corps and
+earn Survey Corps Tokens.","與進擊的巨人的連動活動！
+巨人正在古老的土地上徘徊。
+像調查兵團一樣戰鬥，取得報酬吧！"
+rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_1706,制限時間内に現れる敵を全滅する,Annihilate all enemies that appear within the time limit.,在限制時間內殲滅全部出現的敵人。
+rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_1707,最後の敵を討伐する,Defeat the final enemy,討伐最終敵人
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_46,"ペルソナとのコラボ！
+古都に魔物の群れが巣食っている
+心を盗み、怪盗カードを手に入れよ","A collaboration with Persona!
+Shadows have taken the ancient city.
+Steal their hearts and
+collect Thief Cards.","與女神異聞錄的連動活動！
+古都有一群魔物盤踞。
+偷走它們的心，取得怪盜卡吧！"
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1724,制限時間内にモゴックを探し討伐する,Defeat Mogok within the time limit.,在限制時間內找到並討伐蒙苟克
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1725,第１守備隊を討伐する,Defeat the 1st Garrison,擊破第1守備隊
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1726,第２守備隊を討伐する,Defeat the 2nd Garrison,擊破第2守備隊
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1727,第３守備隊を討伐する,Defeat the 3rd Garrison,擊破第3守備隊
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1728,第４守備隊を討伐する,Defeat the 4th Garrison,擊破第4守備隊
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1729,第５守備隊を討伐する,Defeat the 5th Garrison,擊破第5守備隊
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1730,第６守備隊を討伐する,Defeat the 6th Garrison,擊破第6守備隊
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1731,発見したモゴック集団を倒す,Defeat Mogok and his unit,擊敗蒙苟克及其部隊
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1778,最奥の魔物を討伐する,Defeat the demons further inside,討伐深處的魔物
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#0,"ほう――小憎らしい人間顔め！
+いきなり腹が立ったわ！","ほう――小憎らしい人間顔め！
+いきなり腹が立ったわ！","哦――那張可恨的人臉！
+突然就生氣了！"
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#1,"指輪の力に惹かれてきたか――
+そう――おれもよ！","指輪の力に惹かれてきたか――
+そう――おれもよ！","被戒指的力量吸引了嗎――
+沒錯――我也是！"
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#2,"指輪の力に惹かれてきたか――
+そう――おれもよ！","指輪の力に惹かれてきたか――
+そう――おれもよ！","被戒指的力量吸引了嗎――
+沒錯――我也是！"
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#3,"邪魔はさせん！
+ここで殺してやるぞ！","邪魔はさせん！
+ここで殺してやるぞ！","我不會讓你妨礙我！
+我要在這裡殺了你！"
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#4,貴様らなぞに――この俺が――,貴様らなぞに――この俺が――,區區你們這些家夥――我竟然――
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#5,口惜しいぞ――,口惜しいぞ――,真不甘心啊――
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#0,新たな守備隊が配備された！,New Soldiers have been deployed!,新的守備隊已就位！
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#1,モゴック本隊が出現した！,Mogok's Main force has appeared!,蒙苟克的主力部隊出現了！
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#2,どこかに強力な魔物が乱入したようだ―,A powerful monster has invaded the area...,強大的魔物入侵了此區域……
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#3,宝石喰らいのエサが各地に出現した―,Gem Eater bait has appeared in various locations.,各地出現了食寶者的誘餌。
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#4,乱入者を発見！討伐でアイテムドロップ,Invader found! Defeat it to get items!,發現入侵者！擊敗它即可獲得道具！
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#5,目標達成！　アイテムを回収しよう,Objective Complete! Claim your items!,目標達成！領取你的戰利品吧！
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#6,シークレットボーナス！　残り時間《3分》追加！,"Secret Bonus!
+3 minutes have been added to the remaining time.",隱藏獎勵！剩餘時間延長《3分鐘》！
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#7,最奥の魔物が目を覚ましたようだ――,A monster has awakened further inside...,深處有魔物甦醒了……
+rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_48,"オーバーロードとのコラボ！
+歪んだ礎からスカージが現れた
+討伐して純黒の玉を手に入れよ","A collaboration with Overlord!
+The Scourge rises from the corrupted
+foundation. Defeat it and claim
+Pure Black Jade.","與OVERLORD的連動活動！
+災厄從扭曲的基石出現了。
+討伐災厄，取得純黒翡翠吧！"
+rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_1979,制限時間内に強力な侵食魔を討伐する,Defeat the powerful infected within the time limit,在限制時間內討伐強大的侵蝕魔
+rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_1983,敵集団を殲滅し仲間の元に戻る,"Destroy the enemy group
+and return to your comrades",消滅敵群並返回同伴身邊
+rom\quest\q50902005.arc|ui\00_message\examine_message\quest\quest_examine_q50902005.gmd|#0,スカージの力に礎が反応している――,The Portcrystal reacts to the Scourge's power...,基石對災厄之力產生了反應……
+rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_49,"モンスターハンターとのコラボ狩猟！
+白き竜力の化身が再び現れた
+討伐してコラボ報酬を手に入れよ","A hunt in collaboration with Monster Hunter!
+The pale incarnation of Dragon Force has
+returned. Defeat it and earn
+Authentication Orbs.","與魔物獵人的連動狩獵活動！
+白色的龍力化身再度出現。
+討伐化身，取得連動報酬吧！"
+rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_2071,制限時間内に竜力の化身を討伐する,"Defeat the Incarnation of Dragon Force
+within the time limit",在限制時間內討伐龍力化身
+rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_2115,現れた敵の妨害を排除する,Eliminate the interfering enemy,清除阻礙的敵人
+rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_2133,強力な戦徒を討伐する,Defeat the powerful myrmidons,討伐強大的戰士
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#0,淀みから戦徒が生み出される――,Foes emerge from the stagnation...,淤泥中生出了戰士――
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#1,竜力が集い 新たな竜の姿となる――！,"Dragon Force gathers, creating a new Dragon!",龍力匯聚，孕育出了新的巨龍！
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#2,淀みから新たな戦徒が生み出される――,New foes emerge from the stagnation...,淤泥中又生出了新的戰士――
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#3,強力な戦徒が生み出される――！,Powerful foes are emerging!,強大的戰士出現了――！
+rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_53,"ストリートファイターとのコラボ！
+時間内に甲竜を討伐し
+報酬のコスチュームを選べ","A collaboration with Street Fighter!
+Defeat the Wisened Tarasque before time
+runs out and choose your fighter
+costume as a reward.","與街頭霸王的連動活動！
+在限制時間內討伐甲龍，
+再選擇作為報酬的服裝。"
+rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_2479,制限時間内に甲竜を討伐し《<SPOT 877>村》の安全を確保する,"Defeat the dragon within the time limit
+and secure the safety of 《 <SPOT 877> village》.",在限制時間內討伐甲龍，確保《<SPOT 877>村》的安全
+rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_2482,覚者隊の仲間を援護し 魔物を討伐する,"Cover the Arisen Corps comrades
+and defeat the demons","掩護覺者隊的同伴
+並討伐魔物"
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#0,いいか、村人が避難するまでの時間を稼ぐぞ,いいか、村人が避難するまでの時間を稼ぐぞ,聽好了，我們要爭取時間讓村民避難。
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#1,リズは西、エリオットは東だ　俺は南を相手にする,リズは西、エリオットは東だ　俺は南を相手にする,利茲負責西邊，艾略特負責東邊，我對付南邊。
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#2,魔物が村に向かわないように、サクッと倒しちゃってね隊長！,魔物が村に向かわないように、サクッと倒しちゃってね隊長！,隊長，快打倒它們，別讓魔物靠近村子哦！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#3,おぉ、助かったぜ,おぉ、助かったぜ,哦，得救了。
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#4,これで少しは時間が稼げただろ！,これで少しは時間が稼げただろ！,這樣應該爭取到一些時間了吧！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#5,くそっ、この俺が手こずるとはな――,くそっ、この俺が手こずるとはな――,該死，沒想到連我都會陷入苦戰――
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#6,チッ、魔物が村に向かいやがった！,チッ、魔物が村に向かいやがった！,嘖，魔物往村子去了！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#7,俺はアイツらを追う、あとは任せたぜ,俺はアイツらを追う、あとは任せたぜ,我去追那些家夥，剩下的就交給你了。
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#8,隊長ナイス！,隊長ナイス！,隊長，幹得好！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#9,この調子で他の魔物も倒しちゃいましょ！,この調子で他の魔物も倒しちゃいましょ！,就照這樣打倒其他魔物吧！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#10,ちょっと、数が多すぎるわよ！,ちょっと、数が多すぎるわよ！,喂，數量也太多了吧！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#11,あぁもう！　魔物を逃がしちゃった,あぁもう！　魔物を逃がしちゃった,啊，真是的！讓魔物逃走了。
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#12,わたしは村に向かって避難を急がせるわ！,わたしは村に向かって避難を急がせるわ！,我要回村催大家快點避難！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#13,さすが隊長、見事な腕前です,さすが隊長、見事な腕前です,不愧是隊長，好身手。
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#14,おかげで村人を避難させる時間に余裕ができました,おかげで村人を避難させる時間に余裕ができました,多虧了你，我們有更多時間讓村民避難了。
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#15,このままでは魔物を倒し切れない――,このままでは魔物を倒し切れない――,這樣下去會打不完魔物――
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#16,マズいな、魔物が村に向かったみたいですね,マズいな、魔物が村に向かったみたいですね,糟了，看來魔物往村子去了。
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#17,俺は村人を助けに向かいます！,俺は村人を助けに向かいます！,我去救村民！
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#0,凶暴な魔物を討伐した――,Ferocious monster defeated!,凶猛的魔物已被擊退！
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#1,魔物が<SPOT 877>村に向かって走り去った――,The monster has fled toward <SPOT 877>Village.,魔物朝著<SPOT 877>村逃走了。
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#2,村人避難の支援に成功――タイムボーナス獲得！,Villagers evacuated! Time Bonus acquired!,成功協助村民避難――獲得時間獎勵！
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#3,<NPC 501>が苦戦している――,<NPC 501> is struggling...,<NPC 501>正在苦戰中……
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#4,<NPC 13>が苦戦している――,<NPC 13> is struggling...,<NPC 13>正在苦戰中……
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#5,<NPC 21>が苦戦している――,<NPC 21> is struggling...,<NPC 21>正在苦戰中……
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#6,加勢して撃退するとタイムボーナス,Assist in repelling it for a Time Bonus.,協助擊退敵人可獲得時間獎勵。
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#7,タイムボーナス獲得に失敗,Failed to obtain the Time Bonus.,未能獲得時間獎勵。
+rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|q50902010_00_80,"パジャマでのコラボイベント！
+ズールが目覚めた
+討伐して報酬を手に入れよ","A cozy collaboration event!
+Zuhl has awakened. Defeat him in your
+finest sleepwear and claim
+the rewards.","穿著睡衣參加連動活動！
+祖魯甦醒了。
+討伐祖魯，取得報酬吧！"
+rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|q50902010_00_3058,ズールを討伐せよ,Defeat Zuhl.,討伐祖魯。
+rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#0,オマイラ――覚えとけよ！,オマイラ――覚えとけよ！,你們這些家夥――給我記住了！
+rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#1,おいおい――調子にのるなって,おいおい――調子にのるなって,喂喂――別太得意忘形。
+rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#2,腐ってもやっぱり覚者か！？,腐ってもやっぱり覚者か！？,就算落魄了，果然還是覺者嗎！？
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_0,虚ろなる遺物,Relic of the Void,虛空遺物
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_1,"レスタニアに黒い結晶が現れた
+レントンは別の時間軸から来たものだと考えている","A black crystal has appeared in Lestania.
+Renton believes it comes from another timeline","雷斯塔尼亞出現了漆黑結晶。
+倫滕認為它來自另一條時間線"
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_2,リムストーンからヴォイドレスタニアへ向かう,Travel to Void Lestania via a Rift Stone,透過異界石前往虛空雷斯塔尼亞
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_3,ヴォイドレスタニアを探索する,Explore Void Lestania,探索虛空雷斯塔尼亞
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_4,シャドウグリフィンを討伐する,Defeat the Shadow Griffin,討伐暗影獅鷲
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_5,<STG 200>の<NPC 1029>に報告する,Report to <NPC 1029> in <STG 200>,前往<STG 200>向<NPC 1029>報告
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#0,"覚者……来てくれたか
+説明のつかないことが起きている","Arisen... good, you're here.
+Something has happened that I can't
+explain away.","覺者……太好了，你來了。
+發生了一件連我都難以解釋的異變。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#1,"レスタニアに結晶が現れた
+夜のように黒く、周りの光を喰らう
+ヴォイドクリスタルだ","A crystal has appeared in Lestania.
+Black as night, and it devours
+the light around it. A Void Crystal.","雷斯塔尼亞出現了一塊結晶。
+如黑夜般漆黑，吞噬著周遭的光芒。
+那是虛空結晶。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#2,"あれはこの世界のものじゃない
+別の時間軸……黒騎士がレスタニアを
+征服した世界から来たものだ","It doesn't belong to our world.
+It comes from another timeline...
+one where the Black Knight conquered Lestania.","它不屬於我們的世界。
+它來自另一條時間線……
+一條黒騎士征服了雷斯塔尼亞的時間線。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#3,"その時間軸には、もう黒騎士に
+立ち向かえる者は誰も残っていない
+オレたちはそこをヴォイドレスタニアと呼んでいる","In that timeline there was no one left
+to stand against him. That world is
+what we call Void Lestania.","在那條時間線中，已經沒有人
+能對抗黒騎士。
+我們稱那裡為虛空雷斯塔尼亞。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#4,"結晶は二つの時間軸を繋ぐ裂け目だ
+放っておけば、こちらの世界も
+すべて呑み込まれてしまう","The crystal is a tear between both
+timelines. Left alone, it will swallow
+everything here as well.","那塊結晶是兩條時間線之間的裂隙。
+若放任不管，它連我們這裡的
+一切也都會一併吞噬。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#5,"リムストーンをあの地に繋いでおいた
+ヴォイドレスタニアへ行き、何が起きたのか
+結晶に力を与えているものを探ってくれ","I've attuned the Rift Stones to that land.
+Go to Void Lestania, see what has become
+of it, and find what feeds the crystal.","我已將異界石連接到那片土地。
+到虛空雷斯塔尼亞看看發生了什麼事，
+找出是什麼在給結晶提供力量。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#6,"無事に戻ったか……シャドウグリフィンと
+戦っただと？　虚無の爪は思っていたより
+深くこの世界に食い込んでいるようだ","You made it back... and you faced
+a Shadow Griffin? Then the Void has its
+claws deeper in this world than I feared.","你平安回來了……你和暗影獅鷲交手了？
+看來虛空對這個世界的影響
+比我想的更深。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#7,"あちらの魔物は結晶と結びついている
+こちらの時間軸で鍛えた武器では
+太刀打ちできん","The beasts over there are bound to the
+crystal. Steel forged in our timeline
+won't be enough against them.","那邊的魔物與結晶相連。
+用我們這條時間線鍛造的武器，
+對付不了它們。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#8,"受け取れ　お前が持ち帰ったもので鍛えた
+レリックウェポンだ
+使い手と共に成長していく","Take this. A Relic Weapon, forged from what
+you brought back. It grows together
+with the one who wields it.","收下這個吧。這是用你帶回的戰利品
+鍛造出的遺物武器。
+它會隨著持有者一同成長。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#9,"ヴォイドクリスタルで鍛えれば
+あの時間軸でもお前の力になるはずだ
+これはまだ始まりに過ぎないぞ、覚者","Temper it with Void Crystals and it will
+carry you through that timeline.
+This was only the beginning, Arisen.","用虛空結晶鍛造後，
+它在那條時間線也能助你一臂之力。
+這只是開始，覺者。"
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#10,"ヴォイドレスタニアはリムストーンの先だ
+結晶に力を与えているものを突き止めろ
+……必ず生きて戻れよ","Void Lestania lies beyond the Rift Stones.
+Find out what feeds the crystal...
+and come back alive.","異界石可通往虛空雷斯塔尼亞。
+查明是什麼在給結晶提供力量……
+一定要活著回來。"
+rom\quest\q60399003.arc|ui\00_message\quest_info\q60399003_00.gmd|q60399003_00_0,再誕の迷宮,The Maze Reborn,迷宮重生
+rom\quest\q60399003.arc|ui\00_message\quest_info\q60399003_00.gmd|q60399003_00_1,"オフィーリアが黒呪の迷宮について
+話があるようだ","Ophelia has news about
+the Bitterblack Maze","奧菲利亞帶來了關於
+黒咒迷宮的新消息"
+rom\quest\q60399003.arc|ui\00_message\quest_info\q60399003_00.gmd|q60399003_00_2,<NPC 4702>の説明を聞く,Listen to <NPC 4702>'s explanation,聽取<NPC 4702>的說明
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#0,"覚者様、お聞きになりましたか？
+黒呪の迷宮が再び目覚めたのです
+もう、かつての迷宮ではありません","Arisen, have you heard? The Bitterblack
+Maze has awakened once more. It is no
+longer the labyrinth you once knew.","覺者，你聽說了嗎？
+黒咒迷宮再度甦醒了。
+它已不再是你過去所熟知的那座迷宮。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#1,"足を踏み入れるたびに回廊が姿を変え
+同じ旅は二度とありません
+私たちは《黒呪の迷宮 3.0》と呼んでいます","Its halls shift every time someone enters.
+No two journeys are ever the same.
+We call it Bitterblack Maze 3.0.","每次踏入，迴廊都會改變。
+沒有兩次探索是相同的。
+我們稱之為《黒咒迷宮 3.0》。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#2,"中へ入る前に
+私が知っていることをお伝えしますね","Before you set foot inside,
+listen to what I have learned about it.","在踏入其中之前，
+先聽聽我所掌握的情報吧。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#3,"黒呪の迷宮にいる案内人<NPC 715>か
+<NPC 717>に話しかけて
+《黒呪の迷宮 3.0》を選んでください","Speak to the guides <NPC 715> or <NPC 717>
+in the Bitterblack Maze and choose
+""Bitterblack Maze 3.0"".","與黒咒迷宮的嚮導<NPC 715>或
+<NPC 717>對話，
+再選擇《黒咒迷宮 3.0》。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#4,"お一人でも、最大8人でも挑めます
+ポーンも一緒に連れて行けますよ","You may go alone or with up to 8
+companions. Your pawns may come with you.","可以獨自挑戰，最多可由8人參加。
+也能帶上隨從。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#5,"旅は全6層
+ランダムに選ばれる5つのダンジョンと
+最強の敵が待つ最後の闘技場です","A journey has 6 floors: 5 dungeons
+chosen at random, and a final arena
+where the strongest foe awaits.","每趟探索共有6層：
+隨機選出的5座迷宮，以及最後等待著
+最強敵人的最終競技場。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#6,"各層の主を倒すと先へ進めます
+倒した後の45秒間で
+地面に落ちた戦利品を拾ってください","On each floor you must defeat its master
+to move on. Once it falls, you have
+45 seconds to gather what lies on the ground.","每一層都必須擊敗該層之主才能繼續前進。
+打倒它之後，你有45秒的時間
+拾取地上的戰利品。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#7,"その後、次の層の前に
+リムストーンの間で休めます
+ただし、扉は封じられています","Then you rest in a Rift Stone chamber
+before the next floor. But beware:
+the doors are sealed.","接著會在進入下一層前的異界石房間休息。
+但切記：那些門都已封印。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#8,"扉から外へ出てしまうと
+その旅はそこで終わりです","Leave a floor through a door,
+and your journey is over.","一旦透過門離開某一層，
+你的這趟探索便會就此結束。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#9,"敵は層を進むごとに強くなり
+あなたの装備に合わせて
+力を変えてきます","The enemies grow stronger with every floor,
+and they measure themselves against
+your equipment.","敵人會隨著層數推進變得更加強大，
+並會依照你的裝備強度
+調整自身實力。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#10,"宝箱や採取場所、魔物そのものが
+装備を落とします
+進行は保存されるので、いつでも再開できます","Chests, gathering spots and the monsters
+themselves hold equipment. Your progress
+is kept, so you can always resume.","寶箱、採集點與魔物本身
+都可能掉落裝備。
+你的進度將會保留，隨時都能接續挑戰。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#11,"最後まで辿り着くと、層ごとの竜の印と
+封印された箱が手に入ります
+黒呪のディードボックス、最果てのディードボックス……","Reach the end and you receive Dragon Marks
+for every floor, along with sealed boxes:
+the Deed Box, the Chest of the Farthest End...","抵達終點時，可取得各層的龍之印
+和封印的寶箱：
+黒咒死亡匣子、最後的死亡盒子……"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#12,"……そして黒呪のリングボックスです
+黒呪の迷宮の交換所で
+鑑定してもらってください","...and the Bitterblack Ring Chest.
+Have them appraised at the Bitterblack
+Maze exchange.","……以及黒咒戒指寶箱。
+帶去黒咒迷宮的交換所進行鑑定吧。"
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#13,"旅が終わったら、次に挑む前に
+案内人に迷宮のリセットを頼んでください
+迷宮はあなたに開かれました　ご武運を！","When your journey is over, ask the guide
+to reset the maze before you set out again.
+The maze is open to you now. Good luck!","當這趟旅程結束後，再度出發前
+別忘了請嚮導重置迷宮。
+迷宮現在已向你敞開。祝你好運！"
+rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_0,新たな装い,A New Look,新的裝扮
+rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_1,"レントンが集めた装備の見た目を
+貸してくれるようだ","Renton offers to lend you the appearance
+of equipment you have collected","倫滕提議借給你使用
+已收集裝備的外觀"
+rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_2,"<NPC 1029>の見た目コレクションで
+見た目装備を1つ身に着ける","Wear a piece in a dress slot via Transmog
+at <NPC 1029>","在<NPC 1029>處透過外觀幻化
+將裝備套用至裝飾裝備欄"
+rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_3,<STG 200>の<NPC 1029>に報告する,Report to <NPC 1029> in <STG 200>,前往<STG 200>向<NPC 1029>報告
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#0,"覚者、旅の中でずいぶん多くの装備を
+集めてきたようだな","Arisen, you've gathered quite a lot of
+equipment on your journey, haven't you?","覺者，你在旅途中
+收集了不少裝備吧？"
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#1,"お前が手にした防具や武器は
+すべて記録されている
+お前のどのキャラクターのものでもな","Every piece of armor and every weapon
+you have ever owned is remembered...
+by any of your characters.","你名下任何角色曾經擁有過的
+每一件防具與武器……
+都已被完整記錄下來。"
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#2,"その見た目を貸してやれる
+オレのメニューから《見た目コレクション》を選べ
+見た目装備の枠にそのまま入る　無料だ","I can lend you their appearance. Choose
+""Transmog"" from my menu and pick a piece.
+It goes straight into your dress slot, free.","我可以把那些裝備的外觀借給你。
+在我的選單選擇《外觀幻化》。
+就能免費套用到裝飾裝備欄。"
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#3,"試しに1つ身に着けてみろ
+それからオレのところに戻ってこい","Give it a try. Wear one piece through
+Transmog, then come back to me.","試試看吧。透過外觀幻化
+穿戴任意一件裝備，然後再回來找我。"
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#4,"似合っているじゃないか！
+だが、それは借り物だ
+外したり替えたりすると消えるぞ","That suits you! But remember, the piece
+is only on loan. Take it off or swap it,
+and it disappears again.","很適合你呢！但請記住，這件外觀
+只是暫時借用的。一旦卸下或更換，
+它就會隨之消失。"
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#5,"売ることも、渡すことも、預けることもできん
+お前自身の装備には一切手を付けない","It can't be sold, traded or stored.
+Your own equipment is never touched.","它無法出售、交易或存入倉庫。
+你原本的裝備絕不會受到任何影響。"
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#6,"表示されるのは今の職業で
+身に着けられるものだけだ
+武器は別のカテゴリで、自分の職業のものだけだ","My collection only shows what fits your
+current vocation. Weapons have their own
+category, for your vocation only.","我的收藏只會顯示符合你目前職業的裝備。
+武器也有專屬分類，
+只會列出當前職業可用的款式。"
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#7,"数が多いと、部位ごとに分けて表示される
+見た目を変えたくなったら
+いつでも来い","If you own many pieces, the menu splits
+them by slot. Come by whenever you
+want a new look.","若你擁有的外觀很多，選單會依部位分類。
+隨時想換新造型時再來找我吧。"
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#8,"オレのメニューから《見た目コレクション》を選んで
+1つ身に着けてみろ","Choose ""Transmog"" from my menu
+and try on a piece.","在我的選單選擇《外觀幻化》，
+試穿一件裝備吧。"
+rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_0,限界の先へ,Beyond the Limit,超越極限
+rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_1,"レントンがレベル95の先にある
+力について話があるようだ","Renton has something to say about
+strength beyond level 95","倫滕有事想告訴你，
+關於95級之後的力量突破"
+rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_2,マスターランク2に到達する,Reach Master Rank 2,達到大師等級2
+rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_3,<STG 200>の<NPC 1029>に報告する,Report to <NPC 1029> in <STG 200>,前往<STG 200>向<NPC 1029>報告
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#0,"職業を極めたな、覚者
+だが、道はそこで終わりじゃない","You've reached the peak of your vocation,
+Arisen. But that isn't the end of the road.","你已經抵達當前職業的巔峰了，覺者。
+但這還不是旅途的終點。"
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#1,"レベル95からは、敵を倒すと
+マスター経験値が手に入る
+それでマスターランクが上がっていく","From level 95 on, defeating enemies grants
+you Master Experience. It raises your
+Master Rank.","從95級起，打倒敵人可獲得
+大師經驗值，
+用來提升大師等級。"
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#2,"マスターランクはすべての職業で共通だ
+最大でランク100まで上がる
+ランクが上がるたびにマスターポイントを得る","Your Master Rank is shared by all of your
+vocations, up to rank 100. Each new rank
+grants you a Master Point.","大師等級為所有職業共通，
+最高可達100級。
+每升一級可獲得1點大師點數。"
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#3,"まずは最初のポイントを手に入れてこい
+マスターランク2になったら
+オレのところに戻ってこい","Go and earn your first point.
+Reach Master Rank 2, then come back to me.","去賺取你的第一點吧。
+升至大師等級2，然後回來找我。"
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#4,"マスターランク2か
+最初のマスターポイントを手に入れたな","Master Rank 2. You've earned
+your first Master Point.","大師等級2了。你已經獲得了
+你的第一點大師點數。"
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#5,"オレのメニューの《マスターパーク》で使える
+ステータス：体力かスタミナ+100
+物攻・物防・魔攻・魔防+1","Choose ""Master Perks"" from my menu to spend
+it. Status perks: HP or Stamina +100, or
+Strength, Defense, Magick, Magick Defense +1.","點數可在我的選單《大師專精》使用。
+能力：體力或耐力+100，
+物理攻擊力、物理防禦力、魔法攻擊力或魔法防禦力+1。"
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#6,"獲得量アップ：経験値、ゴールド、BO、HO
+プレイポイントの獲得量がそれぞれ+1％だ","Rate perks raise the Experience, Gold,
+Blood Orbs, High Orbs or Play Points
+you earn by 1 percent each.","倍率專精則可將獲得的經驗值、金幣、
+血珠、High Orb (HO)或Play Points (PP)
+每點提升1%。"
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#7,"パークはすべての職業で有効だ
+やり直したいときは
+5000プレイポイントで全部リセットできる","Your perks work on every vocation.
+If you want to start over, a full reset
+costs 5000 Play Points.","你的專精效果適用於所有職業。
+若想重新配置，完整重置一次
+需要消耗5000Play Points (PP)。"
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#8,"マスターランク2になったら
+オレのところに戻ってこい","Reach Master Rank 2
+and come back to me.","升至大師等級2後
+再回來找我吧。"
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1200,"<COL ffdc78>《黒呪の迷宮 3.0》</COL>は
+黒呪の迷宮の新しい挑戦方法です
+黒呪の迷宮の案内人に話しかけ
+《黒呪の迷宮 3.0》を選んでください
+ポーンを含め<COL ffdc78>最大8人</COL>で挑戦できます","<COL ffdc78>Bitterblack Maze 3.0</COL> is a new way to
+challenge the Bitterblack Maze.
+Speak to the guides Lyka or Lucien in the
+Bitterblack Maze and choose
+""Bitterblack Maze 3.0"".
+Up to <COL ffdc78>8 players</COL> can enter together,
+pawns included.","<COL ffdc78>《黒咒迷宮 3.0》</COL>是黒咒迷宮的新挑戰方式。
+請與黒咒迷宮的嚮導對話，
+選擇《黒咒迷宮 3.0》。
+最多可由<COL ffdc78>8人</COL>挑戰，
+隨從也計入人數。"
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1201,"1回の旅は<COL ffdc78>全6層</COL>です
+ランダムに選ばれる5つのダンジョンと
+最後の闘技場で構成されています
+各層の主を倒すと先へ進めます
+倒した後<COL ffdc78>45秒間</COL>、地面の戦利品を拾えます
+その後リムストーンの間で休めます","A journey consists of <COL ffdc78>6 floors</COL>:
+5 dungeons chosen at random and a final arena.
+Defeat the master of each floor to move on.
+After it falls, you have <COL ffdc78>45 seconds</COL> to
+collect the loot on the ground, then you rest
+in a Rift Stone chamber.","一趟探索包含 <COL ffdc78>6層</COL>：
+5座隨機挑選的迷宮與1座最終競技場。
+擊敗每層之主即可前往下一層。
+打倒後有 <COL ffdc78>45秒</COL> 可拾取地上的戰利品，
+隨後在異界石房間中休息整備。"
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1202,"<COL ffdc78>扉は封じられています</COL>
+扉から外へ出ると旅は終了します
+敵は層を進むごとに強くなり
+あなたの装備に合わせて変化します
+進行は保存されます
+案内人に話しかけると再開できます","<COL ffdc78>The doors are sealed.</COL>
+Leaving a floor through a door ends
+your journey.
+Enemies grow stronger with each floor and
+adapt to your equipment.
+Your progress is saved. Speak to the guide
+to resume a journey.","<COL ffdc78>門皆已封印。</COL>
+若透過門離開某一層，
+這趟探索便會提前結束。
+敵人會隨層數越戰越強，並配合你的裝備調整。
+進度會自動保留，可向嚮導對話接續探索。"
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1203,"最後まで辿り着くと、層ごとの<COL ffdc78>竜の印</COL>と
+<COL 78f5ff>黒呪のディードボックス</COL>
+<COL 78f5ff>最果てのディードボックス</COL>
+<COL 78f5ff>黒呪のリングボックス</COL>を入手できます
+交換所で鑑定してもらいましょう
+次の旅の前に、案内人で
+迷宮をリセットしてください","When you reach the end, you receive
+<COL ffdc78>Dragon Marks</COL> for every floor and the boxes
+<COL 78f5ff>Bitterblack Deed Box</COL>,
+<COL 78f5ff>Bitterblack Chest of the Farthest End</COL> and
+<COL 78f5ff>Bitterblack Ring Chest</COL>.
+Have them appraised at the exchange.
+Reset the maze at the guide before
+your next journey.","抵達終點時，可獲得各層的<COL ffdc78>龍之印</COL>，
+<COL 78f5ff>黒咒死亡匣子</COL>、
+<COL 78f5ff>最後的死亡盒子</COL>、
+<COL 78f5ff>黒咒戒指寶箱</COL>。
+可前往交換所鑑定寶箱。
+下次出發前，請嚮導
+重置迷宮。"
+rom\tguide\tutorial_guide_448.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step448.gmd|TUTORIAL_STEP_1210,"<COL ffdc78>《レリックウェポン》</COL>は
+虚無の力で鍛えられた武器です
+黒騎士がレスタニアを征服した
+別の時間軸から来たものです
+職業ごとに専用のレリックウェポンがあります","<COL ffdc78>Relic Weapons</COL> are weapons forged with
+the power of the Void.
+They come from another timeline,
+where the Black Knight conquered Lestania.
+Each vocation has its own Relic Weapon.","<COL ffdc78>《遺物武器》</COL>是以虛空之力鍛造的武器。
+它們來自另一條時間線，
+在那裡，黒騎士征服了雷斯塔尼亞。
+每個職業都有專用的遺物武器。"
+rom\tguide\tutorial_guide_448.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step448.gmd|TUTORIAL_STEP_1211,"レリックウェポンは<COL ffdc78>使い手と共に成長</COL>します
+レリックウェポンごとに
+個別のレベルとステータスを持ち
+自分好みに育てることができます","A Relic Weapon <COL ffdc78>grows together with
+its wielder</COL>.
+Every Relic Weapon keeps its own level
+and its own stats, so each one can be
+shaped the way you want.","遺物武器會 <COL ffdc78>隨著持有者一同成長</COL>。
+每一把遺物武器都保有各自獨立的等級
+與屬性數值，因此每把都能照你的想法
+自由培養。"
+rom\tguide\tutorial_guide_449.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step449.gmd|TUTORIAL_STEP_1220,"<COL ffdc78>《見た目コレクション》</COL>では集めた装備の
+見た目を身に着けることができます
+あなたのキャラクターが手にした
+すべての防具と武器がコレクションに入ります
+レントンのメニューで<COL ffdc78>《見た目コレクション》</COL>を
+選んでください","<COL ffdc78>Transmog</COL> lets you wear the appearance
+of equipment you have collected.
+Every piece of armor and every weapon any
+of your characters has ever owned is
+added to your collection.
+Choose <COL ffdc78>""Transmog""</COL> from Renton's menu.","<COL ffdc78>《外觀幻化》</COL>可讓你穿戴已收集的
+裝備外觀。
+你所有角色曾取得的
+防具和武器都會收錄。
+在倫滕的選單中
+選擇<COL ffdc78>《外觀幻化》</COL>即可。"
+rom\tguide\tutorial_guide_449.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step449.gmd|TUTORIAL_STEP_1221,"選ぶのは<COL ffdc78>無料</COL>です　選んだ装備は
+<COL ffdc78>借り物</COL>として見た目装備の枠に入ります
+外したり替えたりすると消えます
+売却・譲渡・預けることはできません
+あなた自身の装備には影響しません","Picking a piece is <COL ffdc78>free</COL>. It goes straight
+into your dress slot as a <COL ffdc78>loan</COL>.
+If you take it off or swap it,
+the loaned piece disappears.
+It cannot be sold, traded or stored.
+Your own equipment is never touched.","挑選外觀完全 <COL ffdc78>免費</COL>，會直接作為
+<COL ffdc78>借用外觀</COL> 套用至你的裝飾裝備欄。
+一旦卸下或替換，借用的外觀就會消失。
+無法出售、交易或存放倉庫。
+你原本的裝備絕不會被更動。"
+rom\tguide\tutorial_guide_449.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step449.gmd|TUTORIAL_STEP_1222,"表示されるのは今の<COL ffdc78>職業</COL>と<COL ffdc78>性別</COL>で
+身に着けられるものだけです
+<COL ffdc78>武器</COL>は別のカテゴリで
+今の職業で使える武器だけが表示されます
+数が多いときは部位ごと・ページごとに
+分かれて表示されます","The collection only shows what fits your
+current <COL ffdc78>vocation</COL> and <COL ffdc78>gender</COL>.
+<COL ffdc78>Weapons</COL> have their own category and
+only show weapons your vocation can wield.
+With many pieces, the menu is split
+by slot and into pages.","收藏庫僅會顯示符合你目前
+<COL ffdc78>職業</COL> 與 <COL ffdc78>性別</COL> 的裝備。
+<COL ffdc78>武器</COL> 擁有獨立分類，僅顯示當前職業可用的武器。
+當收集件數眾多時，選單會依部位與頁數分頁顯示。"
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1230,"<COL ffdc78>レベル95</COL>からは敵を倒すと
+<COL ffdc78>マスター経験値</COL>が手に入り
+<COL ffdc78>マスターランク</COL>（MR）が上がります
+マスターランクは<COL ffdc78>すべての職業で共通</COL>で
+<COL ffdc78>MR100</COL>まで上がります","From <COL ffdc78>level 95</COL> on, defeating enemies grants
+<COL ffdc78>Master Experience</COL>, which raises your
+<COL ffdc78>Master Rank</COL> (MR).
+Your Master Rank is <COL ffdc78>shared by all
+vocations</COL> and goes up to <COL ffdc78>MR 100</COL>.","從 <COL ffdc78>95級</COL> 起，擊敗敵人將可獲得
+<COL ffdc78>大師經驗值</COL>，藉此提升你的
+<COL ffdc78>大師等級</COL>（MR）。
+你的大師等級為 <COL ffdc78>全職業共通</COL>，最高可達 <COL ffdc78>MR 100</COL>。"
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1231,"ランクが上がるたびに<COL ffdc78>マスターポイント</COL>を
+1つ得ます　レントンのメニューの
+<COL ffdc78>《マスターパーク》</COL>で使えます
+ステータス：体力かスタミナ+100
+物攻・物防・魔攻・魔防+1（1ポイントごと）","Each new rank grants a <COL ffdc78>Master Point</COL>.
+Spend points under <COL ffdc78>""Master Perks""</COL>
+in Renton's menu.
+Status perks: HP or Stamina +100,
+Strength, Defense, Magick or
+Magick Defense +1 per point.","每升一級可獲得1點<COL ffdc78>大師點數</COL>。
+可在倫滕選單中的
+<COL ffdc78>《大師專精》</COL>使用。
+能力：體力或耐力+100，
+物理攻擊力、物理防禦力、魔法攻擊力或魔法防禦力+1（每點）。"
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1232,"獲得量アップ：経験値、ゴールド、BO、HO
+プレイポイント+1％（1ポイントごと）
+パークはすべての職業で有効です
+すべてのポイントのリセットには
+現在の職業の<COL ffdc78>5000プレイポイント</COL>が必要です","Rate perks: Experience, Gold, Blood Orbs,
+High Orbs or Play Points +1 percent per point.
+Perks work on every vocation.
+A full reset of all points costs
+<COL ffdc78>5000 Play Points</COL> of the active vocation.","獲得量提升：經驗值、金幣、血珠、
+High Orb (HO)或Play Points (PP)+1％（每點）。
+專精對所有職業生效。
+重置所有點數需要消耗當前職業的
+<COL ffdc78>5000 Play Points (PP)</COL>。"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_reset,リセット,Reset,重置
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_title,Job Emblem,Vocation Emblem,職業徽章
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_sub_title,ジョブエンブレムメニュー,Vocation Emblem,職業徽章選單
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_header_base,ベース,Base,基礎
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_header_status,ステータス,Status,狀態
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_not_have_emblem,"対象アイテムを装備していない
+またはアイテムバッグ、保管ボックスにないため
+設定できません","Can't set because the target item is not equipped
+or it is not in the item bag or storage box.","未裝備指定道具，或道具不在
+道具包、保管箱中，
+無法設定。"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_point_name,EMBLEM POINTS,EMBLEM POINTS,徽章點數
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_update_param,割り振る,Assign,分配
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_level_max,これ以上レベルアップできません,Can't level up any more than this,已達等級上限，無法繼續升級
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_pp_shortage,所持<UNIT PP>が不足しています,You do not have enough <UNIT PP>.,持有的 <UNIT PP> 不足。
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_confirm_level_up,"レベルアップします。よろしいですか？
+　消費プレイポイント：<VAL PP>
+　獲得エンブレムポイント：<VAL EP>","Are you ready to level up?
+Consumed Play Points: <VAL PP>
+Acquired Emblem Points: <VAL EP>","確定要升級嗎？
+消耗Play Points (PP)：<VAL PP>
+獲得徽章點數：<VAL EP>"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_open_lv,エンブレム<UNIT LV><VAL>で拡張可能,Expansion at Emblem <UNIT LV><VAL>,可於徽章 <UNIT LV><VAL> 進行擴展
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_empty,空き,Empty,空
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_confirm_update_param,現在のポイント割り振りを適用しますか？,Apply the current point allocation?,是否套用目前的點數分配？
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_notice_update_param,ポイント割り振りを適用しました,Point allocation applied.,已套用點數分配。
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_choice_reset_title,リセット方法を選択してください,Please select a reset method.,請選擇重置方式。
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_reset_pp,<UNIT PP>を消費してリセット,Reset by consuming <UNIT PP>,消耗 <UNIT PP> 重置
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_reset_gs,黄金石を消費してリセット,Reset by consuming Golden Gemstone,消耗黃金石重置
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_confirm_reset_pp,"<COL ffdc78><VAL PP></COL>を消費して
+割り振ったポイントをリセットしますか？","Do you want to reset the allocated points by
+consuming <COL ffdc78><VAL PP></COL>?","確定要消耗 <COL ffdc78><VAL PP></COL>
+重置已分配的點數嗎？"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_reset_pp_shortage,"<UNIT PP>が不足しています
+（所持数：<VAL>）","You do not have enough <UNIT PP>.
+(Current amount: <VAL>)","<UNIT PP> 不足。
+（目前持有數：<VAL>）"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_confirm_reset_gs,"<COL ffdc78>黄金石<VAL GS></COL>を消費して
+割り振ったポイントをリセットしますか？","Do you want to reset the allocated points by
+consuming<COL ffdc78><VAL GS> Golden
+Gemstone?</COL>","確定要消耗<COL ffdc78>黃金石<VAL GS></COL>，
+重置已分配的點數嗎？"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_reset_gs_shortage,"黄金石が不足しています
+（所持数：<VAL>）","You are running out of golden stones
+(number in possession：<VAL>)","黃金石不足
+（目前持有數：<VAL>）"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_open_online_shop,オンラインショップを開く,Open online shop,開啟網上商店
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_notice_reset,割り振ったポイントをリセットしました,Allocated points reset,已重置分配的點數
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_not_release,まだ解放されていません,Not unlocked yet.,尚未解鎖。
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_guide_add,足す,Add,增加
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_guide_sub,減らす,Reduce,減少
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_item_sel_title,ジュエリーを選択してください,Please choose a jewelry,請選擇珠寶
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_select_kind,継承方法を選択してください,Please select your augmentation method,請選擇繼承方式
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_select_kind_normal,通常継承,Normal augmentation,正常繼承
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_select_kind_gs,黄金石継承,Golden Gemstone augmentation,黃金石的繼承
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_confirm_normal,"ジュエリーを破壊して選択したスロットに
+クレストを通常継承しますか？
+ジュエリー：<VAL>
+継承成功率：<VAL>％
+継承失敗時：<COL AA1414>失敗するとジュエリーを失います</COL>
+以下のいずれかのクレストが継承されます","Do you want to augment a Crest to the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL aa1414>You will lose the
+jewelry</COL>
+One of the following Crests will be inherited:","要銷毀珠寶，透過正常繼承
+將紋章繼承至所選欄位嗎？
+珠寶：<VAL>
+繼承成功率：<VAL>％
+繼承失敗時：<COL AA1414>將失去該珠寶</COL>
+將繼承下列紋章之一。"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_confirm_gs,"ジュエリーを破壊して選択したスロットに
+クレストを<COL ffdc78>黄金石継承</COL>しますか？
+ジュエリー：<VAL>
+継承成功率：<VAL>％
+継承失敗時：<COL ffdc78>失敗してもジュエリーは失われません</COL>
+<COL ffdc78><UNTN GS> <VAL GS></COL>を消費します（所持数：<HAVE GS>）
+以下のいずれかのクレストが継承されます","Do you want to Augment a Crest onto the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL ffdc78>The jewelry will
+not be lost</COL>
+<COL ffdc78>You will consume <VAL GS> <UNTN GS>
+</COL> (Current amount: <HAVE GS>)
+One of the following Crests will be inherited:","要銷毀珠寶，透過<COL ffdc78>黃金石的繼承</COL>
+將紋章繼承至所選欄位嗎？
+珠寶：<VAL>
+繼承成功率：<VAL>％
+繼承失敗時：<COL ffdc78>珠寶不會消失</COL>
+將消耗<COL ffdc78><UNTN GS> <VAL GS></COL>（持有數：<HAVE GS>）
+將繼承下列紋章之一。"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_success_notice,継承に成功しました,Augmentation succeeded,繼承成功
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_failed_notice,継承に失敗しました,Augmentation failed,繼承失敗
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_confirm_retry,"継承に失敗しました
+ジュエリーは失われませんでした
+もう一度、同じジュエリーで継承を試みますか？","The Augmentation failed.
+The jewelry was not lost.
+Would you like to attempt the Augmentation again
+with the same jewelry?","繼承失敗了，但珠寶並未消失。
+是否要使用同一件珠寶
+再次嘗試繼承？"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_break_confirm,"選択したスロットのクレストを破壊します
+よろしいですか？","Are you sure you want to destroy
+the crest in this slot?","確定要破壞此欄位中的
+紋章嗎？"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_break_notice,クレストを破壊しました,The crest has been broken.,該紋章已被破壞。
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_reset,リセット,Reset,重置
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_title,Relic Weapon,Relic Weapon,遺物武器
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_sub_title,レリックウェポンメニュー,Relic Weapon,遺物武器
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_header_base,ベース,Base,基礎
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_header_status,ステータス,Status,狀態
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_not_have_emblem,"レリックウェポンを装備していない
+またはアイテムバッグ、保管ボックスにないため
+設定できません","Can't set because the relic weapon is not equipped
+or it is not in the item bag or storage box.","未裝備遺物武器，或武器不在
+道具包、保管箱中，
+無法設定。"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_point_name,RELIC POINTS,RELIC POINTS,遺物點數
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_update_param,割り振る,Assign,分配
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_level_max,これ以上レベルアップできません,Can't level up any more than this,無法再提升等級
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_pp_shortage,所持{U}または素材が不足しています,You do not have enough {U} or materials.,{U}或素材不足。
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_confirm_level_up,"レリックウェポンを強化します。よろしいですか？
+　消費：<VAL> {U}
+　獲得レリックポイント：<VAL EP>","Upgrade this relic weapon?
+Cost: <VAL> {U}
+Relic Points gained: <VAL EP>","要強化此遺物武器嗎？
+費用：<VAL> {U}
+獲得的遺物點數：<VAL EP>"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_open_lv,レリック<UNIT LV><VAL>で拡張可能,Expansion at Relic <UNIT LV><VAL>,遺物 <UNIT LV><VAL> 時擴充
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_empty,空き,Empty,空
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_confirm_update_param,現在のポイント割り振りを適用しますか？,Apply the current point allocation?,要套用目前的點數分配嗎？
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_notice_update_param,ポイント割り振りを適用しました,Point allocation applied.,已套用點數分配。
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_choice_reset_title,リセット方法を選択してください,Please select a reset method.,請選擇重置方式。
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_reset_pp,<UNIT PP>を消費してリセット,Reset by consuming <UNIT PP>,消耗 <UNIT PP> 重置
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_reset_gs,黄金石を消費してリセット,Reset by consuming Golden Gemstone,消耗黃金石重置
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_confirm_reset_pp,"<COL ffdc78><VAL PP></COL>を消費して
+割り振ったポイントをリセットしますか？","Do you want to reset the allocated points by
+consuming <COL ffdc78><VAL PP></COL>?","要消耗 <COL ffdc78><VAL PP></COL>
+來重置已分配的點數嗎？"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_reset_pp_shortage,"<UNIT PP>が不足しています
+（所持数：<VAL>）","You do not have enough <UNIT PP>.
+(Current amount: <VAL>)","<UNIT PP>不足。
+（目前持有：<VAL>）"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_confirm_reset_gs,"<COL ffdc78>黄金石<VAL GS></COL>を消費して
+割り振ったポイントをリセットしますか？","Do you want to reset the allocated points by
+consuming<COL ffdc78><VAL GS> Golden
+Gemstone?</COL>","確定要消耗<COL ffdc78>黃金石<VAL GS></COL>，
+重置已分配的點數嗎？"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_reset_gs_shortage,"黄金石が不足しています
+（所持数：<VAL>）","You are running out of golden stones
+(number in possession：<VAL>)","黃金石不足
+（持有數量：<VAL>）"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_open_online_shop,オンラインショップを開く,Open online shop,開啟網上商店
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_notice_reset,割り振ったポイントをリセットしました,Allocated points reset,已重置分配點數
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_not_release,まだ解放されていません,Not unlocked yet.,尚未解鎖。
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_guide_add,足す,Add,增加
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_guide_sub,減らす,Reduce,減少
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_item_sel_title,ジュエリーを選択してください,Please choose a jewelry,請選擇珠寶
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_select_kind,継承方法を選択してください,Please select your augmentation method,請選擇繼承方式
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_select_kind_normal,通常継承,Normal augmentation,正常繼承
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_select_kind_gs,黄金石継承,Golden Gemstone augmentation,黃金石的繼承
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_confirm_normal,"ジュエリーを破壊して選択したスロットに
+クレストを通常継承しますか？
+ジュエリー：<VAL>
+継承成功率：<VAL>％
+継承失敗時：<COL AA1414>失敗するとジュエリーを失います</COL>
+以下のいずれかのクレストが継承されます","Do you want to augment a Crest to the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL aa1414>You will lose the
+jewelry</COL>
+One of the following Crests will be inherited:","要銷毀珠寶，透過正常繼承
+將紋章繼承至所選欄位嗎？
+珠寶：<VAL>
+繼承成功率：<VAL>％
+繼承失敗時：<COL AA1414>將失去該珠寶</COL>
+將繼承下列紋章之一。"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_confirm_gs,"ジュエリーを破壊して選択したスロットに
+クレストを<COL ffdc78>黄金石継承</COL>しますか？
+ジュエリー：<VAL>
+継承成功率：<VAL>％
+継承失敗時：<COL ffdc78>失敗してもジュエリーは失われません</COL>
+<COL ffdc78><UNTN GS> <VAL GS></COL>を消費します（所持数：<HAVE GS>）
+以下のいずれかのクレストが継承されます","Do you want to Augment a Crest onto the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL ffdc78>The jewelry will
+not be lost</COL>
+<COL ffdc78>You will consume <VAL GS> <UNTN GS>
+</COL> (Current amount: <HAVE GS>)
+One of the following Crests will be inherited:","要銷毀珠寶，透過<COL ffdc78>黃金石的繼承</COL>
+將紋章繼承至所選欄位嗎？
+珠寶：<VAL>
+繼承成功率：<VAL>％
+繼承失敗時：<COL ffdc78>珠寶不會消失</COL>
+將消耗<COL ffdc78><UNTN GS> <VAL GS></COL>（持有數：<HAVE GS>）
+將繼承下列紋章之一。"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_success_notice,継承に成功しました,Augmentation succeeded,繼承成功
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_failed_notice,継承に失敗しました,Augmentation failed,繼承失敗
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_confirm_retry,"継承に失敗しました
+ジュエリーは失われませんでした
+もう一度、同じジュエリーで継承を試みますか？","The Augmentation failed.
+The jewelry was not lost.
+Would you like to attempt the Augmentation again
+with the same jewelry?","繼承失敗了。
+珠寶並未消失。
+要用同一件珠寶再次嘗試繼承嗎？"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_break_confirm,"選択したスロットのクレストを破壊します
+よろしいですか？","Are you sure you want to destroy
+the crest in this slot?","確定要破壞此欄位中的
+紋章嗎？"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_break_notice,クレストを破壊しました,The crest has been broken.,紋章已被破壞。
+rom\ui\gui_cmn.arc|ui\00_message\enemy\enemy_name.gmd|ENEMY_NAME_429,ハイドラ,Hydra,九頭蛇
+rom\ui\gui_cmn.arc|ui\00_message\common\spot_name.gmd|SPOT_NAME_1322,ヴォイドレスタニア,Void Lestania,虛空雷斯塔尼亞
+rom\ui\gui_cmn.arc|ui\00_message\common\stage_list.gmd|#561,ヴォイドレスタニア,Void Lestania,虛空雷斯塔尼亞
+rom\ui\gui_cmn.arc|ui\00_message\ui\common_message.gmd|common_unit_mxp,MXP,MXP,大師經驗值
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3252, アークハイドラ , Archydra ,大九頭蛇
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3253, 戦備アークハイドラ（重装） , War-Ready Archydra (Heavy Armor) ,戰備大九頭蛇（重裝）
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21505,Relict Weapon,Relict Weapon,遺物武器
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21506,レートアップチケット【XP】,XP Rate Ticket,倍率提升票券【經驗值】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21507,レートアップチケット【ドロップ】,Item Drop Rate Ticket,倍率提升票券【道具掉落】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21508,レートアップチケット【ゴールド】,Gold Rate Ticket,倍率提升票券【金幣】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21509,レートアップチケット【BO】,BO Rate Ticket,倍率提升票券【血珠】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21510,レートアップチケット【HO】,HO Rate Ticket,倍率提升票券【HO】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21511,レートアップチケット【JP】,JP Rate Ticket,倍率提升票券【JP】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21512,レートアップチケット【AP】,AP Rate Ticket,倍率提升票券【區域點數】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21513,レートアップチケット【PP】,PP Rate Ticket,倍率提升票券【PP】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21514,レートアップチケット【リム】,Rift Rate Ticket,倍率提升票券【R】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21515,ヴォイドソード,Voidborn Sword,虛空之劍
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21516,ヴォイドダガー,Voidborn Daggers,虛空雙匕首
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21517,ヴォイドボウ,Voidborn Bow,虛空之弓
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21518,ヴォイドスタッフ,Voidborn Staff,虛空法杖
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21519,ヴォイドウォール,Voidborn Wall,虛空大盾
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21520,ヴォイドワンズ,Voidborn Wand,虛空魔杖
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21521,ヴォイドセイバー,Voidborn Saber,虛空軍刀
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21522,ヴォイドスペル,Voidborn Spell,虛空魔導書
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21523,ヴォイドアームズ,Voidborn Arm,虛空臂甲
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21524,ヴォイドランス,Voidborn Lance,虛空長槍
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21525,ヴォイドシミター,Voidborn Scimitar,虛空彎刀
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21526,ヴォイドシールド,Voidborn Shield,虛空之盾
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21527,ヴォイドトーチ,Voidborn Torch,虛空提燈
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21528,ヴォイドクリスタル,Void Crystal,虛空結晶
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21529,ヴォイドスーパークリスタル,Void Super Crystal,高濃度虛空結晶
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21600,聖夜のスノーフレークシミター【氷雪】,Holy Night's Snowflake Scimitar (Frost),聖夜雪花彎刀【冰霜】
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21601,聖夜のスノーフレークシミター【常緑】,Holy Night's Snowflake Scimitar (Evergreen),聖夜雪花彎刀【常青】
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21600,"聖夜の新雪のように輝く結晶のシミター
+その刃に力は宿らず
+ただ祝祭の喜びを宿す","A crystal scimitar that glitters like
+fresh snow on the holy night. Its edge
+carries no power, only festive cheer.","在聖夜如新雪般閃耀的
+水晶彎刀。刀刃不具力量，
+只洋溢著節慶喜悅。"
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21601,"聖夜の新雪のように輝く結晶のシミター
+その刃に力は宿らず
+ただ祝祭の喜びを宿す","A crystal scimitar that glitters like
+fresh snow on the holy night. Its edge
+carries no power, only festive cheer.","在聖夜如新雪般閃耀的
+水晶彎刀。刀刃不具力量，
+只洋溢著節慶喜悅。"

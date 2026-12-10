@@ -7,7 +7,7 @@
     "key": "",
     "read_index": 0,
     "source_text": "Snowmen emerge from the snowdrifts...",
-    "jp_text": "",
+    "jp_text": "雪の吹きだまりから雪だるまが現れる――",
     "existing_zh": "",
     "zh_text": "雪堆中冒出了雪人……",
     "id": "E-0001"
@@ -20,9 +20,9 @@
     "key": "",
     "read_index": 1,
     "source_text": "The cold gathers and the Giant Snowman grows!",
-    "jp_text": "",
+    "jp_text": "冷気が集い 巨大な雪だるまが力を増す――！",
     "existing_zh": "",
-    "zh_text": "寒氣匯聚，巨大雪人正在變大！",
+    "zh_text": "寒氣匯聚，巨大雪人的力量增強了！",
     "id": "E-0002"
   },
   {
@@ -33,7 +33,7 @@
     "key": "",
     "read_index": 2,
     "source_text": "More snowmen emerge from the snowdrifts...",
-    "jp_text": "",
+    "jp_text": "雪の吹きだまりから新たな雪だるまが現れる――",
     "existing_zh": "",
     "zh_text": "更多的雪人從雪堆中現身了……",
     "id": "E-0003"
@@ -46,7 +46,7 @@
     "key": "",
     "read_index": 3,
     "source_text": "Powerful snowmen are emerging!",
-    "jp_text": "",
+    "jp_text": "強力な雪だるまが現れる――！",
     "existing_zh": "",
     "zh_text": "強大的雪人出現了！",
     "id": "E-0004"
@@ -72,9 +72,9 @@
     "key": "q50901001_00_49",
     "read_index": 1,
     "source_text": "Mischievous snowmen have overrun the\nstagnant land and a giant one leads them.\nMelt their ranks and claim the\nSparkling Snow they carry.",
-    "jp_text": "",
+    "jp_text": "いたずら好きの雪だるまたちが\n淀みの地にあふれ、巨大な雪だるまが率いている\n群れを打ち払い、輝く雪の結晶を手に入れよ",
     "existing_zh": "",
-    "zh_text": "調皮的雪人佔據了這片停滯之地，\n由一隻巨大雪人率領著它們。\n擊潰它們的陣列，\n奪回它們攜帶的閃耀雪花吧。",
+    "zh_text": "調皮的雪人遍布淤泥之地，\n由巨大雪人率領。\n打倒雪人群，取得閃耀的雪之結晶吧！",
     "id": "E-0006"
   },
   {
@@ -85,7 +85,7 @@
     "key": "q50901001_00_2071",
     "read_index": 2,
     "source_text": "Defeat the Giant Snowman\nwithin the time limit",
-    "jp_text": "",
+    "jp_text": "制限時間内に巨大な雪だるまを討伐する",
     "existing_zh": "",
     "zh_text": "在限制時間內討伐巨大雪人",
     "id": "E-0007"
@@ -98,7 +98,7 @@
     "key": "q50901001_00_2115",
     "read_index": 3,
     "source_text": "Eliminate the interfering snowmen",
-    "jp_text": "",
+    "jp_text": "現れた雪だるまの妨害を排除する",
     "existing_zh": "",
     "zh_text": "清除阻礙的雪人",
     "id": "E-0008"
@@ -111,9 +111,9 @@
     "key": "q50901001_00_2133",
     "read_index": 4,
     "source_text": "Defeat the snowman horde",
-    "jp_text": "",
+    "jp_text": "雪だるまの群れを討伐する",
     "existing_zh": "",
-    "zh_text": "討伐雪人大軍",
+    "zh_text": "討伐雪人群",
     "id": "E-0009"
   },
   {
@@ -124,7 +124,7 @@
     "key": "",
     "read_index": 0,
     "source_text": "Snowmen emerge from the snowdrifts...",
-    "jp_text": "",
+    "jp_text": "雪の吹きだまりから雪だるまが現れる――",
     "existing_zh": "",
     "zh_text": "雪堆中冒出了雪人……",
     "id": "E-0010"
@@ -137,9 +137,9 @@
     "key": "",
     "read_index": 1,
     "source_text": "The cold gathers and the Giant Snowman grows!",
-    "jp_text": "",
+    "jp_text": "冷気が集い 巨大な雪だるまが力を増す――！",
     "existing_zh": "",
-    "zh_text": "寒氣匯聚，巨大雪人正在變大！",
+    "zh_text": "寒氣匯聚，巨大雪人的力量增強了！",
     "id": "E-0011"
   },
   {
@@ -150,7 +150,7 @@
     "key": "",
     "read_index": 2,
     "source_text": "More snowmen emerge from the snowdrifts...",
-    "jp_text": "",
+    "jp_text": "雪の吹きだまりから新たな雪だるまが現れる――",
     "existing_zh": "",
     "zh_text": "更多的雪人從雪堆中現身了……",
     "id": "E-0012"
@@ -163,7 +163,7 @@
     "key": "",
     "read_index": 3,
     "source_text": "Powerful snowmen are emerging!",
-    "jp_text": "",
+    "jp_text": "強力な雪だるまが現れる――！",
     "existing_zh": "",
     "zh_text": "強大的雪人出現了！",
     "id": "E-0013"
@@ -189,9 +189,9 @@
     "key": "q50901002_00_49",
     "read_index": 1,
     "source_text": "The snowmen have grown stronger in the\nholy night cold. Only seasoned Arisen\ncan topple the giant snowman and\nclaim the Sparkling Snow.",
-    "jp_text": "",
+    "jp_text": "聖夜の寒さで雪だるまたちが力を増した\n歴戦の覚者だけが巨大な雪だるまを倒し\n輝く雪の結晶を手にできる",
     "existing_zh": "",
-    "zh_text": "在聖夜的嚴寒中，雪人們變得更加強大。\n唯有身經百戰的覺者\n才能擊倒巨大雪人，\n奪回閃耀雪花。",
+    "zh_text": "聖夜的寒氣使雪人變強了。\n只有身經百戰的覺者能打倒巨大雪人，\n取得閃耀的雪之結晶。",
     "id": "E-0015"
   },
   {
@@ -202,7 +202,7 @@
     "key": "q50901002_00_2071",
     "read_index": 2,
     "source_text": "Defeat the Giant Snowman\nwithin the time limit",
-    "jp_text": "",
+    "jp_text": "制限時間内に巨大な雪だるまを討伐する",
     "existing_zh": "",
     "zh_text": "在限制時間內討伐巨大雪人",
     "id": "E-0016"
@@ -215,7 +215,7 @@
     "key": "q50901002_00_2115",
     "read_index": 3,
     "source_text": "Eliminate the interfering snowmen",
-    "jp_text": "",
+    "jp_text": "現れた雪だるまの妨害を排除する",
     "existing_zh": "",
     "zh_text": "清除阻礙的雪人",
     "id": "E-0017"
@@ -228,9 +228,9 @@
     "key": "q50901002_00_2133",
     "read_index": 4,
     "source_text": "Defeat the snowman horde",
-    "jp_text": "",
+    "jp_text": "雪だるまの群れを討伐する",
     "existing_zh": "",
-    "zh_text": "討伐雪人大軍",
+    "zh_text": "討伐雪人群",
     "id": "E-0018"
   },
   {
@@ -241,7 +241,7 @@
     "key": "",
     "read_index": 0,
     "source_text": "A path that was closed is now open.",
-    "jp_text": "",
+    "jp_text": "閉ざされていた道が開けた",
     "existing_zh": "",
     "zh_text": "原本封閉的道路已經開啟。",
     "id": "E-0019"
@@ -254,9 +254,9 @@
     "key": "",
     "read_index": 1,
     "source_text": "The Transport is nearby, \r\nDefeat the escort team to lure it out.",
-    "jp_text": "",
+    "jp_text": "《輸送番》の気配がする― 護衛隊を討伐して誘い出せ",
     "existing_zh": "",
-    "zh_text": "運輸隊就在附近，\r\n擊敗護衛隊將其引誘出來。",
+    "zh_text": "察覺到《運輸守衛》的氣息――討伐護衛隊以引它現身。",
     "id": "E-0020"
   },
   {
@@ -267,9 +267,9 @@
     "key": "",
     "read_index": 2,
     "source_text": "Transport Guard found! Defeat it to get items!",
-    "jp_text": "",
+    "jp_text": "《輸送番》が出現！討伐でアイテムドロップ",
     "existing_zh": "",
-    "zh_text": "發現運輸護衛！擊敗它即可獲得道具！",
+    "zh_text": "《運輸守衛》出現了！討伐後會掉落道具！",
     "id": "E-0021"
   },
   {
@@ -280,9 +280,9 @@
     "key": "",
     "read_index": 3,
     "source_text": "Secret Bonus! \r\n3 minutes have been added to the remaining time",
-    "jp_text": "",
+    "jp_text": "シークレットボーナス！　残り時間《3分》追加！",
     "existing_zh": "",
-    "zh_text": "隱藏獎勵！\r\n剩餘時間延長3分鐘",
+    "zh_text": "隱藏獎勵！剩餘時間延長《3分鐘》！",
     "id": "E-0022"
   },
   {
@@ -293,7 +293,7 @@
     "key": "",
     "read_index": 4,
     "source_text": "Objective Complete! Claim your items!",
-    "jp_text": "",
+    "jp_text": "目標達成！　アイテムを回収しよう",
     "existing_zh": "",
     "zh_text": "目標達成！領取你的戰利品吧！",
     "id": "E-0023"
@@ -319,9 +319,9 @@
     "key": "q50902001_00_40",
     "read_index": 1,
     "source_text": "A collaboration with Re:Zero!\nThe catacombs stir once more.\nFight through the dead and claim\nthe collaboration rewards.",
-    "jp_text": "",
+    "jp_text": "Re:ゼロから始める異世界生活とのコラボ！\n地下墓場が再びうごめき出した\n亡者を退け、コラボ報酬を手に入れよ",
     "existing_zh": "",
-    "zh_text": "與《Re:從零開始的異世界生活》的特別連動！\n地下墓穴再次躁動起來。\n突破亡者大軍的重圍，\n贏取連動報酬吧。",
+    "zh_text": "與Re:從零開始的異世界生活的連動活動！\n地下墓地再度有了動靜。\n擊退亡者，取得連動報酬吧！",
     "id": "E-0025"
   },
   {
@@ -332,7 +332,7 @@
     "key": "q50902001_00_1699",
     "read_index": 2,
     "source_text": "Defeat the enemy lurking inside the dungeon\nwithin the time limit",
-    "jp_text": "",
+    "jp_text": "制限時間内にダンジョンの奥に潜む敵を討伐する",
     "existing_zh": "",
     "zh_text": "在限制時間內討伐潛伏在迷宮深處的敵人",
     "id": "E-0026"
@@ -345,7 +345,7 @@
     "key": "q50902001_00_1700",
     "read_index": 3,
     "source_text": "Defeat the demons guarding the door",
-    "jp_text": "",
+    "jp_text": "扉を守る魔物を討伐する",
     "existing_zh": "",
     "zh_text": "討伐守門的魔物",
     "id": "E-0027"
@@ -358,9 +358,9 @@
     "key": "q50902001_00_1701",
     "read_index": 4,
     "source_text": "Defeat the Lord of the Dead",
-    "jp_text": "",
+    "jp_text": "亡者の主を討伐する",
     "existing_zh": "",
-    "zh_text": "討伐亡者之王",
+    "zh_text": "討伐亡者之主",
     "id": "E-0028"
   },
   {
@@ -384,9 +384,9 @@
     "key": "q50902002_00_43",
     "read_index": 1,
     "source_text": "A collaboration with Attack on Titan!\nGiants roam the ancient grounds.\nFight like the Survey Corps and\nearn Survey Corps Tokens.",
-    "jp_text": "",
+    "jp_text": "進撃の巨人とのコラボ！\n古き地に巨人たちがうろつく\n調査兵団のように戦い、報酬を手に入れよ",
     "existing_zh": "",
-    "zh_text": "與《進擊的巨人》的特別連動！\n巨人正在古老的遺跡徘徊。\n像調查兵團一樣奮戰，\n贏取調查兵團勳章吧。",
+    "zh_text": "與進擊的巨人的連動活動！\n巨人正在古老的土地上徘徊。\n像調查兵團一樣戰鬥，取得報酬吧！",
     "id": "E-0030"
   },
   {
@@ -397,7 +397,7 @@
     "key": "q50902002_00_1706",
     "read_index": 2,
     "source_text": "Annihilate all enemies that appear within the time limit.",
-    "jp_text": "",
+    "jp_text": "制限時間内に現れる敵を全滅する",
     "existing_zh": "",
     "zh_text": "在限制時間內殲滅全部出現的敵人。",
     "id": "E-0031"
@@ -410,7 +410,7 @@
     "key": "q50902002_00_1707",
     "read_index": 3,
     "source_text": "Defeat the final enemy",
-    "jp_text": "",
+    "jp_text": "最後の敵を討伐する",
     "existing_zh": "",
     "zh_text": "討伐最終敵人",
     "id": "E-0032"
@@ -423,9 +423,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "New Soldiers have been deployed!",
-    "jp_text": "",
+    "jp_text": "新たな守備隊が配備された！",
     "existing_zh": "",
-    "zh_text": "新的士兵已被部署！",
+    "zh_text": "新的守備隊已就位！",
     "id": "E-0033"
   },
   {
@@ -436,7 +436,7 @@
     "key": "",
     "read_index": 1,
     "source_text": "Mogok's Main force has appeared!",
-    "jp_text": "",
+    "jp_text": "モゴック本隊が出現した！",
     "existing_zh": "",
     "zh_text": "蒙苟克的主力部隊出現了！",
     "id": "E-0034"
@@ -449,7 +449,7 @@
     "key": "",
     "read_index": 2,
     "source_text": "A powerful monster has invaded the area...",
-    "jp_text": "",
+    "jp_text": "どこかに強力な魔物が乱入したようだ―",
     "existing_zh": "",
     "zh_text": "強大的魔物入侵了此區域……",
     "id": "E-0035"
@@ -462,9 +462,9 @@
     "key": "",
     "read_index": 3,
     "source_text": "Gem Eater bait has appeared in various locations.",
-    "jp_text": "",
+    "jp_text": "宝石喰らいのエサが各地に出現した―",
     "existing_zh": "",
-    "zh_text": "各地出現了食寶石獸的誘餌。",
+    "zh_text": "各地出現了食寶者的誘餌。",
     "id": "E-0036"
   },
   {
@@ -475,7 +475,7 @@
     "key": "",
     "read_index": 4,
     "source_text": "Invader found! Defeat it to get items!",
-    "jp_text": "",
+    "jp_text": "乱入者を発見！討伐でアイテムドロップ",
     "existing_zh": "",
     "zh_text": "發現入侵者！擊敗它即可獲得道具！",
     "id": "E-0037"
@@ -488,7 +488,7 @@
     "key": "",
     "read_index": 5,
     "source_text": "Objective Complete! Claim your items!",
-    "jp_text": "",
+    "jp_text": "目標達成！　アイテムを回収しよう",
     "existing_zh": "",
     "zh_text": "目標達成！領取你的戰利品吧！",
     "id": "E-0038"
@@ -501,9 +501,9 @@
     "key": "",
     "read_index": 6,
     "source_text": "Secret Bonus!\r\n3 minutes have been added to the remaining time.",
-    "jp_text": "",
+    "jp_text": "シークレットボーナス！　残り時間《3分》追加！",
     "existing_zh": "",
-    "zh_text": "隱藏獎勵！\r\n剩餘時間延長3分鐘。",
+    "zh_text": "隱藏獎勵！剩餘時間延長《3分鐘》！",
     "id": "E-0039"
   },
   {
@@ -514,7 +514,7 @@
     "key": "",
     "read_index": 7,
     "source_text": "A monster has awakened further inside...",
-    "jp_text": "",
+    "jp_text": "最奥の魔物が目を覚ましたようだ――",
     "existing_zh": "",
     "zh_text": "深處有魔物甦醒了……",
     "id": "E-0040"
@@ -540,9 +540,9 @@
     "key": "q50902003_00_46",
     "read_index": 1,
     "source_text": "A collaboration with Persona!\nShadows have taken the ancient city.\nSteal their hearts and\ncollect Thief Cards.",
-    "jp_text": "",
+    "jp_text": "ペルソナとのコラボ！\n古都に魔物の群れが巣食っている\n心を盗み、怪盗カードを手に入れよ",
     "existing_zh": "",
-    "zh_text": "與《女神異聞錄》的特別連動！\n陰影佔據了這座古城。\n偷走它們的心，\n收集怪盜預告卡吧。",
+    "zh_text": "與女神異聞錄的連動活動！\n古都有一群魔物盤踞。\n偷走它們的心，取得怪盜卡吧！",
     "id": "E-0042"
   },
   {
@@ -553,9 +553,9 @@
     "key": "q50902003_00_1724",
     "read_index": 2,
     "source_text": "Defeat Mogok within the time limit.",
-    "jp_text": "",
+    "jp_text": "制限時間内にモゴックを探し討伐する",
     "existing_zh": "",
-    "zh_text": "在限制時間內擊敗蒙苟克。",
+    "zh_text": "在限制時間內找到並討伐蒙苟克",
     "id": "E-0043"
   },
   {
@@ -566,7 +566,7 @@
     "key": "q50902003_00_1725",
     "read_index": 3,
     "source_text": "Defeat the 1st Garrison",
-    "jp_text": "",
+    "jp_text": "第１守備隊を討伐する",
     "existing_zh": "",
     "zh_text": "擊破第1守備隊",
     "id": "E-0044"
@@ -579,7 +579,7 @@
     "key": "q50902003_00_1726",
     "read_index": 4,
     "source_text": "Defeat the 2nd Garrison",
-    "jp_text": "",
+    "jp_text": "第２守備隊を討伐する",
     "existing_zh": "",
     "zh_text": "擊破第2守備隊",
     "id": "E-0045"
@@ -592,7 +592,7 @@
     "key": "q50902003_00_1727",
     "read_index": 5,
     "source_text": "Defeat the 3rd Garrison",
-    "jp_text": "",
+    "jp_text": "第３守備隊を討伐する",
     "existing_zh": "",
     "zh_text": "擊破第3守備隊",
     "id": "E-0046"
@@ -605,7 +605,7 @@
     "key": "q50902003_00_1728",
     "read_index": 6,
     "source_text": "Defeat the 4th Garrison",
-    "jp_text": "",
+    "jp_text": "第４守備隊を討伐する",
     "existing_zh": "",
     "zh_text": "擊破第4守備隊",
     "id": "E-0047"
@@ -618,7 +618,7 @@
     "key": "q50902003_00_1729",
     "read_index": 7,
     "source_text": "Defeat the 5th Garrison",
-    "jp_text": "",
+    "jp_text": "第５守備隊を討伐する",
     "existing_zh": "",
     "zh_text": "擊破第5守備隊",
     "id": "E-0048"
@@ -631,7 +631,7 @@
     "key": "q50902003_00_1730",
     "read_index": 8,
     "source_text": "Defeat the 6th Garrison",
-    "jp_text": "",
+    "jp_text": "第６守備隊を討伐する",
     "existing_zh": "",
     "zh_text": "擊破第6守備隊",
     "id": "E-0049"
@@ -644,7 +644,7 @@
     "key": "q50902003_00_1731",
     "read_index": 9,
     "source_text": "Defeat Mogok and his unit",
-    "jp_text": "",
+    "jp_text": "発見したモゴック集団を倒す",
     "existing_zh": "",
     "zh_text": "擊敗蒙苟克及其部隊",
     "id": "E-0050"
@@ -657,7 +657,7 @@
     "key": "q50902003_00_1778",
     "read_index": 10,
     "source_text": "Defeat the demons further inside",
-    "jp_text": "",
+    "jp_text": "最奥の魔物を討伐する",
     "existing_zh": "",
     "zh_text": "討伐深處的魔物",
     "id": "E-0051"
@@ -670,7 +670,7 @@
     "key": "",
     "read_index": 0,
     "source_text": "The Portcrystal reacts to the Scourge's power...",
-    "jp_text": "",
+    "jp_text": "スカージの力に礎が反応している――",
     "existing_zh": "",
     "zh_text": "基石對災厄之力產生了反應……",
     "id": "E-0052"
@@ -696,9 +696,9 @@
     "key": "q50902005_00_48",
     "read_index": 1,
     "source_text": "A collaboration with Overlord!\nThe Scourge rises from the corrupted\nfoundation. Defeat it and claim\nPure Black Jade.",
-    "jp_text": "",
+    "jp_text": "オーバーロードとのコラボ！\n歪んだ礎からスカージが現れた\n討伐して純黒の玉を手に入れよ",
     "existing_zh": "",
-    "zh_text": "與《OVERLORD》的特別連動！\n災厄正從腐朽的根基中崛起。\n將其討伐，\n贏取純黑玉吧。",
+    "zh_text": "與OVERLORD的連動活動！\n災厄從扭曲的基石出現了。\n討伐災厄，取得純黒翡翠吧！",
     "id": "E-0054"
   },
   {
@@ -709,9 +709,9 @@
     "key": "q50902005_00_1979",
     "read_index": 2,
     "source_text": "Defeat the powerful infected within the time limit",
-    "jp_text": "",
+    "jp_text": "制限時間内に強力な侵食魔を討伐する",
     "existing_zh": "",
-    "zh_text": "在限制時間內討伐強大的侵蝕魔物",
+    "zh_text": "在限制時間內討伐強大的侵蝕魔",
     "id": "E-0055"
   },
   {
@@ -722,7 +722,7 @@
     "key": "q50902005_00_1983",
     "read_index": 3,
     "source_text": "Destroy the enemy group\nand return to your comrades",
-    "jp_text": "",
+    "jp_text": "敵集団を殲滅し仲間の元に戻る",
     "existing_zh": "",
     "zh_text": "消滅敵群並返回同伴身邊",
     "id": "E-0056"
@@ -735,9 +735,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "Foes emerge from the stagnation...",
-    "jp_text": "",
+    "jp_text": "淀みから戦徒が生み出される――",
     "existing_zh": "",
-    "zh_text": "敵人正從停滯之中現身……",
+    "zh_text": "淤泥中生出了戰士――",
     "id": "E-0057"
   },
   {
@@ -748,7 +748,7 @@
     "key": "",
     "read_index": 1,
     "source_text": "Dragon Force gathers, creating a new Dragon!",
-    "jp_text": "",
+    "jp_text": "竜力が集い 新たな竜の姿となる――！",
     "existing_zh": "",
     "zh_text": "龍力匯聚，孕育出了新的巨龍！",
     "id": "E-0058"
@@ -761,9 +761,9 @@
     "key": "",
     "read_index": 2,
     "source_text": "New foes emerge from the stagnation...",
-    "jp_text": "",
+    "jp_text": "淀みから新たな戦徒が生み出される――",
     "existing_zh": "",
-    "zh_text": "新的敵人正從停滯之中現身……",
+    "zh_text": "淤泥中又生出了新的戰士――",
     "id": "E-0059"
   },
   {
@@ -774,9 +774,9 @@
     "key": "",
     "read_index": 3,
     "source_text": "Powerful foes are emerging!",
-    "jp_text": "",
+    "jp_text": "強力な戦徒が生み出される――！",
     "existing_zh": "",
-    "zh_text": "強大的敵人出現了！",
+    "zh_text": "強大的戰士出現了――！",
     "id": "E-0060"
   },
   {
@@ -800,9 +800,9 @@
     "key": "q50902006_00_49",
     "read_index": 1,
     "source_text": "A hunt in collaboration with Monster Hunter!\nThe pale incarnation of Dragon Force has\nreturned. Defeat it and earn\nAuthentication Orbs.",
-    "jp_text": "",
+    "jp_text": "モンスターハンターとのコラボ狩猟！\n白き竜力の化身が再び現れた\n討伐してコラボ報酬を手に入れよ",
     "existing_zh": "",
-    "zh_text": "與《魔物獵人》的連動狩獵！\n龍力的蒼白化身已經歸來。\n將其討伐，\n贏取認證寶珠吧。",
+    "zh_text": "與魔物獵人的連動狩獵活動！\n白色的龍力化身再度出現。\n討伐化身，取得連動報酬吧！",
     "id": "E-0062"
   },
   {
@@ -813,7 +813,7 @@
     "key": "q50902006_00_2071",
     "read_index": 2,
     "source_text": "Defeat the Incarnation of Dragon Force\nwithin the time limit",
-    "jp_text": "",
+    "jp_text": "制限時間内に竜力の化身を討伐する",
     "existing_zh": "",
     "zh_text": "在限制時間內討伐龍力化身",
     "id": "E-0063"
@@ -826,7 +826,7 @@
     "key": "q50902006_00_2115",
     "read_index": 3,
     "source_text": "Eliminate the interfering enemy",
-    "jp_text": "",
+    "jp_text": "現れた敵の妨害を排除する",
     "existing_zh": "",
     "zh_text": "清除阻礙的敵人",
     "id": "E-0064"
@@ -839,9 +839,9 @@
     "key": "q50902006_00_2133",
     "read_index": 4,
     "source_text": "Defeat the powerful myrmidons",
-    "jp_text": "",
+    "jp_text": "強力な戦徒を討伐する",
     "existing_zh": "",
-    "zh_text": "討伐強大的僕從",
+    "zh_text": "討伐強大的戰士",
     "id": "E-0065"
   },
   {
@@ -852,7 +852,7 @@
     "key": "",
     "read_index": 0,
     "source_text": "Ferocious monster defeated!",
-    "jp_text": "",
+    "jp_text": "凶暴な魔物を討伐した――",
     "existing_zh": "",
     "zh_text": "凶猛的魔物已被擊退！",
     "id": "E-0066"
@@ -865,7 +865,7 @@
     "key": "",
     "read_index": 1,
     "source_text": "The monster has fled toward <SPOT 877>Village.",
-    "jp_text": "",
+    "jp_text": "魔物が<SPOT 877>村に向かって走り去った――",
     "existing_zh": "",
     "zh_text": "魔物朝著<SPOT 877>村逃走了。",
     "id": "E-0067"
@@ -878,9 +878,9 @@
     "key": "",
     "read_index": 2,
     "source_text": "Villagers evacuated! Time Bonus acquired!",
-    "jp_text": "",
+    "jp_text": "村人避難の支援に成功――タイムボーナス獲得！",
     "existing_zh": "",
-    "zh_text": "村民已完成避難！獲得延長時間獎勵！",
+    "zh_text": "成功協助村民避難――獲得時間獎勵！",
     "id": "E-0068"
   },
   {
@@ -891,7 +891,7 @@
     "key": "",
     "read_index": 3,
     "source_text": "<NPC 501> is struggling...",
-    "jp_text": "",
+    "jp_text": "<NPC 501>が苦戦している――",
     "existing_zh": "",
     "zh_text": "<NPC 501>正在苦戰中……",
     "id": "E-0069"
@@ -904,7 +904,7 @@
     "key": "",
     "read_index": 4,
     "source_text": "<NPC 13> is struggling...",
-    "jp_text": "",
+    "jp_text": "<NPC 13>が苦戦している――",
     "existing_zh": "",
     "zh_text": "<NPC 13>正在苦戰中……",
     "id": "E-0070"
@@ -917,7 +917,7 @@
     "key": "",
     "read_index": 5,
     "source_text": "<NPC 21> is struggling...",
-    "jp_text": "",
+    "jp_text": "<NPC 21>が苦戦している――",
     "existing_zh": "",
     "zh_text": "<NPC 21>正在苦戰中……",
     "id": "E-0071"
@@ -930,9 +930,9 @@
     "key": "",
     "read_index": 6,
     "source_text": "Assist in repelling it for a Time Bonus.",
-    "jp_text": "",
+    "jp_text": "加勢して撃退するとタイムボーナス",
     "existing_zh": "",
-    "zh_text": "協助擊退敵人以獲得延長時間獎勵。",
+    "zh_text": "協助擊退敵人可獲得時間獎勵。",
     "id": "E-0072"
   },
   {
@@ -943,9 +943,9 @@
     "key": "",
     "read_index": 7,
     "source_text": "Failed to obtain the Time Bonus.",
-    "jp_text": "",
+    "jp_text": "タイムボーナス獲得に失敗",
     "existing_zh": "",
-    "zh_text": "未能獲得延長時間獎勵。",
+    "zh_text": "未能獲得時間獎勵。",
     "id": "E-0073"
   },
   {
@@ -969,9 +969,9 @@
     "key": "q50902007_00_53",
     "read_index": 1,
     "source_text": "A collaboration with Street Fighter!\nDefeat the Wisened Tarasque before time\nruns out and choose your fighter\ncostume as a reward.",
-    "jp_text": "",
+    "jp_text": "ストリートファイターとのコラボ！\n時間内に甲竜を討伐し\n報酬のコスチュームを選べ",
     "existing_zh": "",
-    "zh_text": "與《快打旋風》的特別連動！\n在時限結束前擊敗賢者塔拉斯克，\n選擇你的格鬥家服裝作為報酬吧。",
+    "zh_text": "與街頭霸王的連動活動！\n在限制時間內討伐甲龍，\n再選擇作為報酬的服裝。",
     "id": "E-0075"
   },
   {
@@ -982,9 +982,9 @@
     "key": "q50902007_00_2479",
     "read_index": 2,
     "source_text": "Defeat the dragon within the time limit\nand secure the safety of 《 <SPOT 877> village》.",
-    "jp_text": "",
+    "jp_text": "制限時間内に甲竜を討伐し《<SPOT 877>村》の安全を確保する",
     "existing_zh": "",
-    "zh_text": "在限制時間內討伐巨龍，\n確保《<SPOT 877>村》的安全。",
+    "zh_text": "在限制時間內討伐甲龍，確保《<SPOT 877>村》的安全",
     "id": "E-0076"
   },
   {
@@ -995,7 +995,7 @@
     "key": "q50902007_00_2482",
     "read_index": 3,
     "source_text": "Cover the Arisen Corps comrades\nand defeat the demons",
-    "jp_text": "",
+    "jp_text": "覚者隊の仲間を援護し 魔物を討伐する",
     "existing_zh": "",
     "zh_text": "掩護覺者隊的同伴\n並討伐魔物",
     "id": "E-0077"
@@ -1021,9 +1021,9 @@
     "key": "q50902010_00_80",
     "read_index": 1,
     "source_text": "A cozy collaboration event!\nZuhl has awakened. Defeat him in your\nfinest sleepwear and claim\nthe rewards.",
-    "jp_text": "",
+    "jp_text": "パジャマでのコラボイベント！\nズールが目覚めた\n討伐して報酬を手に入れよ",
     "existing_zh": "",
-    "zh_text": "溫馨的特別連動活動！\n祖爾已經甦醒。\n換上你最棒的睡衣將其擊敗，\n領取豐厚報酬吧。",
+    "zh_text": "穿著睡衣參加連動活動！\n祖魯甦醒了。\n討伐祖魯，取得報酬吧！",
     "id": "E-0079"
   },
   {
@@ -1034,9 +1034,9 @@
     "key": "q50902010_00_3058",
     "read_index": 2,
     "source_text": "Defeat Zuhl.",
-    "jp_text": "",
+    "jp_text": "ズールを討伐せよ",
     "existing_zh": "",
-    "zh_text": "討伐祖爾。",
+    "zh_text": "討伐祖魯。",
     "id": "E-0080"
   },
   {
@@ -1411,7 +1411,7 @@
     "key": "",
     "read_index": 0,
     "source_text": "Arisen... good, you're here.\nSomething has happened that I can't\nexplain away.",
-    "jp_text": "",
+    "jp_text": "覚者……来てくれたか\n説明のつかないことが起きている",
     "existing_zh": "",
     "zh_text": "覺者……太好了，你來了。\n發生了一件連我都難以解釋的異變。",
     "id": "E-0109"
@@ -1424,7 +1424,7 @@
     "key": "",
     "read_index": 1,
     "source_text": "A crystal has appeared in Lestania.\nBlack as night, and it devours\nthe light around it. A Void Crystal.",
-    "jp_text": "",
+    "jp_text": "レスタニアに結晶が現れた\n夜のように黒く、周りの光を喰らう\nヴォイドクリスタルだ",
     "existing_zh": "",
     "zh_text": "雷斯塔尼亞出現了一塊結晶。\n如黑夜般漆黑，吞噬著周遭的光芒。\n那是虛空結晶。",
     "id": "E-0110"
@@ -1437,9 +1437,9 @@
     "key": "",
     "read_index": 2,
     "source_text": "It doesn't belong to our world.\nIt comes from another timeline...\none where the Black Knight conquered Lestania.",
-    "jp_text": "",
+    "jp_text": "あれはこの世界のものじゃない\n別の時間軸……黒騎士がレスタニアを\n征服した世界から来たものだ",
     "existing_zh": "",
-    "zh_text": "它不屬於我們的世界。\n它來自另一條時間線……\n一條黑騎士征服了雷斯塔尼亞的時間線。",
+    "zh_text": "它不屬於我們的世界。\n它來自另一條時間線……\n一條黒騎士征服了雷斯塔尼亞的時間線。",
     "id": "E-0111"
   },
   {
@@ -1450,9 +1450,9 @@
     "key": "",
     "read_index": 3,
     "source_text": "In that timeline there was no one left\nto stand against him. That world is\nwhat we call Void Lestania.",
-    "jp_text": "",
+    "jp_text": "その時間軸には、もう黒騎士に\n立ち向かえる者は誰も残っていない\nオレたちはそこをヴォイドレスタニアと呼んでいる",
     "existing_zh": "",
-    "zh_text": "在那條時間線中，已無人能站出來\n與他抗衡。\n那個世界，我們稱之為「虛空雷斯塔尼亞」。",
+    "zh_text": "在那條時間線中，已經沒有人\n能對抗黒騎士。\n我們稱那裡為虛空雷斯塔尼亞。",
     "id": "E-0112"
   },
   {
@@ -1463,7 +1463,7 @@
     "key": "",
     "read_index": 4,
     "source_text": "The crystal is a tear between both\ntimelines. Left alone, it will swallow\neverything here as well.",
-    "jp_text": "",
+    "jp_text": "結晶は二つの時間軸を繋ぐ裂け目だ\n放っておけば、こちらの世界も\nすべて呑み込まれてしまう",
     "existing_zh": "",
     "zh_text": "那塊結晶是兩條時間線之間的裂隙。\n若放任不管，它連我們這裡的\n一切也都會一併吞噬。",
     "id": "E-0113"
@@ -1476,9 +1476,9 @@
     "key": "",
     "read_index": 5,
     "source_text": "I've attuned the Rift Stones to that land.\nGo to Void Lestania, see what has become\nof it, and find what feeds the crystal.",
-    "jp_text": "",
+    "jp_text": "リムストーンをあの地に繋いでおいた\nヴォイドレスタニアへ行き、何が起きたのか\n結晶に力を与えているものを探ってくれ",
     "existing_zh": "",
-    "zh_text": "我已經將異界石調律至那片土地。\n前往虛空雷斯塔尼亞，看看那裡變成了什麼模樣，\n並找出滋養這塊結晶的根源。",
+    "zh_text": "我已將異界石連接到那片土地。\n到虛空雷斯塔尼亞看看發生了什麼事，\n找出是什麼在給結晶提供力量。",
     "id": "E-0114"
   },
   {
@@ -1489,9 +1489,9 @@
     "key": "",
     "read_index": 6,
     "source_text": "You made it back... and you faced\na Shadow Griffin? Then the Void has its\nclaws deeper in this world than I feared.",
-    "jp_text": "",
+    "jp_text": "無事に戻ったか……シャドウグリフィンと\n戦っただと？　虚無の爪は思っていたより\n深くこの世界に食い込んでいるようだ",
     "existing_zh": "",
-    "zh_text": "你平安回來了……而且還直面了\n暗影獅鷲？看來虛空在這世界的爪牙\n比我擔心的還要深。",
+    "zh_text": "你平安回來了……你和暗影獅鷲交手了？\n看來虛空對這個世界的影響\n比我想的更深。",
     "id": "E-0115"
   },
   {
@@ -1502,9 +1502,9 @@
     "key": "",
     "read_index": 7,
     "source_text": "The beasts over there are bound to the\ncrystal. Steel forged in our timeline\nwon't be enough against them.",
-    "jp_text": "",
+    "jp_text": "あちらの魔物は結晶と結びついている\nこちらの時間軸で鍛えた武器では\n太刀打ちできん",
     "existing_zh": "",
-    "zh_text": "那邊的魔獸與結晶緊密相連。\n光靠我們這條時間線鍛造的鋼鐵，\n是不足以對抗它們的。",
+    "zh_text": "那邊的魔物與結晶相連。\n用我們這條時間線鍛造的武器，\n對付不了它們。",
     "id": "E-0116"
   },
   {
@@ -1515,7 +1515,7 @@
     "key": "",
     "read_index": 8,
     "source_text": "Take this. A Relic Weapon, forged from what\nyou brought back. It grows together\nwith the one who wields it.",
-    "jp_text": "",
+    "jp_text": "受け取れ　お前が持ち帰ったもので鍛えた\nレリックウェポンだ\n使い手と共に成長していく",
     "existing_zh": "",
     "zh_text": "收下這個吧。這是用你帶回的戰利品\n鍛造出的遺物武器。\n它會隨著持有者一同成長。",
     "id": "E-0117"
@@ -1528,9 +1528,9 @@
     "key": "",
     "read_index": 9,
     "source_text": "Temper it with Void Crystals and it will\ncarry you through that timeline.\nThis was only the beginning, Arisen.",
-    "jp_text": "",
+    "jp_text": "ヴォイドクリスタルで鍛えれば\nあの時間軸でもお前の力になるはずだ\nこれはまだ始まりに過ぎないぞ、覚者",
     "existing_zh": "",
-    "zh_text": "用虛空結晶淬鍊它，它就能支撐你\n渡過那條時間線的考驗。\n這還僅僅是個開始，覺者。",
+    "zh_text": "用虛空結晶鍛造後，\n它在那條時間線也能助你一臂之力。\n這只是開始，覺者。",
     "id": "E-0118"
   },
   {
@@ -1541,9 +1541,9 @@
     "key": "",
     "read_index": 10,
     "source_text": "Void Lestania lies beyond the Rift Stones.\nFind out what feeds the crystal...\nand come back alive.",
-    "jp_text": "",
+    "jp_text": "ヴォイドレスタニアはリムストーンの先だ\n結晶に力を与えているものを突き止めろ\n……必ず生きて戻れよ",
     "existing_zh": "",
-    "zh_text": "虛空雷斯塔尼亞就在異界石的彼端。\n查明是什麼在滋養著那塊結晶……\n並且務必活著回來。",
+    "zh_text": "異界石可通往虛空雷斯塔尼亞。\n查明是什麼在給結晶提供力量……\n一定要活著回來。",
     "id": "E-0119"
   },
   {
@@ -1554,7 +1554,7 @@
     "key": "q60399001_00_0",
     "read_index": 0,
     "source_text": "Relic of the Void",
-    "jp_text": "",
+    "jp_text": "虚ろなる遺物",
     "existing_zh": "",
     "zh_text": "虛空遺物",
     "id": "E-0120"
@@ -1567,7 +1567,7 @@
     "key": "q60399001_00_1",
     "read_index": 1,
     "source_text": "A black crystal has appeared in Lestania.\nRenton believes it comes from another timeline",
-    "jp_text": "",
+    "jp_text": "レスタニアに黒い結晶が現れた\nレントンは別の時間軸から来たものだと考えている",
     "existing_zh": "",
     "zh_text": "雷斯塔尼亞出現了漆黑結晶。\n倫滕認為它來自另一條時間線",
     "id": "E-0121"
@@ -1580,7 +1580,7 @@
     "key": "q60399001_00_2",
     "read_index": 2,
     "source_text": "Travel to Void Lestania via a Rift Stone",
-    "jp_text": "",
+    "jp_text": "リムストーンからヴォイドレスタニアへ向かう",
     "existing_zh": "",
     "zh_text": "透過異界石前往虛空雷斯塔尼亞",
     "id": "E-0122"
@@ -1593,7 +1593,7 @@
     "key": "q60399001_00_3",
     "read_index": 3,
     "source_text": "Explore Void Lestania",
-    "jp_text": "",
+    "jp_text": "ヴォイドレスタニアを探索する",
     "existing_zh": "",
     "zh_text": "探索虛空雷斯塔尼亞",
     "id": "E-0123"
@@ -1606,7 +1606,7 @@
     "key": "q60399001_00_4",
     "read_index": 4,
     "source_text": "Defeat the Shadow Griffin",
-    "jp_text": "",
+    "jp_text": "シャドウグリフィンを討伐する",
     "existing_zh": "",
     "zh_text": "討伐暗影獅鷲",
     "id": "E-0124"
@@ -1619,7 +1619,7 @@
     "key": "q60399001_00_5",
     "read_index": 5,
     "source_text": "Report to <NPC 1029> in <STG 200>",
-    "jp_text": "",
+    "jp_text": "<STG 200>の<NPC 1029>に報告する",
     "existing_zh": "",
     "zh_text": "前往<STG 200>向<NPC 1029>報告",
     "id": "E-0125"
@@ -1632,9 +1632,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "Arisen, have you heard? The Bitterblack\nMaze has awakened once more. It is no\nlonger the labyrinth you once knew.",
-    "jp_text": "",
+    "jp_text": "覚者様、お聞きになりましたか？\n黒呪の迷宮が再び目覚めたのです\nもう、かつての迷宮ではありません",
     "existing_zh": "",
-    "zh_text": "覺者，你聽說了嗎？\n黑咒迷宮再度甦醒了。\n它已不再是你過去所熟知的那座迷宮。",
+    "zh_text": "覺者，你聽說了嗎？\n黒咒迷宮再度甦醒了。\n它已不再是你過去所熟知的那座迷宮。",
     "id": "E-0126"
   },
   {
@@ -1645,9 +1645,9 @@
     "key": "",
     "read_index": 1,
     "source_text": "Its halls shift every time someone enters.\nNo two journeys are ever the same.\nWe call it Bitterblack Maze 3.0.",
-    "jp_text": "",
+    "jp_text": "足を踏み入れるたびに回廊が姿を変え\n同じ旅は二度とありません\n私たちは《黒呪の迷宮 3.0》と呼んでいます",
     "existing_zh": "",
-    "zh_text": "每當有人踏入，其中的迴廊便會隨之變換。\n每一次探索都絕不會重複。\n我們稱之為「黑咒迷宮 3.0」。",
+    "zh_text": "每次踏入，迴廊都會改變。\n沒有兩次探索是相同的。\n我們稱之為《黒咒迷宮 3.0》。",
     "id": "E-0127"
   },
   {
@@ -1658,7 +1658,7 @@
     "key": "",
     "read_index": 2,
     "source_text": "Before you set foot inside,\nlisten to what I have learned about it.",
-    "jp_text": "",
+    "jp_text": "中へ入る前に\n私が知っていることをお伝えしますね",
     "existing_zh": "",
     "zh_text": "在踏入其中之前，\n先聽聽我所掌握的情報吧。",
     "id": "E-0128"
@@ -1671,9 +1671,9 @@
     "key": "",
     "read_index": 3,
     "source_text": "Speak to the guides <NPC 715> or <NPC 717>\nin the Bitterblack Maze and choose\n\"Bitterblack Maze 3.0\".",
-    "jp_text": "",
+    "jp_text": "黒呪の迷宮にいる案内人<NPC 715>か\n<NPC 717>に話しかけて\n《黒呪の迷宮 3.0》を選んでください",
     "existing_zh": "",
-    "zh_text": "向黑咒迷宮內的嚮導<NPC 715>或<NPC 717>對話，\n選擇「黑咒迷宮 3.0」即可。",
+    "zh_text": "與黒咒迷宮的嚮導<NPC 715>或\n<NPC 717>對話，\n再選擇《黒咒迷宮 3.0》。",
     "id": "E-0129"
   },
   {
@@ -1684,9 +1684,9 @@
     "key": "",
     "read_index": 4,
     "source_text": "You may go alone or with up to 8\ncompanions. Your pawns may come with you.",
-    "jp_text": "",
+    "jp_text": "お一人でも、最大8人でも挑めます\nポーンも一緒に連れて行けますよ",
     "existing_zh": "",
-    "zh_text": "你可以獨自前往，也能與最多8名同伴同行。\n你的隨從也可以一同參戰。",
+    "zh_text": "可以獨自挑戰，最多可由8人參加。\n也能帶上隨從。",
     "id": "E-0130"
   },
   {
@@ -1697,7 +1697,7 @@
     "key": "",
     "read_index": 5,
     "source_text": "A journey has 6 floors: 5 dungeons\nchosen at random, and a final arena\nwhere the strongest foe awaits.",
-    "jp_text": "",
+    "jp_text": "旅は全6層\nランダムに選ばれる5つのダンジョンと\n最強の敵が待つ最後の闘技場です",
     "existing_zh": "",
     "zh_text": "每趟探索共有6層：\n隨機選出的5座迷宮，以及最後等待著\n最強敵人的最終競技場。",
     "id": "E-0131"
@@ -1710,7 +1710,7 @@
     "key": "",
     "read_index": 6,
     "source_text": "On each floor you must defeat its master\nto move on. Once it falls, you have\n45 seconds to gather what lies on the ground.",
-    "jp_text": "",
+    "jp_text": "各層の主を倒すと先へ進めます\n倒した後の45秒間で\n地面に落ちた戦利品を拾ってください",
     "existing_zh": "",
     "zh_text": "每一層都必須擊敗該層之主才能繼續前進。\n打倒它之後，你有45秒的時間\n拾取地上的戰利品。",
     "id": "E-0132"
@@ -1723,7 +1723,7 @@
     "key": "",
     "read_index": 7,
     "source_text": "Then you rest in a Rift Stone chamber\nbefore the next floor. But beware:\nthe doors are sealed.",
-    "jp_text": "",
+    "jp_text": "その後、次の層の前に\nリムストーンの間で休めます\nただし、扉は封じられています",
     "existing_zh": "",
     "zh_text": "接著會在進入下一層前的異界石房間休息。\n但切記：那些門都已封印。",
     "id": "E-0133"
@@ -1736,7 +1736,7 @@
     "key": "",
     "read_index": 8,
     "source_text": "Leave a floor through a door,\nand your journey is over.",
-    "jp_text": "",
+    "jp_text": "扉から外へ出てしまうと\nその旅はそこで終わりです",
     "existing_zh": "",
     "zh_text": "一旦透過門離開某一層，\n你的這趟探索便會就此結束。",
     "id": "E-0134"
@@ -1749,7 +1749,7 @@
     "key": "",
     "read_index": 9,
     "source_text": "The enemies grow stronger with every floor,\nand they measure themselves against\nyour equipment.",
-    "jp_text": "",
+    "jp_text": "敵は層を進むごとに強くなり\nあなたの装備に合わせて\n力を変えてきます",
     "existing_zh": "",
     "zh_text": "敵人會隨著層數推進變得更加強大，\n並會依照你的裝備強度\n調整自身實力。",
     "id": "E-0135"
@@ -1762,7 +1762,7 @@
     "key": "",
     "read_index": 10,
     "source_text": "Chests, gathering spots and the monsters\nthemselves hold equipment. Your progress\nis kept, so you can always resume.",
-    "jp_text": "",
+    "jp_text": "宝箱や採取場所、魔物そのものが\n装備を落とします\n進行は保存されるので、いつでも再開できます",
     "existing_zh": "",
     "zh_text": "寶箱、採集點與魔物本身\n都可能掉落裝備。\n你的進度將會保留，隨時都能接續挑戰。",
     "id": "E-0136"
@@ -1775,9 +1775,9 @@
     "key": "",
     "read_index": 11,
     "source_text": "Reach the end and you receive Dragon Marks\nfor every floor, along with sealed boxes:\nthe Deed Box, the Chest of the Farthest End...",
-    "jp_text": "",
+    "jp_text": "最後まで辿り着くと、層ごとの竜の印と\n封印された箱が手に入ります\n黒呪のディードボックス、最果てのディードボックス……",
     "existing_zh": "",
-    "zh_text": "抵達終點後，每層都會結算龍之印，\n同時還會獲得封印寶箱：\n行動盒、盡頭的寶箱……",
+    "zh_text": "抵達終點時，可取得各層的龍之印\n和封印的寶箱：\n黒咒死亡匣子、最後的死亡盒子……",
     "id": "E-0137"
   },
   {
@@ -1788,9 +1788,9 @@
     "key": "",
     "read_index": 12,
     "source_text": "...and the Bitterblack Ring Chest.\nHave them appraised at the Bitterblack\nMaze exchange.",
-    "jp_text": "",
+    "jp_text": "……そして黒呪のリングボックスです\n黒呪の迷宮の交換所で\n鑑定してもらってください",
     "existing_zh": "",
-    "zh_text": "……以及黑咒戒指寶箱。\n帶去黑咒迷宮的交換所進行鑑定吧。",
+    "zh_text": "……以及黒咒戒指寶箱。\n帶去黒咒迷宮的交換所進行鑑定吧。",
     "id": "E-0138"
   },
   {
@@ -1801,7 +1801,7 @@
     "key": "",
     "read_index": 13,
     "source_text": "When your journey is over, ask the guide\nto reset the maze before you set out again.\nThe maze is open to you now. Good luck!",
-    "jp_text": "",
+    "jp_text": "旅が終わったら、次に挑む前に\n案内人に迷宮のリセットを頼んでください\n迷宮はあなたに開かれました　ご武運を！",
     "existing_zh": "",
     "zh_text": "當這趟旅程結束後，再度出發前\n別忘了請嚮導重置迷宮。\n迷宮現在已向你敞開。祝你好運！",
     "id": "E-0139"
@@ -1814,7 +1814,7 @@
     "key": "q60399003_00_0",
     "read_index": 0,
     "source_text": "The Maze Reborn",
-    "jp_text": "",
+    "jp_text": "再誕の迷宮",
     "existing_zh": "",
     "zh_text": "迷宮重生",
     "id": "E-0140"
@@ -1827,9 +1827,9 @@
     "key": "q60399003_00_1",
     "read_index": 1,
     "source_text": "Ophelia has news about\nthe Bitterblack Maze",
-    "jp_text": "",
+    "jp_text": "オフィーリアが黒呪の迷宮について\n話があるようだ",
     "existing_zh": "",
-    "zh_text": "奧菲莉亞帶來了關於\n黑咒迷宮的新消息",
+    "zh_text": "奧菲利亞帶來了關於\n黒咒迷宮的新消息",
     "id": "E-0141"
   },
   {
@@ -1840,7 +1840,7 @@
     "key": "q60399003_00_2",
     "read_index": 2,
     "source_text": "Listen to <NPC 4702>'s explanation",
-    "jp_text": "",
+    "jp_text": "<NPC 4702>の説明を聞く",
     "existing_zh": "",
     "zh_text": "聽取<NPC 4702>的說明",
     "id": "E-0142"
@@ -1853,7 +1853,7 @@
     "key": "",
     "read_index": 0,
     "source_text": "Arisen, you've gathered quite a lot of\nequipment on your journey, haven't you?",
-    "jp_text": "",
+    "jp_text": "覚者、旅の中でずいぶん多くの装備を\n集めてきたようだな",
     "existing_zh": "",
     "zh_text": "覺者，你在旅途中\n收集了不少裝備吧？",
     "id": "E-0143"
@@ -1866,7 +1866,7 @@
     "key": "",
     "read_index": 1,
     "source_text": "Every piece of armor and every weapon\nyou have ever owned is remembered...\nby any of your characters.",
-    "jp_text": "",
+    "jp_text": "お前が手にした防具や武器は\nすべて記録されている\nお前のどのキャラクターのものでもな",
     "existing_zh": "",
     "zh_text": "你名下任何角色曾經擁有過的\n每一件防具與武器……\n都已被完整記錄下來。",
     "id": "E-0144"
@@ -1879,9 +1879,9 @@
     "key": "",
     "read_index": 2,
     "source_text": "I can lend you their appearance. Choose\n\"Transmog\" from my menu and pick a piece.\nIt goes straight into your dress slot, free.",
-    "jp_text": "",
+    "jp_text": "その見た目を貸してやれる\nオレのメニューから《見た目コレクション》を選べ\n見た目装備の枠にそのまま入る　無料だ",
     "existing_zh": "",
-    "zh_text": "我可以把它們的外觀借給你穿。\n在我的選單中選擇「外觀幻化」並挑一件，\n就會免費直接套用到你的時裝欄位上。",
+    "zh_text": "我可以把那些裝備的外觀借給你。\n在我的選單選擇《外觀幻化》。\n就能免費套用到裝飾裝備欄。",
     "id": "E-0145"
   },
   {
@@ -1892,7 +1892,7 @@
     "key": "",
     "read_index": 3,
     "source_text": "Give it a try. Wear one piece through\nTransmog, then come back to me.",
-    "jp_text": "",
+    "jp_text": "試しに1つ身に着けてみろ\nそれからオレのところに戻ってこい",
     "existing_zh": "",
     "zh_text": "試試看吧。透過外觀幻化\n穿戴任意一件裝備，然後再回來找我。",
     "id": "E-0146"
@@ -1905,7 +1905,7 @@
     "key": "",
     "read_index": 4,
     "source_text": "That suits you! But remember, the piece\nis only on loan. Take it off or swap it,\nand it disappears again.",
-    "jp_text": "",
+    "jp_text": "似合っているじゃないか！\nだが、それは借り物だ\n外したり替えたりすると消えるぞ",
     "existing_zh": "",
     "zh_text": "很適合你呢！但請記住，這件外觀\n只是暫時借用的。一旦卸下或更換，\n它就會隨之消失。",
     "id": "E-0147"
@@ -1918,7 +1918,7 @@
     "key": "",
     "read_index": 5,
     "source_text": "It can't be sold, traded or stored.\nYour own equipment is never touched.",
-    "jp_text": "",
+    "jp_text": "売ることも、渡すことも、預けることもできん\nお前自身の装備には一切手を付けない",
     "existing_zh": "",
     "zh_text": "它無法出售、交易或存入倉庫。\n你原本的裝備絕不會受到任何影響。",
     "id": "E-0148"
@@ -1931,7 +1931,7 @@
     "key": "",
     "read_index": 6,
     "source_text": "My collection only shows what fits your\ncurrent vocation. Weapons have their own\ncategory, for your vocation only.",
-    "jp_text": "",
+    "jp_text": "表示されるのは今の職業で\n身に着けられるものだけだ\n武器は別のカテゴリで、自分の職業のものだけだ",
     "existing_zh": "",
     "zh_text": "我的收藏只會顯示符合你目前職業的裝備。\n武器也有專屬分類，\n只會列出當前職業可用的款式。",
     "id": "E-0149"
@@ -1944,7 +1944,7 @@
     "key": "",
     "read_index": 7,
     "source_text": "If you own many pieces, the menu splits\nthem by slot. Come by whenever you\nwant a new look.",
-    "jp_text": "",
+    "jp_text": "数が多いと、部位ごとに分けて表示される\n見た目を変えたくなったら\nいつでも来い",
     "existing_zh": "",
     "zh_text": "若你擁有的外觀很多，選單會依部位分類。\n隨時想換新造型時再來找我吧。",
     "id": "E-0150"
@@ -1957,9 +1957,9 @@
     "key": "",
     "read_index": 8,
     "source_text": "Choose \"Transmog\" from my menu\nand try on a piece.",
-    "jp_text": "",
+    "jp_text": "オレのメニューから《見た目コレクション》を選んで\n1つ身に着けてみろ",
     "existing_zh": "",
-    "zh_text": "從我的選單中選擇「外觀幻化」，\n試穿一件裝備看看吧。",
+    "zh_text": "在我的選單選擇《外觀幻化》，\n試穿一件裝備吧。",
     "id": "E-0151"
   },
   {
@@ -1970,9 +1970,9 @@
     "key": "q60399004_00_0",
     "read_index": 0,
     "source_text": "A New Look",
-    "jp_text": "",
+    "jp_text": "新たな装い",
     "existing_zh": "",
-    "zh_text": "煥然一新",
+    "zh_text": "新的裝扮",
     "id": "E-0152"
   },
   {
@@ -1983,7 +1983,7 @@
     "key": "q60399004_00_1",
     "read_index": 1,
     "source_text": "Renton offers to lend you the appearance\nof equipment you have collected",
-    "jp_text": "",
+    "jp_text": "レントンが集めた装備の見た目を\n貸してくれるようだ",
     "existing_zh": "",
     "zh_text": "倫滕提議借給你使用\n已收集裝備的外觀",
     "id": "E-0153"
@@ -1996,9 +1996,9 @@
     "key": "q60399004_00_2",
     "read_index": 2,
     "source_text": "Wear a piece in a dress slot via Transmog\nat <NPC 1029>",
-    "jp_text": "",
+    "jp_text": "<NPC 1029>の見た目コレクションで\n見た目装備を1つ身に着ける",
     "existing_zh": "",
-    "zh_text": "在<NPC 1029>處透過外觀幻化\n將裝備套用至時裝欄位",
+    "zh_text": "在<NPC 1029>處透過外觀幻化\n將裝備套用至裝飾裝備欄",
     "id": "E-0154"
   },
   {
@@ -2009,7 +2009,7 @@
     "key": "q60399004_00_3",
     "read_index": 3,
     "source_text": "Report to <NPC 1029> in <STG 200>",
-    "jp_text": "",
+    "jp_text": "<STG 200>の<NPC 1029>に報告する",
     "existing_zh": "",
     "zh_text": "前往<STG 200>向<NPC 1029>報告",
     "id": "E-0155"
@@ -2022,7 +2022,7 @@
     "key": "",
     "read_index": 0,
     "source_text": "You've reached the peak of your vocation,\nArisen. But that isn't the end of the road.",
-    "jp_text": "",
+    "jp_text": "職業を極めたな、覚者\nだが、道はそこで終わりじゃない",
     "existing_zh": "",
     "zh_text": "你已經抵達當前職業的巔峰了，覺者。\n但這還不是旅途的終點。",
     "id": "E-0156"
@@ -2035,9 +2035,9 @@
     "key": "",
     "read_index": 1,
     "source_text": "From level 95 on, defeating enemies grants\nyou Master Experience. It raises your\nMaster Rank.",
-    "jp_text": "",
+    "jp_text": "レベル95からは、敵を倒すと\nマスター経験値が手に入る\nそれでマスターランクが上がっていく",
     "existing_zh": "",
-    "zh_text": "從95級起，擊敗敵人將會獲得\n「大師經驗值」，用來提升你的\n「大師等級」。",
+    "zh_text": "從95級起，打倒敵人可獲得\n大師經驗值，\n用來提升大師等級。",
     "id": "E-0157"
   },
   {
@@ -2048,9 +2048,9 @@
     "key": "",
     "read_index": 2,
     "source_text": "Your Master Rank is shared by all of your\nvocations, up to rank 100. Each new rank\ngrants you a Master Point.",
-    "jp_text": "",
+    "jp_text": "マスターランクはすべての職業で共通だ\n最大でランク100まで上がる\nランクが上がるたびにマスターポイントを得る",
     "existing_zh": "",
-    "zh_text": "你的大師等級為所有職業共通，\n最高可達100級。每升一級，\n都會獲得1點「大師點數」。",
+    "zh_text": "大師等級為所有職業共通，\n最高可達100級。\n每升一級可獲得1點大師點數。",
     "id": "E-0158"
   },
   {
@@ -2061,7 +2061,7 @@
     "key": "",
     "read_index": 3,
     "source_text": "Go and earn your first point.\nReach Master Rank 2, then come back to me.",
-    "jp_text": "",
+    "jp_text": "まずは最初のポイントを手に入れてこい\nマスターランク2になったら\nオレのところに戻ってこい",
     "existing_zh": "",
     "zh_text": "去賺取你的第一點吧。\n升至大師等級2，然後回來找我。",
     "id": "E-0159"
@@ -2074,7 +2074,7 @@
     "key": "",
     "read_index": 4,
     "source_text": "Master Rank 2. You've earned\nyour first Master Point.",
-    "jp_text": "",
+    "jp_text": "マスターランク2か\n最初のマスターポイントを手に入れたな",
     "existing_zh": "",
     "zh_text": "大師等級2了。你已經獲得了\n你的第一點大師點數。",
     "id": "E-0160"
@@ -2087,9 +2087,9 @@
     "key": "",
     "read_index": 5,
     "source_text": "Choose \"Master Perks\" from my menu to spend\nit. Status perks: HP or Stamina +100, or\nStrength, Defense, Magick, Magick Defense +1.",
-    "jp_text": "",
+    "jp_text": "オレのメニューの《マスターパーク》で使える\nステータス：体力かスタミナ+100\n物攻・物防・魔攻・魔防+1",
     "existing_zh": "",
-    "zh_text": "從我的選單選擇「大師專精」來消耗點數。\n能力專精：體力或耐力+100，\n力量、防禦、魔力或魔防+1。",
+    "zh_text": "點數可在我的選單《大師專精》使用。\n能力：體力或耐力+100，\n物理攻擊力、物理防禦力、魔法攻擊力或魔法防禦力+1。",
     "id": "E-0161"
   },
   {
@@ -2100,7 +2100,7 @@
     "key": "",
     "read_index": 6,
     "source_text": "Rate perks raise the Experience, Gold,\nBlood Orbs, High Orbs or Play Points\nyou earn by 1 percent each.",
-    "jp_text": "",
+    "jp_text": "獲得量アップ：経験値、ゴールド、BO、HO\nプレイポイントの獲得量がそれぞれ+1％だ",
     "existing_zh": "",
     "zh_text": "倍率專精則可將獲得的經驗值、金幣、\n血珠、High Orb (HO)或Play Points (PP)\n每點提升1%。",
     "id": "E-0162"
@@ -2113,7 +2113,7 @@
     "key": "",
     "read_index": 7,
     "source_text": "Your perks work on every vocation.\nIf you want to start over, a full reset\ncosts 5000 Play Points.",
-    "jp_text": "",
+    "jp_text": "パークはすべての職業で有効だ\nやり直したいときは\n5000プレイポイントで全部リセットできる",
     "existing_zh": "",
     "zh_text": "你的專精效果適用於所有職業。\n若想重新配置，完整重置一次\n需要消耗5000Play Points (PP)。",
     "id": "E-0163"
@@ -2126,7 +2126,7 @@
     "key": "",
     "read_index": 8,
     "source_text": "Reach Master Rank 2\nand come back to me.",
-    "jp_text": "",
+    "jp_text": "マスターランク2になったら\nオレのところに戻ってこい",
     "existing_zh": "",
     "zh_text": "升至大師等級2後\n再回來找我吧。",
     "id": "E-0164"
@@ -2139,7 +2139,7 @@
     "key": "q60399005_00_0",
     "read_index": 0,
     "source_text": "Beyond the Limit",
-    "jp_text": "",
+    "jp_text": "限界の先へ",
     "existing_zh": "",
     "zh_text": "超越極限",
     "id": "E-0165"
@@ -2152,7 +2152,7 @@
     "key": "q60399005_00_1",
     "read_index": 1,
     "source_text": "Renton has something to say about\nstrength beyond level 95",
-    "jp_text": "",
+    "jp_text": "レントンがレベル95の先にある\n力について話があるようだ",
     "existing_zh": "",
     "zh_text": "倫滕有事想告訴你，\n關於95級之後的力量突破",
     "id": "E-0166"
@@ -2165,7 +2165,7 @@
     "key": "q60399005_00_2",
     "read_index": 2,
     "source_text": "Reach Master Rank 2",
-    "jp_text": "",
+    "jp_text": "マスターランク2に到達する",
     "existing_zh": "",
     "zh_text": "達到大師等級2",
     "id": "E-0167"
@@ -2178,7 +2178,7 @@
     "key": "q60399005_00_3",
     "read_index": 3,
     "source_text": "Report to <NPC 1029> in <STG 200>",
-    "jp_text": "",
+    "jp_text": "<STG 200>の<NPC 1029>に報告する",
     "existing_zh": "",
     "zh_text": "前往<STG 200>向<NPC 1029>報告",
     "id": "E-0168"
@@ -2802,9 +2802,9 @@
     "key": "TUTORIAL_STEP_1200",
     "read_index": 0,
     "source_text": "<COL ffdc78>Bitterblack Maze 3.0</COL> is a new way to\nchallenge the Bitterblack Maze.\nSpeak to the guides Lyka or Lucien in the\nBitterblack Maze and choose\n\"Bitterblack Maze 3.0\".\nUp to <COL ffdc78>8 players</COL> can enter together,\npawns included.",
-    "jp_text": "",
+    "jp_text": "<COL ffdc78>《黒呪の迷宮 3.0》</COL>は\n黒呪の迷宮の新しい挑戦方法です\n黒呪の迷宮の案内人に話しかけ\n《黒呪の迷宮 3.0》を選んでください\nポーンを含め<COL ffdc78>最大8人</COL>で挑戦できます",
     "existing_zh": "",
-    "zh_text": "<COL ffdc78>黑咒迷宮 3.0</COL> 是挑戰黑咒迷宮的全新方式。\n在黑咒迷宮中與嚮導琉卡或盧西安對話，\n即可選擇「黑咒迷宮 3.0」。\n最多可由 <COL ffdc78>8名玩家</COL> 一同進入，\n包含隨從在內。",
+    "zh_text": "<COL ffdc78>《黒咒迷宮 3.0》</COL>是黒咒迷宮的新挑戰方式。\n請與黒咒迷宮的嚮導對話，\n選擇《黒咒迷宮 3.0》。\n最多可由<COL ffdc78>8人</COL>挑戰，\n隨從也計入人數。",
     "id": "E-0216"
   },
   {
@@ -2815,7 +2815,7 @@
     "key": "TUTORIAL_STEP_1201",
     "read_index": 1,
     "source_text": "A journey consists of <COL ffdc78>6 floors</COL>:\n5 dungeons chosen at random and a final arena.\nDefeat the master of each floor to move on.\nAfter it falls, you have <COL ffdc78>45 seconds</COL> to\ncollect the loot on the ground, then you rest\nin a Rift Stone chamber.",
-    "jp_text": "",
+    "jp_text": "1回の旅は<COL ffdc78>全6層</COL>です\nランダムに選ばれる5つのダンジョンと\n最後の闘技場で構成されています\n各層の主を倒すと先へ進めます\n倒した後<COL ffdc78>45秒間</COL>、地面の戦利品を拾えます\nその後リムストーンの間で休めます",
     "existing_zh": "",
     "zh_text": "一趟探索包含 <COL ffdc78>6層</COL>：\n5座隨機挑選的迷宮與1座最終競技場。\n擊敗每層之主即可前往下一層。\n打倒後有 <COL ffdc78>45秒</COL> 可拾取地上的戰利品，\n隨後在異界石房間中休息整備。",
     "id": "E-0217"
@@ -2828,7 +2828,7 @@
     "key": "TUTORIAL_STEP_1202",
     "read_index": 2,
     "source_text": "<COL ffdc78>The doors are sealed.</COL>\nLeaving a floor through a door ends\nyour journey.\nEnemies grow stronger with each floor and\nadapt to your equipment.\nYour progress is saved. Speak to the guide\nto resume a journey.",
-    "jp_text": "",
+    "jp_text": "<COL ffdc78>扉は封じられています</COL>\n扉から外へ出ると旅は終了します\n敵は層を進むごとに強くなり\nあなたの装備に合わせて変化します\n進行は保存されます\n案内人に話しかけると再開できます",
     "existing_zh": "",
     "zh_text": "<COL ffdc78>門皆已封印。</COL>\n若透過門離開某一層，\n這趟探索便會提前結束。\n敵人會隨層數越戰越強，並配合你的裝備調整。\n進度會自動保留，可向嚮導對話接續探索。",
     "id": "E-0218"
@@ -2841,9 +2841,9 @@
     "key": "TUTORIAL_STEP_1203",
     "read_index": 3,
     "source_text": "When you reach the end, you receive\n<COL ffdc78>Dragon Marks</COL> for every floor and the boxes\n<COL 78f5ff>Bitterblack Deed Box</COL>,\n<COL 78f5ff>Bitterblack Chest of the Farthest End</COL> and\n<COL 78f5ff>Bitterblack Ring Chest</COL>.\nHave them appraised at the exchange.\nReset the maze at the guide before\nyour next journey.",
-    "jp_text": "",
+    "jp_text": "最後まで辿り着くと、層ごとの<COL ffdc78>竜の印</COL>と\n<COL 78f5ff>黒呪のディードボックス</COL>\n<COL 78f5ff>最果てのディードボックス</COL>\n<COL 78f5ff>黒呪のリングボックス</COL>を入手できます\n交換所で鑑定してもらいましょう\n次の旅の前に、案内人で\n迷宮をリセットしてください",
     "existing_zh": "",
-    "zh_text": "抵達終點時，每層都會給予 <COL ffdc78>龍之印</COL>，\n並可獲得 <COL 78f5ff>黑咒行動盒</COL>、\n<COL 78f5ff>黑咒盡頭寶箱</COL> 與 <COL 78f5ff>黑咒戒指寶箱</COL>。\n可至交換所鑑定內容物。\n下次出發前別忘了先請嚮導重置迷宮。",
+    "zh_text": "抵達終點時，可獲得各層的<COL ffdc78>龍之印</COL>，\n<COL 78f5ff>黒咒死亡匣子</COL>、\n<COL 78f5ff>最後的死亡盒子</COL>、\n<COL 78f5ff>黒咒戒指寶箱</COL>。\n可前往交換所鑑定寶箱。\n下次出發前，請嚮導\n重置迷宮。",
     "id": "E-0219"
   },
   {
@@ -2854,9 +2854,9 @@
     "key": "TUTORIAL_STEP_1210",
     "read_index": 0,
     "source_text": "<COL ffdc78>Relic Weapons</COL> are weapons forged with\nthe power of the Void.\nThey come from another timeline,\nwhere the Black Knight conquered Lestania.\nEach vocation has its own Relic Weapon.",
-    "jp_text": "",
+    "jp_text": "<COL ffdc78>《レリックウェポン》</COL>は\n虚無の力で鍛えられた武器です\n黒騎士がレスタニアを征服した\n別の時間軸から来たものです\n職業ごとに専用のレリックウェポンがあります",
     "existing_zh": "",
-    "zh_text": "<COL ffdc78>遺物武器</COL> 是以虛空之力鍛造的武器。\n它們來自另一條時間線——\n黑騎士征服了雷斯塔尼亞的世界。\n每個職業都擁有專屬的遺物武器。",
+    "zh_text": "<COL ffdc78>《遺物武器》</COL>是以虛空之力鍛造的武器。\n它們來自另一條時間線，\n在那裡，黒騎士征服了雷斯塔尼亞。\n每個職業都有專用的遺物武器。",
     "id": "E-0220"
   },
   {
@@ -2867,7 +2867,7 @@
     "key": "TUTORIAL_STEP_1211",
     "read_index": 1,
     "source_text": "A Relic Weapon <COL ffdc78>grows together with\nits wielder</COL>.\nEvery Relic Weapon keeps its own level\nand its own stats, so each one can be\nshaped the way you want.",
-    "jp_text": "",
+    "jp_text": "レリックウェポンは<COL ffdc78>使い手と共に成長</COL>します\nレリックウェポンごとに\n個別のレベルとステータスを持ち\n自分好みに育てることができます",
     "existing_zh": "",
     "zh_text": "遺物武器會 <COL ffdc78>隨著持有者一同成長</COL>。\n每一把遺物武器都保有各自獨立的等級\n與屬性數值，因此每把都能照你的想法\n自由培養。",
     "id": "E-0221"
@@ -2880,9 +2880,9 @@
     "key": "TUTORIAL_STEP_1220",
     "read_index": 0,
     "source_text": "<COL ffdc78>Transmog</COL> lets you wear the appearance\nof equipment you have collected.\nEvery piece of armor and every weapon any\nof your characters has ever owned is\nadded to your collection.\nChoose <COL ffdc78>\"Transmog\"</COL> from Renton's menu.",
-    "jp_text": "",
+    "jp_text": "<COL ffdc78>《見た目コレクション》</COL>では集めた装備の\n見た目を身に着けることができます\nあなたのキャラクターが手にした\nすべての防具と武器がコレクションに入ります\nレントンのメニューで<COL ffdc78>《見た目コレクション》</COL>を\n選んでください",
     "existing_zh": "",
-    "zh_text": "<COL ffdc78>外觀幻化</COL> 能讓你套用自己收集到的裝備外觀。\n你名下任何角色曾經擁有過的\n每一件防具與武器都會被收錄進收藏庫。\n從倫滕的選單中選擇 <COL ffdc78>「外觀幻化」</COL> 即可使用。",
+    "zh_text": "<COL ffdc78>《外觀幻化》</COL>可讓你穿戴已收集的\n裝備外觀。\n你所有角色曾取得的\n防具和武器都會收錄。\n在倫滕的選單中\n選擇<COL ffdc78>《外觀幻化》</COL>即可。",
     "id": "E-0222"
   },
   {
@@ -2893,9 +2893,9 @@
     "key": "TUTORIAL_STEP_1221",
     "read_index": 1,
     "source_text": "Picking a piece is <COL ffdc78>free</COL>. It goes straight\ninto your dress slot as a <COL ffdc78>loan</COL>.\nIf you take it off or swap it,\nthe loaned piece disappears.\nIt cannot be sold, traded or stored.\nYour own equipment is never touched.",
-    "jp_text": "",
+    "jp_text": "選ぶのは<COL ffdc78>無料</COL>です　選んだ装備は\n<COL ffdc78>借り物</COL>として見た目装備の枠に入ります\n外したり替えたりすると消えます\n売却・譲渡・預けることはできません\nあなた自身の装備には影響しません",
     "existing_zh": "",
-    "zh_text": "挑選外觀完全 <COL ffdc78>免費</COL>，會直接作為\n<COL ffdc78>借用外觀</COL> 套用至你的時裝欄位。\n一旦卸下或替換，借用的外觀就會消失。\n無法出售、交易或存放倉庫。\n你原本的裝備絕不會被更動。",
+    "zh_text": "挑選外觀完全 <COL ffdc78>免費</COL>，會直接作為\n<COL ffdc78>借用外觀</COL> 套用至你的裝飾裝備欄。\n一旦卸下或替換，借用的外觀就會消失。\n無法出售、交易或存放倉庫。\n你原本的裝備絕不會被更動。",
     "id": "E-0223"
   },
   {
@@ -2906,7 +2906,7 @@
     "key": "TUTORIAL_STEP_1222",
     "read_index": 2,
     "source_text": "The collection only shows what fits your\ncurrent <COL ffdc78>vocation</COL> and <COL ffdc78>gender</COL>.\n<COL ffdc78>Weapons</COL> have their own category and\nonly show weapons your vocation can wield.\nWith many pieces, the menu is split\nby slot and into pages.",
-    "jp_text": "",
+    "jp_text": "表示されるのは今の<COL ffdc78>職業</COL>と<COL ffdc78>性別</COL>で\n身に着けられるものだけです\n<COL ffdc78>武器</COL>は別のカテゴリで\n今の職業で使える武器だけが表示されます\n数が多いときは部位ごと・ページごとに\n分かれて表示されます",
     "existing_zh": "",
     "zh_text": "收藏庫僅會顯示符合你目前\n<COL ffdc78>職業</COL> 與 <COL ffdc78>性別</COL> 的裝備。\n<COL ffdc78>武器</COL> 擁有獨立分類，僅顯示當前職業可用的武器。\n當收集件數眾多時，選單會依部位與頁數分頁顯示。",
     "id": "E-0224"
@@ -2919,7 +2919,7 @@
     "key": "TUTORIAL_STEP_1230",
     "read_index": 0,
     "source_text": "From <COL ffdc78>level 95</COL> on, defeating enemies grants\n<COL ffdc78>Master Experience</COL>, which raises your\n<COL ffdc78>Master Rank</COL> (MR).\nYour Master Rank is <COL ffdc78>shared by all\nvocations</COL> and goes up to <COL ffdc78>MR 100</COL>.",
-    "jp_text": "",
+    "jp_text": "<COL ffdc78>レベル95</COL>からは敵を倒すと\n<COL ffdc78>マスター経験値</COL>が手に入り\n<COL ffdc78>マスターランク</COL>（MR）が上がります\nマスターランクは<COL ffdc78>すべての職業で共通</COL>で\n<COL ffdc78>MR100</COL>まで上がります",
     "existing_zh": "",
     "zh_text": "從 <COL ffdc78>95級</COL> 起，擊敗敵人將可獲得\n<COL ffdc78>大師經驗值</COL>，藉此提升你的\n<COL ffdc78>大師等級</COL>（MR）。\n你的大師等級為 <COL ffdc78>全職業共通</COL>，最高可達 <COL ffdc78>MR 100</COL>。",
     "id": "E-0225"
@@ -2932,9 +2932,9 @@
     "key": "TUTORIAL_STEP_1231",
     "read_index": 1,
     "source_text": "Each new rank grants a <COL ffdc78>Master Point</COL>.\nSpend points under <COL ffdc78>\"Master Perks\"</COL>\nin Renton's menu.\nStatus perks: HP or Stamina +100,\nStrength, Defense, Magick or\nMagick Defense +1 per point.",
-    "jp_text": "",
+    "jp_text": "ランクが上がるたびに<COL ffdc78>マスターポイント</COL>を\n1つ得ます　レントンのメニューの\n<COL ffdc78>《マスターパーク》</COL>で使えます\nステータス：体力かスタミナ+100\n物攻・物防・魔攻・魔防+1（1ポイントごと）",
     "existing_zh": "",
-    "zh_text": "每升一級都會獲得1點 <COL ffdc78>大師點數</COL>。\n可在倫滕選單中的 <COL ffdc78>「大師專精」</COL> 使用。\n能力專精：每點可提升 HP 或耐力 +100，\n或力量、防禦、魔力、魔法防禦 +1。",
+    "zh_text": "每升一級可獲得1點<COL ffdc78>大師點數</COL>。\n可在倫滕選單中的\n<COL ffdc78>《大師專精》</COL>使用。\n能力：體力或耐力+100，\n物理攻擊力、物理防禦力、魔法攻擊力或魔法防禦力+1（每點）。",
     "id": "E-0226"
   },
   {
@@ -2945,9 +2945,9 @@
     "key": "TUTORIAL_STEP_1232",
     "read_index": 2,
     "source_text": "Rate perks: Experience, Gold, Blood Orbs,\nHigh Orbs or Play Points +1 percent per point.\nPerks work on every vocation.\nA full reset of all points costs\n<COL ffdc78>5000 Play Points</COL> of the active vocation.",
-    "jp_text": "",
+    "jp_text": "獲得量アップ：経験値、ゴールド、BO、HO\nプレイポイント+1％（1ポイントごと）\nパークはすべての職業で有効です\nすべてのポイントのリセットには\n現在の職業の<COL ffdc78>5000プレイポイント</COL>が必要です",
     "existing_zh": "",
-    "zh_text": "倍率專精：每點可讓經驗值、金幣、血珠、\nHigh Orb (HO)或Play Points (PP)獲取率提升 1%。\n專精對所有職業皆生效。\n完整重置所有點數需要消耗當前職業的\n<COL ffdc78>5000 Play Points (PP)</COL>。",
+    "zh_text": "獲得量提升：經驗值、金幣、血珠、\nHigh Orb (HO)或Play Points (PP)+1％（每點）。\n專精對所有職業生效。\n重置所有點數需要消耗當前職業的\n<COL ffdc78>5000 Play Points (PP)</COL>。",
     "id": "E-0227"
   },
   {
@@ -3025,7 +3025,7 @@
     "source_text": "Can't set because the target item is not equipped\nor it is not in the item bag or storage box.",
     "jp_text": "対象アイテムを装備していない\nまたはアイテムバッグ、保管ボックスにないため\n設定できません",
     "existing_zh": "由於未裝備相關物品或未放入物品包或收納\n箱，無法進行設置。",
-    "zh_text": "目標物品未裝備，或未放入\n道具包與儲物箱中，無法設定。",
+    "zh_text": "未裝備指定道具，或道具不在\n道具包、保管箱中，\n無法設定。",
     "id": "E-0233"
   },
   {
@@ -3207,7 +3207,7 @@
     "source_text": "Do you want to reset the allocated points by\nconsuming<COL ffdc78><VAL GS> Golden\nGemstone?</COL>",
     "jp_text": "<COL ffdc78>黄金石<VAL GS></COL>を消費して\n割り振ったポイントをリセットしますか？",
     "existing_zh": "<COL ffdc78>是否要重置消耗黄金石<VAL GS></COL>分配的點數？",
-    "zh_text": "確定要消耗 <COL ffdc78><VAL GS> 黃金石\n</COL>重置已分配的點數嗎？",
+    "zh_text": "確定要消耗<COL ffdc78>黃金石<VAL GS></COL>，\n重置已分配的點數嗎？",
     "id": "E-0247"
   },
   {
@@ -3298,7 +3298,7 @@
     "source_text": "Please choose a jewelry",
     "jp_text": "ジュエリーを選択してください",
     "existing_zh": "請選擇珠寶",
-    "zh_text": "請選擇首飾",
+    "zh_text": "請選擇珠寶",
     "id": "E-0254"
   },
   {
@@ -3324,7 +3324,7 @@
     "source_text": "Normal augmentation",
     "jp_text": "通常継承",
     "existing_zh": "正常繼承",
-    "zh_text": "普通繼承",
+    "zh_text": "正常繼承",
     "id": "E-0256"
   },
   {
@@ -3337,7 +3337,7 @@
     "source_text": "Golden Gemstone augmentation",
     "jp_text": "黄金石継承",
     "existing_zh": "黄金石的繼承",
-    "zh_text": "黃金石繼承",
+    "zh_text": "黃金石的繼承",
     "id": "E-0257"
   },
   {
@@ -3348,9 +3348,9 @@
     "key": "job_emblem_crest_confirm_normal",
     "read_index": 31,
     "source_text": "Do you want to augment a Crest to the selected\nslot by destroying the jewelry?\nJewelry: <VAL>\nAugmentation Success Rate: <VAL>％\nIn case of failure: <COL aa1414>You will lose the\njewelry</COL>\nOne of the following Crests will be inherited:",
-    "jp_text": "ジュエリーを破壊して選択したスロットに\nクレストを通常継承しますか？\nジュエリー：<VAL>\n継承成功率：<VAL>％\n継承失敗時：<COL aa1414>失敗するとジュエリーを失います</COL>\n以下のいずれかのクレストが継承されます",
+    "jp_text": "ジュエリーを破壊して選択したスロットに\nクレストを通常継承しますか？\nジュエリー：<VAL>\n継承成功率：<VAL>％\n継承失敗時：<COL AA1414>失敗するとジュエリーを失います</COL>\n以下のいずれかのクレストが継承されます",
     "existing_zh": "祢是否通常會將首飾繼承到祢銷燬首飾後選\n擇的插槽中？\n首飾：<VAL>\n繼承成功率：<VAL>%\n繼承失敗時：<COL aa1414>失敗將導致首飾捨失</COL>\n將繼承\n以下首飾之一：",
-    "zh_text": "要銷毀首飾並將紋章繼承至所選欄位嗎？\n首飾：<VAL>\n繼承成功率：<VAL>％\n失敗時：<COL aa1414>將會失去該首飾</COL>\n將繼承以下紋章之一：",
+    "zh_text": "要銷毀珠寶，透過正常繼承\n將紋章繼承至所選欄位嗎？\n珠寶：<VAL>\n繼承成功率：<VAL>％\n繼承失敗時：<COL AA1414>將失去該珠寶</COL>\n將繼承下列紋章之一。",
     "id": "E-0258"
   },
   {
@@ -3363,7 +3363,7 @@
     "source_text": "Do you want to Augment a Crest onto the selected\nslot by destroying the jewelry?\nJewelry: <VAL>\nAugmentation Success Rate: <VAL>％\nIn case of failure: <COL ffdc78>The jewelry will\nnot be lost</COL>\n<COL ffdc78>You will consume <VAL GS> <UNTN GS>\n</COL> (Current amount: <HAVE GS>)\nOne of the following Crests will be inherited:",
     "jp_text": "ジュエリーを破壊して選択したスロットに\nクレストを<COL ffdc78>黄金石継承</COL>しますか？\nジュエリー：<VAL>\n継承成功率：<VAL>％\n継承失敗時：<COL ffdc78>失敗してもジュエリーは失われません</COL>\n<COL ffdc78><UNTN GS> <VAL GS></COL>を消費します（所持数：<HAVE GS>）\n以下のいずれかのクレストが継承されます",
     "existing_zh": "祢是否會將首飾放入銷燬首飾後選擇的插槽\n中<COL ffdc78>黄金寶石繼承</COL>?\n首飾：<VAL>\n繼承成功率：\n<VAL>%\n繼承失敗時：<COL ffdc78>即使繼承失敗，首飾也不\n會捨失</COL>\n使用<COL ffdc78><UNTNGS><VAL GS></COL>(持有數：<HAVE GS>)祢將繼承以下首\n飾之一：",
-    "zh_text": "要銷毀首飾並透過 <COL ffdc78>黃金石繼承</COL>\n將紋章繼承至所選欄位嗎？\n首飾：<VAL>\n繼承成功率：<VAL>％\n失敗時：<COL ffdc78>首飾不會消失</COL>\n<COL ffdc78>將消耗 <VAL GS> <UNTN GS>\n</COL>（目前持有數：<HAVE GS>）\n將繼承以下紋章之一：",
+    "zh_text": "要銷毀珠寶，透過<COL ffdc78>黃金石的繼承</COL>\n將紋章繼承至所選欄位嗎？\n珠寶：<VAL>\n繼承成功率：<VAL>％\n繼承失敗時：<COL ffdc78>珠寶不會消失</COL>\n將消耗<COL ffdc78><UNTN GS> <VAL GS></COL>（持有數：<HAVE GS>）\n將繼承下列紋章之一。",
     "id": "E-0259"
   },
   {
@@ -3402,7 +3402,7 @@
     "source_text": "The Augmentation failed.\nThe jewelry was not lost.\nWould you like to attempt the Augmentation again\nwith the same jewelry?",
     "jp_text": "継承に失敗しました\nジュエリーは失われませんでした\nもう一度、同じジュエリーで継承を試みますか？",
     "existing_zh": "繼承失敗了，但珠寶沒有捨失。要不要再試\n試用同一件珠寶繼承呢？",
-    "zh_text": "繼承失敗了，但首飾並未消失。\n是否要使用同一件首飾\n再次嘗試繼承？",
+    "zh_text": "繼承失敗了，但珠寶並未消失。\n是否要使用同一件珠寶\n再次嘗試繼承？",
     "id": "E-0262"
   },
   {
@@ -3430,5 +3430,356 @@
     "existing_zh": "我摧毀了王冠。",
     "zh_text": "該紋章已被破壞。",
     "id": "E-0264"
+  },
+  {
+    "arc_path": "\\quest\\q50902003.arc",
+    "arc_name": "q50902003.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902003.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "source_text": "ほう――小憎らしい人間顔め！\nいきなり腹が立ったわ！",
+    "jp_text": "ほう――小憎らしい人間顔め！\nいきなり腹が立ったわ！",
+    "existing_zh": "",
+    "zh_text": "哦――那張可恨的人臉！\n突然就生氣了！",
+    "id": "E-0265"
+  },
+  {
+    "arc_path": "\\quest\\q50902003.arc",
+    "arc_name": "q50902003.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902003.gmd",
+    "index": 1,
+    "key": "",
+    "read_index": 1,
+    "source_text": "指輪の力に惹かれてきたか――\nそう――おれもよ！",
+    "jp_text": "指輪の力に惹かれてきたか――\nそう――おれもよ！",
+    "existing_zh": "",
+    "zh_text": "被戒指的力量吸引了嗎――\n沒錯――我也是！",
+    "id": "E-0266"
+  },
+  {
+    "arc_path": "\\quest\\q50902003.arc",
+    "arc_name": "q50902003.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902003.gmd",
+    "index": 2,
+    "key": "",
+    "read_index": 2,
+    "source_text": "指輪の力に惹かれてきたか――\nそう――おれもよ！",
+    "jp_text": "指輪の力に惹かれてきたか――\nそう――おれもよ！",
+    "existing_zh": "",
+    "zh_text": "被戒指的力量吸引了嗎――\n沒錯――我也是！",
+    "id": "E-0267"
+  },
+  {
+    "arc_path": "\\quest\\q50902003.arc",
+    "arc_name": "q50902003.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902003.gmd",
+    "index": 3,
+    "key": "",
+    "read_index": 3,
+    "source_text": "邪魔はさせん！\nここで殺してやるぞ！",
+    "jp_text": "邪魔はさせん！\nここで殺してやるぞ！",
+    "existing_zh": "",
+    "zh_text": "我不會讓你妨礙我！\n我要在這裡殺了你！",
+    "id": "E-0268"
+  },
+  {
+    "arc_path": "\\quest\\q50902003.arc",
+    "arc_name": "q50902003.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902003.gmd",
+    "index": 4,
+    "key": "",
+    "read_index": 4,
+    "source_text": "貴様らなぞに――この俺が――",
+    "jp_text": "貴様らなぞに――この俺が――",
+    "existing_zh": "",
+    "zh_text": "區區你們這些家夥――我竟然――",
+    "id": "E-0269"
+  },
+  {
+    "arc_path": "\\quest\\q50902003.arc",
+    "arc_name": "q50902003.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902003.gmd",
+    "index": 5,
+    "key": "",
+    "read_index": 5,
+    "source_text": "口惜しいぞ――",
+    "jp_text": "口惜しいぞ――",
+    "existing_zh": "",
+    "zh_text": "真不甘心啊――",
+    "id": "E-0270"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "source_text": "いいか、村人が避難するまでの時間を稼ぐぞ",
+    "jp_text": "いいか、村人が避難するまでの時間を稼ぐぞ",
+    "existing_zh": "",
+    "zh_text": "聽好了，我們要爭取時間讓村民避難。",
+    "id": "E-0271"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 1,
+    "key": "",
+    "read_index": 1,
+    "source_text": "リズは西、エリオットは東だ　俺は南を相手にする",
+    "jp_text": "リズは西、エリオットは東だ　俺は南を相手にする",
+    "existing_zh": "",
+    "zh_text": "利茲負責西邊，艾略特負責東邊，我對付南邊。",
+    "id": "E-0272"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 2,
+    "key": "",
+    "read_index": 2,
+    "source_text": "魔物が村に向かわないように、サクッと倒しちゃってね隊長！",
+    "jp_text": "魔物が村に向かわないように、サクッと倒しちゃってね隊長！",
+    "existing_zh": "",
+    "zh_text": "隊長，快打倒它們，別讓魔物靠近村子哦！",
+    "id": "E-0273"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 3,
+    "key": "",
+    "read_index": 3,
+    "source_text": "おぉ、助かったぜ",
+    "jp_text": "おぉ、助かったぜ",
+    "existing_zh": "",
+    "zh_text": "哦，得救了。",
+    "id": "E-0274"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 4,
+    "key": "",
+    "read_index": 4,
+    "source_text": "これで少しは時間が稼げただろ！",
+    "jp_text": "これで少しは時間が稼げただろ！",
+    "existing_zh": "",
+    "zh_text": "這樣應該爭取到一些時間了吧！",
+    "id": "E-0275"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 5,
+    "key": "",
+    "read_index": 5,
+    "source_text": "くそっ、この俺が手こずるとはな――",
+    "jp_text": "くそっ、この俺が手こずるとはな――",
+    "existing_zh": "",
+    "zh_text": "該死，沒想到連我都會陷入苦戰――",
+    "id": "E-0276"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 6,
+    "key": "",
+    "read_index": 6,
+    "source_text": "チッ、魔物が村に向かいやがった！",
+    "jp_text": "チッ、魔物が村に向かいやがった！",
+    "existing_zh": "",
+    "zh_text": "嘖，魔物往村子去了！",
+    "id": "E-0277"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 7,
+    "key": "",
+    "read_index": 7,
+    "source_text": "俺はアイツらを追う、あとは任せたぜ",
+    "jp_text": "俺はアイツらを追う、あとは任せたぜ",
+    "existing_zh": "",
+    "zh_text": "我去追那些家夥，剩下的就交給你了。",
+    "id": "E-0278"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 8,
+    "key": "",
+    "read_index": 8,
+    "source_text": "隊長ナイス！",
+    "jp_text": "隊長ナイス！",
+    "existing_zh": "",
+    "zh_text": "隊長，幹得好！",
+    "id": "E-0279"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 9,
+    "key": "",
+    "read_index": 9,
+    "source_text": "この調子で他の魔物も倒しちゃいましょ！",
+    "jp_text": "この調子で他の魔物も倒しちゃいましょ！",
+    "existing_zh": "",
+    "zh_text": "就照這樣打倒其他魔物吧！",
+    "id": "E-0280"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 10,
+    "key": "",
+    "read_index": 10,
+    "source_text": "ちょっと、数が多すぎるわよ！",
+    "jp_text": "ちょっと、数が多すぎるわよ！",
+    "existing_zh": "",
+    "zh_text": "喂，數量也太多了吧！",
+    "id": "E-0281"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 11,
+    "key": "",
+    "read_index": 11,
+    "source_text": "あぁもう！　魔物を逃がしちゃった",
+    "jp_text": "あぁもう！　魔物を逃がしちゃった",
+    "existing_zh": "",
+    "zh_text": "啊，真是的！讓魔物逃走了。",
+    "id": "E-0282"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 12,
+    "key": "",
+    "read_index": 12,
+    "source_text": "わたしは村に向かって避難を急がせるわ！",
+    "jp_text": "わたしは村に向かって避難を急がせるわ！",
+    "existing_zh": "",
+    "zh_text": "我要回村催大家快點避難！",
+    "id": "E-0283"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 13,
+    "key": "",
+    "read_index": 13,
+    "source_text": "さすが隊長、見事な腕前です",
+    "jp_text": "さすが隊長、見事な腕前です",
+    "existing_zh": "",
+    "zh_text": "不愧是隊長，好身手。",
+    "id": "E-0284"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 14,
+    "key": "",
+    "read_index": 14,
+    "source_text": "おかげで村人を避難させる時間に余裕ができました",
+    "jp_text": "おかげで村人を避難させる時間に余裕ができました",
+    "existing_zh": "",
+    "zh_text": "多虧了你，我們有更多時間讓村民避難了。",
+    "id": "E-0285"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 15,
+    "key": "",
+    "read_index": 15,
+    "source_text": "このままでは魔物を倒し切れない――",
+    "jp_text": "このままでは魔物を倒し切れない――",
+    "existing_zh": "",
+    "zh_text": "這樣下去會打不完魔物――",
+    "id": "E-0286"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 16,
+    "key": "",
+    "read_index": 16,
+    "source_text": "マズいな、魔物が村に向かったみたいですね",
+    "jp_text": "マズいな、魔物が村に向かったみたいですね",
+    "existing_zh": "",
+    "zh_text": "糟了，看來魔物往村子去了。",
+    "id": "E-0287"
+  },
+  {
+    "arc_path": "\\quest\\q50902007.arc",
+    "arc_name": "q50902007.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902007.gmd",
+    "index": 17,
+    "key": "",
+    "read_index": 17,
+    "source_text": "俺は村人を助けに向かいます！",
+    "jp_text": "俺は村人を助けに向かいます！",
+    "existing_zh": "",
+    "zh_text": "我去救村民！",
+    "id": "E-0288"
+  },
+  {
+    "arc_path": "\\quest\\q50902010.arc",
+    "arc_name": "q50902010.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902010.gmd",
+    "index": 0,
+    "key": "",
+    "read_index": 0,
+    "source_text": "オマイラ――覚えとけよ！",
+    "jp_text": "オマイラ――覚えとけよ！",
+    "existing_zh": "",
+    "zh_text": "你們這些家夥――給我記住了！",
+    "id": "E-0289"
+  },
+  {
+    "arc_path": "\\quest\\q50902010.arc",
+    "arc_name": "q50902010.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902010.gmd",
+    "index": 1,
+    "key": "",
+    "read_index": 1,
+    "source_text": "おいおい――調子にのるなって",
+    "jp_text": "おいおい――調子にのるなって",
+    "existing_zh": "",
+    "zh_text": "喂喂――別太得意忘形。",
+    "id": "E-0290"
+  },
+  {
+    "arc_path": "\\quest\\q50902010.arc",
+    "arc_name": "q50902010.arc",
+    "gmd_path": "ui\\00_message\\quest\\q50902010.gmd",
+    "index": 2,
+    "key": "",
+    "read_index": 2,
+    "source_text": "腐ってもやっぱり覚者か！？",
+    "jp_text": "腐ってもやっぱり覚者か！？",
+    "existing_zh": "",
+    "zh_text": "就算落魄了，果然還是覺者嗎！？",
+    "id": "E-0291"
   }
 ]
