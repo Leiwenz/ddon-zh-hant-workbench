@@ -87,7 +87,7 @@ DDON 繁體中文三套字庫離線安裝包 / Standalone 3-Set Chinese Font Ins
 ------------------------------------------------------------------------
 
 [English Guide]
-Offline 3-set Traditional Chinese font installer (32px main, 24px UI/shop, 9-page stage font with 1,486 Simplified Chinese glyph aliases) for Dogma Rising / LegacyDDON standalone clients. No Python required.
+Offline 3-set Traditional Chinese font installer (32px main, 24px UI/shop, 9-page stage font with 1,512 Simplified Chinese glyph aliases) for Dogma Rising / LegacyDDON standalone clients. No Python required.
 
 1. Apply Chinese Text (choose one):
    - Online (Recommended in Dogma Rising launcher):

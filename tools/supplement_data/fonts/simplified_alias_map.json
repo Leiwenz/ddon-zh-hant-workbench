@@ -12,6 +12,42 @@
   },
   "aliases": [
     {
+      "alias_cp": 8209,
+      "alias": "‑",
+      "target_cp": 8208,
+      "target": "‐",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
+      "alias_cp": 8214,
+      "alias": "‖",
+      "target_cp": 8741,
+      "target": "∥",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
+      "alias_cp": 8722,
+      "alias": "−",
+      "target_cp": 65293,
+      "target": "－",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
+      "alias_cp": 12316,
+      "alias": "〜",
+      "target_cp": 65374,
+      "target": "～",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
       "alias_cp": 12539,
       "alias": "・",
       "target_cp": 183,
@@ -3554,6 +3590,15 @@
       ]
     },
     {
+      "alias_cp": 26545,
+      "alias": "枱",
+      "target_cp": 27311,
+      "target": "檯",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
       "alias_cp": 26588,
       "alias": "柜",
       "target_cp": 27331,
@@ -4469,6 +4514,15 @@
       "target": "瀕",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 28712,
+      "alias": "瀨",
+      "target_cp": 28716,
+      "target": "瀬",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -10463,6 +10517,15 @@
       ]
     },
     {
+      "alias_cp": 38069,
+      "alias": "钵",
+      "target_cp": 37474,
+      "target": "鉢",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
       "alias_cp": 38074,
       "alias": "钺",
       "target_cp": 37470,
@@ -13007,6 +13070,15 @@
       "target": "鱈",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 40150,
+      "alias": "鳖",
+      "target_cp": 40712,
+      "target": "鼈",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {

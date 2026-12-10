@@ -96,17 +96,17 @@
         "U+4F60"
       ],
       "preexisting_alias_codepoints": [],
-      "aliases_added": 1504,
+      "aliases_added": 1512,
       "sha256_sorted_base_gfd": "d4902f5641f6553a5de45973d4247ef32091627888699a5a25b25603cac0b60d",
       "base_layout": {},
       "font_size": 32,
       "page_count": 10,
-      "glyph_records": 8773,
-      "unique_codepoints": 8773,
+      "glyph_records": 8781,
+      "unique_codepoints": 8781,
       "strictly_increasing": true,
       "unique": true,
-      "gfd_size": 140456,
-      "sha256_gfd": "9d7f4ff1a54223cf2594934e3434f9187571eb83063a1a317a7c3df1c651042d",
+      "gfd_size": 140584,
+      "sha256_gfd": "64de33a511dd5378c6f9705eaa1890b778ce32c3411f89d78fc7b4570c9f38e9",
       "sha256_tex": "983c48c5be438bb7b27b74e9af4d65096d32a184b0d242c3242f806bc28a4e32",
       "tex_sha256_unchanged": true,
       "atlas_sha256": {
@@ -138,8 +138,8 @@
           "complete": true
         },
         "simplified_alias_map": {
-          "covered": 1504,
-          "required": 1504,
+          "covered": 1512,
+          "required": 1512,
           "complete": true
         }
       }
@@ -149,7 +149,7 @@
       "duplicates_removed": 0,
       "duplicate_codepoints": [],
       "preexisting_alias_codepoints": [],
-      "aliases_added": 1504,
+      "aliases_added": 1512,
       "sha256_sorted_base_gfd": "007267d1120336c04d47d5ce2d2611285d0c4ee0056a173cfabc8a683c507650",
       "base_layout": {
         "transplanted": 343,
@@ -160,12 +160,12 @@
       },
       "font_size": 24,
       "page_count": 5,
-      "glyph_records": 8829,
-      "unique_codepoints": 8829,
+      "glyph_records": 8837,
+      "unique_codepoints": 8837,
       "strictly_increasing": true,
       "unique": true,
-      "gfd_size": 141348,
-      "sha256_gfd": "30a586ebefbd46d1997319be7336683e271299f280a7c048c51c7c553ba001c1",
+      "gfd_size": 141476,
+      "sha256_gfd": "e1abf9a46b97c978633f27dee16dd90c513a47747356cf14f331213f9c3a47c0",
       "sha256_tex": "2e32e9ad6919d54884f4021d8bb3045b485c6c3aa848b1d9bb4ac71e92626665",
       "tex_sha256_unchanged": true,
       "atlas_sha256": {
@@ -192,8 +192,8 @@
           "complete": true
         },
         "simplified_alias_map": {
-          "covered": 1504,
-          "required": 1504,
+          "covered": 1512,
+          "required": 1512,
           "complete": true
         }
       }
@@ -203,7 +203,7 @@
       "duplicates_removed": 0,
       "duplicate_codepoints": [],
       "preexisting_alias_codepoints": [],
-      "aliases_added": 1504,
+      "aliases_added": 1512,
       "sha256_sorted_base_gfd": "e169d78b50096166dff5489fccff0547d9c021d21ec9a61f9927aadd85cf8c8c",
       "base_layout": {
         "moved_from_page9": [
@@ -219,12 +219,12 @@
       },
       "font_size": 32,
       "page_count": 9,
-      "glyph_records": 8773,
-      "unique_codepoints": 8773,
+      "glyph_records": 8781,
+      "unique_codepoints": 8781,
       "strictly_increasing": true,
       "unique": true,
-      "gfd_size": 140456,
-      "sha256_gfd": "b36db41249d4644f3693cc292696228a0408934ea18aeb6a74aace00685d6748",
+      "gfd_size": 140584,
+      "sha256_gfd": "9cef7a9a79d4f633227a8517b68276152ef2ed079f3e3cbd4a84218bdb1975be",
       "sha256_tex": "a7713c8f7c4f58d008fca963a8a171ff0848b43aaeff47b7a0a3a462d2845b2c",
       "tex_sha256_unchanged": true,
       "atlas_sha256": {
@@ -255,8 +255,8 @@
           "complete": true
         },
         "simplified_alias_map": {
-          "covered": 1504,
-          "required": 1504,
+          "covered": 1512,
+          "required": 1512,
           "complete": true
         }
       }

@@ -42,12 +42,12 @@ FONT_STATS_NAME = "build_jpn24_font_stats.json"
 LCMAP_TRADITIONAL_CHINESE = 0x04000000
 # The other rules-only substitutions are contextual rewrites or change the word.
 REVIEWED_VARIANTS = {"伙": "夥", "喔": "哦", "妳": "你", "彆": "別", "揹": "背", "柺": "拐", "硃": "朱"}
-EXTRA_SYMBOL_ALIASES = {"・": "·"}
+EXTRA_SYMBOL_ALIASES = {"・": "·", "‖": "∥", "〜": "～", "‑": "‐", "−": "－"}
 EXTRA_HAN_ALIASES = {
     "么": "麼", "净": "淨", "刨": "鉋", "勋": "勳", "勖": "勗",
     "叁": "參", "啮": "齧", "圣": "聖", "柜": "櫃", "棂": "櫺",
     "洼": "窪", "涂": "塗", "腌": "醃", "荧": "螢", "钻": "鑽",
-    "铲": "剷", "霉": "黴",
+    "铲": "剷", "霉": "黴", "鳖": "鼈", "钵": "鉢", "枱": "檯", "瀨": "瀬",
 }
 LANG_CN_LINES = (
     "当前讯息语言: cn。用法: /lang <代码>。",
