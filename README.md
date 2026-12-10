@@ -1,6 +1,6 @@
 # DDON 繁体中文汉化工作台（Season 3.1 / Revival）
 
-本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,269 组 / 28,333 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
+本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,296 组 / 28,360 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
 
 - 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 已合并，PR #239 持续同步中）
 - 历史旧源（已于 2025-05-28 停更）：`Alex0920/DDON-Chinese`
@@ -13,7 +13,7 @@
 
 | 适用版本 / 用途 | 压缩包名称 | 下载方式 | 说明 |
 | --- | --- | --- | --- |
-| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,549 个唯一 ARC、28,333 行、1,039 条重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
+| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,549 个唯一 ARC、28,360 行、1,039 条重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
 | **其他服务器 / 纯字库需求** | 纯字库包 | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_fonts_mod.zip) | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
 | **Dogma Rising（R 服）/ 独立客户端离线字库安装器** | 文件名含 Standalone_Font_Installer | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 内置一键安装脚本与三套离线字库，无需安装 Python、无需联网即可注入与还原 |
 | **R 服 / 独立客户端离线文本包** | 文件名含 Full_GMD | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 最新的全量繁体中文文本快照（gmd.csv），供无法直连 GitHub Raw 的玩家离线导入 |
@@ -279,7 +279,7 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
   ```
 - **打包 Nexus Mods / Releases 发布件**（输出 4 个纯 ASCII ZIP 及 `SHA256SUMS.txt` 至 `dist/nexus/`，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
   ```powershell
-  python tools\build_nexus_release.py --version 1.0.6
+  python tools\build_nexus_release.py --version 1.0.7
   ```
 
 ---
