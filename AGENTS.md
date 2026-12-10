@@ -4,5 +4,5 @@
 - PowerShell 和 Python 字库工具须保持六项兼容性检查及报告格式一致。默认在全量检查通过后才在客户端目录暂存归档，兼容性拦截退出码为 `2`。诊断报告默认写到启动器或仓库目录，失败时回退到系统临时目录。
 - 字库注入和还原验收一律使用工作区里的客户端副本。
 - 当前补丁涵盖 Batch A–H（25,296 组 / 28,360 行，1,039 条重名 Key 受保护），校验入口为 `python tools\build_supplement_mod.py --validate-only` 与 `python tools\sync_zh_translation.py --verify --pack-only`。
-- 2026-12-10 已同步 Dixdros `DDON_Translation` 服务端自定义文本 465 行繁中定稿（`tools\supplement_data\server_texts_zh_hant\`、`tools\build_server_texts_zh_hant.py`、`tools\sync_server_texts_to_batches.py`），并将全部校订与 27 条新增任务对白（`E-0265`～`E-0291`）合入 Batch A/E 及 `dist\DDON_Traditional_Chinese_Revival_launcher_mod.zip`。
+- 2026-12-10 已同步 Dixdros `DDON_Translation` 服务端自定义文本 465 行繁中定稿（`tools\supplement_data\server_texts_zh_hant\`、`tools\build_server_texts_zh_hant.py`、`tools\sync_server_texts_to_batches.py`），并将全部校订与 27 条新增任务对白（`E-0265`～`E-0291`）合入 Batch A/E 及 `dist\DDON_Traditional_Chinese_Revival_launcher_mod.zip`；三套字库在 `build_jpn24_font.py` 中补齐 `圣→聖`、`・→·`、`么→麼` 等 18 项别名至 1,504 条（GFD 记录数 8,773 / 8,829 / 8,773）。
 - 公开仓内所有脚本与文档必须保持相对路径脱敏，严禁写入本机用户名或硬编码盘符路径。

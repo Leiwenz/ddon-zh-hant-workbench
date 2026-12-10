@@ -13,7 +13,7 @@
 
 | 适用版本 / 用途 | 压缩包名称 | 下载方式 | 说明 |
 | --- | --- | --- | --- |
-| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,486 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,549 个唯一 ARC、28,360 行、1,039 条重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
+| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,504 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,549 个唯一 ARC、28,360 行、1,039 条重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
 | **其他服务器 / 纯字库需求** | 纯字库包 | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_fonts_mod.zip) | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
 | **Dogma Rising（R 服）/ 独立客户端离线字库安装器** | 文件名含 Standalone_Font_Installer | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 内置一键安装脚本与三套离线字库，无需安装 Python、无需联网即可注入与还原 |
 | **R 服 / 独立客户端离线文本包** | 文件名含 Full_GMD | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 最新的全量繁体中文文本快照（gmd.csv），供无法直连 GitHub Raw 的玩家离线导入 |
@@ -209,7 +209,7 @@ ddon-zh-hant-workbench/
 ├── tools/                                              # 构建、同步、修复与校验工具链
 │   ├── apply_fonts_for_rising.ps1                      # R 服字库注入与兼容性检查脚本（PowerShell）
 │   ├── apply_fonts_for_rising.py                       # R 服字库注入跨平台备选脚本（Python）
-│   ├── build_jpn24_font.py                             # 构建 32px / 24px / 9页 兼容 GFD（含 1,486 简体别名）
+│   ├── build_jpn24_font.py                             # 构建 32px / 24px / 9页 兼容 GFD（含 1,504 简体别名）
 │   ├── build_supplement_mod.py                         # 校验 Batch A–H、防护重名 Key 并打包 zh-hant-pack.zip
 │   ├── build_batch_h_legacy_chars.py                   # 生成 Batch H，全库安全还原旧代字 祢/巴/阿/嘛 及修复尖括号
 │   ├── restore_missing_newlines.py                     # 恢复 Batch D/F/G 丢失换行与超宽技能说明换行
@@ -279,7 +279,7 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
   ```
 - **打包 Nexus Mods / Releases 发布件**（输出 4 个纯 ASCII ZIP 及 `SHA256SUMS.txt` 至 `dist/nexus/`，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
   ```powershell
-  python tools\build_nexus_release.py --version 1.0.7
+  python tools\build_nexus_release.py --version 1.0.8
   ```
 
 ---
@@ -287,10 +287,10 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
 ## 字库与数据概览
 
 - **三套字库**：
-  1. `ui/gui_cmn.arc` 32px 主字库（10 页，8,755 条 GFD 记录）
-  2. 30 个游戏内 `ui/*.arc` 使用的 24px `ddo_font_jpn` 字库（5 页，8,811 条 GFD 记录）
-  3. `stage/st0151/st0151.arc` 使用的 9 页兼容 32px 字库（9 页，8,755 条 GFD 记录）
-- **简体码位别名**：每套 GFD 均包含 1,486 条简体码位别名映射至已有繁体字形纹理坐标（见 `tools/supplement_data/fonts/simplified_alias_map.json`），用于支持 `/lang cn` 系统提示及玩家简体聊天显示，同时繁体补充文本仍严格校验 7,269 基础码点不缺字。
+  1. `ui/gui_cmn.arc` 32px 主字库（10 页，8,773 条 GFD 记录）
+  2. 30 个游戏内 `ui/*.arc` 使用的 24px `ddo_font_jpn` 字库（5 页，8,829 条 GFD 记录）
+  3. `stage/st0151/st0151.arc` 使用的 9 页兼容 32px 字库（9 页，8,773 条 GFD 记录）
+- **简体码位别名**：每套 GFD 均包含 1,504 条简体/符号码位别名映射至已有繁体字形纹理坐标（见 `tools/supplement_data/fonts/simplified_alias_map.json`），用于支持 `/lang cn` 系统提示及玩家简体聊天显示，同时繁体补充文本仍严格校验 7,269 基础码点不缺字。
 - **已知服务端边界**：部分 Revival 运行时文本由服务端直接下发，不在客户端 GMD 或 `Server Localization files` 中（例如 NPC 菜单中的 `Fashion Shop`、`Relic Weapons`、`Transmog`、`Transmog: Weapons`，加载提示 `"This server is made possible by the hardworking developers at White Dragon Temple."`，以及活动名称 `"S3.1 HYPE!"`）。详见 [服务端边界报告](tools/supplement_data/server_boundary_report.md)。
 
 ---

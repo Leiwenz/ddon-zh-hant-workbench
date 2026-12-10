@@ -42,6 +42,13 @@ FONT_STATS_NAME = "build_jpn24_font_stats.json"
 LCMAP_TRADITIONAL_CHINESE = 0x04000000
 # The other rules-only substitutions are contextual rewrites or change the word.
 REVIEWED_VARIANTS = {"伙": "夥", "喔": "哦", "妳": "你", "彆": "別", "揹": "背", "柺": "拐", "硃": "朱"}
+EXTRA_SYMBOL_ALIASES = {"・": "·"}
+EXTRA_HAN_ALIASES = {
+    "么": "麼", "净": "淨", "刨": "鉋", "勋": "勳", "勖": "勗",
+    "叁": "參", "啮": "齧", "圣": "聖", "柜": "櫃", "棂": "櫺",
+    "洼": "窪", "涂": "塗", "腌": "醃", "荧": "螢", "钻": "鑽",
+    "铲": "剷", "霉": "黴",
+}
 LANG_CN_LINES = (
     "当前讯息语言: cn。用法: /lang <代码>。",
     "当前讯息语言已设为: cn (此账号的所有角色)。",
@@ -135,6 +142,13 @@ def generate_alias_map(charset: set[int], locale_path: Path) -> dict:
     buffer = ctypes.create_unicode_buffer(8)
     rules = json.loads(CHAR_RULES_JSON.read_text(encoding="utf-8-sig"))["characters"]
     aliases = []
+    for char, mapped in sorted(EXTRA_SYMBOL_ALIASES.items(), key=lambda item: ord(item[0])):
+        cp = ord(char)
+        if cp not in charset and ord(mapped) in charset:
+            aliases.append({
+                "alias_cp": cp, "alias": char,
+                "target_cp": ord(mapped), "target": mapped, "sources": ["manual_supplement"],
+            })
     for cp in range(0x4E00, 0xA000):
         if cp in charset:
             continue
@@ -152,11 +166,16 @@ def generate_alias_map(charset: set[int], locale_path: Path) -> dict:
             mapped = rules[char]
             if ord(mapped) in charset:
                 sources.append("char_mapping_rules.json:characters")
+        elif char in EXTRA_HAN_ALIASES:
+            mapped = EXTRA_HAN_ALIASES[char]
+            if ord(mapped) in charset:
+                sources.append("manual_supplement")
         if sources:
             aliases.append({
                 "alias_cp": cp, "alias": char,
                 "target_cp": ord(mapped), "target": mapped, "sources": sources,
             })
+    aliases.sort(key=lambda row: row["alias_cp"])
 
     raw = locale_path.read_bytes()
     locale = json.loads(raw.decode("utf-8-sig"))
@@ -166,7 +185,11 @@ def generate_alias_map(charset: set[int], locale_path: Path) -> dict:
         "CJK UNIFIED IDEOGRAPH", "CJK COMPATIBILITY IDEOGRAPH",
     ))}
     return {
-        "source_priority": ["LCMapStringEx (0x04000000)", "char_mapping_rules.json:characters"],
+        "source_priority": [
+            "LCMapStringEx (0x04000000)",
+            "char_mapping_rules.json:characters",
+            "manual_supplement",
+        ],
         "server_locale": {
             "source": "DDON-translation/Server Localization files/zh-CN.json",
             "sha256": sha256(raw),
@@ -183,7 +206,8 @@ def alias_requirements(document: dict, charset: set[int]) -> tuple[dict[int, int
     for row in document["aliases"]:
         cp, target = row["alias_cp"], row["target_cp"]
         if (
-            not 0x4E00 <= cp <= 0x9FFF or cp <= last_cp or cp in charset or target not in charset
+            not (0x4E00 <= cp <= 0x9FFF or chr(cp) in EXTRA_SYMBOL_ALIASES)
+            or cp <= last_cp or cp in charset or target not in charset
             or row["alias"] != chr(cp) or row["target"] != chr(target) or not row["sources"]
         ):
             raise ValueError(f"Invalid simplified alias U+{cp:04X} -> U+{target:04X}")
@@ -965,14 +989,14 @@ def main() -> int:
 
     report = {
         "extraction_method": "Arrowgene.Ddon.Client.dll (read-only)",
-        "source_shop_arc": SHOP_ARC.relative_to(ROOT).as_posix(),
-        "source_community_arc": COMMUNITY_ARC.relative_to(ROOT).as_posix(),
+        "source_shop_arc": str(SHOP_ARC),
+        "source_community_arc": str(COMMUNITY_ARC),
         "reference_bbox_comparison": bbox_stats,
         "main_source_gfd_sha256": sha256(win_gfd_data),
         "alias_map": ALIAS_MAP_NAME,
         "server_locale": alias_document["server_locale"],
         "fonts": fonts,
-        "preview": preview.relative_to(ROOT).as_posix(),
+        "preview": str(preview),
         "preview_pixel_checks": preview_stats,
     }
     stats_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -1,7 +1,7 @@
 {
   "extraction_method": "Arrowgene.Ddon.Client.dll (read-only)",
-  "source_shop_arc": "nativePC/rom/ui/uGUIShop.arc",
-  "source_community_arc": "tools/cache/gui_cmn.arc",
+  "source_shop_arc": "E:\\ddol\\nativePC\\rom\\ui\\uGUIShop.arc",
+  "source_community_arc": "E:\\ddol\\tools\\cache\\gui_cmn.arc",
   "reference_bbox_comparison": {
     "猫": {
       "jpn24_bbox": [
@@ -96,17 +96,17 @@
         "U+4F60"
       ],
       "preexisting_alias_codepoints": [],
-      "aliases_added": 1486,
+      "aliases_added": 1504,
       "sha256_sorted_base_gfd": "d4902f5641f6553a5de45973d4247ef32091627888699a5a25b25603cac0b60d",
       "base_layout": {},
       "font_size": 32,
       "page_count": 10,
-      "glyph_records": 8755,
-      "unique_codepoints": 8755,
+      "glyph_records": 8773,
+      "unique_codepoints": 8773,
       "strictly_increasing": true,
       "unique": true,
-      "gfd_size": 140168,
-      "sha256_gfd": "620038aa77f9a863ee3638df9c51635aa63c0ed7f90459e8775d204b85e3f53d",
+      "gfd_size": 140456,
+      "sha256_gfd": "9d7f4ff1a54223cf2594934e3434f9187571eb83063a1a317a7c3df1c651042d",
       "sha256_tex": "983c48c5be438bb7b27b74e9af4d65096d32a184b0d242c3242f806bc28a4e32",
       "tex_sha256_unchanged": true,
       "atlas_sha256": {
@@ -138,8 +138,8 @@
           "complete": true
         },
         "simplified_alias_map": {
-          "covered": 1486,
-          "required": 1486,
+          "covered": 1504,
+          "required": 1504,
           "complete": true
         }
       }
@@ -149,7 +149,7 @@
       "duplicates_removed": 0,
       "duplicate_codepoints": [],
       "preexisting_alias_codepoints": [],
-      "aliases_added": 1486,
+      "aliases_added": 1504,
       "sha256_sorted_base_gfd": "007267d1120336c04d47d5ce2d2611285d0c4ee0056a173cfabc8a683c507650",
       "base_layout": {
         "transplanted": 343,
@@ -160,12 +160,12 @@
       },
       "font_size": 24,
       "page_count": 5,
-      "glyph_records": 8811,
-      "unique_codepoints": 8811,
+      "glyph_records": 8829,
+      "unique_codepoints": 8829,
       "strictly_increasing": true,
       "unique": true,
-      "gfd_size": 141060,
-      "sha256_gfd": "385f451d57c30800c26844a1d187ddb0dda5148cabd6188ba9c494169c646b11",
+      "gfd_size": 141348,
+      "sha256_gfd": "30a586ebefbd46d1997319be7336683e271299f280a7c048c51c7c553ba001c1",
       "sha256_tex": "2e32e9ad6919d54884f4021d8bb3045b485c6c3aa848b1d9bb4ac71e92626665",
       "tex_sha256_unchanged": true,
       "atlas_sha256": {
@@ -192,8 +192,8 @@
           "complete": true
         },
         "simplified_alias_map": {
-          "covered": 1486,
-          "required": 1486,
+          "covered": 1504,
+          "required": 1504,
           "complete": true
         }
       }
@@ -203,7 +203,7 @@
       "duplicates_removed": 0,
       "duplicate_codepoints": [],
       "preexisting_alias_codepoints": [],
-      "aliases_added": 1486,
+      "aliases_added": 1504,
       "sha256_sorted_base_gfd": "e169d78b50096166dff5489fccff0547d9c021d21ec9a61f9927aadd85cf8c8c",
       "base_layout": {
         "moved_from_page9": [
@@ -219,12 +219,12 @@
       },
       "font_size": 32,
       "page_count": 9,
-      "glyph_records": 8755,
-      "unique_codepoints": 8755,
+      "glyph_records": 8773,
+      "unique_codepoints": 8773,
       "strictly_increasing": true,
       "unique": true,
-      "gfd_size": 140168,
-      "sha256_gfd": "a393be762a8fb03ba0f23378e5a49062cab8e284a4f654f12d6bf89e35047a5e",
+      "gfd_size": 140456,
+      "sha256_gfd": "b36db41249d4644f3693cc292696228a0408934ea18aeb6a74aace00685d6748",
       "sha256_tex": "a7713c8f7c4f58d008fca963a8a171ff0848b43aaeff47b7a0a3a462d2845b2c",
       "tex_sha256_unchanged": true,
       "atlas_sha256": {
@@ -255,14 +255,14 @@
           "complete": true
         },
         "simplified_alias_map": {
-          "covered": 1486,
-          "required": 1486,
+          "covered": 1504,
+          "required": 1504,
           "complete": true
         }
       }
     }
   },
-  "preview": "tools/supplement_data/fonts/preview_simplified_alias.png",
+  "preview": "E:\\ddol\\tools\\supplement_data\\fonts\\preview_simplified_alias.png",
   "preview_pixel_checks": {
     "32px / 10 pages": {
       "visible_characters": 65,

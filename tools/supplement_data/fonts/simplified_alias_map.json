@@ -1,7 +1,8 @@
 {
   "source_priority": [
     "LCMapStringEx (0x04000000)",
-    "char_mapping_rules.json:characters"
+    "char_mapping_rules.json:characters",
+    "manual_supplement"
   ],
   "server_locale": {
     "source": "DDON-translation/Server Localization files/zh-CN.json",
@@ -10,6 +11,15 @@
     "han_characters": "一七下与为久之亞人以侵倒健傷元充光兵冰刃分初刺刻剋剌前剛劍力加助励効動勢化匠印双受可司命咒唱器回囮堅堪塞填境墜士壮奏它守害家密射對屬岐崩巧巨已師度延式弓強当彩得徳必快急性怨恨悪慈慢戰手打拡挑探握撃攻放效敏敵斬斯新旋族无星是普暈暗更有格桑槍機止武死殺気氷治法活減渾溌源漲激火炎烈無煉熟牌物特狂猛獵獸环理生用甲異療癒的皮盛盾眠眩睡矢石硬祭福禦秘空突符箭節精素索給続緩縄翔翼者耐聖腐臨自舞英薬蝕術補襲覧言詛詠護语超跳身軟迅速造運過避重量金鍍鎮長闇防附降陣雷震霊露靈靜靭音類须飛骨骸體高鬥鬼魂魔麗黒龍"
   },
   "aliases": [
+    {
+      "alias_cp": 12539,
+      "alias": "・",
+      "target_cp": 183,
+      "target": "·",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
     {
       "alias_cp": 19987,
       "alias": "专",
@@ -134,6 +144,15 @@
       "target": "舉",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 20040,
+      "alias": "么",
+      "target_cp": 40636,
+      "target": "麼",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -720,6 +739,15 @@
       ]
     },
     {
+      "alias_cp": 20928,
+      "alias": "净",
+      "target_cp": 28136,
+      "target": "淨",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
       "alias_cp": 20943,
       "alias": "减",
       "target_cp": 28187,
@@ -835,6 +863,15 @@
       "target": "刪",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 21032,
+      "alias": "刨",
+      "target_cp": 37451,
+      "target": "鉋",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -954,6 +991,24 @@
       "sources": [
         "LCMapStringEx",
         "char_mapping_rules.json:characters"
+      ]
+    },
+    {
+      "alias_cp": 21195,
+      "alias": "勋",
+      "target_cp": 21235,
+      "target": "勳",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
+      "alias_cp": 21206,
+      "alias": "勖",
+      "target_cp": 21207,
+      "target": "勗",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -1117,6 +1172,15 @@
       "target": "縣",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 21441,
+      "alias": "叁",
+      "target_cp": 21443,
+      "target": "參",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -1386,6 +1450,15 @@
       ]
     },
     {
+      "alias_cp": 21870,
+      "alias": "啮",
+      "target_cp": 40807,
+      "target": "齧",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
       "alias_cp": 21880,
       "alias": "啸",
       "target_cp": 22063,
@@ -1500,6 +1573,15 @@
       "target": "圓",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 22307,
+      "alias": "圣",
+      "target_cp": 32854,
+      "target": "聖",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -3472,6 +3554,15 @@
       ]
     },
     {
+      "alias_cp": 26588,
+      "alias": "柜",
+      "target_cp": 27331,
+      "target": "櫃",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
       "alias_cp": 26592,
       "alias": "柠",
       "target_cp": 27320,
@@ -3658,6 +3749,15 @@
       "target": "檢",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 26818,
+      "alias": "棂",
+      "target_cp": 27386,
+      "target": "櫺",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -4021,6 +4121,15 @@
       ]
     },
     {
+      "alias_cp": 27964,
+      "alias": "洼",
+      "target_cp": 31402,
+      "target": "窪",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
       "alias_cp": 27971,
       "alias": "浃",
       "target_cp": 28025,
@@ -4117,6 +4226,15 @@
       "target": "潯",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 28034,
+      "alias": "涂",
+      "target_cp": 22615,
+      "target": "塗",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -6763,6 +6881,15 @@
       ]
     },
     {
+      "alias_cp": 33100,
+      "alias": "腌",
+      "target_cp": 37251,
+      "target": "醃",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
       "alias_cp": 33147,
       "alias": "腻",
       "target_cp": 33193,
@@ -7076,6 +7203,15 @@
       "target": "犖",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 33639,
+      "alias": "荧",
+      "target_cp": 34722,
+      "target": "螢",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -10336,6 +10472,15 @@
       ]
     },
     {
+      "alias_cp": 38075,
+      "alias": "钻",
+      "target_cp": 38013,
+      "target": "鑽",
+      "sources": [
+        "manual_supplement"
+      ]
+    },
+    {
       "alias_cp": 38079,
       "alias": "钿",
       "target_cp": 37439,
@@ -10533,6 +10678,15 @@
       "target": "錚",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 38130,
+      "alias": "铲",
+      "target_cp": 21111,
+      "target": "剷",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
@@ -11483,6 +11637,15 @@
       "target": "霽",
       "sources": [
         "LCMapStringEx"
+      ]
+    },
+    {
+      "alias_cp": 38665,
+      "alias": "霉",
+      "target_cp": 40692,
+      "target": "黴",
+      "sources": [
+        "manual_supplement"
       ]
     },
     {
