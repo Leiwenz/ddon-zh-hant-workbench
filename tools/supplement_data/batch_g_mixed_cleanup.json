@@ -8443,7 +8443,7 @@
     "gmd_path": "ui\\00_message\\common\\spot_name.gmd",
     "jp_text": "城塞都市メガド クラフトルーム",
     "source_text": "要塞都市MegadcraftRoom",
-    "zh_text": "要塞都市梅加德工藝坊",
+    "zh_text": "要塞都市梅加徳　工房",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -10873,7 +10873,7 @@
     "gmd_path": "ui\\00_message\\named\\named_param.gmd",
     "jp_text": "未完の魔眼パイモンルビーアイ",
     "source_text": "未完成的魔眼PimonLubeEye",
-    "zh_text": "未完成的魔眼派蒙紅寶石眼",
+    "zh_text": "未完成的魔眼派蒙·紅寶石眼魔",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -10889,7 +10889,7 @@
     "gmd_path": "ui\\00_message\\named\\named_param.gmd",
     "jp_text": "霜竜フロストウィルム",
     "source_text": "霜龍(Frostwillum)",
-    "zh_text": "霜龍·冰霜巨龍",
+    "zh_text": "霜龍·寒霜冰龍",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -37092,7 +37092,7 @@
     "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step422.gmd",
     "jp_text": "ボルトアイなどが使用する特殊な攻撃\nの一つとして、接触すると対象に付着し\n一定時間後にダメージを受けるなどの\nデメリットを受ける攻撃があります\n<COL ffdc78>このようなデメリットを受けてしまった場合\n味方から攻撃を受けることで救済してもらえます</COL>",
     "source_text": "作爲螺旋眼等使用的特殊攻撃之一，有一種\n攻撃會受到一旦接触就會附着在目標身上並\n在一定時間後受到傷害等不利影響。\n<COL ffdc78>如果\n受到這種不利影響，可以通過受到同伴的攻\n撃來獲得救援</COL>",
-    "zh_text": "作為螺旋眼等使用的特殊攻擊之一，\n有一種攻擊會受到一旦接觸就會附著在目標\n身上並在一定時間後受到傷害等不利影響。\n<COL ffdc78>如果受到這種不利影響，\n可以通過受到同伴的攻擊來獲得救援</COL>",
+    "zh_text": "作為雷電眼魔等使用的特殊攻擊之一，\n有一種攻擊會受到一旦接觸就會附著在目標\n身上並在一定時間後受到傷害等不利影響。\n<COL ffdc78>如果受到這種不利影響，\n可以通過受到同伴的攻擊來獲得救援</COL>",
     "refs": [
       {
         "arc_path": "\\tguide\\tutorial_guide_422.arc",

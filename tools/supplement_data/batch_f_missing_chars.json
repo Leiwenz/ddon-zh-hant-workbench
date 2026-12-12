@@ -3571,7 +3571,7 @@
     "gmd_path": "ui\\00_message\\npc\\npc_name.gmd",
     "jp_text": "リングディール",
     "source_text": "擂台契约",
-    "zh_text": "擂臺契約",
+    "zh_text": "林迪爾",
     "refs": [
       {
         "arc_path": "\\npc\\npc_common.arc",
@@ -7591,7 +7591,7 @@
     "gmd_path": "ui\\00_message\\skill\\custom_skill_name_05.gmd",
     "jp_text": "フォースシールド 剛",
     "source_text": "攻力护盾·剛",
-    "zh_text": "攻力護盾·剛",
+    "zh_text": "力場護盾·剛",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -7607,7 +7607,7 @@
     "gmd_path": "ui\\00_message\\skill\\custom_skill_name_05.gmd",
     "jp_text": "フォースシールド 技",
     "source_text": "攻力护盾·技",
-    "zh_text": "攻力護盾·技",
+    "zh_text": "力場護盾·技",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
