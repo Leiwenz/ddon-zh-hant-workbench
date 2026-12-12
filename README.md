@@ -1,6 +1,6 @@
 # DDON 繁体中文汉化工作台（Season 3.1 / Revival）
 
-本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,720 组 / 31,592 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
+本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,734 组 / 31,606 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
 
 - 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 已合并，PR #239 持续同步中）
 - 历史旧源（已于 2025-05-28 停更）：`Alex0920/DDON-Chinese`
@@ -9,11 +9,13 @@
 
 ## 玩家快速下载与安装
 
+[下载当前仓库的 Revival 繁中完整包](https://github.com/Leiwenz/ddon-zh-hant-workbench/raw/refs/heads/main/dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip) 可获得统一的机兵译名和调整后的《超越極限》MR2 交付对白。对白已通过归档回读，交任务闪退仍待实机复测。
+
 不想自己运行构建脚本的玩家，请直接通过下方链接或前往 [GitHub Releases 最新版页面](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载对应成品包（不需从仓库目录中挑选）：
 
 | 适用版本 / 用途 | 压缩包名称 | 下载方式 | 说明 |
 | --- | --- | --- | --- |
-| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,512 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,561 个唯一 ARC、31,592 行、1,120 条重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
+| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,512 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,561 个唯一 ARC，包含重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
 | **其他服务器 / 纯字库需求** | 纯字库包 | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_fonts_mod.zip) | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
 | **Dogma Rising（R 服）/ 独立客户端离线字库安装器** | 文件名含 Standalone_Font_Installer | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 内置一键安装脚本与三套离线字库，无需安装 Python、无需联网即可注入与还原 |
 | **R 服 / 独立客户端离线文本包** | 文件名含 Full_GMD | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 最新的全量繁体中文文本快照（gmd.csv），供无法直连 GitHub Raw 的玩家离线导入 |

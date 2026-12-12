@@ -59641,5 +59641,243 @@
         "read_index": 4
       }
     ]
+  },
+  {
+    "id": "D-1970",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "machina_family",
+    "jp_text": "ギガン・マキナ",
+    "source_text": "金屬魔像",
+    "zh_text": "巨型機兵",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 9,
+        "key": "ENEMY_NAME_10",
+        "read_index": 9
+      }
+    ]
+  },
+  {
+    "id": "D-1971",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "machina_family",
+    "jp_text": "フロスト・マキナ",
+    "source_text": "寒霜·機械",
+    "zh_text": "寒霜機兵",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 248,
+        "key": "ENEMY_NAME_259",
+        "read_index": 248
+      }
+    ]
+  },
+  {
+    "id": "D-1972",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "machina_family",
+    "jp_text": "ボルト・マキナ",
+    "source_text": "機關槍",
+    "zh_text": "雷電機兵",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 380,
+        "key": "ENEMY_NAME_412",
+        "read_index": 380
+      }
+    ]
+  },
+  {
+    "id": "D-1973",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "machina_family",
+    "jp_text": "ギガン・マキナトリニティ",
+    "source_text": "熾炎·機械三位一體",
+    "zh_text": "巨型機兵·三位一體",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 382,
+        "key": "ENEMY_NAME_414",
+        "read_index": 382
+      }
+    ]
+  },
+  {
+    "id": "D-1974",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "machina_family",
+    "jp_text": "フロスト・マキナトリニティ",
+    "source_text": "寒霜·機械三位一體",
+    "zh_text": "寒霜機兵·三位一體",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 383,
+        "key": "ENEMY_NAME_415",
+        "read_index": 383
+      }
+    ]
+  },
+  {
+    "id": "D-1975",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "machina_family",
+    "jp_text": "ボルト・マキナトリニティ",
+    "source_text": "博爾特·馬基納特里尼蒂",
+    "zh_text": "雷電機兵·三位一體",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 384,
+        "key": "ENEMY_NAME_416",
+        "read_index": 384
+      }
+    ]
+  },
+  {
+    "id": "D-1976",
+    "gmd_path": "ui\\00_message\\named\\named_param.gmd",
+    "reason": "machina_family",
+    "jp_text": "ギガン・マキナ・カスタム",
+    "source_text": "基岡機械自定義",
+    "zh_text": "巨型機兵·改",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 152,
+        "key": "namedparam_280",
+        "read_index": 152
+      }
+    ]
+  },
+  {
+    "id": "D-1977",
+    "gmd_path": "ui\\00_message\\named\\named_param.gmd",
+    "reason": "machina_family",
+    "jp_text": "赤熱のギガン・マキナ",
+    "source_text": "熾熱的吉根·馬基納",
+    "zh_text": "赤熱的巨型機兵",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 385,
+        "key": "namedparam_611",
+        "read_index": 385
+      }
+    ]
+  },
+  {
+    "id": "D-1978",
+    "gmd_path": "ui\\00_message\\named\\named_param.gmd",
+    "reason": "machina_family",
+    "jp_text": "炎の傀儡ギガン・マキナ",
+    "source_text": "火炎傀儡基岡·機械",
+    "zh_text": "炎之傀儡·巨型機兵",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 2233,
+        "key": "namedparam_3052",
+        "read_index": 2233
+      }
+    ]
+  },
+  {
+    "id": "D-1979",
+    "gmd_path": "ui\\00_message\\named\\named_param.gmd",
+    "reason": "machina_family",
+    "jp_text": "氷の傀儡フロスト・マキナ",
+    "source_text": "冰之傀儡寒霜·機械",
+    "zh_text": "冰之傀儡·寒霜機兵",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 2234,
+        "key": "namedparam_3053",
+        "read_index": 2234
+      }
+    ]
+  },
+  {
+    "id": "D-1980",
+    "gmd_path": "ui\\00_message\\achievement\\achievement_info.gmd",
+    "reason": "machina_family",
+    "jp_text": "フロスト・マキナを50体討伐",
+    "source_text": "討伐50隻寒霜·機械",
+    "zh_text": "討伐50名寒霜機兵",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIAchievement.arc",
+        "arc_name": "uGUIAchievement.arc",
+        "index": 1239,
+        "key": "ACHIEVEMENT_INFO_2329",
+        "read_index": 1239
+      }
+    ]
+  },
+  {
+    "id": "D-1981",
+    "gmd_path": "ui\\00_message\\common\\item_info.gmd",
+    "reason": "machina_family",
+    "jp_text": "金属系のクラフト用素材\nギガン・マキナの装甲に含まれる\n漆黒超硬度の金属塊",
+    "source_text": "金屬系工藝用材料\n金屬魔像裝甲中包含的漆黒超硬\n度金屬塊",
+    "zh_text": "金屬系工藝用材料\n巨型機兵裝甲中所含的\n漆黑超硬金屬塊",
+    "refs": [
+      {
+        "arc_path": "\\ui\\item_info.arc",
+        "arc_name": "item_info.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 719
+      }
+    ]
+  },
+  {
+    "id": "D-1982",
+    "gmd_path": "ui\\00_message\\common\\item_info.gmd",
+    "reason": "machina_family",
+    "jp_text": "金属系のクラフト系素材\nフロスト・マキナの装甲に含まれる\n霜が付くほど超低温の金属塊",
+    "source_text": "金屬系工藝材料寒霜·機械裝甲中含有的超低\n温金屬塊會結霜",
+    "zh_text": "金屬系工藝用材料\n寒霜機兵裝甲中所含的金屬塊\n溫度極低，表面會結霜",
+    "refs": [
+      {
+        "arc_path": "\\ui\\item_info.arc",
+        "arc_name": "item_info.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 1154
+      }
+    ]
+  },
+  {
+    "id": "D-1983",
+    "gmd_path": "ui\\00_message\\master\\area12_spot_info.gmd",
+    "reason": "machina_family",
+    "jp_text": "宮殿前広場に、ディアマンテス派メルガン技師が\n魔道兵器ギガン・マキナを改造し配置している\nこの兵器はあまりに危険なため、広場を通る\n際は周到な戦闘準備が必要となる",
+    "source_text": "在宮殿前的廣場上，迪亞曼提斯派的梅爾甘\n技師改造並部署了魔道兵器吉甘·馬基納。\n由於這種武器過於危險，因此在穿越廣場時\n必須做好周密的戰鬥準備。",
+    "zh_text": "在宮殿前的廣場上，迪亞曼提斯派的梅爾甘\n技師改造並部署了魔道兵器巨型機兵。\n由於這種武器過於危險，因此在穿越廣場時\n必須做好周密的戰鬥準備。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIAreaMaster.arc",
+        "arc_name": "uGUIAreaMaster.arc",
+        "index": 7,
+        "key": "SPOT_INFO_",
+        "read_index": 7
+      }
+    ]
   }
 ]

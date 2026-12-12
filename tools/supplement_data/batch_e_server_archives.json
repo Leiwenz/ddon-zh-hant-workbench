@@ -2076,7 +2076,7 @@
     "source_text": "Master Rank 2. You've earned\nyour first Master Point.",
     "jp_text": "マスターランク2か\n最初のマスターポイントを手に入れたな",
     "existing_zh": "",
-    "zh_text": "大師等級2了。你已經獲得了\n你的第一點大師點數。",
+    "zh_text": "升到MR2了！\n這是你的第一點大師點數。",
     "id": "E-0160"
   },
   {
@@ -2089,7 +2089,7 @@
     "source_text": "Choose \"Master Perks\" from my menu to spend\nit. Status perks: HP or Stamina +100, or\nStrength, Defense, Magick, Magick Defense +1.",
     "jp_text": "オレのメニューの《マスターパーク》で使える\nステータス：体力かスタミナ+100\n物攻・物防・魔攻・魔防+1",
     "existing_zh": "",
-    "zh_text": "點數可在我的選單《大師專精》使用。\n能力：體力或耐力+100，\n物理攻擊力、物理防禦力、魔法攻擊力或魔法防禦力+1。",
+    "zh_text": "在我的《大師專精》選單分配點數。\n能力專精：體力或耐力+100，\n物攻、物防、魔攻或魔防+1。",
     "id": "E-0161"
   },
   {
@@ -2102,7 +2102,7 @@
     "source_text": "Rate perks raise the Experience, Gold,\nBlood Orbs, High Orbs or Play Points\nyou earn by 1 percent each.",
     "jp_text": "獲得量アップ：経験値、ゴールド、BO、HO\nプレイポイントの獲得量がそれぞれ+1％だ",
     "existing_zh": "",
-    "zh_text": "倍率專精則可將獲得的經驗值、金幣、\n血珠、High Orb (HO)或Play Points (PP)\n每點提升1%。",
+    "zh_text": "倍率專精可提高經驗值、金幣、\n血珠、HO或PP的獲得量，\n每點提升1％。",
     "id": "E-0162"
   },
   {
@@ -2115,7 +2115,7 @@
     "source_text": "Your perks work on every vocation.\nIf you want to start over, a full reset\ncosts 5000 Play Points.",
     "jp_text": "パークはすべての職業で有効だ\nやり直したいときは\n5000プレイポイントで全部リセットできる",
     "existing_zh": "",
-    "zh_text": "你的專精效果適用於所有職業。\n若想重新配置，完整重置一次\n需要消耗5000Play Points (PP)。",
+    "zh_text": "專精對所有職業都有效。\n想重新分配的話，\n花5000 PP就能重置全部點數。",
     "id": "E-0163"
   },
   {
@@ -2700,7 +2700,7 @@
     "source_text": "XP +1%",
     "jp_text": "",
     "existing_zh": "",
-    "zh_text": "經驗值 +1%",
+    "zh_text": "經驗值 +1％",
     "id": "E-0208"
   },
   {
@@ -2713,7 +2713,7 @@
     "source_text": "Gold +1%",
     "jp_text": "",
     "existing_zh": "",
-    "zh_text": "金幣 +1%",
+    "zh_text": "金幣 +1％",
     "id": "E-0209"
   },
   {
@@ -2726,7 +2726,7 @@
     "source_text": "BO +1%",
     "jp_text": "",
     "existing_zh": "",
-    "zh_text": "血珠 +1%",
+    "zh_text": "血珠 +1％",
     "id": "E-0210"
   },
   {
@@ -2765,7 +2765,7 @@
     "source_text": "HO +1%",
     "jp_text": "",
     "existing_zh": "",
-    "zh_text": "High Orb (HO) +1%",
+    "zh_text": "High Orb (HO) +1％",
     "id": "E-0213"
   },
   {
@@ -2778,7 +2778,7 @@
     "source_text": "PP +1%",
     "jp_text": "",
     "existing_zh": "",
-    "zh_text": "Play Points (PP) +1%",
+    "zh_text": "Play Points (PP) +1％",
     "id": "E-0214"
   },
   {

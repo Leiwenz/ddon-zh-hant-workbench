@@ -78116,22 +78116,22 @@ from the Snowman that stole them","聖誕老人想從偷走雪花的
 オレのところに戻ってこい","去賺取你的第一點吧。
 升至大師等級2，然後回來找我。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,3
 0,,"マスターランク2か
-最初のマスターポイントを手に入れたな","大師等級2了。你已經獲得了
-你的第一點大師點數。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,4
+最初のマスターポイントを手に入れたな","升到MR2了！
+這是你的第一點大師點數。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,4
 0,,"オレのメニューの《マスターパーク》で使える
 ステータス：体力かスタミナ+100
-物攻・物防・魔攻・魔防+1","點數可在我的選單《大師專精》使用。
-能力：體力或耐力+100，
-物理攻擊力、物理防禦力、魔法攻擊力或魔法防禦力+1。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,5
+物攻・物防・魔攻・魔防+1","在我的《大師專精》選單分配點數。
+能力專精：體力或耐力+100，
+物攻、物防、魔攻或魔防+1。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,5
 0,,"獲得量アップ：経験値、ゴールド、BO、HO
-プレイポイントの獲得量がそれぞれ+1％だ","倍率專精則可將獲得的經驗值、金幣、
-血珠、High Orb (HO)或Play Points (PP)
-每點提升1%。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,6
+プレイポイントの獲得量がそれぞれ+1％だ","倍率專精可提高經驗值、金幣、
+血珠、HO或PP的獲得量，
+每點提升1％。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,6
 0,,"パークはすべての職業で有効だ
 やり直したいときは
-5000プレイポイントで全部リセットできる","你的專精效果適用於所有職業。
-若想重新配置，完整重置一次
-需要消耗5000Play Points (PP)。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,7
+5000プレイポイントで全部リセットできる","專精對所有職業都有效。
+想重新分配的話，
+花5000 PP就能重置全部點數。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,7
 0,,"マスターランク2になったら
 オレのところに戻ってこい","升至大師等級2後
 再回來找我吧。",ui\00_message\quest\q60399005.gmd,\quest\q60399005.arc,q60399005.arc,8
@@ -78364,16 +78364,16 @@ Where should a Master Point go?","大師等級 - 能力專精 (2/2)
 0,,"Master Rank - Rate perks (1/2)
 Where should a Master Point go?","大師等級 - 倍率專精 (1/2)
 要將大師點數分配至何處？",ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,15
-0,,XP +1%,經驗值 +1%,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,16
-0,,Gold +1%,金幣 +1%,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,17
-0,,BO +1%,血珠 +1%,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,18
+0,,XP +1%,經驗值 +1％,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,16
+0,,Gold +1%,金幣 +1％,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,17
+0,,BO +1%,血珠 +1％,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,18
 0,,More...,下一頁……,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,19
 0,,Rate perks,倍率專精,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,2
 0,,"Master Rank - Rate perks (2/2)
 Where should a Master Point go?","大師等級 - 倍率專精 (2/2)
 要將大師點數分配至何處？",ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,20
-0,,HO +1%,High Orb (HO) +1%,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,21
-0,,PP +1%,Play Points (PP) +1%,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,22
+0,,HO +1%,High Orb (HO) +1％,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,21
+0,,PP +1%,Play Points (PP) +1％,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,22
 0,,Back,返回,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,23
 0,,My Master Points,我的大師點數,ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,3
 0,,Reset all points (5000 PP),重置全部點數 (5000 PP),ui\00_message\quest\q79000004.gmd,\quest\q79000004.arc,q79000004.arc,4
@@ -89150,17 +89150,24 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 423,STAGE_NAME_526,ボーナスダンジョン【ゴールド】,獎勵迷宮【金幣】,ui\00_message\common\stage_list.gmd,\ui\gui_cmn.arc,gui_cmn.arc,423
 69,STAGE_NAME_72,ボルド大坑道,波爾多大礦道,ui\00_message\common\stage_list.gmd,\ui\gui_cmn.arc,gui_cmn.arc,69
 98,STAGE_NAME_101,ボルド小坑道,波爾多小礦道,ui\00_message\common\stage_list.gmd,\ui\gui_cmn.arc,gui_cmn.arc,98
+248,ENEMY_NAME_259,フロスト・マキナ,寒霜機兵,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,248
 266,ENEMY_NAME_283,触手,觸手,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,266
 271,ENEMY_NAME_288,ピクシービフ,猛擊小妖精,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,271
 275,ENEMY_NAME_294,ハイピクシービフ,高階猛擊小妖精,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,275
 353,ENEMY_NAME_382,触手,觸手,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,353
+380,ENEMY_NAME_412,ボルト・マキナ,雷電機兵,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,380
+382,ENEMY_NAME_414,ギガン・マキナトリニティ,巨型機兵·三位一體,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,382
+383,ENEMY_NAME_415,フロスト・マキナトリニティ,寒霜機兵·三位一體,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,383
+384,ENEMY_NAME_416,ボルト・マキナトリニティ,雷電機兵·三位一體,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,384
 395,ENEMY_NAME_428,雪だるま,雪人,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,395
 396,ENEMY_NAME_429,ハイドラ,九頭蛇,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,396
+9,ENEMY_NAME_10,ギガン・マキナ,巨型機兵,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9
 102,namedparam_226,セラー湖の水竜,塞拉湖的水龍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,102
 1042,namedparam_1462,襲撃,襲擊,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1042
 1315,namedparam_1839,襲撃,襲擊,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1315
 1506,namedparam_2098,不死の眷属ゾンビ,不死的眷屬活屍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1506
 1508,namedparam_2100,不死の眷属スクワイア・ゾンビ,不死的眷屬活屍先生,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1508
+152,namedparam_280,ギガン・マキナ・カスタム,巨型機兵·改,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,152
 161,namedparam_304,レイド・,雷徳·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,161
 1900,namedparam_2607,ヒュージ・,休吉·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1900
 196,namedparam_354,神花の,神之花,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,196
@@ -89175,6 +89182,8 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 218,namedparam_390,キーテイカー・,奪匙者·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,218
 219,namedparam_391,キーテイカー・,奪匙者·,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,219
 221,namedparam_401,ポーンクラッシャー,隨從粉碎者,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,221
+2233,namedparam_3052,炎の傀儡ギガン・マキナ,炎之傀儡·巨型機兵,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2233
+2234,namedparam_3053,氷の傀儡フロスト・マキナ,冰之傀儡·寒霜機兵,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2234
 2242,namedparam_3061,未完の魔眼パイモンルビーアイ,未完成的魔眼派蒙紅寶石眼,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2242
 2253,namedparam_3072,霧をさまようリトルミストウィルム,在霧中徘徊的小迷霧巨龍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2253
 2269,namedparam_3088,レッドズール・ザ・デビル,惡魔紅祖爾,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2269
@@ -89186,6 +89195,7 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 352,namedparam_574,Cダンジョンボスドロップ,C迷宮頭目掉落,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,352
 366,namedparam_592,ディープミスト・ウィルム,深霧巨龍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,366
 384,namedparam_610,蒼氷のウィルム,蒼冰之巨龍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,384
+385,namedparam_611,赤熱のギガン・マキナ,赤熱的巨型機兵,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,385
 394,namedparam_620,デスナイト・ノワール,漆黑死亡騎士,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,394
 409,namedparam_636,ダムドデストロイヤー,受咒毀滅者,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,409
 410,namedparam_637,ギガンブレイカー,巨像破壞者,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,410
@@ -90551,6 +90561,11 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 魔力を吸収し暗所で銀色に光る苔","蘑菇類魔法道具材料，吸收魔力後在暗處發
 出銀色光芒的苔蘚",ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,1143
 0,,ネットカフェ特典を取得できます,你可以獲得網巴特權。,ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,115
+0,,"金属系のクラフト系素材
+フロスト・マキナの装甲に含まれる
+霜が付くほど超低温の金属塊","金屬系工藝用材料
+寒霜機兵裝甲中所含的金屬塊
+溫度極低，表面會結霜",ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,1154
 0,,"雑多なクラフト用素材
 ホラアナカイコの繭から作った強度のある糸",以穴蠶的繭製成的強韌絲線，屬於雜項工藝素材。,ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,1164
 0,,"キノコ系のクラフト用素材
@@ -90941,6 +90956,11 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 0,,"金属系のクラフト用素材
 ウロコ岩が含む緑銅を加えた金属の塊","金屬類工藝素材，
 以鱗岩所含的綠銅混合製成的金屬塊。",ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,715
+0,,"金属系のクラフト用素材
+ギガン・マキナの装甲に含まれる
+漆黒超硬度の金属塊","金屬系工藝用材料
+巨型機兵裝甲中所含的
+漆黑超硬金屬塊",ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,719
 0,,"布系のクラフト用素材
 メルゴダの錬金術を応用し織られた術布",應用布系工藝用材料梅爾戈達的煉金術編織的術布,ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,777
 0,,"キノコ系のクラフト用素材
@@ -91071,6 +91091,7 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 の特技を破棄しました",我放棄了<VAL>的技能。,ui\00_message\ui\PawnSpSkill_res.gmd,\ui\menu_pawn_special_skill.arc,menu_pawn_special_skill.arc,8
 1,ACHIEVEMENT_CATEGORY_2,戦闘,戰鬥,ui\00_message\achievement\achievement_category.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1
 3,ACHIEVEMENT_CATEGORY_4,収集,收集,ui\00_message\achievement\achievement_category.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,3
+1239,ACHIEVEMENT_INFO_2329,フロスト・マキナを50体討伐,討伐50名寒霜機兵,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1239
 1987,ACHIEVEMENT_INFO_4001,ハードコアモードでファイターのレベルを95にする,在硬核模式中以戰士達到Lv.95,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1987
 1988,ACHIEVEMENT_INFO_4002,ハードコアモードでシーカーのレベルを95にする,在硬核模式中以追蹤者達到Lv.95,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1988
 1989,ACHIEVEMENT_INFO_4003,ハードコアモードでハンターのレベルを95にする,在硬核模式中以獵人達到Lv.95,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1989
@@ -91128,6 +91149,13 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 資，但在潮湿偏遠地區的地下，恐怕堆積着
 更多不潔的東西吧。",ui\00_message\master\area11_spot_info.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,11
 10,AREA_RANK_REWARD_241,《亡都メルゴダ》各地にある未解放のリム転移 解放,《亡都梅爾戈達》各地未解放的異界転移、解放,ui\00_message\master\area12_rank_reward.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,10
+7,SPOT_INFO_,"宮殿前広場に、ディアマンテス派メルガン技師が
+魔道兵器ギガン・マキナを改造し配置している
+この兵器はあまりに危険なため、広場を通る
+際は周到な戦闘準備が必要となる","在宮殿前的廣場上，迪亞曼提斯派的梅爾甘
+技師改造並部署了魔道兵器巨型機兵。
+由於這種武器過於危險，因此在穿越廣場時
+必須做好周密的戰鬥準備。",ui\00_message\master\area12_spot_info.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,7
 17,SPOT_INFO_,"魔赤島・絶崖側の西端に見つかった洞窟
 入口付近にも大きく成長した菌胞が張り付き
 内部の侵食が激しく進んでいることが一目見て

@@ -133,6 +133,8 @@ def validate(rows, translations):
         actual = format_sequence(value)
         if actual != expected:
             problems.append(f"Row {index}: expected format sequence {expected!r}, got {actual!r}")
+        if "\\00_message\\quest\\" in ident.lower() and "%" in ENGINE_TOKEN_RE.sub("", value):
+            problems.append(f"Row {index}: use full-width ％ for literal percentages in quest text")
         if r"\item_info.gmd|" in ident.lower():
             width = max(map(line_width, value.splitlines()))
             if width > limit:

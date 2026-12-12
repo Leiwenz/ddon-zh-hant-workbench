@@ -182,6 +182,10 @@ def validate_record(batch, record, charset):
                 f"TAG {prefix}: expected {expected_tokens!r}, got {translated_tokens!r}"
             )
 
+    # Custom quest dialogue uses ％ for literal percentages. Keep printf tokens intact.
+    if batch == "e" and "\\quest\\" in gmd_path.lower() and "%" in TOKEN_RE.sub("", zh_text):
+        errors.append(f"TAG {prefix}: use full-width ％ for literal percentages in quest text")
+
     if has_stray_controls(source_for(record), zh_text):
         errors.append(f"CONTROL {prefix}: stray control character in zh_text")
     return errors

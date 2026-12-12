@@ -892,28 +892,28 @@ Reach Master Rank 2, then come back to me.","去賺取你的第一點吧。
 升至大師等級2，然後回來找我。"
 rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#4,"マスターランク2か
 最初のマスターポイントを手に入れたな","Master Rank 2. You've earned
-your first Master Point.","大師等級2了。你已經獲得了
-你的第一點大師點數。"
+your first Master Point.","升到MR2了！
+這是你的第一點大師點數。"
 rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#5,"オレのメニューの《マスターパーク》で使える
 ステータス：体力かスタミナ+100
 物攻・物防・魔攻・魔防+1","Choose ""Master Perks"" from my menu to spend
 it. Status perks: HP or Stamina +100, or
-Strength, Defense, Magick, Magick Defense +1.","點數可在我的選單《大師專精》使用。
-能力：體力或耐力+100，
-物理攻擊力、物理防禦力、魔法攻擊力或魔法防禦力+1。"
+Strength, Defense, Magick, Magick Defense +1.","在我的《大師專精》選單分配點數。
+能力專精：體力或耐力+100，
+物攻、物防、魔攻或魔防+1。"
 rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#6,"獲得量アップ：経験値、ゴールド、BO、HO
 プレイポイントの獲得量がそれぞれ+1％だ","Rate perks raise the Experience, Gold,
 Blood Orbs, High Orbs or Play Points
-you earn by 1 percent each.","倍率專精則可將獲得的經驗值、金幣、
-血珠、High Orb (HO)或Play Points (PP)
-每點提升1%。"
+you earn by 1 percent each.","倍率專精可提高經驗值、金幣、
+血珠、HO或PP的獲得量，
+每點提升1％。"
 rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#7,"パークはすべての職業で有効だ
 やり直したいときは
 5000プレイポイントで全部リセットできる","Your perks work on every vocation.
 If you want to start over, a full reset
-costs 5000 Play Points.","你的專精效果適用於所有職業。
-若想重新配置，完整重置一次
-需要消耗5000Play Points (PP)。"
+costs 5000 Play Points.","專精對所有職業都有效。
+想重新分配的話，
+花5000 PP就能重置全部點數。"
 rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#8,"マスターランク2になったら
 オレのところに戻ってこい","Reach Master Rank 2
 and come back to me.","升至大師等級2後
