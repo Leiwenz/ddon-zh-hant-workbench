@@ -1,6 +1,6 @@
 # DDON 繁体中文汉化工作台（Season 3.1 / Revival）
 
-本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 26,284 组 / 32,269 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
+本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,734 组 / 31,606 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
 
 - 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 已合并，PR #239 持续同步中）
 - 历史旧源（已于 2025-05-28 停更）：`Alex0920/DDON-Chinese`
