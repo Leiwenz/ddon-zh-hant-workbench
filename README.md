@@ -199,7 +199,10 @@ Write-Host "已将 $($layout.ToUpper()) 按键图标合并写入：$targetZipPat
 **方式 B：手动编辑步骤**
 
 1. **先完全关闭 ddo_launcher.exe**，避免启动器占用模组文件。
-2. 从 %LOCALAPPDATA%\DdonRevival\mods\ps4-button-layout.zip（或 xbox-button-layout.zip）中解压出以下 4 个文件，放入繁中包解压目录的根目录（与 manifest.json 同级）：
+2. 从下方模组目录中的 ps4-button-layout.zip（或 xbox-button-layout.zip）里解压出以下 4 个文件，放入繁中包解压目录的根目录（与 manifest.json 同级）：
+   ```text
+   %LOCALAPPDATA%\DdonRevival\mods\
+   ```
    - button_hud_win_00_ID_HQ.dds
    - button_hud_win_00_ID_HQ.txt
    - button_win_00_ID_HQ.dds
@@ -299,7 +302,10 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
 
 将本仓库的 tools\ 目录与 更新汉化.cmd 复制到你的 <DDON游戏目录> 下：
 
-- **一键运行**：双击 <DDON游戏目录>\更新汉化.cmd（或命令行执行 python tools\sync_zh_translation.py），自动从 Sapphiratelaemara/DDON-translation 同步 gmd.csv 与 gui_cmn.arc、清理旧冲突包、重新构建并安装至 %LOCALAPPDATA%\DdonRevival\mods\zh-hant-pack.zip。
+- **一键运行**：双击 <DDON游戏目录>\更新汉化.cmd，或执行下方命令，自动从 Sapphiratelaemara/DDON-translation 同步 gmd.csv 与 gui_cmn.arc、清理旧冲突包、重新构建并安装至 %LOCALAPPDATA%\DdonRevival\mods\zh-hant-pack.zip：
+  ```powershell
+  python tools\sync_zh_translation.py
+  ```
 - **只读校验打包结果**：
   ```powershell
   python tools\sync_zh_translation.py --verify --pack-only
