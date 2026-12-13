@@ -3,7 +3,7 @@
 本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,755 组 / 31,664 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
 
 - 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 / #240 / #241 已合并，持续同步中）
-- 历史旧源（已于 2025-05-28 停更）：`Alex0920/DDON-Chinese`
+- 历史旧源（已于 2025-05-28 停更）：Alex0920/DDON-Chinese
 
 ---
 
@@ -297,15 +297,15 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
 
 ### 2. 在游戏目录同步上游与构建统一 Mod
 
-将本仓库的 `tools\` 目录与 `更新汉化.cmd` 复制到你的 `<DDON游戏目录>` 下：
+将本仓库的 tools\ 目录与 更新汉化.cmd 复制到你的 <DDON游戏目录> 下：
 
-- **一键运行**：双击 `<DDON游戏目录>\更新汉化.cmd`（或命令行执行 `python tools\sync_zh_translation.py`），自动从 `Sapphiratelaemara/DDON-translation` 同步 `gmd.csv` 与 `gui_cmn.arc`、清理旧冲突包、重新构建并安装至 `%LOCALAPPDATA%\DdonRevival\mods\zh-hant-pack.zip`。
+- **一键运行**：双击 <DDON游戏目录>\更新汉化.cmd（或命令行执行 python tools\sync_zh_translation.py），自动从 Sapphiratelaemara/DDON-translation 同步 gmd.csv 与 gui_cmn.arc、清理旧冲突包、重新构建并安装至 %LOCALAPPDATA%\DdonRevival\mods\zh-hant-pack.zip。
 - **只读校验打包结果**：
   ```powershell
   python tools\sync_zh_translation.py --verify --pack-only
   python tools\sync_zh_translation.py --verify
   ```
-- **重建三套 GFD 字库（需本地 `nativePC`）**：
+- **重建三套 GFD 字库（需本地 nativePC）**：
   ```powershell
   python tools\build_jpn24_font.py
   ```
@@ -316,11 +316,11 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
   python tools\fix_corrupted_question_marks.py
   python tools\verify_job2_translation.py
   ```
-- **导出到上游 `DDON-translation` 仓库**：
+- **导出到上游 DDON-translation 仓库**：
   ```powershell
   python tools\export_upstream_pr.py --repo <DDON-translation路径>
   ```
-- **打包 Nexus Mods / Releases 发布件**（输出 4 个纯 ASCII ZIP 及 `SHA256SUMS.txt` 至 `dist/nexus/`，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
+- **打包 Nexus Mods / Releases 发布件**（输出 4 个纯 ASCII ZIP 及 SHA256SUMS.txt 至 dist/nexus/，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
   ```powershell
   python tools\build_nexus_release.py --version 1.0.11
   ```
@@ -330,11 +330,11 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
 ## 字库与数据概览
 
 - **三套字库**：
-  1. `ui/gui_cmn.arc` 32px 主字库（10 页，8,781 条 GFD 记录）
-  2. 30 个游戏内 `ui/*.arc` 使用的 24px `ddo_font_jpn` 字库（5 页，8,837 条 GFD 记录）
-  3. `stage/st0151/st0151.arc` 使用的 9 页兼容 32px 字库（9 页，8,781 条 GFD 记录）
-- **简体码位别名**：每套 GFD 均包含 1,512 条简体/符号码位别名映射至已有繁体字形纹理坐标（见 `tools/supplement_data/fonts/simplified_alias_map.json`），用于支持 `/lang cn` 系统提示及玩家简体聊天显示，同时繁体补充文本仍严格校验 7,269 基础码点不缺字。
-- **已知服务端边界**：部分 Revival 运行时文本由服务端直接下发，不在客户端 GMD 或 `Server Localization files` 中（例如 NPC 菜单中的 `Fashion Shop`、`Relic Weapons`、`Transmog`、`Transmog: Weapons`，加载提示 `"This server is made possible by the hardworking developers at White Dragon Temple."`，以及活动名称 `"S3.1 HYPE!"`）。详见 [服务端边界报告](tools/supplement_data/server_boundary_report.md)。
+  1. ui/gui_cmn.arc 32px 主字库（10 页，8,781 条 GFD 记录）
+  2. 30 个游戏内 ui/*.arc 使用的 24px ddo_font_jpn 字库（5 页，8,837 条 GFD 记录）
+  3. stage/st0151/st0151.arc 使用的 9 页兼容 32px 字库（9 页，8,781 条 GFD 记录）
+- **简体码位别名**：每套 GFD 均包含 1,512 条简体/符号码位别名映射至已有繁体字形纹理坐标（见 tools/supplement_data/fonts/simplified_alias_map.json），用于支持 /lang cn 系统提示及玩家简体聊天显示，同时繁体补充文本仍严格校验 7,269 基础码点不缺字。
+- **已知服务端边界**：部分 Revival 运行时文本由服务端直接下发，不在客户端 GMD 或 Server Localization files 中（例如 NPC 菜单中的 Fashion Shop、Relic Weapons、Transmog、Transmog: Weapons，加载提示 "This server is made possible by the hardworking developers at White Dragon Temple."，以及活动名称 "S3.1 HYPE!"）。详见 [服务端边界报告](tools/supplement_data/server_boundary_report.md)。
 
 ---
 
