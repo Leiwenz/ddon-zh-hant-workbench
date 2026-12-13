@@ -89,6 +89,94 @@ class TranslationTests(unittest.TestCase):
             self.assertEqual(tags.findall(row["MsgEn"]), tags.findall(row["MsgJp"]),
                              (row["GmdPath"], row["ReadIndex"]))
 
+    def test_frontline_companion_and_numbered_prefixes(self):
+        q60319004 = {
+            int(r["ReadIndex"]): r["MsgEn"]
+            for r in self.rows
+            if r["GmdPath"] == r"ui\00_message\quest\q60319004.gmd"
+        }
+        self.assertEqual(
+            [q60319004[i] for i in (5, 6, 7)],
+            ["前線同伴的下落1", "前線同伴的下落2", "前線同伴的下落3"],
+        )
+
+        q60319004_info = {
+            int(r["ReadIndex"]): r["MsgEn"]
+            for r in self.rows
+            if r["GmdPath"] == r"ui\00_message\quest_info\q60319004_00.gmd"
+        }
+        self.assertEqual(q60319004_info[2], "確認前線同伴的下落")
+        self.assertEqual(q60319004_info[3], "向前線的同伴打聽敵情")
+
+        for row in self.rows:
+            if "転戦" in row["MsgJp"]:
+                self.assertNotIn("轉戰", row["MsgEn"], (row["GmdPath"], row["ReadIndex"]))
+
+        items = {
+            (r["GmdPath"], int(r["ReadIndex"])): r["MsgEn"]
+            for r in self.rows
+            if r["GmdPath"] == r"ui\00_message\common\item_name.gmd"
+        }
+        self.assertEqual(items[(r"ui\00_message\common\item_name.gmd", 3343)], "快動LV.5")
+        self.assertEqual(items[(r"ui\00_message\common\item_name.gmd", 3344)], "快動LV.6")
+        self.assertEqual(items[(r"ui\00_message\common\item_name.gmd", 3347)], "英氣LV.6")
+
+        key_names = [
+            r["MsgEn"]
+            for r in self.rows
+            if r["GmdPath"] == r"ui\00_message\ui\key_name_win.gmd" and r["ReadIndex"] == "63"
+        ]
+        self.assertEqual(key_names, ["Num9"])
+
+    def test_katakana_dash_and_split_names(self):
+        for row in self.rows:
+            if "アッカ―シェラン" in row["MsgJp"]:
+                self.assertIn("阿卡謝蘭", row["MsgEn"], (row["GmdPath"], row["ReadIndex"]))
+                self.assertNotIn("阿卡――", row["MsgEn"], (row["GmdPath"], row["ReadIndex"]))
+            if "ロンドジ―ル" in row["MsgJp"]:
+                self.assertIn("倫吉爾", row["MsgEn"], (row["GmdPath"], row["ReadIndex"]))
+            if "レス――タニア" in row["MsgJp"]:
+                self.assertIn("雷斯塔尼亞", row["MsgEn"], (row["GmdPath"], row["ReadIndex"]))
+            if "アッカ―王家" in row["MsgJp"]:
+                self.assertIn("阿卡王室", row["MsgEn"], (row["GmdPath"], row["ReadIndex"]))
+
+        q22018022 = {
+            int(r["ReadIndex"]): r["MsgEn"]
+            for r in self.rows
+            if r["GmdPath"] == r"ui\00_message\quest\q22018022.gmd"
+        }
+        expected = "《<QDEL NAME 0 7>》\n是一種特別耐火的火山礦石。\n用它打造的裝備，\n最適合在阿卡謝蘭冒險時穿戴。"
+        self.assertEqual(q22018022[2], expected)
+        self.assertEqual(q22018022[4], expected)
+
+    def test_all_14_qdel_quests_cleanup(self):
+        qdel_rows = [r for r in self.rows if "<QDEL " in r["MsgJp"]]
+        self.assertEqual(len(qdel_rows), 82)
+        for row in qdel_rows:
+            self.assertNotIn(",", row["MsgEn"], (row["GmdPath"], row["ReadIndex"]))
+            self.assertNotIn("“《", row["MsgEn"], (row["GmdPath"], row["ReadIndex"]))
+            self.assertNotIn("》”", row["MsgEn"], (row["GmdPath"], row["ReadIndex"]))
+            self.assertLessEqual(max(map(line_width, row["MsgEn"].splitlines())), 40)
+            if "<QDEL NAME" in row["MsgJp"]:
+                self.assertRegex(row["MsgEn"], r"《<QDEL NAME \d+ \d+>》")
+            if "<QDEL NUM" in row["MsgJp"]:
+                self.assertRegex(row["MsgEn"], r"<QDEL NUM \d+ \d+>個")
+
+        q40 = [
+            r for r in self.rows
+            if r["GmdPath"] == r"ui\00_message\quest\q22018040.gmd" and r["ReadIndex"] == "6"
+        ]
+        self.assertEqual(len(q40), 1)
+        self.assertIn("《<QDEL NAME 0 3>》", q40[0]["MsgEn"])
+        self.assertIn("《<STG 636>》", q40[0]["MsgEn"])
+
+        q47 = [
+            r for r in self.rows
+            if r["GmdPath"] == r"ui\00_message\quest\q22018047.gmd" and r["ReadIndex"] == "22"
+        ]
+        self.assertEqual(len(q47), 1)
+        self.assertIn("<NPC 3200>", q47[0]["MsgEn"])
+
     def test_machina_family(self):
         names = {
             "ギガン・マキナ": "巨型機兵",
