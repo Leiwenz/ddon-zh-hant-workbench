@@ -23,3 +23,4 @@
 
 - `hud.gmd` #29 在独立的 `uGUIEngageInfo.arc` 中由 `enemy_engage.gui` 的 `m_enemy` 使用 vivi 渲染，保留英文 `In Combat!`。按控件核对装饰标题及 HUD 的无汉字字库，勿按文件名、Key 后缀批量翻译。Job 2 的 Grand Mission 例外仅适用于 `shop_title.gmd` #3。
 - `q22018026` #2/#3 分属 MSS 23576/23577，保留原版 QDEL 的两个选择参数 `0 3`。本地服务端交付记录后两字段默认为零，且消息号与 MSS 不一致。线上仍须核对交付列表，禁止用物品名或固定数量覆盖动态标签。详见 [排查与回读记录](tools/supplement_data/hud_qdel_audit.md)，回归入口为 `python tools/test_translation_regressions.py`。
+- GitHub 正式发布 `v2026.12.13-v1.0.11`（对应提交 `d24ceae`），4 个附件及 SHA-256 校验通过；同步更新 `Leiwenz/DDON-translation` 分支 `zh-hant-v1.0.11-update` 与 `Leiwenz/DDON_Translation` 分支 `zh-hant-mr2-dialogue-update`。
