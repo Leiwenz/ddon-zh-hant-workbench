@@ -1,21 +1,21 @@
 # DDON 繁体中文汉化工作台（Season 3.1 / Revival）
 
-本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,734 组 / 31,606 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
+本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 25,755 组 / 31,664 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
 
-- 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 已合并，PR #239 持续同步中）
+- 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 / #240 / #241 已合并，持续同步中）
 - 历史旧源（已于 2025-05-28 停更）：`Alex0920/DDON-Chinese`
 
 ---
 
 ## 玩家快速下载与安装
 
-[下载当前仓库的 Revival 繁中完整包](https://github.com/Leiwenz/ddon-zh-hant-workbench/raw/refs/heads/main/dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip) 可获得统一的机兵译名和调整后的《超越極限》MR2 交付对白。对白已通过归档回读，交任务闪退仍待实机复测。
+[下载当前仓库的 Revival 繁中完整包](https://github.com/Leiwenz/ddon-zh-hant-workbench/raw/refs/heads/main/dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip) 可获得最新 v1.0.11 修订内容（含《超越極限》MR2 交任务对白调整、战斗提示 In Combat! 等 23 项无汉字拉丁字库 HUD/UI 恢复、貝爾克交付任务对白修订及统一机兵译名）。
 
 不想自己运行构建脚本的玩家，请直接通过下方链接或前往 [GitHub Releases 最新版页面](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载对应成品包（不需从仓库目录中挑选）：
 
 | 适用版本 / 用途 | 压缩包名称 | 下载方式 | 说明 |
 | --- | --- | --- | --- |
-| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,512 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,561 个唯一 ARC，包含重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
+| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,512 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,562 个唯一 ARC，包含重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
 | **其他服务器 / 纯字库需求** | 纯字库包 | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_fonts_mod.zip) | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
 | **Dogma Rising（R 服）/ 独立客户端离线字库安装器** | 文件名含 Standalone_Font_Installer | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 内置一键安装脚本与三套离线字库，无需安装 Python、无需联网即可注入与还原 |
 | **R 服 / 独立客户端离线文本包** | 文件名含 Full_GMD | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 最新的全量繁体中文文本快照（gmd.csv），供无法直连 GitHub Raw 的玩家离线导入 |
@@ -76,95 +76,136 @@
 
 #### 1. 为什么加入繁中包后启动器 Mod 页面排版变了？
 这属于启动器的正常机制，**不是破坏性修改，且 100% 可逆**：
-- Revival 启动器在 `%LOCALAPPDATA%\DdonRevival\base\` 中保存了完整原版文件备份，每次「应用并重建」都会基于原版重新生成。随时把繁中 Mod 移出 `mods\` 目录或取消勾选并重建，界面与游戏文件就会恢复原状。
-- 启动器自带的 `PS4/Xbox 按键图标` Mod 修改了 `ui/gui_cmn.arc`，`英文菜单` Mod 修改了 `ui/uGUIDogmaOrb.arc`、`ui/uGUIJobOrbTree.arc`、`ui/uGUIRetrySelect.arc`；而繁中完整包也修改了这些 `.arc` 里的字库或文本。虽然双方改动的是 `.arc` 内部完全不同的文件，但启动器目前按外层 `.arc` 文件名做冲突归组，因此会把原先分开的卡片合并成一个大互斥单选组，导致启用繁中包时无法同时单独勾选官方内置的 PS4/Xbox 图标包。
+- Revival 启动器在 %LOCALAPPDATA%\DdonRevival\base\ 中保存了完整原版文件备份，每次点击应用并重建都会基于原版重新生成。随时把繁中 Mod 移出 mods 目录或取消勾选并重建，界面与游戏文件就会恢复原状。
+- 启动器自带的 PS4/Xbox 按键图标 Mod 修改了界面字库归档 gui_cmn.arc，英文菜单 Mod 修改了 uGUIDogmaOrb.arc、uGUIJobOrbTree.arc、uGUIRetrySelect.arc；而繁中完整包也修改了这些归档里的字库或文本。虽然双方改动的是归档内部完全不同的文件，但启动器目前按外层归档文件名做冲突归组，因此会把原先分开的卡片合并成一个大互斥单选组，导致启用繁中包时无法同时单独勾选官方内置的 PS4/Xbox 图标包。
 
 #### 2. 将 PS4 / Xbox 手柄按键图标合并进繁中包
 
-如果你需要使用手柄按键图标，可以从你本机 Revival 启动器自带的 `ps4-button-layout.zip` 或 `xbox-button-layout.zip`（作者 Genolka）中提取 4 个贴图配置文件，直接合并进繁中完整包中。
+如果你需要使用手柄按键图标，可以从你本机 Revival 启动器自带的 ps4-button-layout.zip 或 xbox-button-layout.zip（作者 Genolka）中提取 4 个贴图配置文件，直接合并进繁中完整包中。
 
-**方式 A：在 PowerShell 中一键合并（推荐）**
+**方式 A：在 PowerShell 中一键合并（推荐，Windows 自带、无需 Python）**
 
-先将 `DDON_Traditional_Chinese_Revival_launcher_mod.zip`（或 `zh-hant-pack.zip`）放到 `%LOCALAPPDATA%\DdonRevival\mods\`，关闭 `ddo_launcher.exe` 后，在 PowerShell 中运行以下命令（将第一行 `$layout` 设为 `"ps4"` 或 `"xbox"`）：
+先将繁中完整包放入 %LOCALAPPDATA%\DdonRevival\mods\（无论是直接导入产生的 zh-hant-pack.zip，还是下载的 DDON_Traditional_Chinese_Revival_launcher_mod.zip 或带版本号的文件名均可），**完全关闭 ddo_launcher.exe** 后，打开 Windows PowerShell，将第一行的 "ps4" 按需改为 "ps4" 或 "xbox"，整段复制粘贴后按回车运行：
 
 ```powershell
 $layout = "ps4"  # 按需改为 "ps4" 或 "xbox"
-@"
-import json, os, pathlib, zipfile
+$ErrorActionPreference = "Stop"
+Add-Type -AssemblyName System.IO.Compression
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+Add-Type -AssemblyName System.Web.Extensions
 
-layout = "$layout".strip().lower()
-assert layout in {"ps4", "xbox"}, f"不支持的布局: {layout}"
-mods_dir = pathlib.Path(os.environ["LOCALAPPDATA"]) / "DdonRevival" / "mods"
-btn_zip = mods_dir / f"{layout}-button-layout.zip"
-assert btn_zip.is_file(), f"未找到 {btn_zip}，请先运行过一次 Revival 启动器"
+$modsDir = Join-Path $env:LOCALAPPDATA "DdonRevival\mods"
+$btnZipPath = Join-Path $modsDir "$layout-button-layout.zip"
+if (-not (Test-Path -LiteralPath $btnZipPath)) { throw "未找到 $btnZipPath，请先运行过一次 Revival 启动器" }
 
-target_zip = next(
-    (mods_dir / n for n in ("zh-hant-pack.zip", "DDON_Traditional_Chinese_Revival_launcher_mod.zip") if (mods_dir / n).is_file()),
-    None,
-)
-assert target_zip is not None, f"在 {mods_dir} 中未找到繁中完整包 ZIP"
+$cands = @()
+foreach ($f in (Get-ChildItem -LiteralPath $modsDir -Filter "*.zip" -File)) {
+    $z = [IO.Compression.ZipFile]::OpenRead($f.FullName)
+    try {
+        $me = $z.GetEntry("manifest.json")
+        if ($null -ne $me) {
+            $sr = New-Object IO.StreamReader($me.Open(), [Text.Encoding]::UTF8)
+            try { $m = ConvertFrom-Json $sr.ReadToEnd() } finally { $sr.Dispose() }
+            if ($m.group -eq "zh-hant-pack") { $cands += $f }
+        }
+    } finally { $z.Dispose() }
+}
+if ($cands.Count -eq 0) { throw "在 $modsDir 中未找到繁中完整包 ZIP" }
+$cands = @($cands | Sort-Object LastWriteTime -Descending)
+if ($cands.Count -gt 1) { Write-Warning "检测到多个繁中包，仅合并最新的：$($cands[0].Name)（建议移出旧包）" }
+$targetZipPath = $cands[0].FullName
 
-btn_files = [
-    "button_hud_win_00_ID_HQ.dds",
-    "button_hud_win_00_ID_HQ.txt",
-    "button_win_00_ID_HQ.dds",
-    "button_win_00_ID_HQ.txt",
-]
-with zipfile.ZipFile(btn_zip, "r") as zbtn:
-    payloads = {name: zbtn.read(name) for name in btn_files}
-
-tmp_zip = target_zip.with_suffix(".zip.tmp")
-with zipfile.ZipFile(target_zip, "r") as zin:
-    manifest = json.loads(zin.read("manifest.json").decode("utf-8-sig"))
-    arcs = manifest.setdefault("arcs", [])
-    hud_action = {
-        "action": "convert",
-        "src": "button_hud_win_00_ID_HQ.dds",
-        "txt": "button_hud_win_00_ID_HQ.txt",
-        "dst": "ui\\00_font\\button_hud_win_00_ID_HQ",
+$payloads = @{}
+$btnArcs = @()
+$zBtn = [IO.Compression.ZipFile]::OpenRead($btnZipPath)
+try {
+    foreach ($entry in $zBtn.Entries) {
+        $s = $entry.Open()
+        try {
+            if ($entry.FullName -eq "manifest.json") {
+                $sr = New-Object IO.StreamReader($s, [Text.Encoding]::UTF8)
+                try { $btnManifest = ConvertFrom-Json $sr.ReadToEnd() } finally { $sr.Dispose() }
+                $btnArcs = @($btnManifest.arcs)
+            } elseif (-not $entry.FullName.EndsWith("/")) {
+                $ms = New-Object IO.MemoryStream
+                $s.CopyTo($ms)
+                $payloads[$entry.FullName] = $ms.ToArray()
+                $ms.Dispose()
+            }
+        } finally { $s.Dispose() }
     }
-    win_action = {
-        "action": "convert",
-        "src": "button_win_00_ID_HQ.dds",
-        "txt": "button_win_00_ID_HQ.txt",
-        "dst": "ui\\00_font\\button_win_00_ID_HQ",
+} finally { $zBtn.Dispose() }
+
+$ser = New-Object Web.Script.Serialization.JavaScriptSerializer
+$ser.MaxJsonLength = 67108864
+$tmpZipPath = "$targetZipPath.tmp"
+if (Test-Path -LiteralPath $tmpZipPath) { Remove-Item -LiteralPath $tmpZipPath -Force }
+
+$zIn = [IO.Compression.ZipFile]::OpenRead($targetZipPath)
+$zOut = [IO.Compression.ZipFile]::Open($tmpZipPath, [IO.Compression.ZipArchiveMode]::Create)
+try {
+    $me = $zIn.GetEntry("manifest.json")
+    $sr = New-Object IO.StreamReader($me.Open(), [Text.Encoding]::UTF8)
+    try { $manifest = $ser.DeserializeObject($sr.ReadToEnd()) } finally { $sr.Dispose() }
+
+    $arcsList = New-Object Collections.ArrayList
+    foreach ($a in $manifest["arcs"]) { [void]$arcsList.Add($a) }
+    foreach ($ba in $btnArcs) {
+        $bArcKey = ($ba.arc -replace "\\", "/").ToLowerInvariant()
+        $bJson = $ser.DeserializeObject(($ba | ConvertTo-Json -Depth 10 -Compress))
+        $existing = $null
+        foreach ($item in $arcsList) {
+            if ($null -ne $item["arc"] -and (($item["arc"] -replace "\\", "/").ToLowerInvariant() -eq $bArcKey)) {
+                $existing = $item; break
+            }
+        }
+        if ($null -eq $existing) {
+            [void]$arcsList.Add($bJson)
+        } else {
+            $newDsts = @($bJson["actions"] | ForEach-Object { $_["dst"] })
+            $actList = New-Object Collections.ArrayList
+            foreach ($act in $existing["actions"]) {
+                if ($act["dst"] -notin $newDsts) { [void]$actList.Add($act) }
+            }
+            foreach ($act in $bJson["actions"]) { [void]$actList.Add($act) }
+            $existing["actions"] = $actList.ToArray()
+        }
     }
+    $manifest["arcs"] = $arcsList.ToArray()
 
-    gui_cmn = next((a for a in arcs if (a.get("arc") or "").replace("\\", "/").lower() == "ui/gui_cmn.arc"), None)
-    assert gui_cmn is not None, "manifest.json 中缺少 ui/gui_cmn.arc"
-    gui_cmn_actions = [x for x in gui_cmn.get("actions", []) if x.get("dst") != hud_action["dst"]]
-    gui_cmn_actions.append(hud_action)
-    gui_cmn["actions"] = gui_cmn_actions
+    foreach ($entry in $zIn.Entries) {
+        if ($entry.FullName -eq "manifest.json" -or $payloads.ContainsKey($entry.FullName)) { continue }
+        $dstEntry = $zOut.CreateEntry($entry.FullName, [IO.Compression.CompressionLevel]::Optimal)
+        $srcStream = $entry.Open(); $dstStream = $dstEntry.Open()
+        try { $srcStream.CopyTo($dstStream) } finally { $dstStream.Dispose(); $srcStream.Dispose() }
+    }
+    foreach ($kv in $payloads.GetEnumerator()) {
+        $dstEntry = $zOut.CreateEntry($kv.Key, [IO.Compression.CompressionLevel]::Optimal)
+        $dstStream = $dstEntry.Open()
+        try { $dstStream.Write($kv.Value, 0, $kv.Value.Length) } finally { $dstStream.Dispose() }
+    }
+    $mEntry = $zOut.CreateEntry("manifest.json", [IO.Compression.CompressionLevel]::Optimal)
+    $mBytes = ([Text.UTF8Encoding]::new($false)).GetBytes(($ser.Serialize($manifest)))
+    $mStream = $mEntry.Open()
+    try { $mStream.Write($mBytes, 0, $mBytes.Length) } finally { $mStream.Dispose() }
+} finally { $zOut.Dispose(); $zIn.Dispose() }
 
-    arcs = [a for a in arcs if (a.get("arc") or "").replace("\\", "/").lower() != "ui/gui_cmn_win.arc"]
-    arcs.append({"arc": "ui/gui_cmn_win.arc", "actions": [win_action]})
-    manifest["arcs"] = arcs
-
-    skip = set(btn_files) | {"manifest.json"}
-    with zipfile.ZipFile(tmp_zip, "w", compression=zipfile.ZIP_DEFLATED) as zout:
-        for info in zin.infolist():
-            if info.filename not in skip:
-                zout.writestr(info, zin.read(info.filename))
-        for name, data in payloads.items():
-            zout.writestr(name, data)
-        zout.writestr("manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
-
-tmp_zip.replace(target_zip)
-print(f"已将 {layout.upper()} 按键贴图合并写入: {target_zip}")
-"@ | python -
+Move-Item -LiteralPath $tmpZipPath -Destination $targetZipPath -Force
+Write-Host "已将 $($layout.ToUpper()) 按键图标合并写入：$targetZipPath"
 ```
 
-完成后重新打开 `ddo_launcher.exe`，勾选 **「繁中完整包」** 并点击 **「应用并重建」** 即可同时生效繁中汉化与对应手柄按键图标。
+完成后重新打开 ddo_launcher.exe，在模组列表中仅勾选 **繁中完整包（Traditional Chinese Pack）** 并点击 **应用并重建** 即可同时生效繁中汉化与对应手柄按键图标。
 
 **方式 B：手动编辑步骤**
 
-1. 从 `%LOCALAPPDATA%\DdonRevival\mods\ps4-button-layout.zip`（或 `xbox-button-layout.zip`）中解压出以下 4 个文件，放入繁中包 ZIP 根目录：
-   - `button_hud_win_00_ID_HQ.dds`
-   - `button_hud_win_00_ID_HQ.txt`
-   - `button_win_00_ID_HQ.dds`
-   - `button_win_00_ID_HQ.txt`
-2. 打开繁中包 ZIP 内的 `manifest.json`，在 `arcs` 数组中做两处补充：
-   - 在已有的 `"arc": "ui/gui_cmn.arc"` 的 `actions` 列表末尾追加一条：
+1. **先完全关闭 ddo_launcher.exe**，避免启动器占用模组文件。
+2. 从 %LOCALAPPDATA%\DdonRevival\mods\ps4-button-layout.zip（或 xbox-button-layout.zip）中解压出以下 4 个文件，放入繁中包解压目录的根目录（与 manifest.json 同级）：
+   - button_hud_win_00_ID_HQ.dds
+   - button_hud_win_00_ID_HQ.txt
+   - button_win_00_ID_HQ.dds
+   - button_win_00_ID_HQ.txt
+3. 用记事本等纯文本编辑器（UTF-8 无 BOM）打开繁中包根目录下的 manifest.json，在 arcs 数组中做两处补充：
+   - 在已有的 "arc": "ui/gui_cmn.arc" 的 actions 列表末尾追加一条（注意上一条结尾加英文逗号）：
      ```json
      {
        "action": "convert",
@@ -173,7 +214,7 @@ print(f"已将 {layout.upper()} 按键贴图合并写入: {target_zip}")
        "dst": "ui\\00_font\\button_hud_win_00_ID_HQ"
      }
      ```
-   - 在 `arcs` 数组末尾新增一项 `"arc": "ui/gui_cmn_win.arc"`：
+   - 在 arcs 数组末尾新增一项 "arc": "ui/gui_cmn_win.arc"（注意前一项结尾加英文逗号）：
      ```json
      {
        "arc": "ui/gui_cmn_win.arc",
@@ -187,9 +228,9 @@ print(f"已将 {layout.upper()} 按键贴图合并写入: {target_zip}")
        ]
      }
      ```
-3. 保存压缩回 `%LOCALAPPDATA%\DdonRevival\mods\`，在启动器点击 **「应用并重建」**。
+4. **重新打包成 ZIP（切勿套层）**：进入解压后的目录内部，全选所有文件和 files 文件夹右键压缩为 ZIP，确保打开该 ZIP 第一眼就能直接看到 manifest.json（不要在外层再包一层同名文件夹，否则启动器无法识别），放回 %LOCALAPPDATA%\DdonRevival\mods\ 后，打开启动器仅勾选 **繁中完整包** 并点击 **应用并重建**。
 
-> **提示**：日后重新运行 `更新汉化.cmd` 或 `sync_zh_translation.py` 会重新生成 `zh-hant-pack.zip`，如有需要请在同步完成后重新执行一次上述合并步骤。
+> **提示**：日后重新运行 更新汉化.cmd 或下载新版繁中完整包覆盖后，原有合并会重置，如有需要请在更新完成后重新执行一次上述合并步骤。
 
 ---
 
@@ -281,7 +322,7 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
   ```
 - **打包 Nexus Mods / Releases 发布件**（输出 4 个纯 ASCII ZIP 及 `SHA256SUMS.txt` 至 `dist/nexus/`，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
   ```powershell
-  python tools\build_nexus_release.py --version 1.0.9
+  python tools\build_nexus_release.py --version 1.0.11
   ```
 
 ---
