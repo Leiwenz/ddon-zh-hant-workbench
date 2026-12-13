@@ -12,3 +12,9 @@
 - Batch D 的 D-1970～D-1983 统一「巨型機兵、雷電機兵、寒霜機兵」及相关变体、成就、材料和地点。`area12_spot_info.gmd` 的 `SPOT_INFO_` 重名，打包只按 `ReadIndex=7` 覆盖。
 - `q60399005` 中倫滕（NPC 1029）在 MR2 交任务时播放 `#4`～`#7`，`#0`～`#3` 为接取，`#8` 为未达标提示。交付对白从 `server_texts_zh_hant/translations.json` 同步到 Batch E，缩短行宽，`#6` 和 `q79000004` 的五条倍率选项使用全角「％」。两个构建入口均检查自定义任务中的半角百分号，保留格式占位符。重建服务端文本时通过 `--upstream` 指定尚未填译的原始 CSV。
 - Revival 1.0.12 的 `ModLayer.Apply` 已对原版和现用的各 8 个 ARC 副本完成对照。与旧包相比，两组各只改变 23 条文本，其余 57,669 条、索引表和任务脚本一致。闪退原因仍需游戏内 MR2 交任务复测确认。用 `python tools/test_translation_regressions.py` 检查 dist 包的机兵译名、MR2 交付对白与百分号保护。
+
+## 2026-12-12 发布与译名审核
+
+- GitHub 正式发布 `v2026.12.12-v1.0.10` 对应提交 `6f05eca`。Revival 附件与该提交中的 `dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip` 的 SHA-256 一致，包含机兵译名与 MR2 交付对白修订。发布页同时提供纯字库、离线字库安装器和全量 CSV。
+- GitHub Releases 附件独立于主分支的 `dist/`。若任务含更新 Releases，上传后核对 `releases/latest` 的标签及附件的 SHA-256。旧标签的链接始终指向对应发布页。
+- 批量译名校订的 758 处变更已经回退至机兵和 MR2 修订版。带次数的译名拍板表用于审核，表内填写的译名仍待用户指示应用。
