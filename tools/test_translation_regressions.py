@@ -4,6 +4,7 @@ import csv
 import io
 import json
 from pathlib import Path
+import re
 import unittest
 import zipfile
 
@@ -21,6 +22,72 @@ class TranslationTests(unittest.TestCase):
         with zipfile.ZipFile(PACK) as archive:
             csv_text = archive.read("gmd_supplement.csv").decode("utf-8-sig")
         cls.rows = list(csv.DictReader(io.StringIO(csv_text, newline=""), strict=True))
+
+    def test_latin_font_labels(self):
+        hud = {
+            2: ("hud_quest_qo", "Quest Owner"),
+            10: ("hud_quest_qg_time", "Time"),
+            11: ("hud_quest_qg_point", "Score"),
+            13: ("hud_quest_qg_sec", "sec"),
+            29: ("hud_enemy_engage", "In Combat!"),
+            44: ("hud_gauge_xp_next", "Next"),
+            96: ("hud_quest_qg_chain", "Chain"),
+        }
+        for index, (key, label) in hud.items():
+            matches = [r for r in self.rows if r["ArcPath"] == r"\ui\gui_cmn.arc"
+                       and r["GmdPath"] == r"ui\00_message\ui\hud.gmd"
+                       and int(r["ReadIndex"]) == index]
+            self.assertEqual([(r["Key"], r["MsgEn"]) for r in matches], [(key, label)])
+            if index == 29:
+                self.assertEqual(matches[0]["MsgJp"], "In Battle !")
+
+        # These controls have separate Japanese-font captions. Never apply
+        # the Latin-only rule to an entire GMD or to every *_deco key.
+        titles = {
+            "shop_title_cycle_contents": 1, "NFB_MSG_TITLE_E": 1,
+            "areamaster_msg_questhint_e": 1, "album_msg_title_e": 1,
+            "EFC_SEALED_TITLE": 1, "HISTORY_MSG_TITLE_EVENT_VIEWER_01": 1,
+            "HISTRY_MSG_TITLE_01": 1, "OPTION_MSG_TITLE_M_TITLE00": 1,
+            "OPTION_MSG_TITLE_M_TITLE02": 1, "TUTORIAL_MSG_TITLE_01": 2,
+            "DELIVER_MSG_CAPTION_EN": 1, "QUEST_MSG_TITLE01": 10,
+            "QUEST_MSG_BOARD_TITLE01": 10, "QUEST_MSG_CLAN_QUEST_TITLE_EN": 10,
+            "QUEST_MSG_HARD_QUEST_TITLE_EN": 10, "QUEST_MSG_MOB_HUNT_TITLE_EN": 10,
+        }
+        for key, count in titles.items():
+            copies = [r for r in self.rows if r["Key"] == key]
+            self.assertEqual(len({r["ArcPath"] for r in copies}), count, key)
+            for row in copies:
+                self.assertEqual(row["MsgEn"], row["MsgJp"])
+                self.assertRegex(row["MsgEn"], r"^[A-Za-z ]+$")
+
+    def test_berg_dialogue(self):
+        arc = r"\quest\q22018026.arc"
+        rows = [r for r in self.rows if r["ArcPath"] == arc
+                and r["GmdPath"] == r"ui\00_message\quest\q22018026.gmd"]
+        self.assertCountEqual([int(r["ReadIndex"]) for r in rows], range(13))
+        lines = {int(r["ReadIndex"]): r["MsgEn"] for r in rows}
+        for row in rows:
+            self.assertEqual(row["Key"], "")
+            self.assertNotIn(",", row["MsgEn"])
+            self.assertEqual(re.findall(r"<[^>]+>", row["MsgEn"]),
+                             re.findall(r"<[^>]+>", row["MsgJp"]))
+            self.assertLessEqual(max(map(line_width, row["MsgEn"].splitlines())), 40)
+        self.assertEqual(lines[2], lines[3] + "\n那麼，就拜託你了。")
+        self.assertEqual(len(lines[3].splitlines()), 3)
+        self.assertIn("《<QDEL NAME 0 3>》\n<QDEL NUM 0 3>個，", lines[3])
+        self.assertIn("抽不開身", lines[3])
+        self.assertEqual(lines[8], lines[10])
+        self.assertTrue(lines[7].endswith(lines[9]))
+        objective = [r["MsgEn"] for r in self.rows if r["ArcPath"] == arc
+                     and r["GmdPath"] == r"ui\00_message\quest_info\q22018026_00.gmd"
+                     and r["ReadIndex"] == "4"]
+        self.assertEqual(objective, ["將《<SQDI NAME>》<SQDI NUM>個交給委託人（剩餘：<SQDI DNUM>）"])
+
+    def test_delivery_tags_match_japanese(self):
+        tags = re.compile(r"<(?:QDEL|SQDI)\b[^>]*>")
+        for row in self.rows:
+            self.assertEqual(tags.findall(row["MsgEn"]), tags.findall(row["MsgJp"]),
+                             (row["GmdPath"], row["ReadIndex"]))
 
     def test_machina_family(self):
         names = {

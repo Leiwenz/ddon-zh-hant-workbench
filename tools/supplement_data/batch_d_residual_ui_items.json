@@ -14602,10 +14602,10 @@
   {
     "id": "D-0490",
     "gmd_path": "ui\\00_message\\ui\\hud.gmd",
-    "reason": "english",
+    "reason": "latin_only_font",
     "jp_text": "Quest Owner",
     "source_text": "Quest Owner",
-    "zh_text": "任務發起人",
+    "zh_text": "Quest Owner",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -14619,10 +14619,10 @@
   {
     "id": "D-0491",
     "gmd_path": "ui\\00_message\\ui\\hud.gmd",
-    "reason": "english",
+    "reason": "latin_only_font",
     "jp_text": "sec",
     "source_text": "Sec",
-    "zh_text": "秒",
+    "zh_text": "sec",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -30998,10 +30998,10 @@
   {
     "id": "D-1438",
     "gmd_path": "ui\\00_message\\quest_info\\q22018026_00.gmd",
-    "reason": "bug_sqdi_num",
+    "reason": "berg_delivery",
     "jp_text": "＜<SQDI NAME>＞を＜<SQDI NUM>＞個、依頼者に渡す（残り:<SQDI DNUM>）",
     "source_text": "《<SQDI NAME>》單獨傳遞給委託人(剩餘：<SQDI DNUM>)",
-    "zh_text": "《<SQDI NAME>》<SQDI NUM>個傳遞給委託人(剩餘：<SQDI DNUM>)",
+    "zh_text": "將《<SQDI NAME>》<SQDI NUM>個交給委託人（剩餘：<SQDI DNUM>）",
     "refs": [
       {
         "arc_path": "\\quest\\q22018026.arc",
@@ -32522,10 +32522,10 @@
   {
     "id": "D-1512",
     "gmd_path": "ui\\00_message\\ui\\history.gmd",
-    "reason": "11_arisen",
+    "reason": "latin_only_font",
     "jp_text": "Arisen History",
     "source_text": "阿里森歴史",
-    "zh_text": "覺者歴史",
+    "zh_text": "Arisen History",
     "refs": [
       {
         "arc_path": "\\ui\\uGUIQuestHistory.arc",
@@ -32573,10 +32573,10 @@
   {
     "id": "D-1515",
     "gmd_path": "ui\\00_message\\ui\\hud.gmd",
-    "reason": "10_chain",
+    "reason": "latin_only_font",
     "jp_text": "Chain",
     "source_text": "鏈接",
-    "zh_text": "連鎖",
+    "zh_text": "Chain",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -59877,6 +59877,622 @@
         "index": 7,
         "key": "SPOT_INFO_",
         "read_index": 7
+      }
+    ]
+  },
+  {
+    "id": "D-1984",
+    "gmd_path": "ui\\00_message\\ui\\hud.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Time",
+    "source_text": "時間",
+    "zh_text": "Time",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 10,
+        "key": "hud_quest_qg_time",
+        "read_index": 10
+      }
+    ]
+  },
+  {
+    "id": "D-1985",
+    "gmd_path": "ui\\00_message\\ui\\hud.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Score",
+    "source_text": "得分",
+    "zh_text": "Score",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 11,
+        "key": "hud_quest_qg_point",
+        "read_index": 11
+      }
+    ]
+  },
+  {
+    "id": "D-1986",
+    "gmd_path": "ui\\00_message\\ui\\hud.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "In Battle !",
+    "source_text": "戰鬥中！",
+    "zh_text": "In Combat!",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 29,
+        "key": "hud_enemy_engage",
+        "read_index": 29
+      }
+    ]
+  },
+  {
+    "id": "D-1987",
+    "gmd_path": "ui\\00_message\\ui\\hud.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Next",
+    "source_text": "下一個",
+    "zh_text": "Next",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 44,
+        "key": "hud_gauge_xp_next",
+        "read_index": 44
+      }
+    ]
+  },
+  {
+    "id": "D-1988",
+    "gmd_path": "ui\\00_message\\ui\\shop_title.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Grand Mission",
+    "source_text": "偉大使命",
+    "zh_text": "Grand Mission",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 3,
+        "key": "shop_title_cycle_contents",
+        "read_index": 3
+      }
+    ]
+  },
+  {
+    "id": "D-1989",
+    "gmd_path": "ui\\00_message\\ui\\BrowserBG_res.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Web Browser",
+    "source_text": "Web瀏覽器",
+    "zh_text": "Web Browser",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIBrowserBG.arc",
+        "arc_name": "uGUIBrowserBG.arc",
+        "index": 0,
+        "key": "NFB_MSG_TITLE_E",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-1990",
+    "gmd_path": "ui\\00_message\\ui\\AreaMaster_res.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Quest Hint",
+    "source_text": "任務提示",
+    "zh_text": "Quest Hint",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIAreaMaster.arc",
+        "arc_name": "uGUIAreaMaster.arc",
+        "index": 1,
+        "key": "areamaster_msg_questhint_e",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-1991",
+    "gmd_path": "ui\\00_message\\ui\\PhotoAlbum_res.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Photo Album",
+    "source_text": "相冊",
+    "zh_text": "Photo Album",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIPhotoAlbum.arc",
+        "arc_name": "uGUIPhotoAlbum.arc",
+        "index": 5,
+        "key": "album_msg_title_e",
+        "read_index": 5
+      }
+    ]
+  },
+  {
+    "id": "D-1992",
+    "gmd_path": "ui\\00_message\\ui\\EfcSealed_res.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Sealing Effect",
+    "source_text": "封印效應",
+    "zh_text": "Sealing Effect",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIEffectSealed.arc",
+        "arc_name": "uGUIEffectSealed.arc",
+        "index": 0,
+        "key": "EFC_SEALED_TITLE",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-1993",
+    "gmd_path": "ui\\00_message\\ui\\history.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Event Viewer",
+    "source_text": "事件察看器",
+    "zh_text": "Event Viewer",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIQuestHistory.arc",
+        "arc_name": "uGUIQuestHistory.arc",
+        "index": 2,
+        "key": "HISTORY_MSG_TITLE_EVENT_VIEWER_01",
+        "read_index": 2
+      }
+    ]
+  },
+  {
+    "id": "D-1994",
+    "gmd_path": "ui\\00_message\\ui\\option_res_win.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Device Config",
+    "source_text": "設備配置",
+    "zh_text": "Device Config",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIOption.arc",
+        "arc_name": "uGUIOption.arc",
+        "index": 37,
+        "key": "OPTION_MSG_TITLE_M_TITLE00",
+        "read_index": 37
+      }
+    ]
+  },
+  {
+    "id": "D-1995",
+    "gmd_path": "ui\\00_message\\ui\\option_res_win.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Game Config",
+    "source_text": "遊戲配置",
+    "zh_text": "Game Config",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIOption.arc",
+        "arc_name": "uGUIOption.arc",
+        "index": 39,
+        "key": "OPTION_MSG_TITLE_M_TITLE02",
+        "read_index": 39
+      }
+    ]
+  },
+  {
+    "id": "D-1996",
+    "gmd_path": "ui\\00_message\\ui\\tutorial.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Tutorial",
+    "source_text": "教程",
+    "zh_text": "Tutorial",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIMenuTutorial.arc",
+        "arc_name": "uGUIMenuTutorial.arc",
+        "index": 1,
+        "key": "TUTORIAL_MSG_TITLE_01",
+        "read_index": 1
+      },
+      {
+        "arc_path": "\\ui\\uGUITutorialPop.arc",
+        "arc_name": "uGUITutorialPop.arc",
+        "index": 1,
+        "key": "TUTORIAL_MSG_TITLE_01",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-1997",
+    "gmd_path": "ui\\00_message\\ui\\deliver_box.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Delivery Item",
+    "source_text": "傳遞物品",
+    "zh_text": "Delivery Item",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIQuestDelivery.arc",
+        "arc_name": "uGUIQuestDelivery.arc",
+        "index": 2,
+        "key": "DELIVER_MSG_CAPTION_EN",
+        "read_index": 2
+      }
+    ]
+  },
+  {
+    "id": "D-1998",
+    "gmd_path": "ui\\00_message\\ui\\Quest_res.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Quest Log",
+    "source_text": "任務日誌",
+    "zh_text": "Quest Log",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIAreaMaster.arc",
+        "arc_name": "uGUIAreaMaster.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUIMissionInfo.arc",
+        "arc_name": "uGUIMissionInfo.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUINewspaper.arc",
+        "arc_name": "uGUINewspaper.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUIPackageQuestHistory.arc",
+        "arc_name": "uGUIPackageQuestHistory.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUIPopRmcQuestInfo.arc",
+        "arc_name": "uGUIPopRmcQuestInfo.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestBoard.arc",
+        "arc_name": "uGUIQuestBoard.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestDelivery.arc",
+        "arc_name": "uGUIQuestDelivery.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestInfo.arc",
+        "arc_name": "uGUIQuestInfo.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestList.arc",
+        "arc_name": "uGUIQuestList.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestReward.arc",
+        "arc_name": "uGUIQuestReward.arc",
+        "index": 11,
+        "key": "QUEST_MSG_TITLE01",
+        "read_index": 11
+      }
+    ]
+  },
+  {
+    "id": "D-1999",
+    "gmd_path": "ui\\00_message\\ui\\Quest_res.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Quest Board",
+    "source_text": "任務板",
+    "zh_text": "Quest Board",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIAreaMaster.arc",
+        "arc_name": "uGUIAreaMaster.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      },
+      {
+        "arc_path": "\\ui\\uGUIMissionInfo.arc",
+        "arc_name": "uGUIMissionInfo.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      },
+      {
+        "arc_path": "\\ui\\uGUINewspaper.arc",
+        "arc_name": "uGUINewspaper.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      },
+      {
+        "arc_path": "\\ui\\uGUIPackageQuestHistory.arc",
+        "arc_name": "uGUIPackageQuestHistory.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      },
+      {
+        "arc_path": "\\ui\\uGUIPopRmcQuestInfo.arc",
+        "arc_name": "uGUIPopRmcQuestInfo.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestBoard.arc",
+        "arc_name": "uGUIQuestBoard.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestDelivery.arc",
+        "arc_name": "uGUIQuestDelivery.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestInfo.arc",
+        "arc_name": "uGUIQuestInfo.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestList.arc",
+        "arc_name": "uGUIQuestList.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestReward.arc",
+        "arc_name": "uGUIQuestReward.arc",
+        "index": 39,
+        "key": "QUEST_MSG_BOARD_TITLE01",
+        "read_index": 39
+      }
+    ]
+  },
+  {
+    "id": "D-2000",
+    "gmd_path": "ui\\00_message\\ui\\Quest_res.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Clan Quest",
+    "source_text": "氏族任務",
+    "zh_text": "Clan Quest",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIAreaMaster.arc",
+        "arc_name": "uGUIAreaMaster.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      },
+      {
+        "arc_path": "\\ui\\uGUIMissionInfo.arc",
+        "arc_name": "uGUIMissionInfo.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      },
+      {
+        "arc_path": "\\ui\\uGUINewspaper.arc",
+        "arc_name": "uGUINewspaper.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      },
+      {
+        "arc_path": "\\ui\\uGUIPackageQuestHistory.arc",
+        "arc_name": "uGUIPackageQuestHistory.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      },
+      {
+        "arc_path": "\\ui\\uGUIPopRmcQuestInfo.arc",
+        "arc_name": "uGUIPopRmcQuestInfo.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestBoard.arc",
+        "arc_name": "uGUIQuestBoard.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestDelivery.arc",
+        "arc_name": "uGUIQuestDelivery.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestInfo.arc",
+        "arc_name": "uGUIQuestInfo.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestList.arc",
+        "arc_name": "uGUIQuestList.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestReward.arc",
+        "arc_name": "uGUIQuestReward.arc",
+        "index": 107,
+        "key": "QUEST_MSG_CLAN_QUEST_TITLE_EN",
+        "read_index": 107
+      }
+    ]
+  },
+  {
+    "id": "D-2001",
+    "gmd_path": "ui\\00_message\\ui\\Quest_res.gmd",
+    "reason": "latin_only_font",
+    "jp_text": "Quest Board",
+    "source_text": "任務板",
+    "zh_text": "Quest Board",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIAreaMaster.arc",
+        "arc_name": "uGUIAreaMaster.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      },
+      {
+        "arc_path": "\\ui\\uGUIMissionInfo.arc",
+        "arc_name": "uGUIMissionInfo.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      },
+      {
+        "arc_path": "\\ui\\uGUINewspaper.arc",
+        "arc_name": "uGUINewspaper.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      },
+      {
+        "arc_path": "\\ui\\uGUIPackageQuestHistory.arc",
+        "arc_name": "uGUIPackageQuestHistory.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      },
+      {
+        "arc_path": "\\ui\\uGUIPopRmcQuestInfo.arc",
+        "arc_name": "uGUIPopRmcQuestInfo.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestBoard.arc",
+        "arc_name": "uGUIQuestBoard.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestDelivery.arc",
+        "arc_name": "uGUIQuestDelivery.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestInfo.arc",
+        "arc_name": "uGUIQuestInfo.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestList.arc",
+        "arc_name": "uGUIQuestList.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      },
+      {
+        "arc_path": "\\ui\\uGUIQuestReward.arc",
+        "arc_name": "uGUIQuestReward.arc",
+        "index": 122,
+        "key": "QUEST_MSG_HARD_QUEST_TITLE_EN",
+        "read_index": 122
+      }
+    ]
+  },
+  {
+    "id": "D-2002",
+    "gmd_path": "ui\\00_message\\quest\\q22018026.gmd",
+    "reason": "berg_dialogue",
+    "jp_text": "退治してほしい魔物がいるんだ\n俺はそいつを見たことはないんだが\nシェケルが心配してるんだよ\n「夜な夜な影の魔物が村の傍に来ている」ってな",
+    "source_text": "有個魔物想要被消滅，我雖然沒見過那家夥，\n但謝克爾很擔心。它説“夜復一夜，影子\n魔物都在村子附近出沒”。",
+    "zh_text": "我想請你去討伐一種魔物。\n我自己倒是沒見過，\n可謝克爾一直很擔心，\n說每晚都有影子魔物在村子附近出沒。",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q22018026.arc",
+        "arc_name": "q22018026.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 6
+      }
+    ]
+  },
+  {
+    "id": "D-2003",
+    "gmd_path": "ui\\00_message\\quest\\q22018026.gmd",
+    "reason": "berg_dialogue",
+    "jp_text": "最初は気のせいだろうと思ったんだが\n最近、<STG 1061>が開いただろ\nで、その辺りから来た旅人が\n\"恐ろしい影の魔物\"について話してたんだ",
+    "source_text": "一開始我還以爲是我多心了，但最近<STG 1061>不是開\n放了嘛，從那附近來的旅行者説他們在談論\n“可怕的影子魔物”",
+    "zh_text": "起初我還以為只是錯覺。\n最近，<STG 1061>開放了吧？\n從那一帶來的旅人提起過\n「可怕的影子魔物」。",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q22018026.arc",
+        "arc_name": "q22018026.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 7
+      }
+    ]
+  },
+  {
+    "id": "D-2004",
+    "gmd_path": "ui\\00_message\\quest\\q22018026.gmd",
+    "reason": "berg_dialogue",
+    "jp_text": "ここで暮らす人間はもちろんだが\n疲れ果てて頼ってくる旅人たちにも\nここは大切な場所だからな",
+    "source_text": "不僅是在這裏生活的人，對於那些筋疲力盡\n來尋求幇助的旅行者們來説，這裏也是一個\n重要的地方。",
+    "zh_text": "這裡不只是我們村民的家，\n對那些疲憊不堪、前來求助的旅人來說，\n也是個重要的地方。",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q22018026.arc",
+        "arc_name": "q22018026.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 12
       }
     ]
   }

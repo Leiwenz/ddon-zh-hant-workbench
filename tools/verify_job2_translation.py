@@ -92,7 +92,14 @@ def main():
             missing_after += bool(missing_chars(final, font))
             if NAMED_RESIDUE.search(source):
                 named_before.add(ref)
-            if NAMED_RESIDUE.search(final):
+            # title00.gui draws the decorative title with calli109. The
+            # localized subtitle is a separate entry and remains checked.
+            latin_title = (
+                ref == (r"\ui\gui_cmn.arc", r"ui\00_message\ui\shop_title.gmd",
+                        3, "shop_title_cycle_contents", 3)
+                and final == row["msg_jp"] == "Grand Mission"
+            )
+            if NAMED_RESIDUE.search(final) and not latin_title:
                 named_after.add(ref)
             if row["key"] in STORE_KEYS:
                 store_before[row["key"]] += 1

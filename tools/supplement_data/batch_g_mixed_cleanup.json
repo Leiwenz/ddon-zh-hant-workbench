@@ -23594,7 +23594,7 @@
     "gmd_path": "ui\\00_message\\quest\\q22018026.gmd",
     "jp_text": "《<QDEL NAME 0 3>》を＜<QDEL NUM 0 3>＞個\n手に入れて、ここまで持ってきてくれ\nなかなか自由に動く機会が無くてな",
     "source_text": "＜<QDEL NAME 0 3>＞獲得<QDELNUM03>後，一直帶到這裏，卻一直沒有機會自\n由活動。",
-    "zh_text": "＜<QDEL NAME 0 3>＞獲得<QDEL NUM 0 3>後，一直帶到這裡，\n卻一直沒有機會自由活動。",
+    "zh_text": "我需要《<QDEL NAME 0 3>》\n<QDEL NUM 0 3>個，麻煩你找齊了送來。\n我實在抽不開身。",
     "refs": [
       {
         "arc_path": "\\quest\\q22018026.arc",
@@ -23610,7 +23610,7 @@
     "gmd_path": "ui\\00_message\\quest\\q22018026.gmd",
     "jp_text": "《<QDEL NAME 0 3>》を＜<QDEL NUM 0 3>＞個\n手に入れて、ここまで持ってきてくれ\nなかなか自由に動く機会が無くてな\nそれじゃあ、よろしく頼む",
     "source_text": "〈QDELNAME03〉入手〈QDELNUM03〉,一路帶到這裏，一直沒什麼\n機會自由活動呢。那麼，就拜託祢了。",
-    "zh_text": "<QDEL NAME 0 3>入手<QDEL NUM 0 3>,一路帶到這裡，一直沒什麼\n機會自由活動呢。那麼，就拜託你了。",
+    "zh_text": "我需要《<QDEL NAME 0 3>》\n<QDEL NUM 0 3>個，麻煩你找齊了送來。\n我實在抽不開身。\n那麼，就拜託你了。",
     "refs": [
       {
         "arc_path": "\\quest\\q22018026.arc",
@@ -37821,7 +37821,7 @@
     "gmd_path": "ui\\00_message\\ui\\Quest_res.gmd",
     "jp_text": "Wild Hunt",
     "source_text": "WildHunt(野外狩獵)",
-    "zh_text": "野外狩獵",
+    "zh_text": "Wild Hunt",
     "refs": [
       {
         "arc_path": "\\ui\\uGUIAreaMaster.arc",

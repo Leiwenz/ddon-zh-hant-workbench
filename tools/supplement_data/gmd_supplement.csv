@@ -57995,53 +57995,77 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 真
 是的，連慢慢清理魔物都做不到啊。",ui\00_message\quest_info\q22018025_00.gmd,\quest\q22018025.arc,q22018025.arc,3
 0,,"今日も依頼を聞いて回ってるのか？
-精が出るな","今天也在到處接委託嗎？
-真是精力充沛啊。
-",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,0
+精が出るな","今天也在四處接委託嗎？
+真有幹勁啊！",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,0
 0,,"一つ、俺からも頼まれてくれないか
-物資の調達を依頼したいんだが――","有一件事，我想請你幇忙準備一些物資，你
-願意接受我的委託嗎？――",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,1
+物資の調達を依頼したいんだが――","能不能也幫我個忙？
+我想請你幫忙張羅些物資――",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,1
 0,,"多分、あの辺りの魔物が
 夜になるとこの村の近くまで来ているんだろう
-村が襲われる前に何とかカタを付けてきてくれ","大概，那一帶的魔物到了晩上就會來到這個
-村子附近吧，在村子被襲撃之前想法子把它
-們解決掉。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,10
+村が襲われる前に何とかカタを付けてきてくれ","那些魔物大概一到晚上
+就會從那一帶跑到村子附近。
+趁村子還沒遭襲，快去解決它們吧。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,10
 0,,"手を煩わせてすまなかったな
 これで村が""影の魔物""に襲われることは
-無くなっただろう","不好意思麻煩你了，這樣村子就不會再被“
-影子魔物”襲撃了吧。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,11
+無くなっただろう","辛苦你了。
+這下村子應該不會再遭到
+「影子魔物」襲擊了吧。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,11
+0,,"ここで暮らす人間はもちろんだが
+疲れ果てて頼ってくる旅人たちにも
+ここは大切な場所だからな","這裡不只是我們村民的家，
+對那些疲憊不堪、前來求助的旅人來說，
+也是個重要的地方。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,12
 0,,"《<QDEL NAME 0 3>》を＜<QDEL NUM 0 3>＞個
 手に入れて、ここまで持ってきてくれ
 なかなか自由に動く機会が無くてな
-それじゃあ、よろしく頼む","<QDEL NAME 0 3>入手<QDEL NUM 0 3>,一路帶到這裡，一直沒什麼
-機會自由活動呢。那麼，就拜託你了。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,2
+それじゃあ、よろしく頼む","我需要《<QDEL NAME 0 3>》
+<QDEL NUM 0 3>個，麻煩你找齊了送來。
+我實在抽不開身。
+那麼，就拜託你了。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,2
 0,,"《<QDEL NAME 0 3>》を＜<QDEL NUM 0 3>＞個
 手に入れて、ここまで持ってきてくれ
-なかなか自由に動く機会が無くてな","＜<QDEL NAME 0 3>＞獲得<QDEL NUM 0 3>後，一直帶到這裡，
-卻一直沒有機會自由活動。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,3
+なかなか自由に動く機会が無くてな","我需要《<QDEL NAME 0 3>》
+<QDEL NUM 0 3>個，麻煩你找齊了送來。
+我實在抽不開身。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,3
 0,,"この村はうまくやってはいるが
 急に何か入り用になっても
 調達に出られる人手が少ないんだ
-それじゃあ、よろしく頼む","這個村子雖然經營得不錯，但即使突然需要
-什麼東西，可以出去採購的人手也很少。那
-麼，就拜託你了。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,4
+それじゃあ、よろしく頼む","村裡的日子雖然還過得去，
+可一旦急需什麼東西，
+能出去採買的人就沒幾個。
+那麼，就拜託你了。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,4
 0,,"おお、これだ！
 数もぴったりだ、礼を言おう
 ――実は、もう一つ頼みたいことを
 思い出したんだが聞いてくれるか？","哦，就是這個！
-數量也剛剛好，我要向你
-道謝――其實，我想起來還有一件事想拜託
-你，你能聽我説嗎？",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,5
+數量也剛剛好，多謝了！
+――對了，我還有件事想拜託你。
+能聽我說說嗎？",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,5
+0,,"退治してほしい魔物がいるんだ
+俺はそいつを見たことはないんだが
+シェケルが心配してるんだよ
+「夜な夜な影の魔物が村の傍に来ている」ってな","我想請你去討伐一種魔物。
+我自己倒是沒見過，
+可謝克爾一直很擔心，
+說每晚都有影子魔物在村子附近出沒。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,6
+0,,"最初は気のせいだろうと思ったんだが
+最近、<STG 1061>が開いただろ
+で、その辺りから来た旅人が
+""恐ろしい影の魔物""について話してたんだ","起初我還以為只是錯覺。
+最近，<STG 1061>開放了吧？
+從那一帶來的旅人提起過
+「可怕的影子魔物」。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,7
 0,,"多分、あの辺りの魔物が
 夜になるとこの村の近くまで来ているんだろう
-村が襲われる前に何とかカタを付けてきてくれ","大概，那一帶的魔物到了晩上就會來到這個
-村子附近吧，在村子被襲撃之前想法子把它
-們解決掉。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,8
+村が襲われる前に何とかカタを付けてきてくれ","那些魔物大概一到晚上
+就會從那一帶跑到村子附近。
+趁村子還沒遭襲，快去解決它們吧。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,8
 0,,"最近、<STG 1061>が開いただろ
 で、その辺りから来た旅人が
-""恐ろしい影の魔物""について話してたんだ","最近<STG 1061>開業了吧，從那附近來的旅行者説他們
-在談論“可怕的影子魔物”",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,9
-4,q22018026_00_1166,＜<SQDI NAME>＞を＜<SQDI NUM>＞個、依頼者に渡す（残り:<SQDI DNUM>）,《<SQDI NAME>》<SQDI NUM>個傳遞給委託人(剩餘：<SQDI DNUM>),ui\00_message\quest_info\q22018026_00.gmd,\quest\q22018026.arc,q22018026.arc,4
+""恐ろしい影の魔物""について話してたんだ","最近，<STG 1061>開放了吧？
+從那一帶來的旅人提起過
+「可怕的影子魔物」。",ui\00_message\quest\q22018026.gmd,\quest\q22018026.arc,q22018026.arc,9
+4,q22018026_00_1166,＜<SQDI NAME>＞を＜<SQDI NUM>＞個、依頼者に渡す（残り:<SQDI DNUM>）,將《<SQDI NAME>》<SQDI NUM>個交給委託人（剩餘：<SQDI DNUM>）,ui\00_message\quest_info\q22018026_00.gmd,\quest\q22018026.arc,q22018026.arc,4
 0,,"――内密にご相談したいことがございます
 覚者様にとっても、大きな利点のある
 お話かと――","--我有件事想私下和你商量，我覺得這對
@@ -89664,10 +89688,14 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 50,menu_caplink,カプリンク,卡普林克,ui\00_message\ui\game_menu_win.gmd,\ui\gui_cmn.arc,gui_cmn.arc,50
 53,menu_boxgacha,ボックストレジャーズロット,寶箱幸運抽獎,ui\00_message\ui\game_menu_win.gmd,\ui\gui_cmn.arc,gui_cmn.arc,53
 9,menu_rim_transport,リム転移,異界転移,ui\00_message\ui\game_menu_win.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9
-13,hud_quest_qg_sec,sec,秒,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,13
-2,hud_quest_qo,Quest Owner,任務發起人,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2
+10,hud_quest_qg_time,Time,Time,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,10
+11,hud_quest_qg_point,Score,Score,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,11
+13,hud_quest_qg_sec,sec,sec,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,13
+2,hud_quest_qo,Quest Owner,Quest Owner,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2
 24,hud_pawn_ann_rescue_clear,<VAL> の呪縛が解け、リムの淵辺で目を覚ました,<VAL>的咒語解除，在異界的淵辺醒來,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,24
 28,hud_enemy_nodamage,Invulnerable,無敵,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,28
+29,hud_enemy_engage,In Battle !,In Combat!,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,29
+44,hud_gauge_xp_next,Next,Next,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,44
 52,hud_map_guide_operation,ミニマップ操作,迷你地圖操作,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,52
 58,hud_commontext_sorcery_cs14,アンカーを消滅させる：<KC TOUCH>,消除錨點：<KC TOUCH>,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,58
 6,hud_job_unequipped,None,無,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,6
@@ -89675,7 +89703,7 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 74,hud_announce_first_discovered,おめでとうございます！ この新種の第一発見者になりました！,恭喜你！你成爲了這個新品種的首位發現者！,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,74
 89,hud_announce_bbi_comp,%sを踏破した！,突破了%s！,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,89
 90,hud_notice_no_charm_gauge,魔力が%sゲージ以上ありません,魔力沒有超過%s格,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,90
-96,hud_quest_qg_chain,Chain,連鎖,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,96
+96,hud_quest_qg_chain,Chain,Chain,ui\00_message\ui\hud.gmd,\ui\gui_cmn.arc,gui_cmn.arc,96
 13,info_mail_list,未読／未取得メールがあります,有未讀/未檢索的郵件,ui\00_message\ui\infomation_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,13
 33,info_entry_board_time_extension_list,エントリーボードの募集時間を延長できます,你可以延長輸入面板的招募時間,ui\00_message\ui\infomation_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,33
 42,info_pt_leader_leave,"リーダーが不在です
@@ -89700,6 +89728,7 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 1,pawn_command_611,攻撃,攻擊,ui\00_message\ui\pawn_command.gmd,\ui\gui_cmn.arc,gui_cmn.arc,1
 9,pawn_command_619,大威力攻撃,大威力攻擊,ui\00_message\ui\pawn_command.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9
 0,shop_title_rim_stone_sub,リムストーン,異界石,ui\00_message\ui\shop_title.gmd,\ui\gui_cmn.arc,gui_cmn.arc,0
+3,shop_title_cycle_contents,Grand Mission,Grand Mission,ui\00_message\ui\shop_title.gmd,\ui\gui_cmn.arc,gui_cmn.arc,3
 48,shop_title_clan_quest_sub,クランクエスト,氏族任務,ui\00_message\ui\shop_title.gmd,\ui\gui_cmn.arc,gui_cmn.arc,48
 49,shop_title_clan_dungeon,クランダンジョン,氏族迷宮,ui\00_message\ui\shop_title.gmd,\ui\gui_cmn.arc,gui_cmn.arc,49
 27,msg_ShopTitle_Charges26,リム報酬%sUP！,R報酬%sUP！,ui\00_message\ui\ShopTitleCharges_res.gmd,\ui\gui_cmn.arc,gui_cmn.arc,27
@@ -91281,6 +91310,7 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 10,AREA_RANK_REWARD_216,《バートランド平原》各地にある未解放のリム転移 解放,《巴特蘭平原》各地未解放的異界転移與解放,ui\00_message\master\area8_rank_reward.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,10
 10,AREA_RANK_REWARD_221,《バートランド平原北部》各地にある未解放のリム転移 解放,"《巴特蘭平原北部》各地未解放的異界転移、解
 放",ui\00_message\master\area9_rank_reward.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,10
+1,areamaster_msg_questhint_e,Quest Hint,Quest Hint,ui\00_message\ui\AreaMaster_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,1
 12,areamaster_msg_dialog_buy,"<VAL GOLD>を消費して<NAME QUEST>のクエスト情報を購入します
 よろしいですか？",你是否願意使用<VAL GOLD>購買<NAME QUEST>的任務信息？,ui\00_message\ui\AreaMaster_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,12
 14,areamaster_msg_spot_info,スポット情報,據點資訊,ui\00_message\ui\AreaMaster_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,14
@@ -91303,8 +91333,11 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 　サポートポーンも自動的に離脱します</COL>","爲了派遣到随從遠征隊，我可以離開隊伍嗎？
 <COL aa1414>※如果隊伍中沒有主随從,支援随從也
 會自動離開</COL>",ui\00_message\ui\pawn_expedition.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,7
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -91314,6 +91347,7 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 一定時間内不能重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -91446,6 +91480,7 @@ High Orb (HO)或Play Points (PP)+1％（每點）。
 93,gacha_msg_dialog_error_05,"回数制限のため、
 選択した支払い方法ではまわせません","由於次數限制，我們不會使用你選擇的支付
 方式",ui\00_message\ui\gacha_res.gmd,\ui\uGUIBoxGachaInfo.arc,uGUIBoxGachaInfo.arc,93
+0,NFB_MSG_TITLE_E,Web Browser,Web Browser,ui\00_message\ui\BrowserBG_res.gmd,\ui\uGUIBrowserBG.arc,uGUIBrowserBG.arc,0
 14,CALI_MSG_GUID_STEP,Step.,步驟,ui\00_message\ui\Calibration_res_win.gmd,\ui\uGUICalibration.arc,uGUICalibration.arc,14
 18,CALI_MSG_DIALOG_XINPUT,ご使用の<PFWD 0>は設定を変更できません,你使用的<PFWD 0>無法更改設置,ui\00_message\ui\Calibration_res_win.gmd,\ui\uGUICalibration.arc,uGUICalibration.arc,18
 0,caplink_about,カプリンクについて,關於 Caplink,ui\00_message\ui\Caplink_res.gmd,\ui\uGUICaplinkChat.arc,uGUICaplinkChat.arc,0
@@ -95303,6 +95338,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 健康値下降的速率。
 <COL ffdc78>昇級：進一歩増加恢
 復能力。</COL>",ui\00_message\common\efcSealedItemInfo.gmd,\ui\uGUIEffectSealed.arc,uGUIEffectSealed.arc,97
+0,EFC_SEALED_TITLE,Sealing Effect,Sealing Effect,ui\00_message\ui\EfcSealed_res.gmd,\ui\uGUIEffectSealed.arc,uGUIEffectSealed.arc,0
 15,EFC_SEALED_MSG_RESET,"<COL FFDC78><UNTN RDM> <VAL RDM></COL>を使用して封印を解除しますか？
 これまでに使用した<COL FFDC78><UNTN RDM> <VAL RDM></COL>が手元に戻ります","使用<COL FFDC78><UNTN RDM><VAL RDM></COL>解封嗎？
 之前使用的<COL FFDC78><UNTN RDM><VAL RDM></COL>將回到你手中。",ui\00_message\ui\EfcSealed_res.gmd,\ui\uGUIEffectSealed.arc,uGUIEffectSealed.arc,15
@@ -96879,9 +96915,13 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 10,SC_MSG_EMOTION_J,エモート,表情動作,ui\00_message\ui\simple_communication.gmd,\ui\uGUIMenuComm.arc,uGUIMenuComm.arc,10
 17,SC_MSG_EMOTIONONCHAT_J,エモートをチャットログに表示する,在聊天記錄中顯示表情動作,ui\00_message\ui\simple_communication.gmd,\ui\uGUIMenuComm.arc,uGUIMenuComm.arc,17
 2,SC_MSG_EMOTION,Emote,動作表情,ui\00_message\ui\simple_communication.gmd,\ui\uGUIMenuComm.arc,uGUIMenuComm.arc,2
+1,TUTORIAL_MSG_TITLE_01,Tutorial,Tutorial,ui\00_message\ui\tutorial.gmd,\ui\uGUIMenuTutorial.arc,uGUIMenuTutorial.arc,1
 3,TUTORIAL_MSG_Category,Category,分類,ui\00_message\ui\tutorial.gmd,\ui\uGUIMenuTutorial.arc,uGUIMenuTutorial.arc,3
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -96891,6 +96931,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 一定時間内不能重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUIMissionInfo.arc,uGUIMissionInfo.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -96929,8 +96970,11 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 任務獎勵（XP/G/R/AP）有倍率加成，
 等級和進度差異不會降低獎勵。指定任務每日更換，
 可從委託畫面或日誌的獎勵欄確認。",ui\00_message\ui\Newspaper_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,60
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -96940,6 +96984,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 一定時間内不能重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUINewspaper.arc,uGUINewspaper.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -96960,10 +97005,15 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 200,OPTION_MSG_CTGR,Category,分類,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,200
 354,OPTION_MSG_MINIMAP_OPE_TYPECHANGE,ミニマップ操作の起動で、自動的にウィンドウを拡大させる,通過起動迷你地圖操作自動放大窗口,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,354
 355,OPTION_MSG_RIM_TRANSPORT_DEFAULT_TAB,リム転移画面のデフォルトタブ設定,異界転移畫面的預設分頁設定,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,355
+37,OPTION_MSG_TITLE_M_TITLE00,Device Config,Device Config,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,37
+39,OPTION_MSG_TITLE_M_TITLE02,Game Config,Game Config,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,39
 89,OPTION_MSG_ISMAPROUND,ミニマップを回転させる,旋轉迷你地圖,ui\00_message\ui\option_res_win.gmd,\ui\uGUIOption.arc,uGUIOption.arc,89
 0,pq_history_001,Log Select,選擇紀錄,ui\00_message\ui\pq_history.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,0
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -96973,6 +97023,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 一定時間内不能重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUIPackageQuestHistory.arc,uGUIPackageQuestHistory.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97036,6 +97087,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 9,photo_guide_title,Dragon's Dogma Online_,Dragon's Dogma Online_,ui\00_message\ui\photo.gmd,\ui\uGUIPhoto.arc,uGUIPhoto.arc,9
 11,album_msg_conf_delete,写真を削除します。よろしいですか？,刪除照片。可以嗎？,ui\00_message\ui\PhotoAlbum_res.gmd,\ui\uGUIPhotoAlbum.arc,uGUIPhotoAlbum.arc,11
 2,album_msg_category,Category,分類,ui\00_message\ui\PhotoAlbum_res.gmd,\ui\uGUIPhotoAlbum.arc,uGUIPhotoAlbum.arc,2
+5,album_msg_title_e,Photo Album,Photo Album,ui\00_message\ui\PhotoAlbum_res.gmd,\ui\uGUIPhotoAlbum.arc,uGUIPhotoAlbum.arc,5
 13,pick_item_err_002,"必要アイテム（<NAME ITEM>×<VAL>）を
 アイテムバッグに所持していないため、受け取れません","因爲你的道具包中沒有必需品(<NAME ITEM>×<VAL>),所以
 無法領取。",ui\00_message\ui\pick_res.gmd,\ui\uGUIPick01.arc,uGUIPick01.arc,13
@@ -97307,8 +97359,11 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 よろしいですか？
 ",我們來分配一下租賃點數，可以嗎？,ui\00_message\ui\rim_stone_sp.gmd,\ui\uGUIPopPawnPoint.arc,uGUIPopPawnPoint.arc,5
 16,RIM_POP_MSG_OWNER_M_FAMILY,Family Name,家族名稱,ui\00_message\ui\PopRimStone_res.gmd,\ui\uGUIPopRimStone.arc,uGUIPopRimStone.arc,16
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97318,6 +97373,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 一定時間内不能重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUIPopRmcQuestInfo.arc,uGUIPopRmcQuestInfo.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97564,8 +97620,11 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 25,status_gain_orb,オーブ,寶珠,ui\00_message\ui\equip_status_win.gmd,\ui\uGUIPresetEquip.arc,uGUIPresetEquip.arc,25
 30,status_orb_class,Class,階級,ui\00_message\ui\equip_status_win.gmd,\ui\uGUIPresetEquip.arc,uGUIPresetEquip.arc,30
 54,status_craft_title,Craft,製作,ui\00_message\ui\equip_status_win.gmd,\ui\uGUIPresetEquip.arc,uGUIPresetEquip.arc,54
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97575,6 +97634,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 一定時間内不能重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97587,8 +97647,12 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 71,QUEST_MSG_BONUS_REWARD_XP,経験値報酬が%2.1f倍（%s）,經驗値獎勵翻%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,71
 72,QUEST_MSG_BONUS_REWARD_AP,エリアポイント報酬が%2.1f倍（%s）,區域積分獎勵增加%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,72
 74,QUEST_MSG_BONUS_REWARD_GOLD,ゴールド報酬が%2.1f倍（%s）,黃金獎勵翻了%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestBoard.arc,uGUIQuestBoard.arc,74
+2,DELIVER_MSG_CAPTION_EN,Delivery Item,Delivery Item,ui\00_message\ui\deliver_box.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,2
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97598,6 +97662,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 一定時間内不能重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97610,9 +97675,13 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 71,QUEST_MSG_BONUS_REWARD_XP,経験値報酬が%2.1f倍（%s）,經驗値獎勵翻%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,71
 72,QUEST_MSG_BONUS_REWARD_AP,エリアポイント報酬が%2.1f倍（%s）,區域積分獎勵增加%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,72
 74,QUEST_MSG_BONUS_REWARD_GOLD,ゴールド報酬が%2.1f倍（%s）,黃金獎勵翻了%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestDelivery.arc,uGUIQuestDelivery.arc,74
-0,HISTRY_MSG_TITLE_01,Arisen History,覺者歴史,ui\00_message\ui\history.gmd,\ui\uGUIQuestHistory.arc,uGUIQuestHistory.arc,0
+0,HISTRY_MSG_TITLE_01,Arisen History,Arisen History,ui\00_message\ui\history.gmd,\ui\uGUIQuestHistory.arc,uGUIQuestHistory.arc,0
+2,HISTORY_MSG_TITLE_EVENT_VIEWER_01,Event Viewer,Event Viewer,ui\00_message\ui\history.gmd,\ui\uGUIQuestHistory.arc,uGUIQuestHistory.arc,2
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97622,6 +97691,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 一定時間内不能重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97634,8 +97704,11 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 71,QUEST_MSG_BONUS_REWARD_XP,経験値報酬が%2.1f倍（%s）,經驗値獎勵翻%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,71
 72,QUEST_MSG_BONUS_REWARD_AP,エリアポイント報酬が%2.1f倍（%s）,區域積分獎勵增加%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,72
 74,QUEST_MSG_BONUS_REWARD_GOLD,ゴールド報酬が%2.1f倍（%s）,黃金獎勵翻了%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestInfo.arc,uGUIQuestInfo.arc,74
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97645,6 +97718,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 一定時間内不能重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97657,8 +97731,11 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 71,QUEST_MSG_BONUS_REWARD_XP,経験値報酬が%2.1f倍（%s）,經驗値獎勵翻%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,71
 72,QUEST_MSG_BONUS_REWARD_AP,エリアポイント報酬が%2.1f倍（%s）,區域積分獎勵增加%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,72
 74,QUEST_MSG_BONUS_REWARD_GOLD,ゴールド報酬が%2.1f倍（%s）,黃金獎勵翻了%2.1f倍(%s),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestList.arc,uGUIQuestList.arc,74
+107,QUEST_MSG_CLAN_QUEST_TITLE_EN,Clan Quest,Clan Quest,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,107
 108,QUEST_MSG_CLAN_QUEST_TITLE_JP,クランクエスト,氏族任務,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,108
-153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,野外狩獵,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,153
+11,QUEST_MSG_TITLE01,Quest Log,Quest Log,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,11
+122,QUEST_MSG_HARD_QUEST_TITLE_EN,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,122
+153,QUEST_MSG_MOB_HUNT_TITLE_EN,Wild Hunt,Wild Hunt,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,153
 160,QUEST_MSG_MOB_HUNT_NUM,ワイルドハント数：,野外狩獵數量：,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,160
 172,QUEST_MSG_REWARD_TRADE_COST_TITLE,必要アイテム（ボス討伐後に報酬アイテムと交換します）,必需道具(打倒頭目後兌換獎勵道具),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,172
 175,QUEST_MSG_CONFIRM_MOB_QUEST_CANCEL,"クエストを破棄しますか？
@@ -97669,6 +97746,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 一定時間内無法重新接單</COL>",ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,175
 177,QUEST_MSG_UI_REWARD_TRADE_ITEM,%s×%d（所持数：%d）,%s×%d（所持數：%d）,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,177
 30,QUEST_MSG_LB_CHARGINFO,課金情報,付費信息,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,30
+39,QUEST_MSG_BOARD_TITLE01,Quest Board,Quest Board,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,39
 61,QUEST_MSG_NUMBER,No.<VAL>,No.<VAL>,ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,61
 65,QUEST_MSG_REPLAY_GOLD_UP,ゴールドアップ,金幣加成(金牌升級),ui\00_message\ui\Quest_res.gmd,\ui\uGUIQuestReward.arc,uGUIQuestReward.arc,65
 67,QUEST_MSG_CONFIRM_QUEST_CANCEL,"クエストを破棄しますか？
@@ -98110,6 +98188,7 @@ LV5～6でチャンス攻力と疲労攻力が増加</COL>","「突刺·重擊�
 0,,『おまえたちを覚者にしてやろう』,『就讓吾把你們變成覺者――』,ui\00_message\event\st0101\ev070.gmd,\ui\uGUITitle.arc,uGUITitle.arc,29
 0,,『レスタニアを愛する者たちよ――』,『熱愛雷斯塔尼亞的人們啊――』,ui\00_message\event\st0101\ev070.gmd,\ui\uGUITitle.arc,uGUITitle.arc,33
 0,,新たな覚者が,你，新的覺者,ui\00_message\event\st0101\ev070.gmd,\ui\uGUITitle.arc,uGUITitle.arc,40
+1,TUTORIAL_MSG_TITLE_01,Tutorial,Tutorial,ui\00_message\ui\tutorial.gmd,\ui\uGUITutorialPop.arc,uGUITutorialPop.arc,1
 3,TUTORIAL_MSG_Category,Category,分類,ui\00_message\ui\tutorial.gmd,\ui\uGUITutorialPop.arc,uGUITutorialPop.arc,3
 0,warehouse_title,Menu,選單,ui\00_message\ui\WarehouseSelect_res.gmd,\ui\uGUIWarehouseSelect.arc,uGUIWarehouseSelect.arc,0
 4,warehouse_status,装備変更,裝備變更,ui\00_message\ui\WarehouseSelect_res.gmd,\ui\uGUIWarehouseSelect.arc,uGUIWarehouseSelect.arc,4
