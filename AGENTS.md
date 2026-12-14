@@ -40,3 +40,10 @@
 - 已解除 500 行限制，合入清单 1,688 处。A 31、D 44、G 19、H 35 行原地更新，D-2580～D-3994 新增 1,415 组 / 1,559 行。清单 Batch 记录原归属，Proposed 为成品，OriginalProposed 留存 58 处调整前建议。H-18685 补主武器 ATTACK1。G-1975 仅清除原文孤立的 KEYM 结束标记，须保留 Batch G 审计与精确位置校验。
 - `python tools/test_translation_regressions.py` 直接核对 dist、归属和 Git 回退历史，与 `dca32ad` 回退的 758 处交集为 0。Revival 1.0.13.0 的 GmdActions.Pack 已在 base 与现用 ROM 各 79 个 ARC 副本验证，新旧包每组仅改变 1,688 条目标文本，非 GMD 成员无变化。
 - GitHub 正式发布 `v2026.12.14-v1.0.13`（ZIP SHA-256 `77604AF122BBBFA68DDDCB83025657D0351D8AAA6A6F374C8158F42124D9C12C`），并同步推送 `Leiwenz/DDON-translation` 新分支 `zh-hant-server-loc-and-cleanup`（含精校版 `Server Localization files/zh-CN.json` 与 1,686 行繁中 CSV 更新）。
+
+## 2026-12-14 全库三方协作质检流水线（DeepSeek Harness + Codex）
+
+- 新增 `tools/full_audit_pipeline.py`（中间分片与缓存位于已忽略的 `.audit_cache/`），支持 `prepare` / `scan-static` / `run-dsh` 三步断点续跑：
+  - **基线合并注意事项**：上游 `DDON-translation/Traditional Chinese/gmd.csv` 存在两个同名 `MsgJp` 表头（第 2 列为真日文，第 8 列为空），必须用 `csv.reader` 按列索引读取并叠加 `dist` 的 `gmd_supplement.csv`。合并后全库唯一 `(ArcPath, GmdPath, ReadIndex)` 共 134,543 槽位，去重非空可审 103,218 条 / 422 片（`P1` 77 片、`P2` 110 片、`P3` 235 片），自动标注 Batch 归属与 `dca32ad` 758 条回退红线。
+  - **Zero-Token 静态全检**已定位 1,237 条线索，其中含 **131 处真实控制标签拼写/闭合破损**（如 `<KCATTCK2>`、`<KCWEAON_MAIN>`、`<COL ffddc78>`、`</COL>` 缺失等）与 612 处疑似断词线索。
+  - **首批 DeepSeek 官方 API 试扫**完成 `enemy` + `simple_com`（4 片 / 796 条，239.7s，0 失败），产出 103 条候选（含 `Catoblepas → 卡特布雷通行證`、`レッドズール → 紅牛`、`ふっかーつ！！ → 哈哈哈！！` 等明显机翻），待按批交 Codex (`gpt-6.3-astra` + `high`) 过滤误报、过 7,269 字库及 `revert758` 保护后正式落盘。

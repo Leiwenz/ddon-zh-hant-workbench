@@ -9,3 +9,4 @@ Thumbs.db
 *.tmp
 *.bak
 dist/nexus/
+.audit_cache/
