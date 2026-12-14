@@ -243,7 +243,7 @@
     "source_text": "Hardcore Spirit Lancer",
     "jp_text": "ハードコアスピリットランサー",
     "existing_zh": "",
-    "zh_text": "硬核霊槍手",
+    "zh_text": "硬核靈槍手",
     "id": "A-0019"
   },
   {
@@ -2180,7 +2180,7 @@
     "source_text": "Ogre Slayer +9",
     "jp_text": "鬼人系にダメージ+9",
     "existing_zh": "鬼人系傷害+9",
-    "zh_text": "對鬼人系造成傷害+9",
+    "zh_text": "對敵特效【鬼人】+9",
     "id": "A-0168"
   },
   {
@@ -2193,7 +2193,7 @@
     "source_text": "Ogre Slayer +12",
     "jp_text": "鬼人系にダメージ+12",
     "existing_zh": "對鬼人系造成傷害+12",
-    "zh_text": "對鬼人系造成傷害+12",
+    "zh_text": "對敵特效【鬼人】+12",
     "id": "A-0169"
   },
   {
@@ -2206,7 +2206,7 @@
     "source_text": "Ogre Slayer +15",
     "jp_text": "鬼人系にダメージ+15",
     "existing_zh": "對鬼人系造成傷害+15",
-    "zh_text": "對鬼人系造成傷害+15",
+    "zh_text": "對敵特效【鬼人】+15",
     "id": "A-0170"
   },
   {
@@ -2219,7 +2219,7 @@
     "source_text": "Ogre Slayer +18",
     "jp_text": "鬼人系にダメージ+18",
     "existing_zh": "對鬼人系造成傷害+18",
-    "zh_text": "對鬼人系造成傷害+18",
+    "zh_text": "對敵特效【鬼人】+18",
     "id": "A-0171"
   },
   {
@@ -2232,7 +2232,7 @@
     "source_text": "Ogre Slayer +21",
     "jp_text": "鬼人系にダメージ+21",
     "existing_zh": "對鬼人系造成傷害+21",
-    "zh_text": "對鬼人系造成傷害+21",
+    "zh_text": "對敵特效【鬼人】+21",
     "id": "A-0172"
   },
   {
@@ -2245,7 +2245,7 @@
     "source_text": "Ogre Slayer +24",
     "jp_text": "鬼人系にダメージ+24",
     "existing_zh": "對鬼人系造成傷害+24",
-    "zh_text": "對鬼人系造成傷害+24",
+    "zh_text": "對敵特效【鬼人】+24",
     "id": "A-0173"
   },
   {
@@ -2258,7 +2258,7 @@
     "source_text": "Ogre Slayer +27",
     "jp_text": "鬼人系にダメージ+27",
     "existing_zh": "對鬼人系造成傷害+27",
-    "zh_text": "對鬼人系造成傷害+27",
+    "zh_text": "對敵特效【鬼人】+27",
     "id": "A-0174"
   },
   {
@@ -2271,7 +2271,7 @@
     "source_text": "Ogre Slayer +30",
     "jp_text": "鬼人系にダメージ+30",
     "existing_zh": "對鬼人系造成傷害+30",
-    "zh_text": "對鬼人系造成傷害+30",
+    "zh_text": "對敵特效【鬼人】+30",
     "id": "A-0175"
   },
   {
@@ -2284,7 +2284,7 @@
     "source_text": "Ogre Slayer +33",
     "jp_text": "鬼人系にダメージ+33",
     "existing_zh": "對鬼人系造成傷害+33",
-    "zh_text": "對鬼人系造成傷害+33",
+    "zh_text": "對敵特效【鬼人】+33",
     "id": "A-0176"
   },
   {
@@ -2297,7 +2297,7 @@
     "source_text": "Ogre Slayer +36",
     "jp_text": "鬼人系にダメージ+36",
     "existing_zh": "對鬼人系造成傷害+36",
-    "zh_text": "對鬼人系造成傷害+36",
+    "zh_text": "對敵特效【鬼人】+36",
     "id": "A-0177"
   },
   {
@@ -2310,7 +2310,7 @@
     "source_text": "Ogre Slayer +39",
     "jp_text": "鬼人系にダメージ+39",
     "existing_zh": "對鬼人系造成傷害+39",
-    "zh_text": "對鬼人系造成傷害+39",
+    "zh_text": "對敵特效【鬼人】+39",
     "id": "A-0178"
   },
   {
@@ -2323,7 +2323,7 @@
     "source_text": "Ogre Slayer +42",
     "jp_text": "鬼人系にダメージ+42",
     "existing_zh": "對鬼人系造成傷害+42",
-    "zh_text": "對鬼人系造成傷害+42",
+    "zh_text": "對敵特效【鬼人】+42",
     "id": "A-0179"
   },
   {
@@ -2336,7 +2336,7 @@
     "source_text": "Ogre Slayer +45",
     "jp_text": "鬼人系にダメージ+45",
     "existing_zh": "對鬼人系造成傷害+45",
-    "zh_text": "對鬼人系造成傷害+45",
+    "zh_text": "對敵特效【鬼人】+45",
     "id": "A-0180"
   },
   {
@@ -2349,7 +2349,7 @@
     "source_text": "Ogre Slayer +48",
     "jp_text": "鬼人系にダメージ+48",
     "existing_zh": "對鬼人系造成傷害+48",
-    "zh_text": "對鬼人系造成傷害+48",
+    "zh_text": "對敵特效【鬼人】+48",
     "id": "A-0181"
   },
   {
@@ -2362,7 +2362,7 @@
     "source_text": "Ogre Slayer +51",
     "jp_text": "鬼人系にダメージ+51",
     "existing_zh": "對鬼人系造成傷害+51",
-    "zh_text": "對鬼人系造成傷害+51",
+    "zh_text": "對敵特效【鬼人】+51",
     "id": "A-0182"
   },
   {
@@ -2375,7 +2375,7 @@
     "source_text": "Ogre Slayer +54",
     "jp_text": "鬼人系にダメージ+54",
     "existing_zh": "對鬼人系造成傷害+54",
-    "zh_text": "對鬼人系造成傷害+54",
+    "zh_text": "對敵特效【鬼人】+54",
     "id": "A-0183"
   },
   {
@@ -2388,7 +2388,7 @@
     "source_text": "Ogre Slayer +57",
     "jp_text": "鬼人系にダメージ+57",
     "existing_zh": "對鬼人系造成傷害+57",
-    "zh_text": "對鬼人系造成傷害+57",
+    "zh_text": "對敵特效【鬼人】+57",
     "id": "A-0184"
   },
   {
@@ -2401,7 +2401,7 @@
     "source_text": "Ogre Slayer +60",
     "jp_text": "鬼人系にダメージ+60",
     "existing_zh": "對鬼人系造成傷害+60",
-    "zh_text": "對鬼人系造成傷害+60",
+    "zh_text": "對敵特效【鬼人】+60",
     "id": "A-0185"
   },
   {
@@ -2414,7 +2414,7 @@
     "source_text": "Ogre Slayer +63",
     "jp_text": "鬼人系にダメージ+63",
     "existing_zh": "對鬼人系造成傷害+63",
-    "zh_text": "對鬼人系造成傷害+63",
+    "zh_text": "對敵特效【鬼人】+63",
     "id": "A-0186"
   },
   {
@@ -2427,7 +2427,7 @@
     "source_text": "Ogre Slayer +66",
     "jp_text": "鬼人系にダメージ+66",
     "existing_zh": "對鬼人系造成傷害+66",
-    "zh_text": "對鬼人系造成傷害+66",
+    "zh_text": "對敵特效【鬼人】+66",
     "id": "A-0187"
   },
   {
@@ -2440,7 +2440,7 @@
     "source_text": "Ogre Slayer +69",
     "jp_text": "鬼人系にダメージ+69",
     "existing_zh": "對鬼人系造成傷害+69",
-    "zh_text": "對鬼人系造成傷害+69",
+    "zh_text": "對敵特效【鬼人】+69",
     "id": "A-0188"
   },
   {
@@ -2453,7 +2453,7 @@
     "source_text": "Ogre Slayer +72",
     "jp_text": "鬼人系にダメージ+72",
     "existing_zh": "對鬼人系造成傷害+72",
-    "zh_text": "對鬼人系造成傷害+72",
+    "zh_text": "對敵特效【鬼人】+72",
     "id": "A-0189"
   },
   {
@@ -2466,7 +2466,7 @@
     "source_text": "Ogre Slayer +75",
     "jp_text": "鬼人系にダメージ+75",
     "existing_zh": "對鬼人系造成傷害+75",
-    "zh_text": "對鬼人系造成傷害+75",
+    "zh_text": "對敵特效【鬼人】+75",
     "id": "A-0190"
   },
   {
@@ -2479,7 +2479,7 @@
     "source_text": "Ogre Slayer +78",
     "jp_text": "鬼人系にダメージ+78",
     "existing_zh": "對鬼人系造成傷害+78",
-    "zh_text": "對鬼人系造成傷害+78",
+    "zh_text": "對敵特效【鬼人】+78",
     "id": "A-0191"
   },
   {
@@ -2492,7 +2492,7 @@
     "source_text": "Ogre Slayer +81",
     "jp_text": "鬼人系にダメージ+81",
     "existing_zh": "對鬼人系造成傷害+81",
-    "zh_text": "對鬼人系造成傷害+81",
+    "zh_text": "對敵特效【鬼人】+81",
     "id": "A-0192"
   },
   {
@@ -2505,7 +2505,7 @@
     "source_text": "Ogre Slayer +84",
     "jp_text": "鬼人系にダメージ+84",
     "existing_zh": "對鬼人系造成傷害+84",
-    "zh_text": "對鬼人系造成傷害+84",
+    "zh_text": "對敵特效【鬼人】+84",
     "id": "A-0193"
   },
   {
@@ -2518,7 +2518,7 @@
     "source_text": "Ogre Slayer +87",
     "jp_text": "鬼人系にダメージ+87",
     "existing_zh": "對鬼人系造成傷害+87",
-    "zh_text": "對鬼人系造成傷害+87",
+    "zh_text": "對敵特效【鬼人】+87",
     "id": "A-0194"
   },
   {
@@ -2531,7 +2531,7 @@
     "source_text": "Ogre Slayer +90",
     "jp_text": "鬼人系にダメージ+90",
     "existing_zh": "鬼人系傷害+90",
-    "zh_text": "對鬼人系造成傷害+90",
+    "zh_text": "對敵特效【鬼人】+90",
     "id": "A-0195"
   },
   {
@@ -2778,7 +2778,7 @@
     "source_text": "Spirit Lancer War Skill Augmentation",
     "jp_text": "スピリットランサーの戦技の継承",
     "existing_zh": "霊槍手的戰技傳承",
-    "zh_text": "霊槍手戰技的傳承",
+    "zh_text": "靈槍手戰技的傳承",
     "id": "A-0214"
   },
   {
@@ -4039,7 +4039,7 @@
     "source_text": "Reach Lv 95 as Spirit Lancer in Hardcore Mode",
     "jp_text": "ハードコアモードでスピリットランサーのレベルを95にする",
     "existing_zh": "",
-    "zh_text": "在硬核模式中以霊槍手達到Lv.95",
+    "zh_text": "在硬核模式中以靈槍手達到Lv.95",
     "id": "A-0311"
   },
   {

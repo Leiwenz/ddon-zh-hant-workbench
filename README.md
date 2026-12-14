@@ -1,21 +1,21 @@
 # DDON 繁体中文汉化工作台（Season 3.1 / Revival）
 
-本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 26,330 组 / 32,284 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
+本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 27,745 组 / 33,843 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
 
-- 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 / #240 / #241 已合并，PR #244 持续同步中）
+- 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 / #240 / #241 / #244 已合并，持续同步中）
 - 历史旧源（已于 2025-05-28 停更）：Alex0920/DDON-Chinese
 
 ---
 
 ## 玩家快速下载与安装
 
-[下载当前仓库的 Revival 繁中完整包](https://github.com/Leiwenz/ddon-zh-hant-workbench/raw/refs/heads/main/dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip) 可获得最新 v1.0.12 系统性修订内容（含前线同伴下落及 126 组连续编号前缀统一、片假名破折号断词专名全量修复、14 份 QDEL 交付任务对白校订、战斗提示 In Combat! 等 23 项无汉字拉丁字库 HUD/UI 恢复，以及《超越極限》MR2 交任务对白与机兵译名）。
+[下载当前仓库的 Revival 繁中完整包](https://github.com/Leiwenz/ddon-zh-hant-workbench/raw/refs/heads/main/dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip) 可获得最新 v1.0.13 全量对齐修订内容（含服务端本地化同源污染根治与 1,688 处客户端能力/职业/属性/对敌特效/耐力与饰品成就错植修复、前线同伴与 126 组连续编号前缀统一、片假名破折号断词全量修复、14 份 QDEL 交付任务校订、以及战斗提示 In Combat! 等 23 项拉丁字库 UI 恢复）。
 
 不想自己运行构建脚本的玩家，请直接通过下方链接或前往 [GitHub Releases 最新版页面](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载对应成品包（不需从仓库目录中挑选）：
 
 | 适用版本 / 用途 | 压缩包名称 | 下载方式 | 说明 |
 | --- | --- | --- | --- |
-| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,512 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,563 个唯一 ARC，包含重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
+| **DDON Revival 启动器（推荐）** | 繁中完整包（Revival 专用） | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_Revival_launcher_mod.zip) | 整合三套繁中字库（含 1,512 个简体别名）+ Batch A–H 全量补充译文（覆盖 3,573 个唯一 ARC，包含重名 Key 防覆写保护，7,269 基础码点 0 缺字） |
 | **其他服务器 / 纯字库需求** | 纯字库包 | [点击直接下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest/download/DDON_Traditional_Chinese_fonts_mod.zip) | 仅包含三套繁中字库（32px 主字库、24px 商店/UI 字库、9 页场景兼容字库），不含文本 CSV |
 | **Dogma Rising（R 服）/ 独立客户端离线字库安装器** | 文件名含 Standalone_Font_Installer | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 内置一键安装脚本与三套离线字库，无需安装 Python、无需联网即可注入与还原 |
 | **R 服 / 独立客户端离线文本包** | 文件名含 Full_GMD | [前往 Releases 页面下载](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) | 最新的全量繁体中文文本快照（gmd.csv），供无法直连 GitHub Raw 的玩家离线导入 |
@@ -328,7 +328,7 @@ python tools\build_supplement_mod.py --validate-only --batches a,b,c,d,e,f,g,h
   ```
 - **打包 Nexus Mods / Releases 发布件**（输出 4 个纯 ASCII ZIP 及 SHA256SUMS.txt 至 dist/nexus/，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
   ```powershell
-  python tools\build_nexus_release.py --version 1.0.12
+  python tools\build_nexus_release.py --version 1.0.13
   ```
 
 ---

@@ -3,7 +3,7 @@
 - R 服单文件入口是 `R服注入三套字库.cmd`。它必须使用纯 ASCII、无 BOM 和 CRLF，避免 Windows CMD 在多字节代码页下跳转错位。中文菜单在 Windows PowerShell 5.1 脚本的 `-Interactive` 模式中，脚本使用带 BOM 的 UTF-8。
 - PowerShell 和 Python 字库工具须保持六项兼容性检查及报告格式一致。默认在全量检查通过后才在客户端目录暂存归档，兼容性拦截退出码为 `2`。诊断报告默认写到启动器或仓库目录，失败时回退到系统临时目录。
 - 字库注入和还原验收一律使用工作区里的客户端副本。
-- 当前补丁涵盖 Batch A–H（26,330 组 / 32,284 行，1,160 条重名 Key 受保护），校验入口为 `python tools\build_supplement_mod.py --validate-only` 与 `python tools\sync_zh_translation.py --verify --pack-only`。
+- 当前补丁涵盖 Batch A–H（27,745 组 / 33,843 行，1,174 条重名 Key 受保护），校验入口为 `python tools\build_supplement_mod.py --validate-only` 与 `python tools\sync_zh_translation.py --verify --pack-only`。
 - 2026-12-10 已同步 Dixdros `DDON_Translation` 服务端自定义文本 465 行繁中定稿（`tools\supplement_data\server_texts_zh_hant\`、`tools\build_server_texts_zh_hant.py`、`tools\sync_server_texts_to_batches.py`），并将全部校订与 27 条新增任务对白（`E-0265`～`E-0291`）合入 Batch A/E 及 `dist\DDON_Traditional_Chinese_Revival_launcher_mod.zip`；随后完成全客户端假名方块审计（`tools\supplement_data\kana_audit_fix_report.md`、`tools\fix_remaining_kana_ui.py`），在 Batch D 追加 424 组 / 3,232 行（含 79 条任务标题副本、149 条原日文字形 UI/技能、2,996 条 Caplink 界面等），三套字库在 `build_jpn24_font.py` 中补齐至 1,512 条别名（GFD 记录数 8,781 / 8,837 / 8,781）。
 - 公开仓内所有脚本与文档必须保持相对路径脱敏，严禁写入本机用户名或硬编码盘符路径。
 
@@ -32,3 +32,11 @@
 - 系统性校订全部 14 份 QDEL 任务（428 行中修订 391 行），清理 `“《...》”` 重复引号、半角逗号、缺《》与缺量词「個」，保留全部 91 个原版 QDEL 选择参数；本地服务端 DLL 实测发现 8 份兼容任务仅序列化出 `(0,0)`、`q22018040` `NewDeliverItems` 生成空列表、`q60300010` 有两分支冲突，故维持原版标签、优先反馈服务端修复。
 - 回归与统计见 `tools/supplement_data/hud_qdel_audit.md` 与 `python tools/test_translation_regressions.py`（9 项通过）。
 - GitHub 正式发布 `v2026.12.13-v1.0.12`（对应提交 `9dcec20`，ZIP SHA-256 `6747CAFC388A4431E748E4DB9E917F7AA89E672CF800910CE9DB2DE1D3CE84FA`），并同步更新 `Leiwenz/DDON-translation` PR #244（`zh-hant-v1.0.11-update`）。
+
+## 2026-12-14 服务端本地化与客户端机翻溯源
+
+- [审计、逐键对照与合入清单](tools/supplement_data/server_localization_audit.md)。工作台 `server_localization/zh-CN.json` 内部沿用 `zh-CH`。本地默认目录 DLL 没有该加载器，兼容副本支持 `/locale zh-CH`，枚举 224 键，已回读含 49 个扩展键的 273 键定稿。没有本地证据证明线上 `/lang cn` 的别名关系。
+- 不要直接用原 mapping 覆盖定稿。`python tools/verify_server_localization.py` 默认只读上游繁中 CSV 并叠加 dist，显式 `--csv` 按已合并的全量 CSV 读取。用 `--write-mapping` 生成工作台 `mapping_zh_hant.json`。校正 11 个旧键，17 个 Slayer 只取 parameter。Builder 取 214 键，余下 59 键保留定稿，实际回读 273 键一致。只部署语言文件。
+- 已解除 500 行限制，合入清单 1,688 处。A 31、D 44、G 19、H 35 行原地更新，D-2580～D-3994 新增 1,415 组 / 1,559 行。清单 Batch 记录原归属，Proposed 为成品，OriginalProposed 留存 58 处调整前建议。H-18685 补主武器 ATTACK1。G-1975 仅清除原文孤立的 KEYM 结束标记，须保留 Batch G 审计与精确位置校验。
+- `python tools/test_translation_regressions.py` 直接核对 dist、归属和 Git 回退历史，与 `dca32ad` 回退的 758 处交集为 0。Revival 1.0.13.0 的 GmdActions.Pack 已在 base 与现用 ROM 各 79 个 ARC 副本验证，新旧包每组仅改变 1,688 条目标文本，非 GMD 成员无变化。
+- GitHub 正式发布 `v2026.12.14-v1.0.13`（ZIP SHA-256 `77604AF122BBBFA68DDDCB83025657D0351D8AAA6A6F374C8158F42124D9C12C`），并同步推送 `Leiwenz/DDON-translation` 新分支 `zh-hant-server-loc-and-cleanup`（含精校版 `Server Localization files/zh-CN.json` 与 1,686 行繁中 CSV 更新）。

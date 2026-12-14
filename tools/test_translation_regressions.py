@@ -1,19 +1,35 @@
 """Regression checks for the Revival pack and custom quest translations."""
 
+from collections import Counter, defaultdict
 import csv
+import hashlib
 import io
 import json
 from pathlib import Path
 import re
+import subprocess
 import unittest
 import zipfile
 
 from build_server_texts_zh_hant import line_width
-from build_supplement_mod import validate_record
+from build_supplement_mod import (
+    BATCH_FILES, TOKEN_RE, expand_record, load_duplicate_key_groups, normalize_asset_path, validate_record,
+)
+from verify_server_localization import (
+    BAD_TERMS, MAPPING, PACK, REVIEWED, builder_value, position, read_json, reviewed_mapping, validate_server,
+)
 
 
 DATA = Path(__file__).resolve().parent / "supplement_data"
-PACK = DATA.parents[1] / "dist" / "DDON_Traditional_Chinese_Revival_launcher_mod.zip"
+JOBS = dict(zip(
+    "Fighter Seeker Hunter Priest ShieldSage Sorcerer Warrior ElementArcher Alchemist SpiritLancer HighScepter".split(),
+    "戰士 追蹤者 獵人 牧師 盾之賢者 巫師 鬥士 元素弓手 煉金術士 靈槍手 魔法劍士".split(),
+))
+FORCES = dict(zip("Fire Ice Lightning Light Dark".split(), "炎冰雷光闇"))
+
+
+def slot(row):
+    return row["ArcPath"], row["GmdPath"], row["ReadIndex"]
 
 
 class TranslationTests(unittest.TestCase):
@@ -22,6 +38,248 @@ class TranslationTests(unittest.TestCase):
         with zipfile.ZipFile(PACK) as archive:
             csv_text = archive.read("gmd_supplement.csv").decode("utf-8-sig")
         cls.rows = list(csv.DictReader(io.StringIO(csv_text, newline=""), strict=True))
+
+        cls.packed = {slot(r): r for r in cls.rows}
+        with (DATA / "server_localization_candidates.csv").open(encoding="utf-8-sig", newline="") as f:
+            cls.changes = list(csv.DictReader(f, strict=True))
+
+    def test_server_schema_and_font(self):
+        doc = read_json(REVIEWED)
+        validate_server(doc)
+        self.assertEqual(set(doc), {"locale", "NotFound", "translations"})
+        self.assertEqual((doc["locale"], doc["NotFound"]), ("zh-CH", "MISSING"))
+        values = doc["translations"]
+        # Sorted, LF-separated names from the audited ja-JP schema (224 enum + 49 extensions).
+        self.assertEqual(len(values), 273)
+        self.assertEqual(hashlib.sha256("\n".join(sorted(values)).encode()).hexdigest(),
+                         "46341de820e399d8c6165e9b91a3197713475080868f53e4b6cfba3ec756e36a")
+        font = set(read_json(DATA / "font_charset.json")["codepoints"])
+        self.assertEqual(len(font), 7269)
+        self.assertTrue({ord("靈"), ord("霊")} <= font)
+        messages = {"AvailableLocales", "CurrentLocale", "LocaleUpdated", "InvalidLocale"}
+        for key, value in {**values, "NotFound": doc["NotFound"], "locale": doc["locale"]}.items():
+            self.assertIsInstance(value, str, key)
+            self.assertTrue(value and value.strip() == value, key)
+            self.assertFalse(set(map(ord, value)) - font, key)
+            self.assertNotRegex(value, BAD_TERMS)
+            self.assertNotRegex(value, r"\?\?|�|语言|当前|无效|环境")
+            self.assertEqual(value.count("{0}"), int(key in messages), key)
+            self.assertNotRegex(value.replace("{0}", ""), r"[{}]", key)
+
+    def test_server_terms(self):
+        values = read_json(REVIEWED)["translations"]
+        self.assertEqual((values["HealthPoints"], values["Stamina"], values["Gilded"]),
+                         ("體力", "耐力", "黃金化"))
+        for prefix, element in FORCES.items():
+            self.assertEqual(values[prefix + "Force"], element + "之力")
+        types = ("Demihuman Skeleton Ogrekin Giant Cursed Beast Corrupted Human WarReady "
+                 "MagickalConstructs Formless Undead Fiend Winged Dragonkin Spirit Alchemy").split()
+        names = "亞人 骸骨 鬼人 巨人 詛咒 野獸 侵蝕 人類 戰甲 造魔 軟體 腐死 魔族 有翼 龍族 靈體 煉金".split()
+        self.assertEqual({k: v for k, v in values.items() if k.endswith("Slayer")},
+                         {k + "Slayer": f"對敵特效【{n}】" for k, n in zip(types, names)})
+        attributes = dict(zip("Slash Strike Pierce Nonattribute Fire Ice Lightning Holy Dark".split(),
+                              "斬擊 打擊 射擊 無 火炎 冰 雷 聖 暗".split()))
+        damage = {k: v for k, v in values.items() if k.endswith("DamageUP")}
+        self.assertEqual(len(damage), 86)
+        for key, value in damage.items():
+            job = next(prefix for prefix in JOBS if key.startswith(prefix))
+            attribute = key[len(job):-len("DamageUP")]
+            self.assertEqual(value, f"{JOBS[job]}的{attributes[attribute]}屬性傷害UP", key)
+
+    def test_builder_locations_and_collisions(self):
+        # Overlay the shipped rows on the upstream snapshot without a sibling clone.
+        mapping, current, shipped = {}, {}, {}
+        reviewed = read_json(REVIEWED)["translations"]
+        packed = {position(r): r["MsgEn"] for r in self.rows}
+        with (DATA / "server_localization_mapping.csv").open(encoding="utf-8-sig", newline="") as f:
+            for row in csv.DictReader(f, strict=True):
+                entry = mapping.setdefault(row["MappingKey"], {"MatchType": row["MatchType"], "Locations": []})
+                self.assertEqual(len(entry["Locations"]) + 1, int(row["Order"]))
+                entry["Locations"].append({k: row[k] for k in ("GmdPath", "ArcName", "ReadIndex")})
+                pos = position(row)
+                current[pos] = row["CSV_36cbcfaa"]
+                shipped[pos] = packed.get(pos, current[pos])
+                self.assertEqual(shipped[pos], row["Proposed"], pos)
+                self.assertEqual(reviewed[row["Key"]], row["Reviewed"])
+        self.assertEqual((len(mapping), len(current)), (220, 251))
+        self.assertEqual(len(packed.keys() & current.keys()), 48)
+        for rows, expected in ((current, 176), (shipped, 214)):
+            safe, held = reviewed_mapping(mapping, reviewed, rows)
+            self.assertEqual((len(safe), len(held)), (expected, 220 - expected))
+            self.assertIn("FirstStrike", safe)
+            self.assertNotIn("FirstImpact", safe)
+            for key, entry in safe.items():
+                loc, = entry["Locations"]
+                if key.endswith("Slayer"):
+                    self.assertTrue(loc["GmdPath"].endswith(r"\parameter.gmd"))
+                self.assertEqual(builder_value(entry, rows[position(loc)]), reviewed[key], key)
+        self.assertEqual(set(held), {"PhysicalAttack", "MagickAttack", "KnockdownPower",
+                                     "StunPower", "PhysicalAtkDown", "MagickAtkDown"})
+        stored = read_json(MAPPING)
+        self.assertEqual(set(stored), set(safe))
+        for key, entry in stored.items():
+            self.assertEqual(entry["MatchType"], safe[key]["MatchType"])
+            location, = entry["Locations"]
+            self.assertEqual(position(location), position(safe[key]["Locations"][0]))
+            self.assertEqual(builder_value(entry, shipped[position(location)]), reviewed[key])
+        # A newer CSV that regresses must fail closed even for an Exact match.
+        shipped[position(mapping["Stamina"]["Locations"][0])] = "體力"
+        self.assertIn("Stamina", reviewed_mapping(mapping, reviewed, shipped)[1])
+
+    def test_client_pack_force_and_legacy_terms(self):
+        # Only the supplement is shipped here. The audit separately covers untranslated base rows.
+        names = dict(zip("ファイア アイス サンダー ライト ダーク".split(), FORCES.values()))
+        found = set()
+        for row in self.rows:
+            self.assertNotRegex(re.sub(r"\s+", "", row["MsgEn"]), BAD_TERMS)
+            if not row["GmdPath"].endswith(r"\item_name.gmd"):
+                continue
+            match = re.fullmatch(r"(.+?)フォース(\d+)", row["MsgJp"])
+            if match and match[1] in names:
+                self.assertEqual(row["MsgEn"], names[match[1]] + "之力" + match[2])
+                found.add(row["ReadIndex"])
+        self.assertEqual(len(found), 98)
+
+    def test_client_batch_ownership(self):
+        changes = {slot(r): r for r in self.changes}
+        owners = {}
+        for batch, name in BATCH_FILES.items():
+            for record in read_json(DATA / name):
+                for row in expand_record(batch, record):
+                    key = row["arc_path"], row["gmd_path"], str(row["read_index"])
+                    if key in changes:
+                        self.assertNotIn(key, owners)
+                        owners[key] = record["id"]
+                        self.assertEqual(row["msg_en"], self.packed[key]["MsgEn"], key)
+        new = set()
+        for key, row in changes.items():
+            if row["Batch"]:
+                self.assertEqual(owners[key], row["Batch"], key)
+            else:
+                new.add(owners[key])
+        self.assertEqual(new, {f"D-{i}" for i in range(2580, 3995)})
+        self.assertEqual(Counter(r["Batch"][:1] for r in self.changes),
+                         {"A": 31, "D": 44, "G": 19, "H": 35, "": 1559})
+
+    def test_shipped_client_rows(self):
+        font = set(read_json(DATA / "font_charset.json")["codepoints"])
+        duplicates = load_duplicate_key_groups(DATA)
+        self.assertEqual(len(self.packed), len(self.rows))
+        self.assertEqual(len(self.changes), 1688)
+        self.assertEqual(len({slot(r) for r in self.changes}), 1688)
+        protected = 0
+        for row in self.changes:
+            key = slot(row)
+            actual = self.packed[key]
+            new = actual["MsgEn"]
+            self.assertEqual(new, row["Proposed"], key)
+            self.assertNotEqual(row["Current"], new, key)
+            self.assertEqual(actual["MsgJp"], row["Japanese"], key)
+            group = (normalize_asset_path(key[0]), normalize_asset_path(key[1]), row["Key"])
+            self.assertEqual(actual["Key"], "" if group in duplicates else row["Key"], key)
+            protected += int(bool(row["Key"]) and not actual["Key"])
+            self.assertTrue(new.strip(), key)
+            self.assertFalse(set(map(ord, new)) - font - {10, 13}, key)
+            self.assertLessEqual(max(map(line_width, new.splitlines())), 40, key)
+            self.assertNotRegex(new, BAD_TERMS)
+            self.assertNotRegex(new, r"霊槍手|攻\s*機|對敵特效【(?:獸|戦甲)】")
+            if row["Category"] in {"特效加值", "五屬性", "能力錯譯", "能力字形"}:
+                self.assertEqual(re.findall(r"\d+", actual["MsgJp"]), re.findall(r"\d+", new), key)
+        self.assertEqual(protected, 14)
+
+    def test_client_format_sequences(self):
+        for row in self.changes:
+            key = slot(row)
+            actual = self.packed[key]
+            expected = TOKEN_RE.findall(actual["MsgJp"])
+            if row["Batch"] == "G-1975":
+                self.assertEqual(expected, ["<KC AVOID>", "</KEYM>"])
+                expected.pop()  # Orphan in both original languages, no input-mode block.
+            text = actual["MsgEn"]
+            self.assertNotRegex(TOKEN_RE.sub("", text), r"[<>{}%]")
+            self.assertEqual(TOKEN_RE.findall(text), expected, key)
+            stack = []
+            for token in expected:
+                if token.startswith("<COL "):
+                    stack.append("</COL>")
+                elif token == "<PADM>":
+                    stack.append("<KEYM>")
+                elif token == "<KEYM>" or token.startswith("</"):
+                    self.assertTrue(stack, key)
+                    self.assertEqual(stack.pop(), token, key)
+                    if token == "<KEYM>":
+                        stack.append("</KEYM>")
+            self.assertFalse(stack, key)
+
+    def test_client_term_families(self):
+        groups = defaultdict(list)
+        for row in self.changes:
+            groups[row["Category"]].append(self.packed[slot(row)]["MsgEn"])
+        self.assertEqual({k: len(v) for k, v in groups.items()}, {
+            "五屬性": 25, "職業傷害": 49, "職業傷害說明": 185, "特效加值": 476,
+            "特效說明": 31, "特效能力": 12, "靈槍手字形": 317, "煉金術士": 98,
+            "職業誤植": 13, "成就誤植": 27, "職業飾品": 22, "職業解鎖": 10,
+            "職業": 12, "耐力": 131, "體力": 12, "能力錯譯": 101, "能力字形": 137,
+            "攻擊誤植": 16, "能力": 3, "High Orb": 11,
+        })
+        for category, term in (("耐力", "耐力"), ("體力", "體力"), ("High Orb", "High Orb (HO)"),
+                               ("靈槍手字形", "靈槍手"), ("煉金術士", "煉金術士")):
+            for text in groups[category]:
+                self.assertIn(term, text)
+        server = read_json(REVIEWED)["translations"]
+        self.assertEqual(Counter(v.split("+")[0] for v in groups["特效加值"]),
+                         {v: 28 for k, v in server.items() if k.endswith("Slayer")})
+        jobs = "|".join(JOBS.values())
+        attr = "斬擊|打擊|射擊|無|火炎|冰|雷|聖|暗"
+        for text in groups["職業傷害"]:
+            self.assertRegex(text, rf"^({jobs})的({attr})屬性傷害UP$")
+        for text in groups["職業傷害說明"]:
+            self.assertRegex(text, rf"^({jobs})造成的({attr})屬性(魔法)?傷害增加。")
+            self.assertEqual("魔法傷害增加" in text, "無屬性" in text)
+        for text in groups["職業飾品"]:
+            self.assertRegex(text, rf"鑑定後可獲得附有({jobs})能力的飾品。")
+        self.assertEqual(Counter(t.split("【")[-1] for t in groups["職業誤植"]),
+                         {"盾之賢者】": 11, "巫師】": 2})
+        self.assertCountEqual(groups["成就誤植"],
+                              [f"盾之賢者職業等級達到{i}級" for i in range(61, 81)] +
+                              [f"巫師職業等級達到{i}級" for i in range(81, 88)])
+        for text in groups["能力錯譯"] + groups["能力字形"]:
+            self.assertRegex(text, r"^.+LV\.\d+$")
+        self.assertTrue({"敏動", "受得", "挑煉", "延臨"} <=
+                        {v.split("LV.")[0] for v in groups["能力錯譯"]})
+
+    def test_rollback_and_shipped_delta(self):
+        def snapshot(rev):
+            data = subprocess.check_output(
+                ["git", "show", f"{rev}:tools/supplement_data/gmd_supplement.csv"],
+                cwd=DATA.parents[1],
+            )
+            return texts(csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline=""), strict=True))
+
+        def texts(rows):
+            # Git normalizes embedded CRLF in historical CSV blobs.
+            result = {}
+            for row in rows:
+                key = position(row)
+                self.assertNotIn(key, result)
+                result[key] = row["MsgEn"].replace("\r\n", "\n")
+            return result
+
+        def delta(a, b):
+            return {k for k in a.keys() | b.keys() if a.get(k) != b.get(k)}
+
+        original = snapshot("dca32ad^")
+        reverted = delta(original, snapshot("dca32ad"))
+        self.assertEqual(len(reverted), 758)
+        self.assertEqual(snapshot("6f05eca"), original)
+        final = texts(self.rows)
+        targets = {position(self.packed[slot(r)]) for r in self.changes}
+        self.assertEqual(len(targets), 1688)
+        self.assertTrue(targets <= delta(snapshot("15145d4"), final))
+        self.assertFalse(reverted & targets)
+        self.assertFalse(reverted & delta(original, final))
+        locations = {position(p) for entry in read_json(MAPPING).values() for p in entry["Locations"]}
+        self.assertFalse(reverted & locations)
 
     def test_latin_font_labels(self):
         hud = {

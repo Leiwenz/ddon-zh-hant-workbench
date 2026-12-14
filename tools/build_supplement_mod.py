@@ -191,13 +191,22 @@ def validate_record(batch, record, charset):
     return errors
 
 
-def check_format_repair(source, jp, repair, decorations):
+def check_format_repair(source, jp, repair, decorations, ref=None):
     start = repair["offset"]
     before, after = repair["before"], repair["after"]
     if not before or start < 0 or source[start:start + len(before)] != before:
         raise ValueError(f"Restoration source does not match: {repair!r}")
     jp_tokens = TOKEN_RE.findall(jp)
-    if before in decorations:
+    # Both the original tutorial and the translation have an orphan end tag.
+    # Keep the shared dodge key visible in both keyboard and controller modes.
+    if before == "</KEYM>" and after == "":
+        if (ref != (r"\tguide\tutorial_guide_169.arc",
+                    r"ui\00_message\tutorial_guide\steps\tutorial_guide_step169.gmd",
+                    1, "TUTORIAL_STEP_344", 1)
+                or jp_tokens != ["<KC AVOID>", "</KEYM>"]
+                or TOKEN_RE.findall(source) != jp_tokens):
+            raise ValueError(f"Unexpected input-mode tag removal: {repair!r}")
+    elif before in decorations:
         japanese, translated = decorations[before]
         if japanese not in jp or after != translated or before in jp_tokens:
             raise ValueError(f"Decorative text lacks Japanese evidence: {repair!r}")
@@ -287,7 +296,7 @@ def validate_batches(data_dir, batches, charset):
                         used_repairs.add(ref)
                         try:
                             for repair in repairs[ref]:
-                                expected = check_format_repair(expected, record["jp_text"], repair, decorations)
+                                expected = check_format_repair(expected, record["jp_text"], repair, decorations, ref)
                         except ValueError as error:
                             errors.append(f"TAG {record['id']} {ref!r}: {error}")
                             continue

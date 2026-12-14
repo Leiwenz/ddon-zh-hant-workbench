@@ -6002,6 +6002,22 @@
     },
     {
       "identity": [
+        "\\tguide\\tutorial_guide_169.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step169.gmd",
+        1,
+        "TUTORIAL_STEP_344",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 91,
+          "before": "</KEYM>",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "identity": [
         "\\tguide\\tutorial_guide_180.arc",
         "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step180.gmd",
         0,

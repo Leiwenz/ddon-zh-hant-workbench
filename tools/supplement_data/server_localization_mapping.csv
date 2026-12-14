@@ -1,0 +1,252 @@
+﻿Key,MappingKey,MatchType,Order,ArcName,GmdPath,ReadIndex,MappedJP,CSV_397c8bf5,CSV_36cbcfaa,Proposed,OldJSON,Reviewed,UseCurrent,UseProposed
+PhysicalAttack,PhysicalAttack,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2136,物理攻撃力,物理攻撃力+1,物理攻撃力+1,物理攻撃力+1,物理攻撃力,物理攻擊力,keep JSON,keep JSON
+MagickAttack,MagickAttack,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2166,魔法攻撃力,魔法攻撃力+1,魔法攻撃力+1,魔法攻撃力+1,魔法攻撃力,魔法攻擊力,keep JSON,keep JSON
+PhysicalDefense,PhysicalDefense,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2196,物理防御力,物理防禦力+2,物理防禦力+2,物理防禦力+2,物理防禦力,物理防禦力,use CSV,use CSV
+MagickDefense,MagickDefense,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2226,魔法防御力,魔法防禦力+2,魔法防禦力+2,魔法防禦力+2,魔法防禦力,魔法防禦力,use CSV,use CSV
+HealthPoints,HealthPoints,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,158,体力,體力,體力,體力,體力,體力,use CSV,use CSV
+Stamina,Stamina,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,159,スタミナ,耐力,耐力,耐力,體力,耐力,use CSV,use CSV
+RecoveryLimit,RecoveryLimit,Exact,1,uGUIArisenCardPop.arc,ui\00_message\ui\ArisenCard.gmd,32,生命治癒力,生命治癒力,生命治癒力,生命治癒力,生命治癒力,生命治癒力,use CSV,use CSV
+RecoveryLimit,RecoveryLimit,Exact,2,uGUIArisenCard.arc,ui\00_message\ui\ArisenCard_win.gmd,32,生命治癒力,生命治癒力,生命治癒力,生命治癒力,生命治癒力,生命治癒力,skip,skip
+RecoveryLimit,RecoveryLimit,Exact,3,uGUIPawnThinkList.arc,ui\00_message\ui\ArisenCard_win.gmd,32,生命治癒力,生命治癒力,生命治癒力,生命治癒力,生命治癒力,生命治癒力,skip,skip
+RecoveryLimit,RecoveryLimit,Exact,4,menu_cmn.arc,ui\00_message\ui\parameter.gmd,71,生命治癒力,生命治癒力,生命治癒力,生命治癒力,生命治癒力,生命治癒力,skip,skip
+Endurance,Endurance,Exact,1,uGUIArisenCardPop.arc,ui\00_message\ui\ArisenCard.gmd,31,耐久力,耐久力,耐久力,耐久力,耐久力,耐久力,use CSV,use CSV
+Endurance,Endurance,Exact,2,uGUIArisenCard.arc,ui\00_message\ui\ArisenCard_win.gmd,31,耐久力,耐久力,耐久力,耐久力,耐久力,耐久力,skip,skip
+Endurance,Endurance,Exact,3,uGUIPawnThinkList.arc,ui\00_message\ui\ArisenCard_win.gmd,31,耐久力,耐久力,耐久力,耐久力,耐久力,耐久力,skip,skip
+Endurance,Endurance,Exact,4,menu_cmn.arc,ui\00_message\ui\parameter.gmd,70,耐久力,耐久力,耐久力,耐久力,耐久力,耐久力,skip,skip
+KnockdownPower,KnockdownPower,Exact,1,uGUIArisenCardPop.arc,ui\00_message\ui\ArisenCard.gmd,74,吹き飛ばし力,撃飛強度,撃飛強度,撃飛強度,撃飛強度,擊飛強度,keep JSON,keep JSON
+KnockdownPower,KnockdownPower,Exact,2,uGUIArisenCard.arc,ui\00_message\ui\ArisenCard_win.gmd,74,吹き飛ばし力,撃飛強度,撃飛強度,撃飛強度,撃飛強度,擊飛強度,keep JSON,keep JSON
+KnockdownPower,KnockdownPower,Exact,3,uGUIPawnThinkList.arc,ui\00_message\ui\ArisenCard_win.gmd,74,吹き飛ばし力,撃飛強度,撃飛強度,撃飛強度,撃飛強度,擊飛強度,keep JSON,keep JSON
+KnockdownPower,KnockdownPower,Exact,4,menu_cmn.arc,ui\00_message\ui\parameter.gmd,25,吹き飛ばし力,撃飛強度,撃飛強度,撃飛強度,撃飛強度,擊飛強度,keep JSON,keep JSON
+StunPower,StunPower,Exact,1,uGUIArisenCardPop.arc,ui\00_message\ui\ArisenCard.gmd,29,気絶攻力,眩暈攻撃力,眩暈攻撃力,眩暈攻撃力,眩暈攻撃力,眩暈攻擊力,keep JSON,keep JSON
+StunPower,StunPower,Exact,2,uGUIArisenCard.arc,ui\00_message\ui\ArisenCard_win.gmd,29,気絶攻力,眩暈攻撃力,眩暈攻撃力,眩暈攻撃力,眩暈攻撃力,眩暈攻擊力,keep JSON,keep JSON
+StunPower,StunPower,Exact,3,uGUIPawnThinkList.arc,ui\00_message\ui\ArisenCard_win.gmd,29,気絶攻力,眩暈攻撃力,眩暈攻撃力,眩暈攻撃力,眩暈攻撃力,眩暈攻擊力,keep JSON,keep JSON
+StunPower,StunPower,Exact,4,menu_cmn.arc,ui\00_message\ui\parameter.gmd,26,気絶攻力,眩暈攻撃力,眩暈攻撃力,眩暈攻撃力,眩暈攻撃力,眩暈攻擊力,keep JSON,keep JSON
+FireForce,FireForce,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2358,ファイアフォース,Fire Force 5,炎之力5,炎之力5,,炎之力,use CSV,use CSV
+IceForce,IceForce,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2378,アイスフォース,Ice Forces 5,冰之力5,冰之力5,,冰之力,use CSV,use CSV
+LightningForce,LightningForce,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2398,サンダーフォース,桑徳福斯5,桑徳福斯5,雷之力5,桑徳福斯,雷之力,keep JSON,use CSV
+LightForce,LightForce,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2418,ライトフォース,光之力5,光之力5,光之力5,光之力,光之力,use CSV,use CSV
+DarkForce,DarkForce,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2438,ダークフォース,黒暗力量5,黒暗力量5,闇之力5,黒暗力量,闇之力,keep JSON,use CSV
+Gilded,Gilded,Exact,1,gui_cmn.arc,ui\00_message\common\condition_name.gmd,10,黄金化,鍍金,黃金化,黃金化,鍍金,黃金化,use CSV,use CSV
+Gilded,Gilded,Exact,2,gui_cmn.arc,ui\00_message\common\item_name.gmd,5203,ゴルトイーファイ,高爾特法伊,金輝的狂信者,金輝的狂信者,鍍金,黃金化,skip,skip
+Gilded,Gilded,Exact,3,gui_cmn.arc,ui\00_message\common\item_name.gmd,5204,ゴルトイーファイ,高爾特法伊,金輝的狂信者,金輝的狂信者,鍍金,黃金化,skip,skip
+Gilded,Gilded,Exact,4,gui_cmn.arc,ui\00_message\common\item_name.gmd,5205,ゴルトイーファイ,高爾特法伊,金輝的狂信者,金輝的狂信者,鍍金,黃金化,skip,skip
+Gilded,Gilded,Exact,5,gui_cmn.arc,ui\00_message\common\item_name.gmd,5206,ゴルトイーファイ,高爾特法伊,金輝的狂信者,金輝的狂信者,鍍金,黃金化,skip,skip
+Gilded,Gilded,Exact,6,gui_cmn.arc,ui\00_message\common\item_name.gmd,5207,ゴルトイーファイ,高爾特法伊,金輝的狂信者,金輝的狂信者,鍍金,黃金化,skip,skip
+Sleep,Sleep,Exact,1,gui_cmn.arc,ui\00_message\common\condition_name.gmd,2,睡眠,睡眠,睡眠,睡眠,睡眠,睡眠,use CSV,use CSV
+Sleep,Sleep,Exact,2,uGUIPopPawnList.arc,ui\00_message\ui\emote_text_pawn.gmd,34,寝る,睡覺,睡覺,睡覺,睡眠,睡眠,skip,skip
+Petrification,Petrification,Exact,1,gui_cmn.arc,ui\00_message\common\condition_name.gmd,9,石化,石化,石化,石化,石化,石化,use CSV,use CSV
+Slow,Slow,Exact,1,gui_cmn.arc,ui\00_message\common\condition_name.gmd,1,遅延,緩慢,緩慢,緩慢,緩慢,緩慢,use CSV,use CSV
+Frail,Frail,Exact,1,gui_cmn.arc,ui\00_message\common\condition_name.gmd,8,軟化,軟化,軟化,軟化,軟化,軟化,use CSV,use CSV
+PhysicalAtkDown,PhysicalAtkDown,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2558,物理攻撃低下,物理攻撃力下降+5,物理攻撃力下降+5,物理攻撃力下降+5,物理攻撃力下降,物理攻擊力下降,keep JSON,keep JSON
+MagickAtkDown,MagickAtkDown,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2578,魔法攻撃低下,魔法攻撃力下降+5,魔法攻撃力下降+5,魔法攻撃力下降+5,魔法攻撃力下降,魔法攻擊力下降,keep JSON,keep JSON
+PhysicalDefDown,PhysicalDefDown,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2598,物理防御低下,物理防禦力下降+5,物理防禦力下降+5,物理防禦力下降+5,物理防禦力下降,物理防禦力下降,use CSV,use CSV
+MagickDefDown,MagickDefDown,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,2618,魔法防御低下,魔法防禦力下降+5,魔法防禦力下降+5,魔法防禦力下降+5,魔法防禦力下降,魔法防禦力下降,use CSV,use CSV
+DemihumanSlayer,DemihumanSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,30,対敵特効【亜人】,對敵特效【亞人】,對敵特效【亞人】,對敵特效【亞人】,對敵特效【亞人】,對敵特效【亞人】,use CSV,use CSV
+SkeletonSlayer,SkeletonSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,34,対敵特効【骸骨】,對敵特效【骸骨】,對敵特效【骸骨】,對敵特效【骸骨】,對敵特效【骸骨】,對敵特效【骸骨】,use CSV,use CSV
+OgrekinSlayer,OgrekinSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,32,対敵特効【鬼人】,對敵特效【鬼人】,對敵特效【鬼人】,對敵特效【鬼人】,對敵特效【鬼人】,對敵特效【鬼人】,use CSV,use CSV
+GiantSlayer,GiantSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,36,対敵特効【巨人】,對敵特效【巨人】,對敵特效【巨人】,對敵特效【巨人】,對敵特效【巨人】,對敵特效【巨人】,use CSV,use CSV
+CursedSlayer,CursedSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,39,対敵特効【呪詛】,對敵特效【詛咒】,對敵特效【詛咒】,對敵特效【詛咒】,對敵特效【詛咒】,對敵特效【詛咒】,use CSV,use CSV
+BeastSlayer,BeastSlayer,Exact,1,dragon_skill_info.arc,ui\00_message\dragon_skill\skill_name.gmd,1,ビーストスレイヤー,「獸族剋星」??,「獸族殺手」,「獸族殺手」,「獸族剋星」??,對敵特效【野獸】,skip,skip
+BeastSlayer,BeastSlayer,Exact,2,menu_cmn.arc,ui\00_message\ui\parameter.gmd,31,対敵特効【獣】,對敵特效【野獸】,對敵特效【野獸】,對敵特效【野獸】,「獸族剋星」??,對敵特效【野獸】,use CSV,use CSV
+CorruptedSlayer,CorruptedSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,215,対敵特効【侵食】,對敵特效【侵蝕】,對敵特效【侵蝕】,對敵特效【侵蝕】,對敵特效【侵蝕】,對敵特效【侵蝕】,use CSV,use CSV
+HumanSlayer,HumanSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,41,対敵特効【人間】,對敵特效【人類】,對敵特效【人類】,對敵特效【人類】,對敵特效【人類】,對敵特效【人類】,use CSV,use CSV
+WarReadySlayer,WarReadySlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,223,対敵特効【戦甲】,對敵特效【戰甲】,對敵特效【戰甲】,對敵特效【戰甲】,對敵特效【戰甲】,對敵特效【戰甲】,use CSV,use CSV
+MagickalConstructsSlayer,MagickalConstructsSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,40,対敵特効【造魔】,對敵特效【造魔】,對敵特效【造魔】,對敵特效【造魔】,對敵特效【造魔】,對敵特效【造魔】,use CSV,use CSV
+FormlessSlayer,FormlessSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,37,対敵特効【軟体】,對敵特效【軟體】,對敵特效【軟體】,對敵特效【軟體】,對敵特效【軟體】,對敵特效【軟體】,use CSV,use CSV
+UndeadSlayer,UndeadSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,33,対敵特効【腐死】,對敵特效【腐死】,對敵特效【腐死】,對敵特效【腐死】,對敵特效【腐死】,對敵特效【腐死】,use CSV,use CSV
+FiendSlayer,FiendSlayer,Exact,1,gui_cmn.arc,ui\00_message\achievement\achievement_name.gmd,239,滅魔,悪魔殺手,滅魔,滅魔,悪魔殺手,對敵特效【魔族】,skip,skip
+FiendSlayer,FiendSlayer,Exact,2,gui_cmn.arc,ui\00_message\common\item_name.gmd,7036,デーモンスレイヤー,悪魔殺手,悪魔殺手,悪魔殺手,悪魔殺手,對敵特效【魔族】,skip,skip
+FiendSlayer,FiendSlayer,Exact,3,gui_cmn.arc,ui\00_message\common\item_name.gmd,7037,デーモンスレイヤー,悪魔殺手,悪魔殺手,悪魔殺手,悪魔殺手,對敵特效【魔族】,skip,skip
+FiendSlayer,FiendSlayer,Exact,4,gui_cmn.arc,ui\00_message\common\item_name.gmd,7038,デーモンスレイヤー,悪魔殺手,悪魔殺手,悪魔殺手,悪魔殺手,對敵特效【魔族】,skip,skip
+FiendSlayer,FiendSlayer,Exact,5,gui_cmn.arc,ui\00_message\common\item_name.gmd,7039,デーモンスレイヤー,悪魔殺手,悪魔殺手,悪魔殺手,悪魔殺手,對敵特效【魔族】,skip,skip
+FiendSlayer,FiendSlayer,Exact,6,gui_cmn.arc,ui\00_message\common\item_name.gmd,7040,デーモンスレイヤー,悪魔殺手,悪魔殺手,悪魔殺手,悪魔殺手,對敵特效【魔族】,skip,skip
+FiendSlayer,FiendSlayer,Exact,7,dragon_skill_info.arc,ui\00_message\dragon_skill\skill_name.gmd,2,デーモンスレイヤー,「魔族剋星」??,「魔族殺手」,「魔族殺手」,悪魔殺手,對敵特效【魔族】,skip,skip
+FiendSlayer,FiendSlayer,Exact,8,menu_cmn.arc,ui\00_message\ui\parameter.gmd,44,対敵特効【魔族】,對敵特效【魔族】,對敵特效【魔族】,對敵特效【魔族】,悪魔殺手,對敵特效【魔族】,use CSV,use CSV
+WingedSlayer,WingedSlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,35,対敵特効【有翼】,對敵特效【有翼】,對敵特效【有翼】,對敵特效【有翼】,對敵特效【有翼】,對敵特效【有翼】,use CSV,use CSV
+DragonkinSlayer,DragonkinSlayer,Exact,1,gui_cmn.arc,ui\00_message\achievement\achievement_name.gmd,242,竜殺,龍殺手,殺龍,殺龍,龍殺手,對敵特效【龍族】,skip,skip
+DragonkinSlayer,DragonkinSlayer,Exact,2,menu_cmn.arc,ui\00_message\ui\parameter.gmd,43,対敵特効【竜族】,對敵特效【龍族】,對敵特效【龍族】,對敵特效【龍族】,龍殺手,對敵特效【龍族】,use CSV,use CSV
+SpiritSlayer,SpiritSlayer,Exact,1,dragon_skill_info.arc,ui\00_message\dragon_skill\skill_name.gmd,3,ゴーストスレイヤー,「靈體剋星」??,「幽靈殺手」,「幽靈殺手」,「靈體剋星」??,對敵特效【靈體】,skip,skip
+SpiritSlayer,SpiritSlayer,Exact,2,menu_cmn.arc,ui\00_message\ui\parameter.gmd,38,対敵特効【霊体】,對敵特效【靈體】,對敵特效【靈體】,對敵特效【靈體】,「靈體剋星」??,對敵特效【靈體】,use CSV,use CSV
+AlchemySlayer,AlchemySlayer,Exact,1,menu_cmn.arc,ui\00_message\ui\parameter.gmd,42,対敵特効【錬金】,對敵特效【煉金】,對敵特效【煉金】,對敵特效【煉金】,對敵特效【煉金】,對敵特效【煉金】,use CSV,use CSV
+AgileMotion,AgileMotion,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,47,敏動,敏動,敏動,敏動,敏動,敏動,use CSV,use CSV
+DireGouge,DireGouge,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,155,狂刺,狂刺,狂刺,狂刺,狂刺,狂刺,use CSV,use CSV
+CrushReceive,CrushReceive,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,227,受崩,受崩,受崩,受崩,受崩,受崩,use CSV,use CSV
+Counter,Counter,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,11,受倒,受倒,受倒,受倒,受倒,受倒,use CSV,use CSV
+Counter,Counter,Exact,2,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,2,合昇,合昇,合昇,合昇,受倒,受倒,skip,skip
+AdvantageousFeeling,AdvantageousFeeling,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,83,受得,受得,受得,受得,受得,受得,use CSV,use CSV
+Onslaught,Onslaught,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,274,猛攻,猛攻,猛攻,猛攻,猛攻,猛攻,use CSV,use CSV
+Onslaught,Onslaught,Exact,2,gui_cmn.arc,ui\00_message\skill\normal_skill_name_01.gmd,0,連撃,連撃,連擊,連擊,猛攻,猛攻,skip,skip
+Resilience,Resilience,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,298,強靭,強靭,強靭,強靭,強靭,強靭,use CSV,use CSV
+Precision,Precision,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,0,精密,精密,精密,精密,精密,精密,use CSV,use CSV
+ArrowIncrease,ArrowIncrease,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,144,充矢,充矢,充矢,充矢,充矢,充矢,use CSV,use CSV
+SkilledReload,SkilledReload,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,132,巧填,巧填,巧填,巧填,巧填,巧填,use CSV,use CSV
+AggressionArrow,AggressionArrow,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,204,侵矢,侵矢,侵矢,侵矢,侵矢,侵矢,use CSV,use CSV
+PerfectReload,PerfectReload,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,72,匠填,匠填,匠填,匠填,匠填,匠填,use CSV,use CSV
+HerculeanStrength,HerculeanStrength,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,275,剛力,剛力,剛力,剛力,剛力,剛力,use CSV,use CSV
+ToughSkin,ToughSkin,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,287,硬皮,硬皮,硬皮,硬皮,硬皮,硬皮,use CSV,use CSV
+RelaxedCure,RelaxedCure,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,157,緩療,緩療,緩療,緩療,緩療,緩療,use CSV,use CSV
+SpiritOverflow,SpiritOverflow,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,37,漲魂,漲魂,漲魂,漲魂,漲魂,漲魂,use CSV,use CSV
+Compassion,Compassion,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,253,慈覧,慈覧,慈覽,慈覽,慈覧,慈覽,use CSV,use CSV
+LongExposure,LongExposure,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,276,長露,長露,長露,長露,長露,長露,use CSV,use CSV
+Encouragement,Encouragement,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,288,激励,激励,激励,激励,激励,激励,use CSV,use CSV
+DivineProtection,DivineProtection,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,264,加護,加護,加護,加護,加護,加護,use CSV,use CSV
+Prominence,Prominence,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,26,異彩,異彩,異彩,異彩,異彩,異彩,use CSV,use CSV
+ViolentRelease,ViolentRelease,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,146,烈放,烈放,烈放,烈放,烈放,烈放,use CSV,use CSV
+Supercharge,Supercharge,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,38,過給,過給,過給,過給,過給,過給,use CSV,use CSV
+DividedStrength,DividedStrength,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,218,岐精,岐精,岐精,岐精,岐精,岐精,use CSV,use CSV
+FrugalDefense,FrugalDefense,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,86,長守,長守,長守,長守,長守,長守,use CSV,use CSV
+Robust,Robust,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,265,壮健,壮健,壮健,壮健,壮健,壮健,use CSV,use CSV
+Invigorated,Invigorated,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,254,活性,活性,活性,活性,活性,活性,use CSV,use CSV
+Perky,Perky,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,74,溌剌,溌剌,溌剌,溌剌,溌剌,溌剌,use CSV,use CSV
+EasedBlade,EasedBlade,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,289,緩刃,緩刃,緩刃,緩刃,緩刃,緩刃,use CSV,use CSV
+Longline,Longline,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,39,延縄,延縄,延繩,延繩,延縄,延繩,use CSV,use CSV
+RopeReversal,RopeReversal,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,87,縄倒,縄倒,繩倒,繩倒,縄倒,繩倒,use CSV,use CSV
+SpinAvoid,SpinAvoid,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,207,避旋,避旋,避旋,避旋,避旋,避旋,use CSV,use CSV
+HighJump,HighJump,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,147,高跳,高跳,高跳,高跳,高跳,高跳,use CSV,use CSV
+FlyingEvasion,FlyingEvasion,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,219,跳避,跳避,跳避,跳避,跳避,跳避,use CSV,use CSV
+FuriousGrip,FuriousGrip,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,266,握烈,握烈,握烈,握烈,握烈,握烈,use CSV,use CSV
+Quakemaker,Quakemaker,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,278,与震,与震,与震,与震,与震,与震,use CSV,use CSV
+EnduringGrip,EnduringGrip,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,231,耐握,耐握,耐握,耐握,耐握,耐握,use CSV,use CSV
+SkyHammer,SkyHammer,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,135,空撃,空撃,空擊,空擊,空撃,空擊,use CSV,use CSV
+DestructiveFall,DestructiveFall,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,255,烈墜,烈墜,烈墜,烈墜,烈墜,烈墜,use CSV,use CSV
+BreakFormation,BreakFormation,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,4,倒陣,倒陣,倒陣,倒陣,倒陣,倒陣,use CSV,use CSV
+SpiritChant,SpiritChant,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,136,精唱,精唱,精唱,精唱,精唱,精唱,use CSV,use CSV
+GracefulChant,GracefulChant,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,148,麗詠,麗詠,麗詠,麗詠,麗詠,麗詠,use CSV,use CSV
+ContinuedChant,ContinuedChant,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,40,続詠,続詠,續詠,續詠,続詠,續詠,use CSV,use CSV
+MagickEnergy,MagickEnergy,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,256,魔精,魔精,魔精,魔精,魔精,魔精,use CSV,use CSV
+FireAttack,FireAttack,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,52,攻炎,攻炎,攻炎,攻炎,攻炎,攻炎,use CSV,use CSV
+IceAttack,IceAttack,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,64,攻氷,攻氷,攻氷,攻氷,攻氷,攻氷,use CSV,use CSV
+ThunderAttack,ThunderAttack,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,76,攻雷,攻雷,攻雷,攻雷,攻雷,攻雷,use CSV,use CSV
+HolyAttack,HolyAttack,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,208,攻聖,攻聖,攻聖,攻聖,攻聖,攻聖,use CSV,use CSV
+DarkAttack,DarkAttack,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,160,攻闇,攻闇,攻闇,攻闇,攻闇,攻闇,use CSV,use CSV
+TwinMagick,TwinMagick,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,267,魔双,魔双,魔双,魔双,魔双,魔双,use CSV,use CSV
+UnitedEnergy,UnitedEnergy,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,197,一勢,一勢,一勢,一勢,一勢,一勢,use CSV,use CSV
+LengthyAssistance,LengthyAssistance,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,257,拡助,拡助,拡助,拡助,拡助,拡助,use CSV,use CSV
+QuickArrow,QuickArrow,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,209,迅矢,迅矢,迅矢,迅矢,迅矢,迅矢,use CSV,use CSV
+HealExtension,HealExtension,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,161,延療,延療,延療,延療,延療,延療,use CSV,use CSV
+HealThyself,HealThyself,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,233,自療,自療,自療,自療,自療,自療,use CSV,use CSV
+SelfFeedback,SelfFeedback,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,268,自回,自回,自回,自回,自回,自回,use CSV,use CSV
+QuickHealing,QuickHealing,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,292,急活,急活,急活,急活,急活,急活,use CSV,use CSV
+QuickHealing,QuickHealing,Exact,2,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,125,快癒,快癒,快癒,快癒,急活,急活,skip,skip
+FireAffinity,FireAffinity,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,41,炎襲,炎襲,炎襲,炎襲,炎襲,炎襲,use CSV,use CSV
+IceAffinity,IceAffinity,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,53,氷襲,氷襲,氷襲,氷襲,氷襲,氷襲,use CSV,use CSV
+ThunderAffinity,ThunderAffinity,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,89,雷襲,雷襲,雷襲,雷襲,雷襲,雷襲,use CSV,use CSV
+HolyAffinity,HolyAffinity,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,173,聖襲,聖襲,聖襲,聖襲,聖襲,聖襲,use CSV,use CSV
+DarkAffinity,DarkAffinity,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,185,闇襲,闇襲,闇襲,闇襲,闇襲,闇襲,use CSV,use CSV
+Aggression,Aggression,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,162,超恨,超恨,超恨,超恨,超恨,超恨,use CSV,use CSV
+Malice,Malice,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,90,熟怨,熟怨,熟怨,熟怨,熟怨,熟怨,use CSV,use CSV
+Mangle,Mangle,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,30,斬刻,斬刻,斬刻,斬刻,斬刻,斬刻,use CSV,use CSV
+FirstStrike,FirstImpact,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3309,初突 LV.,初突LV.4,初突LV.4,初突LV.4,初突,初突,use CSV,use CSV
+FullBodied,FullBodied,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,281,渾身,渾身,渾身,渾身,渾身,渾身,use CSV,use CSV
+Weighted,Weighted,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,174,重当,重当,重当,重当,重当,重当,use CSV,use CSV
+HeavyAttack,HeavyAttack,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,210,重攻,重攻,重攻,重攻,重攻,重攻,use CSV,use CSV
+UnyieldingPosture,UnyieldingPosture,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,258,高堪,高堪,高堪,高堪,高堪,高堪,use CSV,use CSV
+Challenger,Challenger,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,235,挑錬,挑煉,挑煉,挑煉,挑煉,挑煉,use CSV,use CSV
+AlchemicalInvasion,AlchemicalInvasion,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,163,侵錬,侵煉,侵煉,侵煉,侵煉,侵煉,use CSV,use CSV
+ProlongedLure,ProlongedLure,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,55,延囮,延囮,延囮,延囮,延囮,延囮,use CSV,use CSV
+WellPracticed,WellPracticed,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,91,速錬,速煉,速煉,速煉,速煉,速煉,use CSV,use CSV
+LivelyRomp,LivelyRomp,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,7,舞活,舞活,舞活,舞活,舞活,舞活,use CSV,use CSV
+VigorousVitality,VigorousVitality,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,247,盛精,盛精,盛精,盛精,盛精,盛精,use CSV,use CSV
+Relaxedness,Relaxedness,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,270,快動,快動,快動,快動,快動,快動,use CSV,use CSV
+HeroicSpirit,HeroicSpirit,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,223,英気,英気,英氣,英氣,英気,英氣,use CSV,use CSV
+Efficacy,Efficacy,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,56,薬効,薬効,藥效,藥效,薬効,藥效,use CSV,use CSV
+Extension,Extension,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,261,延臨,延臨,延臨,延臨,延臨,延臨,use CSV,use CSV
+Avoidance,Avoidance,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,129,避活,避活,避活,避活,避活,避活,use CSV,use CSV
+ExtendedHealing,ExtendedHealing,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,153,長癒,長癒,長癒,長癒,長癒,長癒,use CSV,use CSV
+Critical,Critical,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,93,臨堅,臨堅,臨堅,臨堅,臨堅,臨堅,use CSV,use CSV
+EvasiveSpirit,EvasiveSpirit,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,141,避霊,避霊,避霊,避霊,避霊,避霊,use CSV,use CSV
+GreatEnchantment,GreatEnchantment,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,416,強附,強附,強附,強附,強附,強附,use CSV,use CSV
+MagickalCharge,MagickalCharge,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,118,魔充,魔充,魔充,魔充,魔充,魔充,use CSV,use CSV
+ExtendedGlyph,ExtendedGlyph,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,10,延印,延印,延印,延印,延印,延印,use CSV,use CSV
+FierceFlight,FierceFlight,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,22,烈翔,烈翔,烈翔,烈翔,烈翔,烈翔,use CSV,use CSV
+MagickalChant,MagickalChant,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,273,節魔,節魔,節魔,節魔,節魔,節魔,use CSV,use CSV
+ComplementChant,ComplementChant,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,250,節補,節補,節補,節補,節補,節補,use CSV,use CSV
+FortunesofWar,FortunesofWar,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,106,武運,武運,武運,武運,武運,武運,use CSV,use CSV
+SourceLuck,SourceLuck,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,190,源運,源運,源運,源運,源運,源運,use CSV,use CSV
+ActiveSupression,ActiveSupression,Exact,1,gui_cmn.arc,ui\00_message\skill\ability_name.gmd,70,活鎮,活鎮,活鎮,活鎮,活鎮,活鎮,use CSV,use CSV
+FighterSlashDamageUP,FighterSlashDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3636,ファイターの斬属性ダメージUP,格鬥家的斬撃屬性傷害UP,戰士的斬撃屬性傷害UP,戰士的斬擊屬性傷害UP,格鬥家的斬撃屬性傷害UP,戰士的斬擊屬性傷害UP,keep JSON,use CSV
+FighterStrikeDamageUP,FighterImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3637,ファイターの打属性ダメージUP,格鬥家的打撃屬性傷害UP,戰士的打撃屬性傷害UP,戰士的打擊屬性傷害UP,格鬥家的打撃屬性傷害UP,戰士的打擊屬性傷害UP,keep JSON,use CSV
+FighterNonattributeDamageUP,FighterNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3639,ファイターの無属性ダメージUP,戰鬥機的無屬性傷害UP,戰士的無屬性傷害UP,戰士的無屬性傷害UP,戰鬥機的無屬性傷害UP,戰士的無屬性傷害UP,use CSV,use CSV
+FighterFireDamageUP,FighterFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3640,ファイターの炎属性ダメージUP,戰鬥機的火炎屬性傷害UP,戰士的火炎屬性傷害UP,戰士的火炎屬性傷害UP,戰鬥機的火炎屬性傷害UP,戰士的火炎屬性傷害UP,use CSV,use CSV
+FighterIceDamageUP,FighterIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3641,ファイターの氷属性ダメージUP,戰鬥機的冰屬性傷害UP,戰士的冰屬性傷害UP,戰士的冰屬性傷害UP,戰鬥機的冰屬性傷害UP,戰士的冰屬性傷害UP,use CSV,use CSV
+FighterLightningDamageUP,FighterLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3642,ファイターの雷属性ダメージUP,戰鬥者的雷屬性傷害UP,戰士的雷屬性傷害UP,戰士的雷屬性傷害UP,戰鬥者的雷屬性傷害UP,戰士的雷屬性傷害UP,use CSV,use CSV
+FighterHolyDamageUP,FighterHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3643,ファイターの聖属性ダメージUP,戰士的聖屬性傷害UP,戰士的聖屬性傷害UP,戰士的聖屬性傷害UP,戰士的聖屬性傷害UP,戰士的聖屬性傷害UP,use CSV,use CSV
+FighterDarkDamageUP,FighterDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3644,ファイターの闇属性ダメージUP,戰士的暗屬性傷害UP,戰士的暗屬性傷害UP,戰士的暗屬性傷害UP,戰士的暗屬性傷害UP,戰士的暗屬性傷害UP,use CSV,use CSV
+SeekerSlashDamageUP,SeekerSlashDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3672,シーカーの斬属性ダメージUP,探索者的斬撃屬性傷害UP,追蹤者的斬撃屬性傷害UP,追蹤者的斬擊屬性傷害UP,探索者的斬撃屬性傷害UP,追蹤者的斬擊屬性傷害UP,keep JSON,use CSV
+SeekerStrikeDamageUP,SeekerImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3673,シーカーの打属性ダメージUP,探索者的打撃屬性傷害UP,追蹤者的打撃屬性傷害UP,追蹤者的打擊屬性傷害UP,探索者的打撃屬性傷害UP,追蹤者的打擊屬性傷害UP,keep JSON,use CSV
+SeekerNonattributeDamageUP,SeekerNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3675,シーカーの無属性ダメージUP,探索者的無屬性傷害UP,追蹤者的無屬性傷害UP,追蹤者的無屬性傷害UP,探索者的無屬性傷害UP,追蹤者的無屬性傷害UP,use CSV,use CSV
+SeekerFireDamageUP,SeekerFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3676,シーカーの炎属性ダメージUP,探索者的火屬性傷害UP,追蹤者的火屬性傷害UP,追蹤者的火炎屬性傷害UP,探索者的火屬性傷害UP,追蹤者的火炎屬性傷害UP,keep JSON,use CSV
+SeekerIceDamageUP,SeekerIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3677,シーカーの氷属性ダメージUP,探索者的冰屬性傷害UP,追蹤者的冰屬性傷害UP,追蹤者的冰屬性傷害UP,探索者的冰屬性傷害UP,追蹤者的冰屬性傷害UP,use CSV,use CSV
+SeekerLightningDamageUP,SeekerLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3678,シーカーの雷属性ダメージUP,探索者的雷屬性傷害UP,追蹤者的雷屬性傷害UP,追蹤者的雷屬性傷害UP,探索者的雷屬性傷害UP,追蹤者的雷屬性傷害UP,use CSV,use CSV
+SeekerHolyDamageUP,SeekerHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3679,シーカーの聖属性ダメージUP,探索者的聖屬性傷害UP,追蹤者的聖屬性傷害UP,追蹤者的聖屬性傷害UP,探索者的聖屬性傷害UP,追蹤者的聖屬性傷害UP,use CSV,use CSV
+SeekerDarkDamageUP,SeekerDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3680,シーカーの闇属性ダメージUP,探索者的暗屬性傷害UP,追蹤者的暗屬性傷害UP,追蹤者的暗屬性傷害UP,探索者的暗屬性傷害UP,追蹤者的暗屬性傷害UP,use CSV,use CSV
+HunterStrikeDamageUP,HunterImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3646,ハンターの打属性ダメージUP,獵人的打撃屬性傷害UP,獵人的打撃屬性傷害UP,獵人的打擊屬性傷害UP,獵人的打撃屬性傷害UP,獵人的打擊屬性傷害UP,keep JSON,use CSV
+HunterPierceDamageUP,HunterPierceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3647,ハンターの射属性ダメージUP,獵人的射撃屬性傷害UP,獵人的射撃屬性傷害UP,獵人的射擊屬性傷害UP,獵人的射撃屬性傷害UP,獵人的射擊屬性傷害UP,keep JSON,use CSV
+HunterNonattributeDamageUP,HunterNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3648,ハンターの無属性ダメージUP,獵人的無屬性傷害UP,獵人的無屬性傷害UP,獵人的無屬性傷害UP,獵人的無屬性傷害UP,獵人的無屬性傷害UP,use CSV,use CSV
+HunterFireDamageUP,HunterFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3649,ハンターの炎属性ダメージUP,獵人的火屬性傷害UP,獵人的火屬性傷害UP,獵人的火炎屬性傷害UP,獵人的火屬性傷害UP,獵人的火炎屬性傷害UP,keep JSON,use CSV
+HunterIceDamageUP,HunterIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3650,ハンターの氷属性ダメージUP,獵人的冰屬性傷害UP,獵人的冰屬性傷害UP,獵人的冰屬性傷害UP,獵人的冰屬性傷害UP,獵人的冰屬性傷害UP,use CSV,use CSV
+HunterLightningDamageUP,HunterLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3651,ハンターの雷属性ダメージUP,獵人的雷屬性傷害UP,獵人的雷屬性傷害UP,獵人的雷屬性傷害UP,獵人的雷屬性傷害UP,獵人的雷屬性傷害UP,use CSV,use CSV
+HunterHolyDamageUP,HunterHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3652,ハンターの聖属性ダメージUP,獵人的聖屬性傷害UP,獵人的聖屬性傷害UP,獵人的聖屬性傷害UP,獵人的聖屬性傷害UP,獵人的聖屬性傷害UP,use CSV,use CSV
+HunterDarkDamageUP,HunterDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3653,ハンターの闇属性ダメージUP,獵人的暗屬性傷害UP,獵人的暗屬性傷害UP,獵人的暗屬性傷害UP,獵人的暗屬性傷害UP,獵人的暗屬性傷害UP,use CSV,use CSV
+PriestNonattributeDamageUP,PriestNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3657,プリーストの無属性ダメージUP,祭司的無屬性傷害UP,牧師的無屬性傷害UP,牧師的無屬性傷害UP,祭司的無屬性傷害UP,牧師的無屬性傷害UP,use CSV,use CSV
+PriestFireDamageUP,PriestFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3658,プリーストの炎属性ダメージUP,祭司的火屬性傷害UP,牧師的火屬性傷害UP,牧師的火炎屬性傷害UP,祭司的火屬性傷害UP,牧師的火炎屬性傷害UP,keep JSON,use CSV
+PriestIceDamageUP,PriestIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3659,プリーストの氷属性ダメージUP,祭司的冰屬性傷害UP,牧師的冰屬性傷害UP,牧師的冰屬性傷害UP,祭司的冰屬性傷害UP,牧師的冰屬性傷害UP,use CSV,use CSV
+PriestLightningDamageUP,PriestLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3660,プリーストの雷属性ダメージUP,祭司的雷屬性傷害UP,牧師的雷屬性傷害UP,牧師的雷屬性傷害UP,祭司的雷屬性傷害UP,牧師的雷屬性傷害UP,use CSV,use CSV
+PriestHolyDamageUP,PriestHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3661,プリーストの聖属性ダメージUP,祭司的聖屬性傷害UP,牧師的聖屬性傷害UP,牧師的聖屬性傷害UP,祭司的聖屬性傷害UP,牧師的聖屬性傷害UP,use CSV,use CSV
+PriestDarkDamageUP,PriestDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3662,プリーストの闇属性ダメージUP,祭司的黒暗屬性傷害UP,牧師的黒暗屬性傷害UP,牧師的暗屬性傷害UP,祭司的黒暗屬性傷害UP,牧師的暗屬性傷害UP,keep JSON,use CSV
+ShieldSageStrikeDamageUP,ShieldSageImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3664,シールドセージの打属性ダメージUP,盾式減速器的打撃屬性傷害UP,盾之賢者的打撃屬性傷害UP,盾之賢者的打擊屬性傷害UP,盾式減速器的打撃屬性傷害UP,盾之賢者的打擊屬性傷害UP,keep JSON,use CSV
+ShieldSageNonattributeDamageUP,ShieldSageNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3666,シールドセージの無属性ダメージUP,盾式減速器的無屬性傷害UP,盾之賢者的無屬性傷害UP,盾之賢者的無屬性傷害UP,盾式減速器的無屬性傷害UP,盾之賢者的無屬性傷害UP,use CSV,use CSV
+ShieldSageFireDamageUP,ShieldSageFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3667,シールドセージの炎属性ダメージUP,盾牌靜止的火炎屬性傷害UP,盾之賢者的火炎屬性傷害UP,盾之賢者的火炎屬性傷害UP,盾牌靜止的火炎屬性傷害UP,盾之賢者的火炎屬性傷害UP,use CSV,use CSV
+ShieldSageIceDamageUP,ShieldSageIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3668,シールドセージの氷属性ダメージUP,盾牌靜止的冰屬性傷害UP,盾之賢者的冰屬性傷害UP,盾之賢者的冰屬性傷害UP,盾牌靜止的冰屬性傷害UP,盾之賢者的冰屬性傷害UP,use CSV,use CSV
+ShieldSageLightningDamageUP,ShieldSageLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3669,シールドセージの雷属性ダメージUP,盾牌聖劍的雷屬性傷害UP,盾之賢者的雷屬性傷害UP,盾之賢者的雷屬性傷害UP,盾牌聖劍的雷屬性傷害UP,盾之賢者的雷屬性傷害UP,use CSV,use CSV
+ShieldSageHolyDamageUP,ShieldSageHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3670,シールドセージの聖属性ダメージUP,盾牌魔法的聖屬性傷害UP,盾之賢者的聖屬性傷害UP,盾之賢者的聖屬性傷害UP,盾牌魔法的聖屬性傷害UP,盾之賢者的聖屬性傷害UP,use CSV,use CSV
+ShieldSageDarkDamageUP,ShieldSageDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3671,シールドセージの闇属性ダメージUP,盾牌聖劍的暗屬性傷害UP,盾之賢者的暗屬性傷害UP,盾之賢者的暗屬性傷害UP,盾牌聖劍的暗屬性傷害UP,盾之賢者的暗屬性傷害UP,use CSV,use CSV
+SorcererSlashDamageUP,SorcererSlashDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3681,ソーサラーの斬属性ダメージUP,秘法師的斬撃屬性傷害UP,巫師的斬撃屬性傷害UP,巫師的斬擊屬性傷害UP,秘法師的斬撃屬性傷害UP,巫師的斬擊屬性傷害UP,keep JSON,use CSV
+SorcererStrikeDamageUP,SorcererImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3682,ソーサラーの打属性ダメージUP,秘法師的打撃屬性傷害UP,巫師的打撃屬性傷害UP,巫師的打擊屬性傷害UP,秘法師的打撃屬性傷害UP,巫師的打擊屬性傷害UP,keep JSON,use CSV
+SorcererPierceDamageUP,SorcererPierceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3683,ソーサラーの射属性ダメージUP,射手的射撃屬性傷害UP,巫師的射撃屬性傷害UP,巫師的射擊屬性傷害UP,射手的射撃屬性傷害UP,巫師的射擊屬性傷害UP,keep JSON,use CSV
+SorcererNonattributeDamageUP,SorcererNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3684,ソーサラーの無属性ダメージUP,射手的無屬性傷害UP,射手的無屬性傷害UP,巫師的無屬性傷害UP,射手的無屬性傷害UP,巫師的無屬性傷害UP,keep JSON,use CSV
+SorcererFireDamageUP,SorcererFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3685,ソーサラーの炎属性ダメージUP,秘法師的火屬性傷害UP,巫師的火屬性傷害UP,巫師的火炎屬性傷害UP,秘法師的火屬性傷害UP,巫師的火炎屬性傷害UP,keep JSON,use CSV
+SorcererIceDamageUP,SorcererIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3686,ソーサラーの氷属性ダメージUP,秘法師的冰屬性傷害UP,巫師的冰屬性傷害UP,巫師的冰屬性傷害UP,秘法師的冰屬性傷害UP,巫師的冰屬性傷害UP,use CSV,use CSV
+SorcererLightningDamageUP,SorcererLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3687,ソーサラーの雷属性ダメージUP,秘法師的雷屬性傷害UP,巫師的雷屬性傷害UP,巫師的雷屬性傷害UP,秘法師的雷屬性傷害UP,巫師的雷屬性傷害UP,use CSV,use CSV
+SorcererHolyDamageUP,SorcererHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3688,ソーサラーの聖属性ダメージUP,秘法師的聖屬性傷害UP,巫師的聖屬性傷害UP,巫師的聖屬性傷害UP,秘法師的聖屬性傷害UP,巫師的聖屬性傷害UP,use CSV,use CSV
+SorcererDarkDamageUP,SorcererDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3689,ソーサラーの闇属性ダメージUP,秘法師的暗屬性傷害UP,巫師的暗屬性傷害UP,巫師的暗屬性傷害UP,秘法師的暗屬性傷害UP,巫師的暗屬性傷害UP,use CSV,use CSV
+WarriorSlashDamageUP,WarriorSlashDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3699,ウォリアーの斬属性ダメージUP,狂戰士的斬撃屬性傷害UP,鬥士的斬撃屬性傷害UP,鬥士的斬擊屬性傷害UP,狂戰士的斬撃屬性傷害UP,鬥士的斬擊屬性傷害UP,keep JSON,use CSV
+WarriorStrikeDamageUP,WarriorImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3700,ウォリアーの打属性ダメージUP,狂戰士的打撃屬性傷害UP,鬥士的打撃屬性傷害UP,鬥士的打擊屬性傷害UP,狂戰士的打撃屬性傷害UP,鬥士的打擊屬性傷害UP,keep JSON,use CSV
+WarriorNonattributeDamageUP,WarriorNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3702,ウォリアーの無属性ダメージUP,狂戰士的無屬性傷害UP,鬥士的無屬性傷害UP,鬥士的無屬性傷害UP,狂戰士的無屬性傷害UP,鬥士的無屬性傷害UP,use CSV,use CSV
+WarriorFireDamageUP,WarriorFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3703,ウォリアーの炎属性ダメージUP,狂戰士的火屬性傷害UP,鬥士的火屬性傷害UP,鬥士的火炎屬性傷害UP,狂戰士的火屬性傷害UP,鬥士的火炎屬性傷害UP,keep JSON,use CSV
+WarriorIceDamageUP,WarriorIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3704,ウォリアーの氷属性ダメージUP,狂戰士的冰屬性傷害UP,鬥士的冰屬性傷害UP,鬥士的冰屬性傷害UP,狂戰士的冰屬性傷害UP,鬥士的冰屬性傷害UP,use CSV,use CSV
+WarriorLightningDamageUP,WarriorLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3705,ウォリアーの雷属性ダメージUP,狂戰士的雷屬性傷害UP,鬥士的雷屬性傷害UP,鬥士的雷屬性傷害UP,狂戰士的雷屬性傷害UP,鬥士的雷屬性傷害UP,use CSV,use CSV
+WarriorHolyDamageUP,WarriorHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3706,ウォリアーの聖属性ダメージUP,狂戰士的聖屬性傷害UP,鬥士的聖屬性傷害UP,鬥士的聖屬性傷害UP,狂戰士的聖屬性傷害UP,鬥士的聖屬性傷害UP,use CSV,use CSV
+WarriorDarkDamageUP,WarriorDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3707,ウォリアーの闇属性ダメージUP,狂戰士的暗屬性傷害UP,鬥士的暗屬性傷害UP,鬥士的暗屬性傷害UP,狂戰士的暗屬性傷害UP,鬥士的暗屬性傷害UP,use CSV,use CSV
+ElementArcherStrikeDamageUP,ElementArcherImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3691,エレメントアーチャーの打属性ダメージUP,元素弓手的打撃屬性傷害UP,元素弓手的打撃屬性傷害UP,元素弓手的打擊屬性傷害UP,元素弓手的打撃屬性傷害UP,元素弓手的打擊屬性傷害UP,keep JSON,use CSV
+ElementArcherPierceDamageUP,ElementArcherPierceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3692,エレメントアーチャーの射属性ダメージUP,元素弓箭手的射撃屬性傷害UP,元素弓手的射撃屬性傷害UP,元素弓手的射擊屬性傷害UP,元素弓箭手的射撃屬性傷害UP,元素弓手的射擊屬性傷害UP,keep JSON,use CSV
+ElementArcherNonattributeDamageUP,ElementArcherNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3693,エレメントアーチャーの無属性ダメージUP,元素弓箭手的無屬性傷害UP,元素弓手的無屬性傷害UP,元素弓手的無屬性傷害UP,元素弓箭手的無屬性傷害UP,元素弓手的無屬性傷害UP,use CSV,use CSV
+ElementArcherFireDamageUP,ElementArcherFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3694,エレメントアーチャーの炎属性ダメージUP,元素弓手的火屬性傷害UP,元素弓手的火屬性傷害UP,元素弓手的火炎屬性傷害UP,元素弓手的火屬性傷害UP,元素弓手的火炎屬性傷害UP,keep JSON,use CSV
+ElementArcherIceDamageUP,ElementArcherIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3695,エレメントアーチャーの氷属性ダメージUP,元素弓手的冰屬性傷害UP,元素弓手的冰屬性傷害UP,元素弓手的冰屬性傷害UP,元素弓手的冰屬性傷害UP,元素弓手的冰屬性傷害UP,use CSV,use CSV
+ElementArcherLightningDamageUP,ElementArcherLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3696,エレメントアーチャーの雷属性ダメージUP,元素弓手的雷屬性傷害UP,元素弓手的雷屬性傷害UP,元素弓手的雷屬性傷害UP,元素弓手的雷屬性傷害UP,元素弓手的雷屬性傷害UP,use CSV,use CSV
+ElementArcherHolyDamageUP,ElementArcherHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3697,エレメントアーチャーの聖属性ダメージUP,元素弓手的聖屬性傷害UP,元素弓手的聖屬性傷害UP,元素弓手的聖屬性傷害UP,元素弓手的聖屬性傷害UP,元素弓手的聖屬性傷害UP,use CSV,use CSV
+ElementArcherDarkDamageUP,ElementArcherDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3698,エレメントアーチャーの闇属性ダメージUP,元素弓手的暗屬性傷害UP,元素弓手的暗屬性傷害UP,元素弓手的暗屬性傷害UP,元素弓手的暗屬性傷害UP,元素弓手的暗屬性傷害UP,use CSV,use CSV
+AlchemistStrikeDamageUP,AlchemistImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3709,アルケミストの打属性ダメージUP,煉金術士的打撃屬性傷害UP,煉金術士的打撃屬性傷害UP,煉金術士的打擊屬性傷害UP,煉金術士的打撃屬性傷害UP,煉金術士的打擊屬性傷害UP,keep JSON,use CSV
+AlchemistNonattributeDamageUP,AlchemistNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3711,アルケミストの無属性ダメージUP,煉金術士的無屬性傷害UP,煉金術士的無屬性傷害UP,煉金術士的無屬性傷害UP,煉金術士的無屬性傷害UP,煉金術士的無屬性傷害UP,use CSV,use CSV
+AlchemistFireDamageUP,AlchemistFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3712,アルケミストの炎属性ダメージUP,煉金術士的火屬性傷害UP,煉金術士的火屬性傷害UP,煉金術士的火炎屬性傷害UP,煉金術士的火屬性傷害UP,煉金術士的火炎屬性傷害UP,keep JSON,use CSV
+AlchemistIceDamageUP,AlchemistIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3713,アルケミストの氷属性ダメージUP,煉金術士的冰屬性傷害UP,煉金術士的冰屬性傷害UP,煉金術士的冰屬性傷害UP,煉金術士的冰屬性傷害UP,煉金術士的冰屬性傷害UP,use CSV,use CSV
+AlchemistLightningDamageUP,AlchemistLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3714,アルケミストの雷属性ダメージUP,煉金術士的雷屬性傷害UP,煉金術士的雷屬性傷害UP,煉金術士的雷屬性傷害UP,煉金術士的雷屬性傷害UP,煉金術士的雷屬性傷害UP,use CSV,use CSV
+AlchemistHolyDamageUP,AlchemistHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3715,アルケミストの聖属性ダメージUP,煉金術士的聖屬性傷害UP,煉金術士的聖屬性傷害UP,煉金術士的聖屬性傷害UP,煉金術士的聖屬性傷害UP,煉金術士的聖屬性傷害UP,use CSV,use CSV
+AlchemistDarkDamageUP,AlchemistDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3716,アルケミストの闇属性ダメージUP,煉金術士的暗屬性傷害UP,煉金術士的暗屬性傷害UP,煉金術士的暗屬性傷害UP,煉金術士的暗屬性傷害UP,煉金術士的暗屬性傷害UP,use CSV,use CSV
+SpiritLancerSlashDamageUP,SpiritLancerSlashDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3717,スピリットランサーの斬属性ダメージUP,靈魂槍兵的斬撃屬性傷害UP,霊槍手的斬撃屬性傷害UP,靈槍手的斬擊屬性傷害UP,靈魂槍兵的斬撃屬性傷害UP,靈槍手的斬擊屬性傷害UP,keep JSON,use CSV
+SpiritLancerStrikeDamageUP,SpiritLancerImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3718,スピリットランサーの打属性ダメージUP,靈魂槍兵的打撃屬性傷害UP,霊槍手的打撃屬性傷害UP,靈槍手的打擊屬性傷害UP,靈魂槍兵的打撃屬性傷害UP,靈槍手的打擊屬性傷害UP,keep JSON,use CSV
+SpiritLancerNonattributeDamageUP,SpiritLancerNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3720,スピリットランサーの無属性ダメージUP,靈魂槍兵的無屬性傷害UP,霊槍手的無屬性傷害UP,靈槍手的無屬性傷害UP,靈魂槍兵的無屬性傷害UP,靈槍手的無屬性傷害UP,keep JSON,use CSV
+SpiritLancerFireDamageUP,SpiritLancerFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3721,スピリットランサーの炎属性ダメージUP,靈魂槍兵的火屬性傷害UP,霊槍手的火屬性傷害UP,靈槍手的火炎屬性傷害UP,靈魂槍兵的火屬性傷害UP,靈槍手的火炎屬性傷害UP,keep JSON,use CSV
+SpiritLancerIceDamageUP,SpiritLancerIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3722,スピリットランサーの氷属性ダメージUP,靈魂槍兵的冰屬性傷害UP,霊槍手的冰屬性傷害UP,靈槍手的冰屬性傷害UP,靈魂槍兵的冰屬性傷害UP,靈槍手的冰屬性傷害UP,keep JSON,use CSV
+SpiritLancerLightningDamageUP,SpiritLancerLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3723,スピリットランサーの雷属性ダメージUP,靈魂槍兵的雷屬性傷害UP,霊槍手的雷屬性傷害UP,靈槍手的雷屬性傷害UP,靈魂槍兵的雷屬性傷害UP,靈槍手的雷屬性傷害UP,keep JSON,use CSV
+SpiritLancerHolyDamageUP,SpiritLancerHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3724,スピリットランサーの聖属性ダメージUP,靈魂槍兵的聖屬性傷害UP,霊槍手的聖屬性傷害UP,靈槍手的聖屬性傷害UP,靈魂槍兵的聖屬性傷害UP,靈槍手的聖屬性傷害UP,keep JSON,use CSV
+SpiritLancerDarkDamageUP,SpiritLancerDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3725,スピリットランサーの闇属性ダメージUP,靈魂槍兵的暗屬性傷害UP,霊槍手的暗屬性傷害UP,靈槍手的暗屬性傷害UP,靈魂槍兵的暗屬性傷害UP,靈槍手的暗屬性傷害UP,keep JSON,use CSV
+HighScepterSlashDamageUP,HighScepterSlashDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3726,ハイセプターの斬属性ダメージUP,高音塞普特的斬撃屬性傷害UP,魔法劍士的斬撃屬性傷害UP,魔法劍士的斬擊屬性傷害UP,高音塞普特的斬撃屬性傷害UP,魔法劍士的斬擊屬性傷害UP,keep JSON,use CSV
+HighScepterStrikeDamageUP,HighScepterImpactDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3727,ハイセプターの打属性ダメージUP,高音七分音符的打撃屬性傷害UP,魔法劍士的打撃屬性傷害UP,魔法劍士的打擊屬性傷害UP,高音七分音符的打撃屬性傷害UP,魔法劍士的打擊屬性傷害UP,keep JSON,use CSV
+HighScepterPierceDamageUP,HighScepterPierceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3728,ハイセプターの射属性ダメージUP,高音七分音符的射撃屬性傷害UP,魔法劍士的射撃屬性傷害UP,魔法劍士的射擊屬性傷害UP,高音七分音符的射撃屬性傷害UP,魔法劍士的射擊屬性傷害UP,keep JSON,use CSV
+HighScepterNonattributeDamageUP,HighScepterNonattributeDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3729,ハイセプターの無属性ダメージUP,高音七重奏的無屬性傷害UP,魔法劍士的無屬性傷害UP,魔法劍士的無屬性傷害UP,高音七重奏的無屬性傷害UP,魔法劍士的無屬性傷害UP,use CSV,use CSV
+HighScepterFireDamageUP,HighScepterFireDamageUP,Exact,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3730,ハイセプターの炎属性ダメージUP,高音七重奏的火屬性傷害UP,魔法劍士的火屬性傷害UP,魔法劍士的火炎屬性傷害UP,高音七重奏的火屬性傷害UP,魔法劍士的火炎屬性傷害UP,keep JSON,use CSV
+HighScepterIceDamageUP,HighScepterIceDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3731,ハイセプターの氷属性ダメージUP,高音七重奏的冰屬性傷害UP,魔法劍士的冰屬性傷害UP,魔法劍士的冰屬性傷害UP,高音七重奏的冰屬性傷害UP,魔法劍士的冰屬性傷害UP,use CSV,use CSV
+HighScepterLightningDamageUP,HighScepterLightningDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3732,ハイセプターの雷属性ダメージUP,高音七重奏的雷屬性傷害UP,魔法劍士的雷屬性傷害UP,魔法劍士的雷屬性傷害UP,高音七重奏的雷屬性傷害UP,魔法劍士的雷屬性傷害UP,use CSV,use CSV
+HighScepterHolyDamageUP,HighScepterHolyDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3733,ハイセプターの聖属性ダメージUP,高音塞普特的聖屬性傷害UP,魔法劍士的聖屬性傷害UP,魔法劍士的聖屬性傷害UP,高音塞普特的聖屬性傷害UP,魔法劍士的聖屬性傷害UP,use CSV,use CSV
+HighScepterDarkDamageUP,HighScepterDarkDamageUP,Normalized,1,gui_cmn.arc,ui\00_message\common\item_name.gmd,3734,ハイセプターの闇属性ダメージUP,高七度的暗屬性傷害UP,魔法劍士的暗屬性傷害UP,魔法劍士的暗屬性傷害UP,高七度的暗屬性傷害UP,魔法劍士的暗屬性傷害UP,use CSV,use CSV

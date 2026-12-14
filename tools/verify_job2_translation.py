@@ -57,7 +57,7 @@ def main():
         for repair in repairs_by_ref.get(ref, ()):
             if batch != "g":
                 raise ValueError(f"Unexpected restoration log outside Batch G: {ref!r}")
-            expected = check_format_repair(expected, jp, repair, rules["decorative_labels"])
+            expected = check_format_repair(expected, jp, repair, rules["decorative_labels"], ref)
         if errors := translation_errors(expected, row["msg_en"], font):
             raise ValueError(f"{record['id']} {ref!r}: {errors}")
         if TOKEN.findall(source) == TOKEN.findall(row["msg_en"]):
@@ -149,7 +149,7 @@ def main():
     print(f"F/G: {counts['f']} / {counts['g']} rows; 0 empty, 0 controls, 0 font errors, 0 format errors")
     print(f"Exact source token sequence: F {strict_unchanged_format['f']}/{counts['f']}, "
           f"G {strict_unchanged_format['g']}/{counts['g']}; "
-          f"{len(repairs_by_ref)} G rows with documented spelling/label restorations")
+          f"{len(repairs_by_ref)} G rows with documented token/label repairs")
     print(f"Mixed residue: {len(unresolved)} unresolved rows; {len(named_before)} named examples/family "
           f"identities cleared; shop {sum(store_after.values())} references across {len(store_after)} keys")
 
