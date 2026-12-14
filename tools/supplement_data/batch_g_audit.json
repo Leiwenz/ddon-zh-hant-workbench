@@ -3226,6 +3226,12 @@
           "offset": 55,
           "before": "LQIM",
           "after": "<LQIM>"
+        },
+        {
+          "offset": 61,
+          "before": "",
+          "after": "<LQVA>",
+          "left_context": "能否請祢們帶一個<LQIM>"
         }
       ]
     },
@@ -3279,6 +3285,12 @@
           "offset": 12,
           "before": "LQIM",
           "after": "<LQIM>"
+        },
+        {
+          "offset": 18,
+          "before": "",
+          "after": "<LQVA>",
+          "left_context": "個在陶溪谷採摘的<LQIM>"
         }
       ]
     },
@@ -3601,6 +3613,12 @@
           "offset": 15,
           "before": "LQIM",
           "after": "<LQIM>"
+        },
+        {
+          "offset": 21,
+          "before": "",
+          "after": "<LQVA>",
+          "left_context": "事，\n能給我一個<LQIM>"
         }
       ]
     },
@@ -3839,6 +3857,12 @@
           "offset": 43,
           "before": "LQVA",
           "after": "<LQVA>"
+        },
+        {
+          "offset": 49,
+          "before": "",
+          "after": "<LQEM>",
+          "left_context": "天我看到\n了幾頭<LQVA>"
         }
       ]
     },
@@ -3876,6 +3900,12 @@
           "offset": 56,
           "before": "LQIM",
           "after": "<LQIM>"
+        },
+        {
+          "offset": 62,
+          "before": "",
+          "after": "<LQVA>",
+          "left_context": "如果用一個左右的<LQIM>"
         }
       ]
     },
@@ -3966,6 +3996,12 @@
           "offset": 22,
           "before": "LQIM",
           "after": "<LQIM>"
+        },
+        {
+          "offset": 28,
+          "before": "",
+          "after": "<LQVA>",
+          "left_context": "會襲來――\n收集<LQIM>"
         }
       ]
     },
@@ -4061,6 +4097,12 @@
           "offset": 48,
           "before": "LQIM",
           "after": "<LQIM>"
+        },
+        {
+          "offset": 54,
+          "before": "",
+          "after": "<LQVA>",
+          "left_context": "想補充一個左右的<LQIM>"
         }
       ]
     },
@@ -4077,6 +4119,12 @@
           "offset": 52,
           "before": "〈LQVA〉",
           "after": "<LQVA>"
+        },
+        {
+          "offset": 52,
+          "before": "",
+          "after": "<LQEM>",
+          "left_context": "以\n能不能請祢幇我解決掉一隻"
         }
       ]
     },
@@ -4130,6 +4178,12 @@
           "offset": 4,
           "before": "LQIM",
           "after": "<LQIM>"
+        },
+        {
+          "offset": 10,
+          "before": "",
+          "after": "<LQVA>",
+          "left_context": "如果有個<LQIM>"
         }
       ]
     },
@@ -4283,6 +4337,12 @@
           "offset": 26,
           "before": "LQIM",
           "after": "<LQIM>"
+        },
+        {
+          "offset": 32,
+          "before": "",
+          "after": "<LQVA>",
+          "left_context": "應\n該讓它喝一點<LQIM>"
         }
       ]
     },
@@ -4341,6 +4401,12 @@
           "offset": 46,
           "before": "LQIM",
           "after": "<LQIM>"
+        },
+        {
+          "offset": 52,
+          "before": "",
+          "after": "<LQVA>",
+          "left_context": "息\n呢――如果有<LQIM>"
         }
       ]
     },
@@ -5997,6 +6063,12 @@
           "offset": 36,
           "before": "<LostState>",
           "after": "《迷失狀態》"
+        },
+        {
+          "offset": 99,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "随從郷＞的＜異界的夾縫＞中。"
         }
       ]
     },
@@ -6141,6 +6213,12 @@
           "offset": 66,
           "before": "<Score>",
           "after": "《分數》"
+        },
+        {
+          "offset": 181,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "＞上，祢可以確認自己的排名。"
         }
       ]
     },
@@ -6189,6 +6267,11 @@
           "offset": 148,
           "before": "<KCDASH>",
           "after": "<KC DASH>"
+        },
+        {
+          "offset": 190,
+          "before": "<COL ffddc78>",
+          "after": "<COL ffdc78>"
         }
       ]
     },
@@ -6268,6 +6351,11 @@
           "offset": 121,
           "before": "<KC UI_GOME_MENU>",
           "after": "<KC UI_GAME_MENU>"
+        },
+        {
+          "offset": 142,
+          "before": "<COL fftdc78>",
+          "after": "<COL ffdc78>"
         }
       ]
     },
@@ -6316,6 +6404,12 @@
           "offset": 41,
           "before": "<Communication>",
           "after": "《通訊》"
+        },
+        {
+          "offset": 184,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "進行＜快捷鍵註冊＞會很方便。"
         }
       ]
     },
@@ -6428,6 +6522,12 @@
           "offset": 98,
           "before": "【\nCOLffdc78】",
           "after": "<COL ffdc78>"
+        },
+        {
+          "offset": 125,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "關時僅一次可獲得未公開獎勵。"
         }
       ]
     },
@@ -6465,6 +6565,30 @@
           "offset": 14,
           "before": "<COL78f5ff>",
           "after": "<COL 78f5ff>"
+        },
+        {
+          "offset": 44,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "個\n任務，鏈條就會増加+1個"
+        },
+        {
+          "offset": 76,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "f>鏈條會増加到\n最多15個"
+        },
+        {
+          "offset": 102,
+          "before": "",
+          "after": "</COL>",
+          "left_context": " ffdc78>由於覺者死亡"
+        },
+        {
+          "offset": 126,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "OL ffdc78>任務失敗"
         }
       ]
     },
@@ -7946,6 +8070,97 @@
           "offset": 14,
           "before": "<UNTNGS>",
           "after": "<UNTN GS>"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\skill\\custom_skill_data_09.arc",
+        "ui\\00_message\\skill\\custom_skill_info_09.gmd",
+        7,
+        "CUSTOM_SKILL_INFO_09_111",
+        7
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 109,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "束状態，\n否則随時可以發動。"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_250.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step250.gmd",
+        0,
+        "TUTORIAL_STEP_401",
+        0
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 99,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "外地使用《弱化》在當場復活。"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_334.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step334.gmd",
+        2,
+        "TUTORIAL_STEP_530",
+        2
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 66,
+          "before": "",
+          "after": "</COL>",
+          "left_context": "撃，也能自動阻斷敵人的攻撃。"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\tguide\\tutorial_guide_369.arc",
+        "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step369.gmd",
+        1,
+        "TUTORIAL_STEP_647",
+        1
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 90,
+          "before": "",
+          "after": "<COL ffdc78>",
+          "left_context": ">由於其高防禦性能受到阻礙，"
+        }
+      ]
+    },
+    {
+      "identity": [
+        "\\quest\\q10300203.arc",
+        "ui\\00_message\\quest\\q10300203.gmd",
+        0,
+        "",
+        11
+      ],
+      "repaired_spellings": [
+        {
+          "offset": 9,
+          "before": "",
+          "after": "<COL ff2600>",
+          "left_context": "En..――只要有"
+        },
+        {
+          "offset": 27,
+          "before": "",
+          "after": "</COL>",
+          "left_context": " ff2600>《巨大木材》"
         }
       ]
     }

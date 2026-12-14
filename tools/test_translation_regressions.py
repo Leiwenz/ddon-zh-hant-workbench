@@ -13,7 +13,8 @@ import zipfile
 
 from build_server_texts_zh_hant import line_width
 from build_supplement_mod import (
-    BATCH_FILES, TOKEN_RE, expand_record, load_duplicate_key_groups, normalize_asset_path, validate_record,
+    BATCH_FILES, TOKEN_RE, check_format_repair, expand_record, load_duplicate_key_groups,
+    normalize_asset_path, validate_record,
 )
 from verify_server_localization import (
     BAD_TERMS, MAPPING, PACK, REVIEWED, builder_value, position, read_json, reviewed_mapping, validate_server,
@@ -434,6 +435,92 @@ class TranslationTests(unittest.TestCase):
         ]
         self.assertEqual(len(q47), 1)
         self.assertIn("<NPC 3200>", q47[0]["MsgEn"])
+
+    def test_pilot_enemies_and_quick_chat(self):
+        def text(gmd, index):
+            return self.packed[(r"\ui\gui_cmn.arc", rf"ui\00_message\{gmd}.gmd", str(index))]["MsgEn"]
+
+        for index, name in {
+            74: "大樹人", 85: "雞蛇", 182: "綠色守護者", 213: "鎧甲蟲", 229: "曼德拉草",
+            238: "邪惡之眼", 255: "變異祖爾", 291: "祈禱的龍晶", 298: "大哥布林",
+            313: "哈瓦內羅", 314: "焦黑樹人", 329: "卡托布雷帕斯", 343: "惡龍",
+            350: "紅祖爾", 361: "惡龍", 378: "黑龍",
+        }.items():
+            self.assertEqual(text(r"enemy\enemy_name", index), name, index)
+        for (group, index), phrase in {
+            (3, 9): "謝謝你的好意，還是不用了。", (4, 21): "我要進行異界転移了。",
+            (5, 21): "單人", (6, 96): "快起來！", (7, 12): "一起去收集High Orb (HO)吧！",
+            (7, 27): "擺好招牌姿勢，預備！", (7, 30): "一、二、三，開始！",
+            (7, 33): "來，說「茄子」！", (7, 48): "復活啦！！", (7, 65): "不給糖就搗蛋！",
+            (8, 26): "讓敵人陷入崩潰狀態！", (8, 28): "擊飛力高的技能有效！",
+        }.items():
+            self.assertEqual(text(rf"simple_com\chat_com_text_{group:02}", index), phrase, (group, index))
+
+    def test_repaired_input_and_color_tags(self):
+        def check(gmd, index, copies=1, expected=None):
+            rows = [r for r in self.rows if r["GmdPath"].endswith("\\" + gmd + ".gmd")
+                    and r["ReadIndex"] == str(index)]
+            self.assertEqual(len({r["ArcPath"] for r in rows}), copies, gmd)
+            for row in rows:
+                actual = TOKEN_RE.findall(row["MsgEn"])
+                self.assertEqual(actual, expected if expected is not None else TOKEN_RE.findall(row["MsgJp"]),
+                                 slot(row))
+                self.assertEqual(actual.count("<KEYM>"), actual.count("</KEYM>"), slot(row))
+                depth = 0
+                for token in actual:
+                    depth += int(token.startswith("<COL ")) - int(token == "</COL>")
+                    self.assertIn(depth, (0, 1), slot(row))
+                self.assertEqual(depth, 0, slot(row))
+
+        check("area16_rank_reward", 12, expected=["<SPOT 910>", "<SPOT 944>"])
+        for index in (2, 3):
+            check("normal_skill_command_05", index, expected=[
+                "<PADM>", "<KC ATTACK2>", "<KEYM>", "<KC ATTACK2>", "</KEYM>",
+                "<PADM>", "<KC ATTACK2>", "<KEYM>", "<KC ATTACK1>", "<KC ATTACK2>", "</KEYM>",
+            ])
+        check("normal_skill_command_11", 3)
+        for guide, index in ((27, 0), (29, 1), (29, 2), (80, 0), (214, 0), (224, 1),
+                             (337, 0), (348, 1), (369, 1), (374, 0), (378, 1), (428, 0)):
+            check(f"tutorial_guide_step{guide}", index)
+        gold = ["<COL ffdc78>", "</COL>"]
+        check("tutorial_guide_step238", 0, expected=gold * 3)
+        check("tutorial_guide_step317", 0, expected=["<COL 78f5ff>", "</COL>"] + gold * 3)
+        check("q10320701", 9, expected=["<COL ff2600>", "</COL>"])
+        check("q60000008", 8)
+        check("character_edit", 24, 2)
+        check("item_strage_box", 93, 3)
+        check("pawn_expedition", 19, 4)
+        for index in (40, 43, 45):
+            check("hud", index)
+        for index in (71, 79):
+            check("persona04", index, expected=["<VAL>"] * 3)
+
+    def test_board_quest_variables_and_duplicate_keys(self):
+        ids = (40000054, 40000061, 40000074, 40000096, 40000112, 40000137, 40000210, 40000222,
+               40000285, 40200001, 40200012, 40200023, 40200028, 40200108, 40200117, 40200134,
+               40200150, 40200157, 40300020, 40300023, 40300053, 40300107, 40300113, 40300139)
+        for quest in ids:
+            key = rf"\quest\q{quest}.arc", rf"ui\00_message\quest_info\q{quest}_00.gmd", "1"
+            row = self.packed[key]
+            self.assertEqual(row["Key"], "", key)
+            tokens = TOKEN_RE.findall(row["MsgEn"])
+            self.assertEqual(tokens, TOKEN_RE.findall(row["MsgJp"]), key)
+            self.assertEqual(tokens.count("<LQVA>"), 1, key)
+            self.assertEqual(tokens.count("<LQIM>") + tokens.count("<LQEM>"), 1, key)
+
+    def test_tag_repair_guards(self):
+        record = next(r for r in read_json(DATA / BATCH_FILES["d"]) if r["id"] == "D-3997")
+        font = set(read_json(DATA / "font_charset.json")["codepoints"])
+        self.assertFalse(validate_record("d", record, font))
+        self.assertTrue(validate_record("d", dict(record, zh_text=record["jp_text"]), font))
+        wrong = dict(record, refs=[dict(record["refs"][0], read_index=4)])
+        self.assertTrue(validate_record("d", wrong, font))
+        repair = dict(offset=6, before="", after="<LQVA>", left_context="<LQIM>")
+        jp = "<LQIM><LQVA>"
+        self.assertEqual(check_format_repair("<LQIM>", jp, repair, {}), jp)
+        for source in ("<LQEM>", jp):
+            with self.assertRaises(ValueError):
+                check_format_repair(source, jp, repair, {})
 
     def test_machina_family(self):
         names = {

@@ -3,7 +3,7 @@
 - R 服单文件入口是 `R服注入三套字库.cmd`。它必须使用纯 ASCII、无 BOM 和 CRLF，避免 Windows CMD 在多字节代码页下跳转错位。中文菜单在 Windows PowerShell 5.1 脚本的 `-Interactive` 模式中，脚本使用带 BOM 的 UTF-8。
 - PowerShell 和 Python 字库工具须保持六项兼容性检查及报告格式一致。默认在全量检查通过后才在客户端目录暂存归档，兼容性拦截退出码为 `2`。诊断报告默认写到启动器或仓库目录，失败时回退到系统临时目录。
 - 字库注入和还原验收一律使用工作区里的客户端副本。
-- 当前补丁涵盖 Batch A–H（27,745 组 / 33,843 行，1,174 条重名 Key 受保护），校验入口为 `python tools\build_supplement_mod.py --validate-only` 与 `python tools\sync_zh_translation.py --verify --pack-only`。
+- 当前补丁涵盖 Batch A–H（27,879 组 / 33,983 行，1,180 条重名 Key 受保护），校验入口为 `python tools\build_supplement_mod.py --validate-only` 与 `python tools\sync_zh_translation.py --verify --pack-only`。
 - 2026-12-10 已同步 Dixdros `DDON_Translation` 服务端自定义文本 465 行繁中定稿（`tools\supplement_data\server_texts_zh_hant\`、`tools\build_server_texts_zh_hant.py`、`tools\sync_server_texts_to_batches.py`），并将全部校订与 27 条新增任务对白（`E-0265`～`E-0291`）合入 Batch A/E 及 `dist\DDON_Traditional_Chinese_Revival_launcher_mod.zip`；随后完成全客户端假名方块审计（`tools\supplement_data\kana_audit_fix_report.md`、`tools\fix_remaining_kana_ui.py`），在 Batch D 追加 424 组 / 3,232 行（含 79 条任务标题副本、149 条原日文字形 UI/技能、2,996 条 Caplink 界面等），三套字库在 `build_jpn24_font.py` 中补齐至 1,512 条别名（GFD 记录数 8,781 / 8,837 / 8,781）。
 - 公开仓内所有脚本与文档必须保持相对路径脱敏，严禁写入本机用户名或硬编码盘符路径。
 
@@ -45,5 +45,11 @@
 
 - 新增 `tools/full_audit_pipeline.py`（中间分片与缓存位于已忽略的 `.audit_cache/`），支持 `prepare` / `scan-static` / `run-dsh` 三步断点续跑：
   - **基线合并注意事项**：上游 `DDON-translation/Traditional Chinese/gmd.csv` 存在两个同名 `MsgJp` 表头（第 2 列为真日文，第 8 列为空），必须用 `csv.reader` 按列索引读取并叠加 `dist` 的 `gmd_supplement.csv`。合并后全库唯一 `(ArcPath, GmdPath, ReadIndex)` 共 134,543 槽位，去重非空可审 103,218 条 / 422 片（`P1` 77 片、`P2` 110 片、`P3` 235 片），自动标注 Batch 归属与 `dca32ad` 758 条回退红线。
-  - **Zero-Token 静态全检**已定位 1,237 条线索，其中含 **131 处真实控制标签拼写/闭合破损**（如 `<KCATTCK2>`、`<KCWEAON_MAIN>`、`<COL ffddc78>`、`</COL>` 缺失等）与 612 处疑似断词线索。
-  - **首批 DeepSeek 官方 API 试扫**完成 `enemy` + `simple_com`（4 片 / 796 条，239.7s，0 失败），产出 103 条候选（含 `Catoblepas → 卡特布雷通行證`、`レッドズール → 紅牛`、`ふっかーつ！！ → 哈哈哈！！` 等明显机翻），待按批交 Codex (`gpt-6.3-astra` + `high`) 过滤误报、过 7,269 字库及 `revert758` 保护后正式落盘。
+  - **Zero-Token 静态全检**已定位 1,237 条线索，其中含 **131 处标签序列差异**（如 `<KCATTCK2>`、`<KCWEAON_MAIN>`、`<COL ffddc78>`、`</COL>` 缺失等）与 612 处疑似断词线索。
+  - **首批 DeepSeek 官方 API 试扫**完成 `enemy` + `simple_com`（4 片 / 796 条，239.7s，0 失败），产出 103 条候选。
+
+## 2026-12-14 P1 试扫与标签复核
+
+- [逐条清单和验收输出](tools/supplement_data/p1_pilot_and_tags_audit.md)。标签采纳 92/131，试扫采纳 98/103。新增 D-3995～D-4128，原位更新 D/G/H，共改动 196 个槽位。旧缓存只读，复扫前注意基线差异。
+- 原文自身有误的 5 个槽位按完整位置和日文标签序列限定修复。Batch G 补入缺失标签时，`batch_g_audit.json` 的 `offset` 和 `left_context` 指向依次执行已有修复后的文本，最终序列必须与日文一致。保留 G-1975 的孤立闭标例外。
+- `build_supplement_mod.py` 写入根目录 `zh-hant-pack.zip`，`--verify --pack-only` 读取该文件。回归与服务端验证读取 dist，重建后务必同步 Revival ZIP 并核对 SHA-256。

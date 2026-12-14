@@ -156,6 +156,35 @@ def has_stray_controls(source, target):
     )
 
 
+def reviewed_tag_sequence(record):
+    """Correct five malformed JP sequences only at their audited archive positions."""
+    tokens = TOKEN_RE.findall(record["jp_text"])
+    refs = list(expand_record("d", record))
+    if len(refs) != 1:
+        return tokens
+    arc, gmd, index, key, read = identity(refs[0])
+    if (arc == r"\skill\normal_skill_data_05.arc"
+            and gmd == r"ui\00_message\skill\normal_skill_command_05.gmd"
+            and index == read and read in (2, 3) and key == f"NORMAL_SKILL_COMMAND_05_{70 + read}"
+            and tokens == ["<PADM>", "<KC ATTACK2>", "<KEYM>", "<KC ATTACK2>", "</KEYM>",
+                           "<PADM>", "<KC ATTACK2>", "<KEYM>", "<KC ATTACK1>", "<KC ATTACK2>"]):
+        return tokens + ["</KEYM>"]
+    gold = ["<COL ffdc78>", "</COL>"]
+    if (arc, gmd, index, key, read) == (
+            r"\tguide\tutorial_guide_238.arc", r"ui\00_message\tutorial_guide\steps\tutorial_guide_step238.gmd",
+            0, "TUTORIAL_STEP_379", 0) and tokens == gold * 2 + ["</COL>"] + gold:
+        return gold * 3
+    if (arc, gmd, index, key, read) == (
+            r"\tguide\tutorial_guide_317.arc", r"ui\00_message\tutorial_guide\steps\tutorial_guide_step317.gmd",
+            0, "TUTORIAL_STEP_498", 0) and tokens == ["<COL 78f5ff>", "</COL>"] + gold * 2 + [gold[0]] * 2:
+        return tokens[:-1] + ["</COL>"]
+    if (arc, gmd, index, key, read) == (
+            r"\quest\q10320701.arc", r"ui\00_message\quest\q10320701.gmd",
+            0, "", 9) and tokens == ["<COL ff2600>", "<COL ff2600>", "</COL>"]:
+        return tokens[1:]
+    return tokens
+
+
 def validate_record(batch, record, charset):
     errors = []
     entry_id = str(record.get("id", "<unknown>"))
@@ -170,7 +199,12 @@ def validate_record(batch, record, charset):
     for ch in missing:
         errors.append(f"FONT {prefix}: {ch} U+{ord(ch):04X}")
 
-    if batch not in ("f", "g"):
+    if batch == "d" and record.get("reason") == "tag_mismatch":
+        expected = reviewed_tag_sequence(record)
+        actual = TOKEN_RE.findall(zh_text)
+        if actual != expected:
+            errors.append(f"TAG {prefix}: expected {expected!r}, got {actual!r}")
+    elif batch not in ("f", "g"):
         source_tokens = sorted(LEGACY_TOKEN_RE.findall(source_for(record)))
         jp_tokens = sorted(LEGACY_TOKEN_RE.findall(record.get("jp_text") or ""))
         translated_tokens = sorted(LEGACY_TOKEN_RE.findall(zh_text))
@@ -194,6 +228,15 @@ def validate_record(batch, record, charset):
 def check_format_repair(source, jp, repair, decorations, ref=None):
     start = repair["offset"]
     before, after = repair["before"], repair["after"]
+    if before == "" and "left_context" in repair:
+        # A wholly missing token has no misspelling to match. Pin its insertion
+        # to the preceding text in the source after earlier repairs were applied.
+        context = repair["left_context"]
+        if (not context or not len(context) <= start <= len(source)
+                or source[start - len(context):start] != context
+                or TOKEN_RE.findall(source).count(after) >= TOKEN_RE.findall(jp).count(after)):
+            raise ValueError(f"Unverified token insertion: {repair!r}")
+        return source[:start] + after + source[start:]
     if not before or start < 0 or source[start:start + len(before)] != before:
         raise ValueError(f"Restoration source does not match: {repair!r}")
     jp_tokens = TOKEN_RE.findall(jp)
@@ -297,6 +340,9 @@ def validate_batches(data_dir, batches, charset):
                         try:
                             for repair in repairs[ref]:
                                 expected = check_format_repair(expected, record["jp_text"], repair, decorations, ref)
+                            if any("left_context" in repair for repair in repairs[ref]):
+                                if TOKEN_RE.findall(expected) != TOKEN_RE.findall(record["jp_text"]):
+                                    raise ValueError("Inserted tokens do not reconstruct the Japanese sequence")
                         except ValueError as error:
                             errors.append(f"TAG {record['id']} {ref!r}: {error}")
                             continue

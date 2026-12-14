@@ -22527,7 +22527,7 @@
     "reason": "term_align",
     "jp_text": "この森におられる覚者様に、エリアマスターとしての依頼です\n近頃この森は、<LQEM>により荒らされることがしばしば――\n浅き森への侵出を防ぐため、<LQVA>体の討伐にてご協力をお願いしたいのです",
     "source_text": "這是我作爲區域主宰對這片森林中的覺者大\n人的委託。最近這片森林經常遭到<LQEM>的破壞―\n―爲了防止<LQVA>入侵淺層森林，我想請求祢協助\n討伐<LQVA>的身體。",
-    "zh_text": "這是我作爲區域大師對這片森林中的覺者大\n人的委託。最近這片森林經常遭到<LQEM>的破壞―\n―爲了防止<LQVA>入侵淺層森林，我想請求你協助\n討伐<LQVA>的身體。",
+    "zh_text": "身為區域大師，我想委託林中的覺者。\n最近這裡常遭<LQEM>破壞。\n為了防止它們入侵淺層森林，\n請協助討伐<LQVA>隻。",
     "refs": [
       {
         "arc_path": "\\quest\\q40000210.arc",
@@ -23411,7 +23411,7 @@
     "reason": "term_align",
     "jp_text": "各地で起こっているワールドクエストとその報酬は\n<COL ffdc78>《レスタニアニュース》</COL>でいつでも確認できます\nまた、各拠点の<COL ffdc78>《エリアマスター》が持つ\n《ワールドクエスト情報》</COL>では、発生場所や討伐敵\nなどの詳細情報が得られます\nもう一つのポイントは\n<COL ffdc78>《公開クエスト》か《未公開クエスト》</COL>によって\n報酬や遊び方が異なることです",
     "source_text": "各地發生的世界任務及其報酬随時可以在<COL ffdc78>《雷\n斯塔呢亞新聞》</COL>中察看此信息。此外，各據點\n<COL ffdc78>《區域主宰》所持有的<COL ffdc78>《世界任務信息》</COL>中可以獲得\n發生地點和討伐敵人等詳細信息。令一個要\n點是：\n<COL ffdc78>《公開任務》和《未公開任務》</COL>的報酬和玩\n法各不相同。",
-    "zh_text": "各地發生的世界任務及其報酬随時可以在<COL ffdc78>《雷\n斯塔呢亞新聞》</COL>中察看此信息。此外，各據點\n<COL ffdc78>《區域大師》所持有的<COL ffdc78>《世界任務信息》</COL>中可以獲得\n發生地點和討伐敵人等詳細信息。令一個要\n點是：\n<COL ffdc78>《公開任務》和《未公開任務》</COL>的報酬和玩\n法各不相同。",
+    "zh_text": "各地發生的世界任務及其報酬随時可以在<COL ffdc78>《雷\n斯塔呢亞新聞》</COL>中察看此信息。此外，各據點\n<COL ffdc78>《區域大師》所持有的《世界任務信息》</COL>中可以獲得\n發生地點和討伐敵人等詳細信息。令一個要\n點是：\n<COL ffdc78>《公開任務》和《未公開任務》</COL>的報酬和玩\n法各不相同。",
     "refs": [
       {
         "arc_path": "\\tguide\\tutorial_guide_42.arc",
@@ -31511,7 +31511,7 @@
     "reason": "5_stick",
     "jp_text": "エレメントアーチャ―の魔矢は、攻撃だけで\nなく自身や味方の回復・支援も行えます\n＜基本操作／支援＞\n<PADM>　【<KC WEAPON_MAIN>】助真の構え（支援矢構え）<KEYM>　【<KC HOLD_BOW>】+【<ICON MOUSE_WHL_4>前後】構え変更（初期設定の場合）</KEYM>\n<PADM>　【<KC WEAPON_MAIN>】＋【右スティック】\n　　　　　　助真の魔眼（複数味方ロックオン）<KEYM>　【<KC HOLD_BOW>】助真の構え（支援矢構え）\n　【<KC HOLD_BOW>】＋【<ICON MOUSE>移動】助真の魔眼（複数味方ロックオン）</KEYM>\n　　構えながら【<KC SHOOT>】助真の矢\n　【<KC CHANGE_ARROW>】癒しの装（自分を回復）",
     "source_text": "元素弓箭的魔箭不僅可以攻撃，還可以恢復\n和支援自己和同伴＜基本操作/支援＞\n<PADM>【<KC WEAPON_MAIN>】助手\n的姿勢(支援箭姿勢)<KEYM>【<KC HOLD_BOW>】+【<ICON MOUSE_WHL_4>前後】姿勢\n變更(初始設定情況下)</KEYM>\n<PADM>【<KCWEAON_MAIN>】+【右手杖\n】助手的魔眼(多方鎖定)<KEYM>【<KCHOOD_BOW>】助手的姿勢\n(支援箭状態)【<KC HOLD_BOW>】+【<ICON MOUSE>移動】助真的魔眼\n(多方鎖定)</KEYM>\n一邊擺好架勢【<KC SHOOT>】助真的箭\n【<KC CHANGE_ARROW>】治癒之裝(自我恢復)",
-    "zh_text": "元素弓箭的魔箭不僅可以攻撃，還可以恢復\n和支援自己和同伴＜基本操作/支援＞\n<PADM>【<KC WEAPON_MAIN>】助手\n的姿勢(支援箭姿勢)<KEYM>【<KC HOLD_BOW>】+【<ICON MOUSE_WHL_4>前後】姿勢\n變更(初始設定情況下)</KEYM>\n<PADM>【<KCWEAON_MAIN>】+【右搖桿\n】助手的魔眼(多方鎖定)<KEYM>【<KCHOOD_BOW>】助手的姿勢\n(支援箭状態)【<KC HOLD_BOW>】+【<ICON MOUSE>移動】助真的魔眼\n(多方鎖定)</KEYM>\n一邊擺好架勢【<KC SHOOT>】助真的箭\n【<KC CHANGE_ARROW>】治癒之裝(自我恢復)",
+    "zh_text": "元素弓箭的魔箭不僅可以攻撃，還可以恢復\n和支援自己和同伴＜基本操作/支援＞\n<PADM>【<KC WEAPON_MAIN>】助手\n的姿勢(支援箭姿勢)<KEYM>【<KC HOLD_BOW>】+【<ICON MOUSE_WHL_4>前後】姿勢\n變更(初始設定情況下)</KEYM>\n<PADM>【<KC WEAPON_MAIN>】+【右搖桿\n】助手的魔眼(多方鎖定)<KEYM>【<KC HOLD_BOW>】助手的姿勢\n(支援箭状態)【<KC HOLD_BOW>】+【<ICON MOUSE>移動】助真的魔眼\n(多方鎖定)</KEYM>\n一邊擺好架勢【<KC SHOOT>】助真的箭\n【<KC CHANGE_ARROW>】治癒之裝(自我恢復)",
     "refs": [
       {
         "arc_path": "\\tguide\\tutorial_guide_214.arc",
@@ -95646,6 +95646,2326 @@
         "index": 0,
         "key": "",
         "read_index": 328
+      }
+    ]
+  },
+  {
+    "id": "D-3995",
+    "gmd_path": "ui\\00_message\\master\\area16_rank_reward.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "封鎖エリアが開放《<SPOT 910>》\n封鎖交通路が復旧《<SPOT 944>へ続く崖崩れ》",
+    "source_text": "封鎖區域開放<SPOT 910>封鎖交通道路恢復<SPOT 944>延伸至<SPOT 944>懸崖\n崩塌",
+    "zh_text": "開放封鎖區域《<SPOT 910>》\n修復因山崩而中斷的道路，通往《<SPOT 944>》。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIAreaMaster.arc",
+        "arc_name": "uGUIAreaMaster.arc",
+        "index": 12,
+        "key": "AREA_RANK_REWARD_303",
+        "read_index": 12
+      }
+    ]
+  },
+  {
+    "id": "D-3996",
+    "gmd_path": "ui\\00_message\\skill\\custom_skill_info_08.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "起爆性のある魔矢を放つ\n敵に刺さった魔矢への攻撃には爆発がともなう\n爆発に接触した周囲の敵は中心地に吹き飛ぶ\n<COL ffdc78>LV UP毎に攻撃威力の上昇\nLV.６で爆発範囲が拡張</COL>",
+    "source_text": "對射出具有起爆性魔箭的敵人發動攻撃時，\n如果魔箭刺中敵人，就會引發爆炸。周圍的\n敵人一旦接触到這種爆炸，就會被炸飛到中\n心地帶。\n<COL ffdc78>毎昇級一級，攻撃威力都會提昇。\n昇級到LV.6後，爆炸範圍將進一歩擴大。",
+    "zh_text": "對射出具有起爆性魔箭的敵人發動攻撃時，\n如果魔箭刺中敵人，就會引發爆炸。周圍的\n敵人一旦接触到這種爆炸，就會被炸飛到中\n心地帶。\n<COL ffdc78>毎昇級一級，攻撃威力都會提昇。\n昇級到LV.6後，爆炸範圍將進一歩擴大。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\skill\\custom_skill_data_08.arc",
+        "arc_name": "custom_skill_data_08.arc",
+        "index": 3,
+        "key": "CUSTOM_SKILL_INFO_08_94",
+        "read_index": 3
+      }
+    ]
+  },
+  {
+    "id": "D-3997",
+    "gmd_path": "ui\\00_message\\skill\\normal_skill_command_05.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<PADM><KC ATTACK2>を押し、左スティックを倒して３属性を選択<KEYM><KC ATTACK2>を押し、マウス移動で３属性を選択</KEYM>\n<PADM><KC ATTACK2>を押して属性決定<KEYM><KC ATTACK1>または<KC ATTACK2>を押して属性決定",
+    "source_text": "按下<PADM><KC ATTACK2>,倒下左滑塊選擇3個屬性<KEYM>按下<KC ATTACK2>,通過鼠\n標移動選擇3個屬性<KEYM>\n按下<PADM><KCATTCK2>,通過按下<KC ATTACK1>或<KC ATTACK2>來決\n定屬性",
+    "zh_text": "<PADM>按下<KC ATTACK2>，推動左搖桿從3種屬性中選擇<KEYM>按下<KC ATTACK2>，移動滑鼠從3種屬性中選擇</KEYM>\n<PADM>按下<KC ATTACK2>確認屬性<KEYM>按下<KC ATTACK1>或<KC ATTACK2>確認屬性</KEYM>",
+    "refs": [
+      {
+        "arc_path": "\\skill\\normal_skill_data_05.arc",
+        "arc_name": "normal_skill_data_05.arc",
+        "index": 2,
+        "key": "NORMAL_SKILL_COMMAND_05_72",
+        "read_index": 2
+      }
+    ]
+  },
+  {
+    "id": "D-3998",
+    "gmd_path": "ui\\00_message\\skill\\normal_skill_command_05.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<PADM><KC ATTACK2>を押し、左スティックを倒して５属性を選択<KEYM><KC ATTACK2>を押し、マウス移動で５属性を選択</KEYM>\n<PADM><KC ATTACK2>を押して属性決定<KEYM><KC ATTACK1>または<KC ATTACK2>を押して属性決定",
+    "source_text": "按下<PADM><KC ATTACK2>,倒下左滑塊選擇5個屬性<KEYM>按下<KC ATTACK2>,通過鼠\n標移動選擇5個屬性<KEYM>\n按下<PADM><KCATTCK2>,通過按下<KC ATTACK1>或<KC ATTACK2>來決\n定屬性",
+    "zh_text": "<PADM>按下<KC ATTACK2>，推動左搖桿從5種屬性中選擇<KEYM>按下<KC ATTACK2>，移動滑鼠從5種屬性中選擇</KEYM>\n<PADM>按下<KC ATTACK2>確認屬性<KEYM>按下<KC ATTACK1>或<KC ATTACK2>確認屬性</KEYM>",
+    "refs": [
+      {
+        "arc_path": "\\skill\\normal_skill_data_05.arc",
+        "arc_name": "normal_skill_data_05.arc",
+        "index": 3,
+        "key": "NORMAL_SKILL_COMMAND_05_73",
+        "read_index": 3
+      }
+    ]
+  },
+  {
+    "id": "D-3999",
+    "gmd_path": "ui\\00_message\\skill\\normal_skill_command_11.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<PADM>空中で左スティックを倒しながら<KC ATTACK1>を押す<KEYM>空中で移動キーを押しながら<KC ATTACK1>を押す</KEYM>",
+    "source_text": "<PADM>在空中按下<KC ATTACK1>的同時放下左操縱桿<KEYM>在空中按下\n<KCATTCK1>的同時按下移動鍵</KEYM>",
+    "zh_text": "<PADM>在空中按下<KC ATTACK1>的同時放下左操縱桿<KEYM>在空中按下\n<KC ATTACK1>的同時按下移動鍵</KEYM>",
+    "refs": [
+      {
+        "arc_path": "\\skill\\normal_skill_data_11.arc",
+        "arc_name": "normal_skill_data_11.arc",
+        "index": 3,
+        "key": "NORMAL_SKILL_COMMAND_11_174",
+        "read_index": 3
+      }
+    ]
+  },
+  {
+    "id": "D-4000",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step224.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "ポーン命令は【<KC UI_GAME_MENU>】ゲームメニュー\n《キャラクター》の<COL ffdc78>《ポーン命令》</COL>から\n行えます\nただし、戦闘時とっさに命令を下すには\n【<KC UI_SC_COMMU>】簡易コミュニケーションに\nショートカット登録しておくことをおすすめします",
+    "source_text": "隨從指令可以通過遊戲菜單《角色》中的<COL ffdc78>《隨從指令》</COL>來\n執行。不過，如果想在戰鬥中立即下達命令，\n建議在簡單通信中註冊快捷鍵。",
+    "zh_text": "按【<KC UI_GAME_MENU>】開啟遊戲選單，\n從《角色》中的<COL ffdc78>《隨從指令》</COL>下達命令。\n若想在戰鬥中立即下令，建議先在\n【<KC UI_SC_COMMU>】簡易通訊中設定快捷鍵。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_224.arc",
+        "arc_name": "tutorial_guide_224.arc",
+        "index": 1,
+        "key": "TUTORIAL_STEP_355",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4001",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step233.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "エリアランクが上がると、時として新たな\n強敵が<COL ffdc78>《魔物警戒スポット》</COL>に登場します\n<COL ffdc78>そういった強敵には固有の名前がついており\n討伐すると高グレードの装備や珍しいアイテムを\n手に入れることができます</COL>",
+    "source_text": "随着區域等級的提昇，有時會有新的強敵出\n現在<COL ffdc78>《魔物警戒地點》</COL>中。\n<COL ffdc78>這些強敵都有自己\n的固有名稱，通過討伐它們可以獲得高級裝\n備和稀有道具。",
+    "zh_text": "随着區域等級的提昇，有時會有新的強敵出\n現在<COL ffdc78>《魔物警戒地點》</COL>中。\n<COL ffdc78>這些強敵都有自己\n的固有名稱，通過討伐它們可以獲得高級裝\n備和稀有道具。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_233.arc",
+        "arc_name": "tutorial_guide_233.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_370",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4002",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step238.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "ワールドクエストやボードクエストをこなして\n地域の問題解決に貢献すると、エリアでの\n名声値<COL ffdc78>《エリアポイント》</COL>が溜まります\n《エリアポイント》が一定に達すると、地域の\n名声度<COL ffdc78>《エリアランク》</COL>が上がります</COL>\n<COL ffdc78>エリアランクが上がることで\n封鎖区域の開放、支援品の向上、新たな強敵の\n登場といった変化が発生します</COL>",
+    "source_text": "通過完成世界任務或面板任務爲解決地區問\n題做出貢獻，可以積累在該地區的聲望値<COL ffdc78>《區\n域點數》</COL>當《區域點數》達到一定水平時，該地區\n的聲望度<COL ffdc78></COL>就會提高。\n<COL ffdc78>随着區域等級的提高，\n封鎖區域的開放、支援物資的改善、新強\n敵的出現等變化都會發生。",
+    "zh_text": "通過完成世界任務或面板任務爲解決地區問\n題做出貢獻，可以積累在該地區的聲望値<COL ffdc78>《區\n域點數》</COL>當《區域點數》達到一定水平時，該地區\n的聲望度<COL ffdc78>《區域等級》</COL>就會提高。\n<COL ffdc78>随着區域等級的提高，\n封鎖區域的開放、支援物資的改善、新強\n敵的出現等變化都會發生。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_238.arc",
+        "arc_name": "tutorial_guide_238.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_379",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4003",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step24.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "ゲームメニュー《マップ》の操作\n＜地図切替　詳細／フィールド／広域＞\n　【<KC UI_LB>／<KC UI_RB>】で切替\n＜表示変更＞\n　【<KC UI_MAP_ZOOM_IN>／<KC UI_MAP_ZOOM_OUT>】ズームイン／アウト\n　【<KC UI_Y>】透明度の変更\n＜フリーマーカー＞　\n　【<KC UI_MAP_FREEMARKER>】設置／消去（長押し）",
+    "source_text": "遊戲菜單《地圖》的操作\n＜地圖切換，詳細/字段\n/廣域＞\n<KC UI_LB>/<KC UI_RB>切換\n＜顯示變更＞\n<KC UI_MAP_ZOOM_IN>/<KC UI_MAP_ZOOME_OUT>放大/縮小<KC UI_Y>透明度變\n更\n＜自由標記＞<KC UI_MAP_FREEMARKER>安裝/刪除(長按)",
+    "zh_text": "遊戲菜單《地圖》的操作\n＜地圖切換，詳細/字段\n/廣域＞\n<KC UI_LB>/<KC UI_RB>切換\n＜顯示變更＞\n<KC UI_MAP_ZOOM_IN>/<KC UI_MAP_ZOOM_OUT>放大/縮小<KC UI_Y>透明度變\n更\n＜自由標記＞<KC UI_MAP_FREEMARKER>安裝/刪除(長按)",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_24.arc",
+        "arc_name": "tutorial_guide_24.arc",
+        "index": 1,
+        "key": "TUTORIAL_STEP_223",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4004",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step240.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "一定のクラフトレベルに達したメインポーンは\n<COL ffdc78>《クラフトレベル昇格試験》</COL>に挑むことが\nできます\n示された<COL ffdc78>《昇格試験レシピ》</COL>のクラフトに\n成功すれば、クラフトレベルの上限が引き上げられ\nポーンのクラフト技術を\nより高めることができるようになります",
+    "source_text": "達到一定工藝水平的主要随從\n<COL ffdc78>可以挑戰<COL ffdc78>《工\n藝水平昇級測試》</COL>如果成功完成所示<COL ffdc78>《昇級測試\n配方》</COL>的工藝，工藝水平的上限將被提高，随\n從的工藝技術將得到進一歩提昇。",
+    "zh_text": "達到一定工藝水平的主要随從\n可以挑戰<COL ffdc78>《工\n藝水平昇級測試》</COL>如果成功完成所示<COL ffdc78>《昇級測試\n配方》</COL>的工藝，工藝水平的上限將被提高，随\n從的工藝技術將得到進一歩提昇。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_240.arc",
+        "arc_name": "tutorial_guide_240.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_382",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4005",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step29.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "＜登録方法：マルチショートカット＞\n【<KC UI_GAME_MENU>】ゲームメニューから、登録したい\nメニューを選択\nアイテムの場合は《アイテムバッグ》の\n<COL ffdc78>消費アイテム</COL>を選択\n<PADM>　【<KC UI_SC_MULTI>】を押して【 <KC UI_SC_MULTI_RIGHT>／<KC UI_SC_MULTI_DOWN>／<KC UI_SC_MULTI_LEFT>／<KC UI_SC_MULTI_UP> 】<KEYM>　【<KC UI_MSC1> ～ <KC UI_MSC12>】任意に割り当て</KEYM>\n<PADM>　　　　　　※任意に割り当て\n<PADM>　【<KC UI_SC_MULTI_PAGE_L>／<KC UI_SC_MULTI_PAGE_R>】セット切替（３セットまで可能）</PADM>",
+    "source_text": "＜註冊方法：多重快捷方式＞\n【<KC UI_GAME_MENU>】從遊戲菜單\n中選擇想要註冊的菜單對於道具，選擇《道具\n包》中的\n<COL ffdc78>選擇消費道具</COL>\n<PADM>按下【<KC UI_SC_MULTI><KC UI_SC_MULTI_RIGHT>/<KC UI_SC_MULTI_DOWN>/<KC UI_SC_MUTLI_LEFT>/<KC UI_SC_MULGI_UP><KEYM><KC UI_MSC1>～<KC UI_MSC12>随機分配\n</KEYM>\n<PADM>※随機分配\n<PADM><KC UI_SC_MULTI_PAGE_L>/<KC UI_SC_MULSI_PAGE_R>集切換(最多可切換3個集)\n</PADM>",
+    "zh_text": "＜註冊方法：多重快捷方式＞\n【<KC UI_GAME_MENU>】從遊戲菜單\n中選擇想要註冊的菜單對於道具，選擇《道具\n包》中的\n<COL ffdc78>選擇消費道具</COL>\n<PADM>按下【<KC UI_SC_MULTI><KC UI_SC_MULTI_RIGHT>/<KC UI_SC_MULTI_DOWN>/<KC UI_SC_MULTI_LEFT>/<KC UI_SC_MULTI_UP><KEYM><KC UI_MSC1>～<KC UI_MSC12>随機分配\n</KEYM>\n<PADM>※随機分配\n<PADM><KC UI_SC_MULTI_PAGE_L>/<KC UI_SC_MULTI_PAGE_R>集切換(最多可切換3個集)\n</PADM>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_29.arc",
+        "arc_name": "tutorial_guide_29.arc",
+        "index": 1,
+        "key": "TUTORIAL_STEP_408",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4006",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step29.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "＜登録方法：簡易コミュニケーション＞\n【<KC UI_GAME_MENU>】ゲームメニューの\n《コミュニケーション》の《定型文》《エモート》や\n《キャラクター》の《ポーン命令》で登録項目を選択\n<PADM>　【<KC UI_SC_COMMU>】を押して【 <KC UI_SC_COMMU1>／<KC UI_SC_COMMU2>／<KC UI_SC_COMMU3>／<KC UI_SC_COMMU4> 】<KEYM>　【<KC UI_MSC1> ～ <KC UI_MSC8>】任意に割り当て</KEYM>\n<PADM>　　　　　　　　【 <KC UI_SC_COMMU5>／<KC UI_SC_COMMU6>／<KC UI_SC_COMMU7>／<KC UI_SC_COMMU8> 】\n　　　　　　※任意に割り当て</PADM><KEYM>　　　※呼び出し時は【<KC UI_SC_COMMU>】で登録ウィンドウ切替</KEYM>\n<PADM>　【<KC UI_SC_COMMU_PAGE_L>／<KC UI_SC_COMMU_PAGE_R>】<KEYM>　【<KC UI_MSC9>／<KC UI_MSC10>】</KEYM>セット切替（３セットまで可能）",
+    "source_text": "＜註冊方法：簡單溝通＞\n【<KC UI_GAME_MENU>】在遊戲菜單的“\n溝通”、“預設訊息”、“情感”和“角色\n”的“隨從指令”中選擇註冊項目\n<PADM>點撃【<KC UI_SC_COMMU>】\n【<KC UI_SC_COMMU1>/<KC UI_SC_COMMU2>/<KC UI_SC_COMUM3>/<KC UI_SC_COMMu4>】<KEYM>【<KC UI_MSC1>-<KC UI_MSC8>】随機分配</KEYM>\n<PADM>【<KC UI_SC_COMMU5>/<KC UI_SC_COMMU6>/<KC UI_SC_COMMU7>/<KC UI_SC_COMmu8>】※随機分配</PADM><KEYM>※呼\n叫時爲【<KC UI_SC_COMMU>】在註冊窗口中切換</KEYM>\n<PADM>【<KC UI_SC_COMMU_PAGE_L>/<KC UI_SC_COMMU_PAGE_R><KEYM>【<KC UI_MSC9>/<KC UI_MSC10>】</KEYM>組合切\n換(最多可以切換3個組合)",
+    "zh_text": "＜註冊方法：簡單溝通＞\n【<KC UI_GAME_MENU>】在遊戲菜單的“\n溝通”、“預設訊息”、“情感”和“角色\n”的“隨從指令”中選擇註冊項目\n<PADM>點撃【<KC UI_SC_COMMU>】\n【<KC UI_SC_COMMU1>/<KC UI_SC_COMMU2>/<KC UI_SC_COMMU3>/<KC UI_SC_COMMU4>】<KEYM>【<KC UI_MSC1>-<KC UI_MSC8>】随機分配</KEYM>\n<PADM>【<KC UI_SC_COMMU5>/<KC UI_SC_COMMU6>/<KC UI_SC_COMMU7>/<KC UI_SC_COMMU8>】※随機分配</PADM><KEYM>※呼\n叫時爲【<KC UI_SC_COMMU>】在註冊窗口中切換</KEYM>\n<PADM>【<KC UI_SC_COMMU_PAGE_L>/<KC UI_SC_COMMU_PAGE_R><KEYM>【<KC UI_MSC9>/<KC UI_MSC10>】</KEYM>組合切\n換(最多可以切換3個組合)",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_29.arc",
+        "arc_name": "tutorial_guide_29.arc",
+        "index": 2,
+        "key": "TUTORIAL_STEP_409",
+        "read_index": 2
+      }
+    ]
+  },
+  {
+    "id": "D-4007",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step317.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<COL 78f5ff>《クラン》に成長要素が追加されました</COL>\n<COL ffdc78>《クランレベル》</COL>を一定以上に上げることで\n<COL ffdc78>《クラン拠点》</COL>を利用できるようになります\n＜クランレベルの上げ方＞\nクランレベルは\n<COL ffdc78>《クランクエスト》をクリアし得られる\n《クランポイント》をためることで\n上げることができます<COL ffdc78>",
+    "source_text": "<COL 78f5ff>《氏族》増加了成長要素</COL>\n<COL ffdc78>將《氏族等級》</COL>提昇到一\n定程度以上\n<COL ffdc78>可以使用《氏族據點》</COL>\n＜如何提昇\n氏族等級＞\n氏族等級可以通過積累可以完成\n《氏族任務》的《氏族點數》來提昇<COL ffdc78>",
+    "zh_text": "<COL 78f5ff>《氏族》増加了成長要素</COL>\n<COL ffdc78>將《氏族等級》</COL>提昇到一\n定程度以上\n<COL ffdc78>可以使用《氏族據點》</COL>\n＜如何提昇\n氏族等級＞\n<COL ffdc78>完成《氏族任務》並累積《氏族點數》，\n即可提升氏族等級。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_317.arc",
+        "arc_name": "tutorial_guide_317.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_498",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4008",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step348.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "各ショップに並んでいるアイテムの中には\n<COL ffdc78>在庫</COL>のあるモノや<COL ffdc78>購入条件</COL>のあるモノがあります\n欲しいアイテムの詳細を確認し、コンテンツへ\n参加してDPを獲得しましょう",
+    "source_text": "毎家商店陳列的商品中，\n有些商品有<COL ffdc78>庫存\n</COL>,有些商品有<COL ffdc68>購買條件</COL>。請察看想要的商品\n詳情，並參與内容以獲得DP。",
+    "zh_text": "毎家商店陳列的商品中，\n有些商品有<COL ffdc78>庫存\n</COL>,有些商品有<COL ffdc78>購買條件</COL>。請察看想要的商品\n詳情，並參與内容以獲得DP。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_348.arc",
+        "arc_name": "tutorial_guide_348.arc",
+        "index": 1,
+        "key": "TUTORIAL_STEP_602",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4009",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step353.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "切り替え後は、既存のカスタムスキルと同様の\n流れで装備できます\n<COL ffdc78>ただし、［剛/技/デフォルト］を\n同時に装備することはできません\nまた、元となるカスタムスキルが\n技はＬＶ．9、剛はＬＶ．10に達していないと\n装備することはできないので注意しましょう</COL>",
+    "source_text": "切換後，可以按照與現有自定義技能相同的\n流程進行裝備。\n<COL ffdc78>但是，無法同時裝備【剛\n/技/默認】。此外，需要注意的是，除非原始\n自定義技能的技能等級達到LV.9,剛等級達到\nLV.10,否則無法進行裝備。",
+    "zh_text": "切換後，可以按照與現有自定義技能相同的\n流程進行裝備。\n<COL ffdc78>但是，無法同時裝備【剛\n/技/默認】。此外，需要注意的是，除非原始\n自定義技能的技能等級達到LV.9,剛等級達到\nLV.10,否則無法進行裝備。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_353.arc",
+        "arc_name": "tutorial_guide_353.arc",
+        "index": 1,
+        "key": "TUTORIAL_STEP_611",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4010",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step370.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "大型の戦甲種との戦いでは\nまず、<COL ffdc78>体に装着しているすべての戦甲を\n破壊することが重要</COL>です\n\n小型の戦甲種と同じく、戦甲は体に多く装着するほど\nその性能が向上します\n\n大型の戦甲種は、小型の戦甲種に比べて\n戦甲による戦闘力の向上度が大きいことも\n特徴のひとつです",
+    "source_text": "在與大型戰甲種的戰鬥中，首先重要的是破\n壞身體上的所有戰甲</COL>。與小型戰甲種一樣，\n戰甲穿戴得越多，其性能就會提高。大型戰\n甲種的一個特徴是，與小型戰甲種相比，戰\n甲對戰鬥力的提昇幅度更大。",
+    "zh_text": "在與大型戰甲種的戰鬥中，首先重要的是<COL ffdc78>破\n壞身體上的所有戰甲</COL>。與小型戰甲種一樣，\n戰甲穿戴得越多，其性能就會提高。大型戰\n甲種的一個特徴是，與小型戰甲種相比，戰\n甲對戰鬥力的提昇幅度更大。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_370.arc",
+        "arc_name": "tutorial_guide_370.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_640",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4011",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step374.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "潜入任務中は\n<COL ffdc78>障害物の影に隠れながら進む</COL>ことが\n基本となりますが、時には<COL ffdc78>見張りをやり過ごさないと\n進めない場所</COL>もあるでしょう\n\nその際、ソネルが同行していると\n<COL ffdc78>移動のタイミングの合図</COL>を出すようにと\n指示がある場合があります",
+    "source_text": "在潛入任務中基本上需要在障礙物的陰影中\n前進</COL>,但有時也會遇到必須繞過監視才能前\n進的地方</COL>。在這種情況下，如果索内爾同行，\n有時會收到指示，要求發出移動時機的\n信號</COL>。",
+    "zh_text": "在潛入任務中基本上需要<COL ffdc78>在障礙物的陰影中\n前進</COL>,但有時也會遇到<COL ffdc78>必須繞過監視才能前\n進的地方</COL>。在這種情況下，如果索内爾同行，\n有時會收到指示，要求發出<COL ffdc78>移動時機的\n信號</COL>。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_374.arc",
+        "arc_name": "tutorial_guide_374.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_663",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4012",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step378.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "《兵舎》では、ソネルがテントに細工を行うことで\nゲームが進行しますが\n同時に<COL ffdc78>見張りが巡回にやってきます</COL>\n\nソネルは<COL ffdc78>《細工》</COL>と<COL ffdc78>《隠れる》</COL>の\n２つの状態を持っており\nそれらは<COL ffdc78>プレイヤーが話しかける</COL>ことで\n切り替えることができます",
+    "source_text": "在《兵舍》中，索納爾通過對帳篷進行手工製作\n來進行遊戲，但同時<COL ffdc78>巡邏的守衛也會來巡邏\n</COL>\n索納爾處於<COL ffdc78>《手工製作》</COL>和<COL ffdc78>《隱藏》</COL>的状態。索納\n爾有兩種状態，可以通過玩家主動搭話來切\n換<COL ffdc78>。",
+    "zh_text": "在《兵舍》中，索納爾通過對帳篷進行手工製作\n來進行遊戲，但同時<COL ffdc78>巡邏的守衛也會來巡邏\n</COL>\n索納爾處於<COL ffdc78>《手工製作》</COL>和<COL ffdc78>《隱藏》</COL>的状態。索納\n爾有兩種状態，可以通過<COL ffdc78>玩家主動搭話</COL>來切換。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_378.arc",
+        "arc_name": "tutorial_guide_378.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_667",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4013",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step378.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "＜ソネルの細工状態＞\n\n<COL ffdc78>テントの外に出ている間</COL>は細工が進行しますが\nその状態では<COL ffdc78>見張りに発見</COL>されてしまいます\n\n＜ソネルの隠れ状態＞\n\n<COL ffdc78>テントの中にいる間</COL>は身を隠しますが\nその状態では<COL ffdc78>細工が進行しません</COL>",
+    "source_text": "＜索尼爾的工藝状態＞\n<COL ffdc78>在帳篷外時，<COL ffdc78>工藝會繼\n續進行，但在這種状態下，<COL ffdc78>會被監視者發現\n</COL>\n＜索尼爾的隱藏状態＞\n<COL ffdc79>在帳篷内時，</COL>會隱藏\n自己，但在這種状態下<COL ffdc78>工藝不會繼續進行</COL>",
+    "zh_text": "＜索尼爾的工藝状態＞\n<COL ffdc78>在帳篷外時</COL>，工藝會繼\n續進行，但在這種状態下，<COL ffdc78>會被監視者發現\n</COL>\n＜索尼爾的隱藏状態＞\n<COL ffdc78>在帳篷内時，</COL>會隱藏\n自己，但在這種状態下<COL ffdc78>工藝不會繼續進行</COL>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_378.arc",
+        "arc_name": "tutorial_guide_378.arc",
+        "index": 1,
+        "key": "TUTORIAL_STEP_711",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4014",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step391.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "フィールドには、<COL ffdc78>プレイヤーが操作可能な大砲</COL>が\n設置されていることがあります\n砲身に<COL ffdc78>《王家の紋章》</COL>が装飾されているので\n見つけた際には積極的に活用しましょう",
+    "source_text": "場地中可能會設置玩家可以操作的大炮。炮\n身上裝飾着<COL ffdc78>《王室紋章》,所以發現時請積極使\n用。",
+    "zh_text": "場地中可能會設置<COL ffdc78>玩家可以操作的大炮</COL>。炮\n身上裝飾着<COL ffdc78>《王室紋章》</COL>,所以發現時請積極使\n用。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_391.arc",
+        "arc_name": "tutorial_guide_391.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_725",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4015",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step411.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "《尋問》とは、特定のNPCと対話しながら\n情報を引き出していく任務のことです\n<COL ffdc78>1度の尋問では全てを解き明かすことはできません\n《潜入調査》や《諜報活動》も進めながら\n何度もクエストを繰り返し\n使命の達成度を上げていきましょう</COL>",
+    "source_text": "《審問》是指與特定NPC進行對話，從而獲取情報的\n任務。\n<COL ffdc78>一次審問不可能解開所有謎題。我\n們將一邊進行《潛入調察》和《諜報活動》,一邊反\n覆進行任務，提高任務的完成度。",
+    "zh_text": "《審問》是指與特定NPC進行對話，從而獲取情報的\n任務。\n<COL ffdc78>一次審問不可能解開所有謎題。我\n們將一邊進行《潛入調察》和《諜報活動》,一邊反\n覆進行任務，提高任務的完成度。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_411.arc",
+        "arc_name": "tutorial_guide_411.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_761",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4016",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step411.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "＜《尋問ゲージ》について＞\n以下の行動を行うと\n《尋問ゲージ》が一定量減少します\n　・突きつける《証拠》の選択ミス\n　・質問に対する回答の選択ミス\n　・《脅す》を選択する\n<COL ffdc78>尋問ゲージが全て無くなると\nその日の尋問は終了となるので注意しましょう</COL>",
+    "source_text": "＜關於“審問計量表”＞\n如果採取以下行動，\n“審問計量表”將減少一定量。選擇指向的\n“證據”錯誤。選擇對問題的回答錯誤。選\n擇“威脅”\n<COL ffdc78>請注意，如果審問計量表全部\n消失，當天的審問就結束了。",
+    "zh_text": "＜關於“審問計量表”＞\n如果採取以下行動，\n“審問計量表”將減少一定量。選擇指向的\n“證據”錯誤。選擇對問題的回答錯誤。選\n擇“威脅”\n<COL ffdc78>請注意，如果審問計量表全部\n消失，當天的審問就結束了。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_411.arc",
+        "arc_name": "tutorial_guide_411.arc",
+        "index": 2,
+        "key": "TUTORIAL_STEP_785",
+        "read_index": 2
+      }
+    ]
+  },
+  {
+    "id": "D-4017",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step426.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "過去に挑んだことがあるダンジョンに\n滅びの渦が現れ、様々な<COL ffdc78>\"異変\"</COL>が発生しています\nダンジョン内の\"異変\"を調査し、\n元凶となる<COL 78f5ff>《暗黒の大竜晶》</COL>を\n見つけ出して破壊することが目的のコンテンツです",
+    "source_text": "在過去曾經挑戰過的迷宮中出現了毀滅的旋\n渦，發生了各種各樣的“異變”。本内容的\n目的是調察迷宮内的“異變”,找出並破壞\n元兇<COL 78f5ff>《暗黒大龍晶》。",
+    "zh_text": "在過去曾經挑戰過的迷宮中出現了毀滅的旋\n渦，發生了各種各樣的<COL ffdc78>“異變”</COL>。本内容的\n目的是調察迷宮内的“異變”,找出並破壞\n元兇<COL 78f5ff>《暗黒大龍晶》</COL>。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_426.arc",
+        "arc_name": "tutorial_guide_426.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_808",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4018",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step43.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "各クエストには、そのクエストがクリア可能かどうかの\n指標となる<COL ffdc78>《推奨レベル》</COL>が設定されています\nエリア難度、登場する敵レベルの目安となるため、\n自分のレベルに見合ったクエストに挑みましょう\n<COL ffdc78>また、ジョブレベルだけではなく装備品もレベルに\n見合っていることが前提です</COL>",
+    "source_text": "毎個任務都設置了<COL ffdc78>《推薦等級》</COL>作爲該任務是否\n可以完成的指標。爲了判斷區域難度和登場\n敵人等級，請挑戰符合自己等級的任務。\n<COL ffdc78>此外，前提是不僅職業等級，裝備也要符合\n等級。",
+    "zh_text": "毎個任務都設置了<COL ffdc78>《推薦等級》</COL>作爲該任務是否\n可以完成的指標。爲了判斷區域難度和登場\n敵人等級，請挑戰符合自己等級的任務。\n<COL ffdc78>此外，前提是不僅職業等級，裝備也要符合\n等級。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_43.arc",
+        "arc_name": "tutorial_guide_43.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_16",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4019",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step439.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "WM開催中には魔軍四将が出現することがあります\n四将の討伐は<COL ffdc78>大量のDPが獲得できるほか\nショップに並ぶ商品の条件解放にも\nつながる</COL>ので、戦況が変わった際には\nぜひ挑戦してみましょう",
+    "source_text": "在WM舉行期間，有時會出現魔軍四將。討伐四\n將不僅可以獲得大量DP,還能解放商店裏商品\n的條件，所以當戰況發生變化時，一定要嘗\n試挑戰看看。",
+    "zh_text": "在WM舉行期間，有時會出現魔軍四將。討伐四\n將<COL ffdc78>不僅可以獲得大量DP,還能解放商店裏商品\n的條件</COL>，所以當戰況發生變化時，一定要嘗\n試挑戰看看。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_439.arc",
+        "arc_name": "tutorial_guide_439.arc",
+        "index": 3,
+        "key": "TUTORIAL_STEP_860",
+        "read_index": 3
+      }
+    ]
+  },
+  {
+    "id": "D-4020",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step440.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<COL 78f5ff>《精霊竜》《火竜》《白竜》《黄金竜》《対黒竜》</COL>\n上記のドラゴンアビリティは装備強化により\n<COL ffdc78>防具が★4になった際、性能が上昇します</COL>\n防具に付与されているドラゴンアビリティの\nポイントが<COL ffdc78>\"3以下\"</COL>だった場合は\n該当するドラゴンアビリティのポイントが上昇します\nドラゴンアビリティのポイントが<COL ffdc78>\"4以上\"</COL>の場合は\n《理力》のアビリティポイントが上昇します",
+    "source_text": "<COL 78f5ff>《精靈龍》《火龍》《白龍》《黄金龍》《對黒龍》</COL>\n上述龍技能\n是通過裝備強化獲得的\n<COL ffdc78>當防具等級達到★\n4時，性能會提昇</COL>\n當防具所附加的龍技能點\n數爲<COL ffdc78>“3以下”</COL>時，相應的龍技能點數會提昇。\n當龍技能點數爲<COL ffddc78>“4以上”</COL>時，《理力》的技能\n點數會提昇。",
+    "zh_text": "<COL 78f5ff>《精靈龍》《火龍》《白龍》《黄金龍》《對黒龍》</COL>\n上述龍技能\n是通過裝備強化獲得的\n<COL ffdc78>當防具等級達到★\n4時，性能會提昇</COL>\n當防具所附加的龍技能點\n數爲<COL ffdc78>“3以下”</COL>時，相應的龍技能點數會提昇。\n當龍技能點數爲<COL ffdc78>“4以上”</COL>時，《理力》的技能\n點數會提昇。",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_440.arc",
+        "arc_name": "tutorial_guide_440.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_849",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4021",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step46.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "表示させる情報はフィルタリングできます\n　【<KC UI_LB>／<KC UI_RB>】でチャンネル切替\n　（＋）からチャンネル追加\n　入力欄などで【<KC UI_RT>】を押すとログ拡大\n　【<KC KEY_UP>／<KC KEY_DOWN>】でログ確認\n<COL ffdc78>拡大した状態であれば、発言者を直接選んで\n話しかけたり、プロフィール確認やパーティー要請、\nフレンド申請できます</COL>",
+    "source_text": "可以過濾顯示的信息。在【<KC UI_LB>/<KC UI_RB>中】，從頻道切換\n(+)開始添加頻道，在輸入欄等處點撃【<KC UI_RT>】即可放大日誌。\n在【<KC KEY_UP>/<KC KEY_DOWN>】中察看日誌。在<COL ffdc78>放大状\n態下，可以直接選擇發言人進行對話，或者\n察看個人資料、提出組隊請求、申請好友。",
+    "zh_text": "可以過濾顯示的信息。在【<KC UI_LB>/<KC UI_RB>中】，從頻道切換\n(+)開始添加頻道，在輸入欄等處點撃【<KC UI_RT>】即可放大日誌。\n在【<KC KEY_UP>/<KC KEY_DOWN>】中察看日誌。在<COL ffdc78>放大状\n態下，可以直接選擇發言人進行對話，或者\n察看個人資料、提出組隊請求、申請好友。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_46.arc",
+        "arc_name": "tutorial_guide_46.arc",
+        "index": 1,
+        "key": "TUTORIAL_STEP_149",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4022",
+    "gmd_path": "ui\\00_message\\tutorial_guide\\steps\\tutorial_guide_step80.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "エレメントアーチャ―は、魔道弓と魔矢により\n攻撃と味方支援両方を行い、さらには一度に\n複数の相手を狙える神秘の狙撃手です\n＜基本操作／攻撃＞\n<PADM>　【<KC WEAPON_SUB>】闘波の構え（攻撃矢構え）<KEYM>　【<KC HOLD_BOW>】闘波の構え（攻撃矢構え）</KEYM>\n<PADM>　【<KC WEAPON_SUB>】＋【右スティック】<KEYM>　【<KC HOLD_BOW>】＋【<ICON MOUSE>移動】</KEYM>\n　　　　　　闘波の魔眼（複数敵ロックオン）\n　構えながら【<KC SHOOT>】闘波の矢\n　【<KC ATTACK1>】前蹴り",
+    "source_text": "元素弓手――是一種神祕的狙撃手，可以\n利用魔導弓和魔箭同時進行攻撃和支援己方，\n甚至可以同時瞄準多個對手。＜基本操作/攻\n撃＞\n<PADM>【<KC WEAPON_SUB>】鬥波姿勢(攻撃箭姿勢)<KEYM>【<KC HOLD_BOW>】鬥波\n姿勢(攻撃箭姿態)</KEYM>\n<PADM>【<KC WEAPON_SUB>】+【右手手杖】\n<KEYM>【<KC HOLD_BOW>】+【<ICON MOUSE>移動】</KEYM>\n鬥波魔眼(多重敵人鎖定）擺好架勢【<KCSHOT>】鬥波之箭【<KC ATTACK1>】前踢",
+    "zh_text": "元素弓手――是一種神祕的狙撃手，可以\n利用魔導弓和魔箭同時進行攻撃和支援己方，\n甚至可以同時瞄準多個對手。＜基本操作/攻\n撃＞\n<PADM>【<KC WEAPON_SUB>】鬥波姿勢(攻撃箭姿勢)<KEYM>【<KC HOLD_BOW>】鬥波\n姿勢(攻撃箭姿態)</KEYM>\n<PADM>【<KC WEAPON_SUB>】+【右手手杖】\n<KEYM>【<KC HOLD_BOW>】+【<ICON MOUSE>移動】</KEYM>\n鬥波魔眼(多重敵人鎖定）擺好架勢【<KC SHOOT>】鬥波之箭【<KC ATTACK1>】前踢",
+    "refs": [
+      {
+        "arc_path": "\\tguide\\tutorial_guide_80.arc",
+        "arc_name": "tutorial_guide_80.arc",
+        "index": 0,
+        "key": "TUTORIAL_STEP_127",
+        "read_index": 0
+      }
+    ]
+  },
+  {
+    "id": "D-4023",
+    "gmd_path": "ui\\00_message\\ui\\character_edit.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<COL A39A70>入力ＯＫ</COL>\n注意事項\n ・半角英字と'(アポストロフィー)が使用可能です\n ・半角数字は使用できません\n ・半角スペースは使用できません\n ・名前の頭文字は半角英字のみ使用可能です\n ・名前の頭文字は大文字に変換されます\n ・名前の頭文字以外は小文字に変換されます",
+    "source_text": "<COL AA1414>輸入完成</COL>\n注意事項：\n可以使用半角英文字母及大寫。\n無法使用半角空格。\n名字的首字母只能使用半角字母。\n名字的首字母將轉換爲大寫字母。\n除名字首字母外的其他字母將轉換爲小寫字母。",
+    "zh_text": "<COL A39A70>輸入完成</COL>\n注意事項：\n可以使用半角英文字母及大寫。\n無法使用半角空格。\n名字的首字母只能使用半角字母。\n名字的首字母將轉換爲大寫字母。\n除名字首字母外的其他字母將轉換爲小寫字母。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUICharacterEdit.arc",
+        "arc_name": "uGUICharacterEdit.arc",
+        "index": 24,
+        "key": "EDIT_MSG_TYPE_NAME_GUIDE_OK",
+        "read_index": 24
+      },
+      {
+        "arc_path": "\\ui\\uGUICharacterEditDialog.arc",
+        "arc_name": "uGUICharacterEditDialog.arc",
+        "index": 24,
+        "key": "EDIT_MSG_TYPE_NAME_GUIDE_OK",
+        "read_index": 24
+      }
+    ]
+  },
+  {
+    "id": "D-4024",
+    "gmd_path": "ui\\00_message\\ui\\hud.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<VAL> <VAL> <UNIT R>",
+    "source_text": "<VAL> <VAL> <Unit R>",
+    "zh_text": "<VAL> <VAL> <UNIT R>",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 40,
+        "key": "hud_get_announce_r_ex",
+        "read_index": 40
+      }
+    ]
+  },
+  {
+    "id": "D-4025",
+    "gmd_path": "ui\\00_message\\ui\\hud.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<PADM><ICON PAD_L></PADM><KEYM><ICON MOUSE></KEYM>",
+    "source_text": "<PADM><ICON PAD_L></PADM><KEYM><ICON Mouse></KEYM>",
+    "zh_text": "<PADM><ICON PAD_L></PADM><KEYM><ICON MOUSE></KEYM>",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 43,
+        "key": "hud_change_tx_tank",
+        "read_index": 43
+      }
+    ]
+  },
+  {
+    "id": "D-4026",
+    "gmd_path": "ui\\00_message\\ui\\hud.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<VAL> <VAL> <UNIT G>",
+    "source_text": "<VAL> <VAL> <Unit G>",
+    "zh_text": "<VAL> <VAL> <UNIT G>",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 45,
+        "key": "hud_get_announce_g_ex",
+        "read_index": 45
+      }
+    ]
+  },
+  {
+    "id": "D-4027",
+    "gmd_path": "ui\\00_message\\ui\\item_strage_box.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<COL ffdc78>セーフティ設定</COL>には、以下の機能があります\n・アイテムバッグからの<COL ffdc78>「捨てる」</COL>を防止\n・ショップや保管ボックス等からの<COL ffdc78>「売却」</COL>を防止\n・装備が消えてしまう場合の<COL ffdc78>「ポーンの削除」</COL>を防止",
+    "source_text": "<COL ffdc78>安全設置</COL>具有以下功能：防止<COL ffdc78>從道具包中“\n捨棄”</COL>防止<COL ffdc78>在商店和保管箱等地“出售”</COL>防\n止<COL ffddc78>在裝備消失時“刪除隨從”</COL>",
+    "zh_text": "<COL ffdc78>安全設置</COL>具有以下功能：防止<COL ffdc78>從道具包中“\n捨棄”</COL>防止<COL ffdc78>在商店和保管箱等地“出售”</COL>防\n止<COL ffdc78>在裝備消失時“刪除隨從”</COL>",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIItem01.arc",
+        "arc_name": "uGUIItem01.arc",
+        "index": 93,
+        "key": "item_conf_itemlockset",
+        "read_index": 93
+      },
+      {
+        "arc_path": "\\ui\\uGUIPPShop.arc",
+        "arc_name": "uGUIPPShop.arc",
+        "index": 93,
+        "key": "item_conf_itemlockset",
+        "read_index": 93
+      },
+      {
+        "arc_path": "\\ui\\uGUIShop.arc",
+        "arc_name": "uGUIShop.arc",
+        "index": 93,
+        "key": "item_conf_itemlockset",
+        "read_index": 93
+      }
+    ]
+  },
+  {
+    "id": "D-4028",
+    "gmd_path": "ui\\00_message\\ui\\myroom.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "このマンドラゴラを<COL ffdc78>黄金石で即時育成</COL>しました",
+    "source_text": "這株曼徳拉草是用黄金石即時培育的</COL>",
+    "zh_text": "這株曼徳拉草是用<COL ffdc78>黃金石即時培育的</COL>",
+    "refs": [
+      {
+        "arc_path": "\\MyRoom.arc",
+        "arc_name": "MyRoom.arc",
+        "index": 30,
+        "key": "myroom_mandragora_3A2_4_dialog",
+        "read_index": 30
+      }
+    ]
+  },
+  {
+    "id": "D-4029",
+    "gmd_path": "ui\\00_message\\ui\\pawn_expedition.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "<COL ffdc78>強化派遣</COL>すると<COL ffdc78>希少なアイテム</COL>が確実に入手できます\n<COL ffdc78>黄金石<VAL>個</COL>を消費して強化派遣しますか？\n（所持数：<VAL>）",
+    "source_text": "<COL ffdc78>強化派遣</COL>這樣就能確保獲得稀有道具</COL>\n<COL ffdc78>是否\n要消耗黄金石<VAL>個</COL>進行強化派遣？\n(持有數：<VAL>)",
+    "zh_text": "<COL ffdc78>強化派遣</COL>這樣就能確保獲得<COL ffdc78>稀有道具</COL>\n<COL ffdc78>是否\n要消耗黄金石<VAL>個</COL>進行強化派遣？\n(持有數：<VAL>)",
+    "refs": [
+      {
+        "arc_path": "\\ui\\uGUIAreaMaster.arc",
+        "arc_name": "uGUIAreaMaster.arc",
+        "index": 19,
+        "key": "sally_with_support_confirm",
+        "read_index": 19
+      },
+      {
+        "arc_path": "\\ui\\uGUIPawnExpedition.arc",
+        "arc_name": "uGUIPawnExpedition.arc",
+        "index": 19,
+        "key": "sally_with_support_confirm",
+        "read_index": 19
+      },
+      {
+        "arc_path": "\\ui\\uGUIPawnExpeditionResult.arc",
+        "arc_name": "uGUIPawnExpeditionResult.arc",
+        "index": 19,
+        "key": "sally_with_support_confirm",
+        "read_index": 19
+      },
+      {
+        "arc_path": "\\ui\\uGUIPopBuffBonus.arc",
+        "arc_name": "uGUIPopBuffBonus.arc",
+        "index": 19,
+        "key": "sally_with_support_confirm",
+        "read_index": 19
+      }
+    ]
+  },
+  {
+    "id": "D-4030",
+    "gmd_path": "ui\\00_message\\common\\evidence_info.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "メガドを縄張りにする子供から聞いた目撃証言\n\" <NPC 691>は数度にわたって彼らの縄張りに\n　踏み込み、覚者たちを尾行するための\n　事前調査を行っていた \"\nという旨の内容",
+    "source_text": "來自梅加多地區一個孩子的目撃證詞：",
+    "zh_text": "梅加多當地一名孩子提供的目擊證詞。\n「<NPC 691>曾多次闖入他們的地盤，\n為跟蹤覺者一行人事先探路。」",
+    "refs": [
+      {
+        "arc_path": "\\ui\\menu_evidence_list.arc",
+        "arc_name": "menu_evidence_list.arc",
+        "index": 2,
+        "key": "EVIDENCE_INFO_3",
+        "read_index": 2
+      }
+    ]
+  },
+  {
+    "id": "D-4031",
+    "gmd_path": "ui\\00_message\\common\\evidence_info.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "オークの被害を受けた少女から聞いた\n街に増加するオークについての目撃証言\n\" 近頃急速に街中で目撃数が増加している\n　オークたちは何かを探している様子\n　人なのか物なのか、任務なのかは不明 \"\nという旨の内容で、出没し始めた時期は\n<NPC 586>の死亡・オークの尋問開始と\n重なっている模様",
+    "source_text": "一名受到獸人暴行影響的女孩的目撃證詞，\n關於城市中獸人出現次數的増加。",
+    "zh_text": "一名受獸人侵害的少女提供了目擊證詞。\n「最近城裡的獸人突然多了起來，\n似乎在找什麼。不知道是在找人還是找東西，\n也不清楚是不是在執行任務。」\n它們出現的時間，似乎正好與<NPC 586>身亡\n及開始審問獸人的時間吻合。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\menu_evidence_list.arc",
+        "arc_name": "menu_evidence_list.arc",
+        "index": 9,
+        "key": "EVIDENCE_INFO_10",
+        "read_index": 9
+      }
+    ]
+  },
+  {
+    "id": "D-4032",
+    "gmd_path": "ui\\00_message\\dragon_skill\\skill_info.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "黄金竜の攻撃により、敵の特定の攻撃を中断する\n攻撃を中断すると＜破滅の力＞の蓄積量が減少する\n<COL ffdc78>LV UP毎に破滅の力の減少量がより増加</COL>",
+    "source_text": "黄金龍的攻撃會中斷敵人的特定攻撃，中斷\n攻撃後＜毀滅之力＞的積累量會減少。\n<COL ffdc78>毎昇級\n一級，＜毀滅之力＞的減少量就會進一歩増加。",
+    "zh_text": "黄金龍的攻撃會中斷敵人的特定攻撃，中斷\n攻撃後＜毀滅之力＞的積累量會減少。\n<COL ffdc78>毎昇級\n一級，＜毀滅之力＞的減少量就會進一歩増加。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\dragon_skill_info.arc",
+        "arc_name": "dragon_skill_info.arc",
+        "index": 12,
+        "key": "DRAGON_SKILL_INFO_13",
+        "read_index": 12
+      }
+    ]
+  },
+  {
+    "id": "D-4033",
+    "gmd_path": "ui\\00_message\\quest\\q10310302.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "それを何かに利用できる可能性もある――\n<COL ff2600>変化をよく観察すること</COL>も\n作戦の遂行には必要なことさ",
+    "source_text": "也有可能將其用於某些目的――仔細觀察變\n化也是執行作戰計劃所必需的。",
+    "zh_text": "也有可能將其用於某些目的――<COL ff2600>仔細觀察變\n化</COL>也是執行作戰計劃所必需的。",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q10310302.arc",
+        "arc_name": "q10310302.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 90
+      }
+    ]
+  },
+  {
+    "id": "D-4034",
+    "gmd_path": "ui\\00_message\\quest\\q10320201.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "真昼間の勧誘はさすがに危険だが――\n<COL ff2600>夜の《諜報活動》中、仲間になりそうな者を\n見つけたら迷わず勧誘してくれ</COL>",
+    "source_text": "白天進行勸誘確實很危險，不過――在夜間\n的《諜報活動》中，如果發現可能成爲同伴的人，\n請毫不猶豫地進行勸誘。",
+    "zh_text": "白天進行勸誘確實很危險，不過――<COL ff2600>在夜間\n的《諜報活動》中，如果發現可能成爲同伴的人，\n請毫不猶豫地進行勸誘。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q10320201.arc",
+        "arc_name": "q10320201.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 91
+      }
+    ]
+  },
+  {
+    "id": "D-4035",
+    "gmd_path": "ui\\00_message\\quest\\q10320701.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "この作戦は、今までとは違い全面衝突になる――\n<COL ff2600>戦力に不安がある場合は、手練れの戦徒を\n連れていくのも良いだろう<COL ff2600></COL>",
+    "source_text": "這次作戰與以往不同，將會演變成全面衝突\n――如果對戰鬥力感到不安，帶上熟練的戰\n徒也是個不錯的選擇。",
+    "zh_text": "這次作戰與以往不同，將會演變成全面衝突\n――<COL ff2600>如果對戰鬥力感到不安，帶上熟練的戰\n徒也是個不錯的選擇。</COL>",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q10320701.arc",
+        "arc_name": "q10320701.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 9
+      }
+    ]
+  },
+  {
+    "id": "D-4036",
+    "gmd_path": "ui\\00_message\\quest\\q60000008.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "詠唱完了後も、<COL ff7575><PADM>ボタン<KEYM>クリックやキー</KEYM></COL>を押し続けている間はスペリング可能よ",
+    "source_text": "即使在詠唱完成後，只要繼續按住<COL ff7575><PADM><KEYM>按鈕或<KEYM></COL>鍵，\n就可以進行施法。",
+    "zh_text": "詠唱完成後，繼續按住<COL ff7575><PADM>按鈕<KEYM>滑鼠按鈕或按鍵</KEYM></COL>，\n就能繼續施法。",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q60000008.arc",
+        "arc_name": "q60000008.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 8
+      }
+    ]
+  },
+  {
+    "id": "D-4037",
+    "gmd_path": "ui\\00_message\\quest_info\\q40000054_00.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "ここしばらく、どうも畑の状態が良くない\nフェデルコに相談したら、土を良くする必要がありそうだと言われたんで肥料を変えようと思う\n<LQIM>を<LQVA>個、細かく砕いて入れようと思うんだが融通してくれないか",
+    "source_text": "最近一段時間，我諮詢了田地状況不太好的\n費徳爾科，他説似乎需要改良土質，所以我\n想換種肥料。我想把<LQIM>單獨切碎放進去，能不\n能通融一下？",
+    "zh_text": "最近田裡的作物長得不太好。\n費徳爾科說得先改良土壤，我想換種肥料。\n我打算把<LQIM>磨碎拌進土裡，\n能分給我<LQVA>個嗎？",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q40000054.arc",
+        "arc_name": "q40000054.arc",
+        "index": 1,
+        "key": "q40000054_00_54",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4038",
+    "gmd_path": "ui\\00_message\\quest_info\\q40200001_00.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "近くで<LQEM>を見かけました\n万が一、拠点に入ってこられては厄介です\n手の空いた方で構いません、<LQVA>匹ほどこらしめて拠点に近づかないようにしてやってください",
+    "source_text": "我在附近看到了<LQEM>,萬一它們進入據點就麻煩\n了。随便找個有空的人來就行，請制服它們，\n別讓它們靠近據點。",
+    "zh_text": "我在附近看見了<LQEM>。\n萬一它們闖進據點就麻煩了。\n哪位有空，請去教訓大約<LQVA>隻，\n別讓它們靠近據點。",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q40200001.arc",
+        "arc_name": "q40200001.arc",
+        "index": 1,
+        "key": "q40200001_00_301",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4039",
+    "gmd_path": "ui\\00_message\\quest_info\\q40200023_00.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "どなたか<LQEM>を<LQVA>匹ほど倒していただけないでしょうか\n何かと遭遇することが多いのですが、\n自分は単独での戦闘には向かないもので――",
+    "source_text": "能不能有人幇我打倒一隻<LQEM>呢？我經常會遇到\n一些事情，但我不適合單獨戰鬥――",
+    "zh_text": "有人能幫我討伐<LQEM>嗎？大約<LQVA>隻。\n我經常遇到它們，卻不擅長單獨戰鬥――",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q40200023.arc",
+        "arc_name": "q40200023.arc",
+        "index": 1,
+        "key": "q40200023_00_324",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4040",
+    "gmd_path": "ui\\00_message\\quest_info\\q40200150_00.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "次期族長としてあえて言いましょう\nみな承知の通り、塔を守るのは我々にとって最も重要なこと\n不穏な動きを見せる魔物には我々の存在を思い知らせてやらなければ――\n<LQEM>を<LQVA>匹始末するのです",
+    "source_text": "作爲下任族長，我要特意説明一下，正如大\n家所知，守護塔對我們來説是最重要的事，\n我們必須讓那些表現出不穩定動作的魔物意\n識到我們的存在――――我們要徹底消滅那\n些<LQEM>。",
+    "zh_text": "身為下任族長，我就直說了。\n大家都知道，守護這座塔是我們的頭等大事。\n得讓那些蠢蠢欲動的魔物知道我們的厲害――\n去消滅<LQEM>吧，目標是<LQVA>隻。",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q40200150.arc",
+        "arc_name": "q40200150.arc",
+        "index": 1,
+        "key": "q40200150_00_488",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4041",
+    "gmd_path": "ui\\00_message\\quest_info\\q40200157_00.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "難しい顔はもう見飽きてきたわ\n何か面白いことしましょう？\nたとえば――<LQIM>を<LQVA>個くらい集めて\nみんなで何か作り上げてみるとか、どう？",
+    "source_text": "困難的表情我已經看膩了，要不要做點有趣\n的事情呢？\n比如説――收集一些<LQIM>,大家一\n起做點什麼，怎麼樣？",
+    "zh_text": "大家愁眉苦臉的樣子，我已經看膩了。\n來做點有趣的事吧？\n比如收集<LQIM>，大約<LQVA>個，\n大家一起動手做點什麼，怎麼樣？",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q40200157.arc",
+        "arc_name": "q40200157.arc",
+        "index": 1,
+        "key": "q40200157_00_495",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4042",
+    "gmd_path": "ui\\00_message\\quest_info\\q40300107_00.gmd",
+    "reason": "tag_mismatch",
+    "jp_text": "知り合いの狩人が魔物にやられて\nしばらく動けないらしい\n腕はいいやつなんだが――\n<LQEM><LQVA>匹に囲まれちゃあな",
+    "source_text": "我認識的一個獵人被魔物打倒後，好像暫時\n動彈不得，雖然他的身手不錯，但是――被\n一羣狗包圍的話......",
+    "zh_text": "我認識的一個獵人遭魔物襲擊，\n聽說暫時動彈不得。\n他身手雖好，可圍住他的是<LQEM>，\n足足有<LQVA>隻啊――",
+    "refs": [
+      {
+        "arc_path": "\\quest\\q40300107.arc",
+        "arc_name": "q40300107.arc",
+        "index": 1,
+        "key": "q40300107_00_636",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4043",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "グランエント",
+    "source_text": "守衛樹人",
+    "zh_text": "大樹人",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 74,
+        "key": "ENEMY_NAME_74",
+        "read_index": 74
+      }
+    ]
+  },
+  {
+    "id": "D-4044",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "コカトリス",
+    "source_text": "鶏蛇",
+    "zh_text": "雞蛇",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 85,
+        "key": "ENEMY_NAME_85",
+        "read_index": 85
+      }
+    ]
+  },
+  {
+    "id": "D-4045",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "ブラックグリフィン",
+    "source_text": "黒色獅鷲",
+    "zh_text": "黑色獅鷲",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 88,
+        "key": "ENEMY_NAME_88",
+        "read_index": 88
+      }
+    ]
+  },
+  {
+    "id": "D-4046",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "グリーンガーディアン",
+    "source_text": "緑色守護者",
+    "zh_text": "綠色守護者",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 182,
+        "key": "ENEMY_NAME_186",
+        "read_index": 182
+      }
+    ]
+  },
+  {
+    "id": "D-4047",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "ヨロイムシ",
+    "source_text": "尤羅伊姆西",
+    "zh_text": "鎧甲蟲",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 213,
+        "key": "ENEMY_NAME_217",
+        "read_index": 213
+      }
+    ]
+  },
+  {
+    "id": "D-4048",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "マンドラゴラ",
+    "source_text": "曼徳拉草",
+    "zh_text": "曼德拉草",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 229,
+        "key": "ENEMY_NAME_237",
+        "read_index": 229
+      }
+    ]
+  },
+  {
+    "id": "D-4049",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "イービルアイ",
+    "source_text": "邪悪之眼",
+    "zh_text": "邪惡之眼",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 238,
+        "key": "ENEMY_NAME_248",
+        "read_index": 238
+      }
+    ]
+  },
+  {
+    "id": "D-4050",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "狂侵デーモン",
+    "source_text": "狂侵悪魔",
+    "zh_text": "狂侵惡魔",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 250,
+        "key": "ENEMY_NAME_261",
+        "read_index": 250
+      }
+    ]
+  },
+  {
+    "id": "D-4051",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "ニワトリ",
+    "source_text": "鶏",
+    "zh_text": "雞",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 251,
+        "key": "ENEMY_NAME_264",
+        "read_index": 251
+      }
+    ]
+  },
+  {
+    "id": "D-4052",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "アルタード・ズール",
+    "source_text": "祖魯.墮天",
+    "zh_text": "變異祖爾",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 255,
+        "key": "ENEMY_NAME_271",
+        "read_index": 255
+      }
+    ]
+  },
+  {
+    "id": "D-4053",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "黒騎士",
+    "source_text": "黒騎士",
+    "zh_text": "黑騎士",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 257,
+        "key": "ENEMY_NAME_274",
+        "read_index": 257
+      }
+    ]
+  },
+  {
+    "id": "D-4054",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "祈りの竜晶",
+    "source_text": "祈祷的龍晶",
+    "zh_text": "祈禱的龍晶",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 291,
+        "key": "ENEMY_NAME_310",
+        "read_index": 291
+      }
+    ]
+  },
+  {
+    "id": "D-4055",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "黒騎士・幻影",
+    "source_text": "黒騎士·幻影",
+    "zh_text": "黑騎士·幻影",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 294,
+        "key": "ENEMY_NAME_313",
+        "read_index": 294
+      }
+    ]
+  },
+  {
+    "id": "D-4056",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "グレーターゴブリン",
+    "source_text": "偉大哥布林",
+    "zh_text": "大哥布林",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 298,
+        "key": "ENEMY_NAME_317",
+        "read_index": 298
+      }
+    ]
+  },
+  {
+    "id": "D-4057",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "ハバネロ",
+    "source_text": "哈瓦内羅",
+    "zh_text": "哈瓦內羅",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 313,
+        "key": "ENEMY_NAME_333",
+        "read_index": 313
+      }
+    ]
+  },
+  {
+    "id": "D-4058",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "バーンドエント",
+    "source_text": "邦徳恩特",
+    "zh_text": "焦黑樹人",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 314,
+        "key": "ENEMY_NAME_335",
+        "read_index": 314
+      }
+    ]
+  },
+  {
+    "id": "D-4059",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "カトブレパス",
+    "source_text": "卡特布雷通行證",
+    "zh_text": "卡托布雷帕斯",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 329,
+        "key": "ENEMY_NAME_351",
+        "read_index": 329
+      }
+    ]
+  },
+  {
+    "id": "D-4060",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "悪しき竜",
+    "source_text": "悪龍",
+    "zh_text": "惡龍",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 343,
+        "key": "ENEMY_NAME_365",
+        "read_index": 343
+      }
+    ]
+  },
+  {
+    "id": "D-4061",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "レッドズール",
+    "source_text": "紅牛",
+    "zh_text": "紅祖爾",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 350,
+        "key": "ENEMY_NAME_373",
+        "read_index": 350
+      }
+    ]
+  },
+  {
+    "id": "D-4062",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "メガド護衛兵",
+    "source_text": "梅加徳護衛隊",
+    "zh_text": "梅加德護衛兵",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 357,
+        "key": "ENEMY_NAME_386",
+        "read_index": 357
+      }
+    ]
+  },
+  {
+    "id": "D-4063",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "悪しき竜",
+    "source_text": "悪龍",
+    "zh_text": "惡龍",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 361,
+        "key": "ENEMY_NAME_393",
+        "read_index": 361
+      }
+    ]
+  },
+  {
+    "id": "D-4064",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "黒竜の覚者",
+    "source_text": "黒龍的覺者",
+    "zh_text": "黑龍的覺者",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 374,
+        "key": "ENEMY_NAME_406",
+        "read_index": 374
+      }
+    ]
+  },
+  {
+    "id": "D-4065",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "黒竜",
+    "source_text": "黒龍",
+    "zh_text": "黑龍",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 378,
+        "key": "ENEMY_NAME_410",
+        "read_index": 378
+      }
+    ]
+  },
+  {
+    "id": "D-4066",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "暗黒の竜晶",
+    "source_text": "黒暗的龍晶",
+    "zh_text": "黑暗的龍晶",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 385,
+        "key": "ENEMY_NAME_418",
+        "read_index": 385
+      }
+    ]
+  },
+  {
+    "id": "D-4067",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "強い闇を放つ暗黒竜晶",
+    "source_text": "釋放強烈黒暗的暗黒龍晶",
+    "zh_text": "釋放強烈黑暗的暗黑龍晶",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 387,
+        "key": "ENEMY_NAME_420",
+        "read_index": 387
+      }
+    ]
+  },
+  {
+    "id": "D-4068",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "黒竜イベント用",
+    "source_text": "黒龍活動用",
+    "zh_text": "黑龍活動用",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 390,
+        "key": "ENEMY_NAME_423",
+        "read_index": 390
+      }
+    ]
+  },
+  {
+    "id": "D-4069",
+    "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "黒剣",
+    "source_text": "黒劍",
+    "zh_text": "黑劍",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 393,
+        "key": "ENEMY_NAME_426",
+        "read_index": 393
+      }
+    ]
+  },
+  {
+    "id": "D-4070",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_category.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "説明",
+    "source_text": "説明",
+    "zh_text": "說明",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 3,
+        "key": "CHAT_COM_CATEGORY_4",
+        "read_index": 3
+      }
+    ]
+  },
+  {
+    "id": "D-4071",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_01.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "こんばんは",
+    "source_text": "晩上好",
+    "zh_text": "晚上好",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 4,
+        "key": "CHAT_COM_6",
+        "read_index": 4
+      }
+    ]
+  },
+  {
+    "id": "D-4072",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_01.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "おやすみなさい",
+    "source_text": "晩安",
+    "zh_text": "晚安",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 5,
+        "key": "CHAT_COM_7",
+        "read_index": 5
+      }
+    ]
+  },
+  {
+    "id": "D-4073",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_02.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "どちらですか？",
+    "source_text": "在何處？",
+    "zh_text": "哪一個？",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 1,
+        "key": "CHAT_COM_40",
+        "read_index": 1
+      }
+    ]
+  },
+  {
+    "id": "D-4074",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_02.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "いくつですか？",
+    "source_text": "幾歲了？",
+    "zh_text": "有幾個？",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 5,
+        "key": "CHAT_COM_44",
+        "read_index": 5
+      }
+    ]
+  },
+  {
+    "id": "D-4075",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_03.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "せっかくですが遠慮します",
+    "source_text": "難得有機會，我就不客氣了。",
+    "zh_text": "謝謝你的好意，還是不用了。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 9,
+        "key": "CHAT_COM_72",
+        "read_index": 9
+      }
+    ]
+  },
+  {
+    "id": "D-4076",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_03.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "えっ！？",
+    "source_text": "納呢！？",
+    "zh_text": "咦！？",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 12,
+        "key": "CHAT_COM_75",
+        "read_index": 12
+      }
+    ]
+  },
+  {
+    "id": "D-4077",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_03.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "いいですね！",
+    "source_text": "好吧！",
+    "zh_text": "真不錯！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 24,
+        "key": "CHAT_COM_87",
+        "read_index": 24
+      }
+    ]
+  },
+  {
+    "id": "D-4078",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_04.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "経験値が欲しいです",
+    "source_text": "我想要經驗値。",
+    "zh_text": "我想要經驗值。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 13,
+        "key": "CHAT_COM_103",
+        "read_index": 13
+      }
+    ]
+  },
+  {
+    "id": "D-4079",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_04.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "間違えました",
+    "source_text": "我説錯了。",
+    "zh_text": "我弄錯了。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 14,
+        "key": "CHAT_COM_104",
+        "read_index": 14
+      }
+    ]
+  },
+  {
+    "id": "D-4080",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_04.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "離脱します！",
+    "source_text": "我要脱離了！",
+    "zh_text": "我要脫離了！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 28,
+        "key": "CHAT_COM_118",
+        "read_index": 28
+      }
+    ]
+  },
+  {
+    "id": "D-4081",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_05.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "入れてください",
+    "source_text": "請讓我進去。",
+    "zh_text": "請讓我加入。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 6,
+        "key": "CHAT_COM_125",
+        "read_index": 6
+      }
+    ]
+  },
+  {
+    "id": "D-4082",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_05.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "手伝ってください",
+    "source_text": "請幇幇忙。",
+    "zh_text": "請幫幫忙。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 10,
+        "key": "CHAT_COM_129",
+        "read_index": 10
+      }
+    ]
+  },
+  {
+    "id": "D-4083",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_05.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "近距離アタッカー",
+    "source_text": "近距離攻撃者",
+    "zh_text": "近戰攻擊者",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 15,
+        "key": "CHAT_COM_134",
+        "read_index": 15
+      }
+    ]
+  },
+  {
+    "id": "D-4084",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_05.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "遠距離アタッカー",
+    "source_text": "遠程攻撃者",
+    "zh_text": "遠程攻擊者",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 16,
+        "key": "CHAT_COM_135",
+        "read_index": 16
+      }
+    ]
+  },
+  {
+    "id": "D-4085",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_05.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "魔法攻撃役",
+    "source_text": "魔法攻撃角色",
+    "zh_text": "魔法攻擊角色",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 19,
+        "key": "CHAT_COM_138",
+        "read_index": 19
+      }
+    ]
+  },
+  {
+    "id": "D-4086",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_05.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "ソロ",
+    "source_text": "獨奏",
+    "zh_text": "單人",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 21,
+        "key": "CHAT_COM_140",
+        "read_index": 21
+      }
+    ]
+  },
+  {
+    "id": "D-4087",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_05.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "ポーンを参加させます",
+    "source_text": "讓随從參與",
+    "zh_text": "讓隨從參與",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 23,
+        "key": "CHAT_COM_217",
+        "read_index": 23
+      }
+    ]
+  },
+  {
+    "id": "D-4088",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_05.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "リーダーを変更します",
+    "source_text": "更改領導者",
+    "zh_text": "更改隊長",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 24,
+        "key": "CHAT_COM_142",
+        "read_index": 24
+      }
+    ]
+  },
+  {
+    "id": "D-4089",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "いまだ、攻撃を！",
+    "source_text": "現在，繼續攻撃！",
+    "zh_text": "就是現在，攻擊！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 11,
+        "key": "CHAT_COM_149",
+        "read_index": 11
+      }
+    ]
+  },
+  {
+    "id": "D-4090",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "いまこそ、攻撃を！",
+    "source_text": "現在正是發動攻撃的時候！",
+    "zh_text": "現在正是進攻的時候！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 12,
+        "key": "CHAT_COM_223",
+        "read_index": 12
+      }
+    ]
+  },
+  {
+    "id": "D-4091",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "全力で攻撃！",
+    "source_text": "全力攻撃！",
+    "zh_text": "全力攻擊！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 19,
+        "key": "CHAT_COM_155",
+        "read_index": 19
+      }
+    ]
+  },
+  {
+    "id": "D-4092",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "攻撃しないでください",
+    "source_text": "請不要攻撃",
+    "zh_text": "請不要攻擊",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 23,
+        "key": "CHAT_COM_159",
+        "read_index": 23
+      }
+    ]
+  },
+  {
+    "id": "D-4093",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "なくなりました",
+    "source_text": "消失了。",
+    "zh_text": "用完了。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 29,
+        "key": "CHAT_COM_165",
+        "read_index": 29
+      }
+    ]
+  },
+  {
+    "id": "D-4094",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "エンチャントを頼む！",
+    "source_text": "請施加魔法！",
+    "zh_text": "請幫我附魔！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 50,
+        "key": "CHAT_COM_184",
+        "read_index": 50
+      }
+    ]
+  },
+  {
+    "id": "D-4095",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "エンチャントをお願い！",
+    "source_text": "請施加魔法！",
+    "zh_text": "拜託幫我附魔！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 51,
+        "key": "CHAT_COM_227",
+        "read_index": 51
+      }
+    ]
+  },
+  {
+    "id": "D-4096",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "スローにする！",
+    "source_text": "放慢節奏！",
+    "zh_text": "我要讓敵人減速！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 73,
+        "key": "CHAT_COM_198",
+        "read_index": 73
+      }
+    ]
+  },
+  {
+    "id": "D-4097",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "状態異常にする！",
+    "source_text": "使状態異常！",
+    "zh_text": "讓敵人陷入異常狀態！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 79,
+        "key": "CHAT_COM_201",
+        "read_index": 79
+      }
+    ]
+  },
+  {
+    "id": "D-4098",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "状態異常にします！",
+    "source_text": "我要讓状態變得異常！",
+    "zh_text": "我來讓敵人陷入異常狀態！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 80,
+        "key": "CHAT_COM_239",
+        "read_index": 80
+      }
+    ]
+  },
+  {
+    "id": "D-4099",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "弱点を攻撃してくれ！",
+    "source_text": "攻撃弱點！",
+    "zh_text": "攻擊弱點！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 81,
+        "key": "CHAT_COM_202",
+        "read_index": 81
+      }
+    ]
+  },
+  {
+    "id": "D-4100",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "弱点を攻撃して！",
+    "source_text": "攻撃弱點！",
+    "zh_text": "攻擊弱點！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 82,
+        "key": "CHAT_COM_240",
+        "read_index": 82
+      }
+    ]
+  },
+  {
+    "id": "D-4101",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "弱点を出そう！",
+    "source_text": "讓我們找出弱點！",
+    "zh_text": "讓弱點露出來吧！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 87,
+        "key": "CHAT_COM_206",
+        "read_index": 87
+      }
+    ]
+  },
+  {
+    "id": "D-4102",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "トドメだ！",
+    "source_text": "要給他致命一撃！",
+    "zh_text": "給它最後一擊！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 98,
+        "key": "CHAT_COM_214",
+        "read_index": 98
+      }
+    ]
+  },
+  {
+    "id": "D-4103",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_07.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "回復してくるね",
+    "source_text": "恢復過來了呢。",
+    "zh_text": "我去恢復一下。",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 16,
+        "key": "CHAT_COM_263",
+        "read_index": 16
+      }
+    ]
+  },
+  {
+    "id": "D-4104",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_07.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "おともします！",
+    "source_text": "我也是！",
+    "zh_text": "我也一起去！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 20,
+        "key": "CHAT_COM_267",
+        "read_index": 20
+      }
+    ]
+  },
+  {
+    "id": "D-4105",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_07.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "決めポーズいくよ、せーの！",
+    "source_text": "我要擺決定性姿勢了，一號！",
+    "zh_text": "擺好招牌姿勢，預備！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 27,
+        "key": "CHAT_COM_274",
+        "read_index": 27
+      }
+    ]
+  },
+  {
+    "id": "D-4106",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_07.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "いち、にの、さんはい！",
+    "source_text": "一、二、之、先生！",
+    "zh_text": "一、二、三，開始！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 30,
+        "key": "CHAT_COM_277",
+        "read_index": 30
+      }
+    ]
+  },
+  {
+    "id": "D-4107",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_07.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "ハイ、チーズ！",
+    "source_text": "嗨，奶酪！",
+    "zh_text": "來，說「茄子」！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 33,
+        "key": "CHAT_COM_280",
+        "read_index": 33
+      }
+    ]
+  },
+  {
+    "id": "D-4108",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_07.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "よろこんで！",
+    "source_text": "我很高興！",
+    "zh_text": "我很樂意！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 34,
+        "key": "CHAT_COM_281",
+        "read_index": 34
+      }
+    ]
+  },
+  {
+    "id": "D-4109",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_07.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "ふっかーつ！！",
+    "source_text": "哈哈哈！！",
+    "zh_text": "復活啦！！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 48,
+        "key": "CHAT_COM_295",
+        "read_index": 48
+      }
+    ]
+  },
+  {
+    "id": "D-4110",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_07.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "流れ変わった？",
+    "source_text": "改變主意了？",
+    "zh_text": "局勢變了？",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 50,
+        "key": "CHAT_COM_303",
+        "read_index": 50
+      }
+    ]
+  },
+  {
+    "id": "D-4111",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_07.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "トリックオアトリート！",
+    "source_text": "詭計競技！",
+    "zh_text": "不給糖就搗蛋！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 65,
+        "key": "CHAT_COM_312",
+        "read_index": 65
+      }
+    ]
+  },
+  {
+    "id": "D-4112",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "弱点は聖！",
+    "source_text": "弱點是神聖的！",
+    "zh_text": "弱點是聖屬性！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 7,
+        "key": "CHAT_COM_320",
+        "read_index": 7
+      }
+    ]
+  },
+  {
+    "id": "D-4113",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "闇が弱点だ！",
+    "source_text": "黒暗是弱點！",
+    "zh_text": "暗屬性是弱點！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 8,
+        "key": "CHAT_COM_321",
+        "read_index": 8
+      }
+    ]
+  },
+  {
+    "id": "D-4114",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "弱点は闇！",
+    "source_text": "弱點是黒暗！",
+    "zh_text": "弱點是暗屬性！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 9,
+        "key": "CHAT_COM_322",
+        "read_index": 9
+      }
+    ]
+  },
+  {
+    "id": "D-4115",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "黄金化が有効だ！",
+    "source_text": "黄金化有效！",
+    "zh_text": "黃金化有效！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 22,
+        "key": "CHAT_COM_335",
+        "read_index": 22
+      }
+    ]
+  },
+  {
+    "id": "D-4116",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "黄金化が有効よ！",
+    "source_text": "黄金化有效！",
+    "zh_text": "黃金化有效！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 23,
+        "key": "CHAT_COM_336",
+        "read_index": 23
+      }
+    ]
+  },
+  {
+    "id": "D-4117",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "吹き飛ばし力の高い技が有効だ！",
+    "source_text": "高爆發力的技能有效！",
+    "zh_text": "擊飛力高的技能有效！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 28,
+        "key": "CHAT_COM_341",
+        "read_index": 28
+      }
+    ]
+  },
+  {
+    "id": "D-4118",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "吹き飛ばし力の高い技が有効よ！",
+    "source_text": "高爆發力的技能有效哦！",
+    "zh_text": "擊飛力高的技能很有效哦！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 29,
+        "key": "CHAT_COM_342",
+        "read_index": 29
+      }
+    ]
+  },
+  {
+    "id": "D-4119",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "侵食核を潰そう！",
+    "source_text": "撃潰侵蝕核心！",
+    "zh_text": "擊破侵蝕核心！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 30,
+        "key": "CHAT_COM_343",
+        "read_index": 30
+      }
+    ]
+  },
+  {
+    "id": "D-4120",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "コアを出す！",
+    "source_text": "拿出核心！",
+    "zh_text": "讓核心露出來！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 34,
+        "key": "CHAT_COM_347",
+        "read_index": 34
+      }
+    ]
+  },
+  {
+    "id": "D-4121",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "コア、出します！",
+    "source_text": "核心，要出來了！",
+    "zh_text": "我來讓核心露出來！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 35,
+        "key": "CHAT_COM_348",
+        "read_index": 35
+      }
+    ]
+  },
+  {
+    "id": "D-4122",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "コアを叩こう！",
+    "source_text": "撃中核心！",
+    "zh_text": "攻擊核心吧！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 36,
+        "key": "CHAT_COM_349",
+        "read_index": 36
+      }
+    ]
+  },
+  {
+    "id": "D-4123",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "絶対に許さん",
+    "source_text": "絶對不允許",
+    "zh_text": "絕不原諒！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 47,
+        "key": "CHAT_COM_360",
+        "read_index": 47
+      }
+    ]
+  },
+  {
+    "id": "D-4124",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "これより生死の検分に入る！",
+    "source_text": "現在開始生死檢察！",
+    "zh_text": "現在開始生死考驗！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 57,
+        "key": "CHAT_COM_370",
+        "read_index": 57
+      }
+    ]
+  },
+  {
+    "id": "D-4125",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "大砲をこわそう！",
+    "source_text": "大炮要壞了！",
+    "zh_text": "摧毀大炮吧！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 64,
+        "key": "CHAT_COM_377",
+        "read_index": 64
+      }
+    ]
+  },
+  {
+    "id": "D-4126",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "開門した！　全員突撃！",
+    "source_text": "開門了！全體突撃！",
+    "zh_text": "開門了！全體突擊！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 66,
+        "key": "CHAT_COM_379",
+        "read_index": 66
+      }
+    ]
+  },
+  {
+    "id": "D-4127",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "開門したわ！　全員突撃！",
+    "source_text": "開門了！全體突撃！",
+    "zh_text": "開門了！全體突擊！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 67,
+        "key": "CHAT_COM_380",
+        "read_index": 67
+      }
+    ]
+  },
+  {
+    "id": "D-4128",
+    "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_08.gmd",
+    "reason": "p1_pilot",
+    "jp_text": "流れが悪い、反撃！",
+    "source_text": "流程不對，反撃！",
+    "zh_text": "局勢不利，反擊！",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 74,
+        "key": "CHAT_COM_385",
+        "read_index": 74
       }
     ]
   }
