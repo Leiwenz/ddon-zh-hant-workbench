@@ -3,7 +3,7 @@
 - R 服单文件入口是 `R服注入三套字库.cmd`。它必须使用纯 ASCII、无 BOM 和 CRLF，避免 Windows CMD 在多字节代码页下跳转错位。中文菜单在 Windows PowerShell 5.1 脚本的 `-Interactive` 模式中，脚本使用带 BOM 的 UTF-8。
 - PowerShell 和 Python 字库工具须保持六项兼容性检查及报告格式一致。默认在全量检查通过后才在客户端目录暂存归档，兼容性拦截退出码为 `2`。诊断报告默认写到启动器或仓库目录，失败时回退到系统临时目录。
 - 字库注入和还原验收一律使用工作区里的客户端副本。
-- 当前补丁涵盖 Batch A–H（27,879 组 / 33,983 行，1,180 条重名 Key 受保护），校验入口为 `python tools\build_supplement_mod.py --validate-only` 与 `python tools\sync_zh_translation.py --verify --pack-only`。
+- 当前补丁涵盖 Batch A–H（28,171 组 / 35,231 行，1,182 条重名 Key 受保护），校验入口为 `python tools\build_supplement_mod.py --validate-only` 与 `python tools\sync_zh_translation.py --verify --pack-only`。
 - 2026-12-10 已同步 Dixdros `DDON_Translation` 服务端自定义文本 465 行繁中定稿（`tools\supplement_data\server_texts_zh_hant\`、`tools\build_server_texts_zh_hant.py`、`tools\sync_server_texts_to_batches.py`），并将全部校订与 27 条新增任务对白（`E-0265`～`E-0291`）合入 Batch A/E 及 `dist\DDON_Traditional_Chinese_Revival_launcher_mod.zip`；随后完成全客户端假名方块审计（`tools\supplement_data\kana_audit_fix_report.md`、`tools\fix_remaining_kana_ui.py`），在 Batch D 追加 424 组 / 3,232 行（含 79 条任务标题副本、149 条原日文字形 UI/技能、2,996 条 Caplink 界面等），三套字库在 `build_jpn24_font.py` 中补齐至 1,512 条别名（GFD 记录数 8,781 / 8,837 / 8,781）。
 - 公开仓内所有脚本与文档必须保持相对路径脱敏，严禁写入本机用户名或硬编码盘符路径。
 
@@ -53,3 +53,8 @@
 - [逐条清单和验收输出](tools/supplement_data/p1_pilot_and_tags_audit.md)。标签采纳 92/131，试扫采纳 98/103。新增 D-3995～D-4128，原位更新 D/G/H，共改动 196 个槽位。旧缓存只读，复扫前注意基线差异。
 - 原文自身有误的 5 个槽位按完整位置和日文标签序列限定修复。Batch G 补入缺失标签时，`batch_g_audit.json` 的 `offset` 和 `left_context` 指向依次执行已有修复后的文本，最终序列必须与日文一致。保留 G-1975 的孤立闭标例外。
 - `build_supplement_mod.py` 写入根目录 `zh-hant-pack.zip`，`--verify --pack-only` 读取该文件。回归与服务端验证读取 dist，重建后务必同步 Revival ZIP 并核对 SHA-256。
+
+## 2026-12-15 全库换行与技能详情
+
+- [全库换行审计](tools/supplement_data/missing_newlines_full_audit.md)以 `45a3736` 为基线。用 `csv.reader` 取上游第 3 列（日文，索引 2），同槽取首条，再叠加 dist。134,543 槽位中只调整换行与断点空格 444 组 / 1,442 槽。B/D/F/G/H 原位 194 槽，D-4129～D-4420 新增 1,248 槽。D-4301 为「射極」六份副本。
+- `python tools/test_translation_regressions.py` 的全库检查使用同级 `DDON-translation/Traditional Chinese/gmd.csv` 和 Git 历史。能力正文按 40、技能金色说明整段按每行 44 半角单位复核。仅 `n1505.gmd#7`（H-03365）因 758 回退保护保留超宽行。G-1940 原日文与译文同缺 `</COL>`，仅重排，未改标签。与 758 回退、1,688 定稿交集均为 0。

@@ -13,11 +13,12 @@ import zipfile
 
 from build_server_texts_zh_hant import line_width
 from build_supplement_mod import (
-    BATCH_FILES, TOKEN_RE, check_format_repair, expand_record, load_duplicate_key_groups,
+    BATCH_FILES, LEGACY_TOKEN_RE, TOKEN_RE, check_format_repair, expand_record, load_duplicate_key_groups,
     normalize_asset_path, validate_record,
 )
+from restore_missing_newlines import BRACE_TOKEN, max_line_width, starts_with_punctuation
 from verify_server_localization import (
-    BAD_TERMS, MAPPING, PACK, REVIEWED, builder_value, position, read_json, reviewed_mapping, validate_server,
+    BAD_TERMS, MAPPING, PACK, REVIEWED, UPSTREAM, builder_value, position, read_json, reviewed_mapping, validate_server,
 )
 
 
@@ -31,6 +32,34 @@ FORCES = dict(zip("Fire Ice Lightning Light Dark".split(), "炎冰雷光闇"))
 
 def slot(row):
     return row["ArcPath"], row["GmdPath"], row["ReadIndex"]
+
+
+SKILL_DIR = "ui\\00_message\\skill\\"
+ABILITY = SKILL_DIR + "ability_info.gmd"
+GOLD = "<COL ffdc78>"
+
+
+def historical_rows(rev):
+    data = subprocess.check_output(
+        ["git", "show", f"{rev}:tools/supplement_data/gmd_supplement.csv"], cwd=DATA.parents[1],
+    )
+    return csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline=""), strict=True)
+
+
+def needs_reflow(gmd, jp, zh):
+    jp_nl, zh_nl = jp.count("\n"), zh.count("\n")
+    if gmd == ABILITY and jp_nl and not zh_nl:
+        return True
+    if gmd.startswith(SKILL_DIR) and GOLD in zh:
+        body = zh.partition(GOLD)[0]
+        if (not body.rstrip(" \t　").endswith("\n") or max_line_width(zh) > 44
+                or (gmd == ABILITY and max_line_width(body) > 40)
+                or re.search(r"LV\.\s*\n\s*\d", zh)):
+            return True
+    if jp_nl <= zh_nl or len(zh) <= 20:  # At most two half units per character.
+        return False
+    limit = max(max_line_width(jp) + (12 if zh_nl else 6), 52 if zh_nl else 40)
+    return max_line_width(zh) > limit
 
 
 class TranslationTests(unittest.TestCase):
@@ -251,11 +280,7 @@ class TranslationTests(unittest.TestCase):
 
     def test_rollback_and_shipped_delta(self):
         def snapshot(rev):
-            data = subprocess.check_output(
-                ["git", "show", f"{rev}:tools/supplement_data/gmd_supplement.csv"],
-                cwd=DATA.parents[1],
-            )
-            return texts(csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline=""), strict=True))
+            return texts(historical_rows(rev))
 
         def texts(rows):
             # Git normalizes embedded CRLF in historical CSV blobs.
@@ -281,6 +306,75 @@ class TranslationTests(unittest.TestCase):
         self.assertFalse(reverted & delta(original, final))
         locations = {position(p) for entry in read_json(MAPPING).values() for p in entry["Locations"]}
         self.assertFalse(reverted & locations)
+
+    def test_ability_180_all_archives(self):
+        arcs = {"Character", "DogmaOrb", "JobMaster", "JobOrbTree", "PopDetail01", "PopSkillInfo"}
+        copies = [r for r in self.rows if slot(r)[1:] == (ABILITY, "180")]
+        self.assertCountEqual([r["ArcPath"] for r in copies], [rf"\ui\uGUI{name}.arc" for name in arcs])
+        expected = ("對射屬性有效部位造成的傷害增加，\n對非有效部位造成的傷害降低。\n"
+                    "<COL ffdc78>隨等級提升，對有效部位的傷害將進一步增加</COL>")
+        for row in copies:
+            self.assertEqual((row["Key"], row["MsgEn"]), ("ABILITY_INFO_45", expected))
+            self.assertEqual(list(map(max_line_width, row["MsgEn"].splitlines())), [32, 28, 40])
+
+    def test_full_newline_overlay(self):
+        # Keep the first occurrence, as in full_audit_pipeline. The last MsgJp header is empty.
+        before = {}
+        with (UPSTREAM / "Traditional Chinese/gmd.csv").open(encoding="utf-8-sig", newline="") as f:
+            reader = csv.reader(f, strict=True)
+            self.assertEqual(next(reader)[2:4], ["MsgJp", "MsgEn"])
+            for r in reader:
+                before.setdefault((r[5], r[4], r[7]), (r[2], r[3]))
+        after = before.copy()
+        before.update((slot(r), (r["MsgJp"], r["MsgEn"])) for r in historical_rows("45a3736"))
+        self.assertEqual(len(before), 134543)
+        after.update((slot(r), (r["MsgJp"], r["MsgEn"])) for r in self.rows)
+        self.assertEqual(len(after), 134543)
+        exception = (r"\npc\n1505.arc", r"ui\00_message\npc\base\n1505.gmd", "7")
+        self.assertEqual({k for k, (jp, zh) in after.items() if needs_reflow(k[1], jp, zh)}, {exception})
+        self.assertEqual(sum(k[1] == ABILITY for k in after), 3000)
+        self.assertEqual(sum(k[1].startswith(SKILL_DIR) and GOLD in zh
+                             for k, (_, zh) in after.items()), 3003)
+
+        def snapshot(rev):
+            return {slot(r): r["MsgEn"].replace("\r\n", "\n") for r in historical_rows(rev)}
+
+        a, b = snapshot("dca32ad^"), snapshot("dca32ad")
+        reverted = {k for k in a.keys() | b.keys() if a.get(k) != b.get(k)}
+        self.assertEqual(len(reverted), 758)
+        self.assertIn(exception, reverted)
+        self.assertEqual(before[exception], after[exception])
+        targets = {k for k, (jp, zh) in before.items() if needs_reflow(k[1], jp, zh)} - {exception}
+        self.assertEqual(len(targets), 1442)
+        protected = reverted | {slot(r) for r in self.changes}
+        self.assertFalse(targets & protected)
+        self.assertFalse({k for k in protected if before.get(k) != after.get(k)})
+        self.assertTrue(targets <= self.packed.keys())
+        by_index = defaultdict(set)
+        for key in targets:
+            jp, old = before[key]
+            new_jp, new = after[key]
+            self.assertEqual(new_jp, jp, key)
+            self.assertNotEqual(old, new, key)
+            self.assertLessEqual(new.count("\n"), max(jp.count("\n") + 1, 2), key)
+            # Consume the old text in order. Only a break may replace existing spaces.
+            rest = re.sub(r"\r?\n *", "", old)
+            for i, line in enumerate(new.split("\n")):
+                if i:
+                    self.assertFalse(starts_with_punctuation(line), key)
+                    rest = rest.lstrip(" ")
+                self.assertTrue(line and rest.startswith(line), key)
+                rest = rest[len(line):]
+            self.assertEqual(rest, "", key)
+            for token in (TOKEN_RE, LEGACY_TOKEN_RE, BRACE_TOKEN):
+                self.assertEqual(token.findall(old), token.findall(new), key)
+            self.assertNotRegex(new, r"[a-zA-Z0-9]\n[a-zA-Z0-9]|LV\.\s*\n\s*\d", key)
+            if key[1] == ABILITY:
+                by_index[key[2]].add(new)
+        self.assertEqual(len(by_index), 193)
+        for index, values in by_index.items():
+            self.assertEqual(len(values), 1, index)
+            self.assertEqual(sum(k[1:] == (ABILITY, index) for k in targets), 6, index)
 
     def test_latin_font_labels(self):
         hud = {
