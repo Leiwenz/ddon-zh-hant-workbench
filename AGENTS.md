@@ -58,3 +58,4 @@
 
 - [全库换行审计](tools/supplement_data/missing_newlines_full_audit.md)以 `45a3736` 为基线。用 `csv.reader` 取上游第 3 列（日文，索引 2），同槽取首条，再叠加 dist。134,543 槽位中只调整换行与断点空格 444 组 / 1,442 槽。B/D/F/G/H 原位 194 槽，D-4129～D-4420 新增 1,248 槽。D-4301 为「射極」六份副本。
 - `python tools/test_translation_regressions.py` 的全库检查使用同级 `DDON-translation/Traditional Chinese/gmd.csv` 和 Git 历史。能力正文按 40、技能金色说明整段按每行 44 半角单位复核。仅 `n1505.gmd#7`（H-03365）因 758 回退保护保留超宽行。G-1940 原日文与译文同缺 `</COL>`，仅重排，未改标签。与 758 回退、1,688 定稿交集均为 0。
+- GitHub 正式发布 `v2026.12.15-v1.0.14`（对应提交 `58f1e61`，Revival ZIP 大小 `2,902,326` 字节、SHA-256 `CC0CB8A5BEADD9BAFC01CDFEC32C7D8A2E84A01408DD898D165EE64D37C4893F`，4 个附件及 SHA-256 已校验），并同步推送 `Leiwenz/DDON-translation` 新分支 `zh-hant-newlines-and-tags-cleanup`（`4133f243`，更新 1,642 行）。
