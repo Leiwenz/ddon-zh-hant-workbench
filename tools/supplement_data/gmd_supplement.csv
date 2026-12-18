@@ -1073,7 +1073,10 @@
 呢？",ui\00_message\event\st0133\ev005.gmd,\event\st0133\st0133ev005.arc,st0133ev005.arc,13
 0,,時に、そこにいるのはジリアンか？,對了，那邊的是吉莉安嗎？,ui\00_message\event\st0133\ev005.gmd,\event\st0133\st0133ev005.arc,st0133ev005.arc,14
 0,,辛い報せだが――伝えておこう――,"雖然是個令人難過的消息――不過我還是先
-告訴你吧――",ui\00_message\event\st0133\ev005.gmd,\event\st0133\st0133ev005.arc,st0133ev005.arc,16
+告訴你吧――",ui\00_message\event\st0133\ev005.gmd,\event\st0133\st0133ev005.arc,st0133ev005.arc,15
+0,,"父上は我々をここへ寄越すために戦い、散った
+誠に立派な最期であった","父親大人為了將我們送到這裡而戰鬥，最終
+犧牲，真是一個壯烈的結局。",ui\00_message\event\st0133\ev005.gmd,\event\st0133\st0133ev005.arc,st0133ev005.arc,16
 0,,"僕を逃がすために戦ってくれた
 あなたたちの勇姿はけっして忘れません　","我永遠不會忘記你們爲了讓我逃脱而戰鬥的
 英勇模樣。",ui\00_message\event\st0133\ev005.gmd,\event\st0133\st0133ev005.arc,st0133ev005.arc,4
@@ -3848,7 +3851,7 @@
 55,FUNC_SELECT_NAME_60,クランダンジョン,氏族迷宮,ui\00_message\npc\func_select_name.gmd,\game_common.arc,game_common.arc,55
 65,FUNC_SELECT_NAME_70,ドミニオンポイントショップ,支配點數商店,ui\00_message\npc\func_select_name.gmd,\game_common.arc,game_common.arc,65
 93,FUNC_SELECT_NAME_100,ハイオーブ交換,High Orb (HO) 兌換,ui\00_message\npc\func_select_name.gmd,\game_common.arc,game_common.arc,93
-0,,雇われたポーンから、特技を学びました！,我從受雇的隨從那裏學到了特技！,ui\00_message\pw\pwtlk01.gmd,\game_common.arc,game_common.arc,0
+0,,よろしくお願いします,請多多指教。,ui\00_message\pw\pwtlk01.gmd,\game_common.arc,game_common.arc,0
 0,,ともに参りましょう,讓我們一起前進吧,ui\00_message\pw\pwtlk01.gmd,\game_common.arc,game_common.arc,1
 0,,うまくいきませんね――,看來進展不順利啊――,ui\00_message\pw\pwtlk01.gmd,\game_common.arc,game_common.arc,10
 0,,属性を付与します！ 一気に攻撃を！,我要賦予屬性了！一口氣發動攻撃！,ui\00_message\pw\pwtlk01.gmd,\game_common.arc,game_common.arc,100
@@ -4032,7 +4035,7 @@
 0,,弱点を狙って攻撃します！,瞄準弱點攻撃！,ui\00_message\pw\pwtlk01.gmd,\game_common.arc,game_common.arc,97
 0,,攻勢に転じられるよう、支援します！,我會支援你轉守爲攻！,ui\00_message\pw\pwtlk01.gmd,\game_common.arc,game_common.arc,98
 0,,敵の能力を下げてみせます！,我一定會降低敵人的能力！,ui\00_message\pw\pwtlk01.gmd,\game_common.arc,game_common.arc,99
-0,,雷が効きそうです！,雷屬性似乎有效！,ui\00_message\pw\pwtlk02.gmd,\game_common.arc,game_common.arc,0
+0,,お役に立てるかどうか――,不知道能不能幫上忙呢――,ui\00_message\pw\pwtlk02.gmd,\game_common.arc,game_common.arc,0
 0,,できたらお供を――,如果可以的話，請你陪同――,ui\00_message\pw\pwtlk02.gmd,\game_common.arc,game_common.arc,1
 0,,落ち込みます――,我要崩潰了――,ui\00_message\pw\pwtlk02.gmd,\game_common.arc,game_common.arc,10
 0,,属性を付与します！　攻めに出てください！,我要賦予屬性了！請出撃吧！,ui\00_message\pw\pwtlk02.gmd,\game_common.arc,game_common.arc,100
@@ -4207,7 +4210,7 @@
 0,,弱点――コアを攻撃します！,弱點――攻撃核心！,ui\00_message\pw\pwtlk02.gmd,\game_common.arc,game_common.arc,97
 0,,支援しますから、反撃を！,我會支援的，快反撃！,ui\00_message\pw\pwtlk02.gmd,\game_common.arc,game_common.arc,98
 0,,敵の能力、下げてみせます！,我要降低敵人的能力！,ui\00_message\pw\pwtlk02.gmd,\game_common.arc,game_common.arc,99
-0,,ダウンしています、全力で攻撃しましょう！,已經倒下了，全力攻撃吧！,ui\00_message\pw\pwtlk03.gmd,\game_common.arc,game_common.arc,0
+0,,目指しましょう！　共に勝利を！！,一起朝目標邁進吧！共同贏得勝利！！,ui\00_message\pw\pwtlk03.gmd,\game_common.arc,game_common.arc,0
 0,,最高のパートナーですね、マスター！,真是最棒的搭档啊，主人！,ui\00_message\pw\pwtlk03.gmd,\game_common.arc,game_common.arc,1
 0,,くっ――この失敗は次の糧に！,咕――這次失敗將成爲下一次的糧食！,ui\00_message\pw\pwtlk03.gmd,\game_common.arc,game_common.arc,10
 0,,属性を付与します！　攻めましょう！,我要賦予屬性了！讓我們發起進攻吧！,ui\00_message\pw\pwtlk03.gmd,\game_common.arc,game_common.arc,100
@@ -4391,7 +4394,7 @@
 0,,弱点を狙う、これが戦いだっ！,瞄準弱點，這就是戰鬥！,ui\00_message\pw\pwtlk03.gmd,\game_common.arc,game_common.arc,97
 0,,さぁ、攻めに出ましょう！　支援します！,來吧，讓我們發起進攻吧！我們會支援你的！,ui\00_message\pw\pwtlk03.gmd,\game_common.arc,game_common.arc,98
 0,,敵の勢い、この技で削いでみせます！,我要用這個技能削弱敵人的氣勢！,ui\00_message\pw\pwtlk03.gmd,\game_common.arc,game_common.arc,99
-0,,<COL B6FF01>《蘇生》主よ、あなたをお守りすると誓ったはず</COL>,<COL B6FF01>《蘇生》我的主人啊，我應該發誓要保護你的</COL>,ui\00_message\pw\pwtlk04.gmd,\game_common.arc,game_common.arc,0
+0,,協力し、ともに使命達成を,齊心協力，共同完成使命。,ui\00_message\pw\pwtlk04.gmd,\game_common.arc,game_common.arc,0
 0,,よろしくお願い申し上げる,請多多關照,ui\00_message\pw\pwtlk04.gmd,\game_common.arc,game_common.arc,1
 0,,――これは、想定外の結果,這是個意想不到的結果。,ui\00_message\pw\pwtlk04.gmd,\game_common.arc,game_common.arc,10
 0,,属性付与、開始,屬性賦予，開始,ui\00_message\pw\pwtlk04.gmd,\game_common.arc,game_common.arc,100
@@ -4563,7 +4566,7 @@
 0,,弱点を狙い、効率的に動く,瞄準弱點，高效行動,ui\00_message\pw\pwtlk04.gmd,\game_common.arc,game_common.arc,97
 0,,主のため、支援となる技を放つ,爲了主人，釋放可以支援的技能,ui\00_message\pw\pwtlk04.gmd,\game_common.arc,game_common.arc,98
 0,,主のため、敵能力の低下を狙う,爲了主人，瞄準敵人能力的下降,ui\00_message\pw\pwtlk04.gmd,\game_common.arc,game_common.arc,99
-0,,甘い甘い――,太天真了！,ui\00_message\pw\pwtlk05.gmd,\game_common.arc,game_common.arc,0
+0,,ご機嫌麗しゅう。誉れ高き覚者殿,您好，尊敬的覺者閣下。,ui\00_message\pw\pwtlk05.gmd,\game_common.arc,game_common.arc,0
 0,,この冒険の鍵を握るのは、貴方かも知れません,掌握這次冒險關鍵的人，可能就是你。,ui\00_message\pw\pwtlk05.gmd,\game_common.arc,game_common.arc,1
 0,,残念。またの機会に――,遺憾。下次有機會再説吧――,ui\00_message\pw\pwtlk05.gmd,\game_common.arc,game_common.arc,10
 0,,お待たせしました、属性を付与します！,讓大家久等了，現在開始賦予屬性！,ui\00_message\pw\pwtlk05.gmd,\game_common.arc,game_common.arc,100
@@ -4762,8 +4765,7 @@
 0,,弱点を叩かれても我慢できるかな？,我能忍受弱點被攻撃嗎？,ui\00_message\pw\pwtlk05.gmd,\game_common.arc,game_common.arc,97
 0,,私が支援しましょう、この技で！,我來支援你吧，用這個技能！,ui\00_message\pw\pwtlk05.gmd,\game_common.arc,game_common.arc,98
 0,,敵の状態を変えてやりましょう、この技で！,用這招改變敵人的状態吧！,ui\00_message\pw\pwtlk05.gmd,\game_common.arc,game_common.arc,99
-0,,"覚者さまが雇ったポーンの特技――
-僕も覚えました！",覺者大人雇傭的隨從的特技――我也學會了！,ui\00_message\pw\pwtlk06.gmd,\game_common.arc,game_common.arc,0
+0,,よぉし、ぼくも頑張ります！,好，我也會加油的！,ui\00_message\pw\pwtlk06.gmd,\game_common.arc,game_common.arc,0
 0,,こんにちは！　一生懸命やりますね！,大家好！我會努力的！,ui\00_message\pw\pwtlk06.gmd,\game_common.arc,game_common.arc,1
 0,,あ～、失敗かぁ。悔しいなぁ――,啊，失敗了啊。真不甘心啊――,ui\00_message\pw\pwtlk06.gmd,\game_common.arc,game_common.arc,10
 0,,覚者さま、属性を付与しますね！,覺者大人，我要賦予屬性了哦！,ui\00_message\pw\pwtlk06.gmd,\game_common.arc,game_common.arc,100
@@ -4949,7 +4951,7 @@
 0,,覚者さま――、この戦技で支援します！,覺者大人――我用這個戰技支援你！,ui\00_message\pw\pwtlk06.gmd,\game_common.arc,game_common.arc,98
 0,,厄介なヤツだなぁ！ この状態異常でどうだ！？,"真是個麻煩的家夥啊！在這種異常状態下怎
 麼搞！？",ui\00_message\pw\pwtlk06.gmd,\game_common.arc,game_common.arc,99
-0,,ダウンしたぜ！　全力で行ってやりましょうや！,敵人倒下了！我會全力以赴的！,ui\00_message\pw\pwtlk07.gmd,\game_common.arc,game_common.arc,0
+0,,おう！　覚者様、よろしくお願いします,哦！覺者大人，請多多關照！,ui\00_message\pw\pwtlk07.gmd,\game_common.arc,game_common.arc,0
 0,,どうも。遠慮しねぇで何でも言ってくださいよ,謝謝。不用客氣，有什麼想説的儘管説哦。,ui\00_message\pw\pwtlk07.gmd,\game_common.arc,game_common.arc,1
 0,,あぁ、下手うっちまいましたね。こりゃ,啊，搞砸了呢。這可真是......,ui\00_message\pw\pwtlk07.gmd,\game_common.arc,game_common.arc,10
 0,,属性を付与！　これで攻撃してみてください！,賦予屬性！請用這個攻撃看看！,ui\00_message\pw\pwtlk07.gmd,\game_common.arc,game_common.arc,100
@@ -5141,7 +5143,7 @@
 0,,弱点を叩くってのはな、戦いの基本だぜ！,打撃弱點啊，這可是戰鬥的基本哦！,ui\00_message\pw\pwtlk07.gmd,\game_common.arc,game_common.arc,97
 0,,この技で支援しますぜ！　反撃しましょうや！,我用這個技能支援你！我們來反撃吧！,ui\00_message\pw\pwtlk07.gmd,\game_common.arc,game_common.arc,98
 0,,あいつの能力、下げてやりますかね！,要不要把那家夥的能力降低一點呢！,ui\00_message\pw\pwtlk07.gmd,\game_common.arc,game_common.arc,99
-0,,ダウンしてるわ！　一気にいきましょう！,敵人要倒下了！一口氣上吧！,ui\00_message\pw\pwtlk08.gmd,\game_common.arc,game_common.arc,0
+0,,素敵な方。お目にかかれて光栄よ,真是位了不起的人呢，很榮幸能見到您。,ui\00_message\pw\pwtlk08.gmd,\game_common.arc,game_common.arc,0
 0,,良い旅になるように精一杯尽くすわ,我會竭盡全力讓這次旅行變得愉快。,ui\00_message\pw\pwtlk08.gmd,\game_common.arc,game_common.arc,1
 0,,こういうこともあるわ。気を落とさないで,這種情況也是存在的。別灰心。,ui\00_message\pw\pwtlk08.gmd,\game_common.arc,game_common.arc,10
 0,,属性を付与するわ！　攻撃に出ましょう！,我要賦予屬性了！開始攻撃吧！,ui\00_message\pw\pwtlk08.gmd,\game_common.arc,game_common.arc,100

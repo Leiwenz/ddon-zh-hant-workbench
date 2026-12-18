@@ -319,8 +319,19 @@ class TranslationTests(unittest.TestCase):
 
     def test_full_newline_overlay(self):
         # Keep the first occurrence, as in full_audit_pipeline. The last MsgJp header is empty.
+        # Read the pre-PR#246 upstream snapshot (fd597e9d) so this regression stays deterministic
+        # even after upstream merges our exported newline fixes.
         before = {}
-        with (UPSTREAM / "Traditional Chinese/gmd.csv").open(encoding="utf-8-sig", newline="") as f:
+        try:
+            raw_upstream = subprocess.check_output(
+                ["git", "show", "fd597e9d:Traditional Chinese/gmd.csv"],
+                cwd=UPSTREAM,
+                stderr=subprocess.DEVNULL,
+            ).decode("utf-8-sig")
+            csv_stream = io.StringIO(raw_upstream, newline="")
+        except Exception:
+            csv_stream = (UPSTREAM / "Traditional Chinese/gmd.csv").open(encoding="utf-8-sig", newline="")
+        with csv_stream as f:
             reader = csv.reader(f, strict=True)
             self.assertEqual(next(reader)[2:4], ["MsgJp", "MsgEn"])
             for r in reader:
@@ -657,6 +668,52 @@ class TranslationTests(unittest.TestCase):
         for token in ("1％", "%s", "%d", "%%"):
             record.update(source_text=token, zh_text=token)
             self.assertEqual(validate_record("e", record, charset), [])
+
+    def test_pwtlk_greetings_and_ev005_alignment(self):
+        expected_greetings = {
+            "pwtlk01.gmd": ("よろしくお願いします", "請多多指教。"),
+            "pwtlk02.gmd": ("お役に立てるかどうか――", "不知道能不能幫上忙呢――"),
+            "pwtlk03.gmd": ("目指しましょう！\u3000共に勝利を！！", "一起朝目標邁進吧！共同贏得勝利！！"),
+            "pwtlk04.gmd": ("協力し、ともに使命達成を", "齊心協力，共同完成使命。"),
+            "pwtlk05.gmd": ("ご機嫌麗しゅう。誉れ高き覚者殿", "您好，尊敬的覺者閣下。"),
+            "pwtlk06.gmd": ("よぉし、ぼくも頑張ります！", "好，我也會加油的！"),
+            "pwtlk07.gmd": ("おう！\u3000覚者様、よろしくお願いします", "哦！覺者大人，請多多關照！"),
+            "pwtlk08.gmd": ("素敵な方。お目にかかれて光栄よ", "真是位了不起的人呢，很榮幸能見到您。"),
+        }
+        for name, (exp_jp, exp_zh) in expected_greetings.items():
+            row = self.packed[(r"\game_common.arc", rf"ui\00_message\pw\{name}", "0")]
+            self.assertEqual(row["MsgJp"], exp_jp, name)
+            self.assertEqual(row["MsgEn"], exp_zh, name)
+        # Keep the real pawn-learned-specialty line intact at #124.
+        spec = self.packed[(r"\game_common.arc", r"ui\00_message\pw\pwtlk01.gmd", "124")]
+        self.assertEqual(spec["MsgJp"], "雇われたポーンから、特技を学びました！")
+        self.assertEqual(spec["MsgEn"], "我從受雇的隨從那裏學到了特技！")
+
+        ev15 = self.packed[(r"\event\st0133\st0133ev005.arc", r"ui\00_message\event\st0133\ev005.gmd", "15")]
+        ev16 = self.packed[(r"\event\st0133\st0133ev005.arc", r"ui\00_message\event\st0133\ev005.gmd", "16")]
+        self.assertEqual(ev15["MsgJp"], "辛い報せだが――伝えておこう――")
+        self.assertIn("難過的消息", ev15["MsgEn"])
+        self.assertIn("誠に立派な最期であった", ev16["MsgJp"])
+        self.assertIn("父親大人", ev16["MsgEn"])
+
+        en_csv = DATA.parents[2] / "DDON-translation" / "English" / "gmd.csv"
+        if en_csv.exists():
+            en_pw = {}
+            with en_csv.open(encoding="utf-8-sig", newline="") as f:
+                reader = csv.reader(f)
+                next(reader, None)
+                for r in reader:
+                    if len(r) >= 8 and r"\pw\pwtlk" in r[4].lower():
+                        en_pw[(r[5].lower(), r[4].lower(), str(r[7]))] = r[2].replace("\r\n", "\n").strip()
+            checked = 0
+            for row in self.rows:
+                if r"\pw\pwtlk" not in row["GmdPath"].lower():
+                    continue
+                k = (row["ArcPath"].lower(), row["GmdPath"].lower(), str(row["ReadIndex"]))
+                if k in en_pw:
+                    self.assertEqual(row["MsgJp"].replace("\r\n", "\n").strip(), en_pw[k], k)
+                    checked += 1
+            self.assertGreaterEqual(checked, 1221)
 
 
 if __name__ == "__main__":

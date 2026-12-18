@@ -7,9 +7,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "I look forward to working with you.",
-    "jp_text": "雇われたポーンから、特技を学びました！",
+    "jp_text": "よろしくお願いします",
     "existing_zh": "我從受雇的隨從那裏學到了特技！",
-    "zh_text": "我從受雇的隨從那裏學到了特技！",
+    "zh_text": "請多多指教。",
     "id": "B-0001"
   },
   {
@@ -1970,9 +1970,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "I hope I can be of assistance...",
-    "jp_text": "雷が効きそうです！",
+    "jp_text": "お役に立てるかどうか――",
     "existing_zh": "雷屬性似乎有效！",
-    "zh_text": "雷屬性似乎有效！",
+    "zh_text": "不知道能不能幫上忙呢――",
     "id": "B-0152"
   },
   {
@@ -3946,9 +3946,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "Let's aim for it!　Together we will win!",
-    "jp_text": "ダウンしています、全力で攻撃しましょう！",
+    "jp_text": "目指しましょう！　共に勝利を！！",
     "existing_zh": "已經倒下了，全力攻撃吧！",
-    "zh_text": "已經倒下了，全力攻撃吧！",
+    "zh_text": "一起朝目標邁進吧！共同贏得勝利！！",
     "id": "B-0304"
   },
   {
@@ -5935,9 +5935,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "Working together to achieve our mission",
-    "jp_text": "<COL B6FF01>《蘇生》主よ、あなたをお守りすると誓ったはず</COL>",
+    "jp_text": "協力し、ともに使命達成を",
     "existing_zh": "<COL B6FF01>《蘇生》我的主人阿，我應該發誓要保護祢的</COL>",
-    "zh_text": "<COL B6FF01>《蘇生》我的主人啊，我應該發誓要保護你的</COL>",
+    "zh_text": "齊心協力，共同完成使命。",
     "id": "B-0457"
   },
   {
@@ -7924,9 +7924,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "Good day to you. The Honorable Master of the\nArisen.",
-    "jp_text": "甘い甘い――",
+    "jp_text": "ご機嫌麗しゅう。誉れ高き覚者殿",
     "existing_zh": "太天真了！",
-    "zh_text": "太天真了！",
+    "zh_text": "您好，尊敬的覺者閣下。",
     "id": "B-0610"
   },
   {
@@ -9913,9 +9913,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "Okay, I'll do my best!",
-    "jp_text": "覚者さまが雇ったポーンの特技――\n僕も覚えました！",
+    "jp_text": "よぉし、ぼくも頑張ります！",
     "existing_zh": "覺者大人雇傭的隨從的特技――我也學會了！",
-    "zh_text": "覺者大人雇傭的隨從的特技――我也學會了！",
+    "zh_text": "好，我也會加油的！",
     "id": "B-0763"
   },
   {
@@ -11902,9 +11902,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "Oh! Thank you very much, Arisen!",
-    "jp_text": "ダウンしたぜ！　全力で行ってやりましょうや！",
+    "jp_text": "おう！　覚者様、よろしくお願いします",
     "existing_zh": "敵人倒下了！我會全力以赴的！",
-    "zh_text": "敵人倒下了！我會全力以赴的！",
+    "zh_text": "哦！覺者大人，請多多關照！",
     "id": "B-0916"
   },
   {
@@ -13891,9 +13891,9 @@
     "key": "",
     "read_index": 0,
     "source_text": "What a lovely person. It's an honor to meet you.",
-    "jp_text": "ダウンしてるわ！　一気にいきましょう！",
+    "jp_text": "素敵な方。お目にかかれて光栄よ",
     "existing_zh": "敵人要倒下了！一口氣上吧！",
-    "zh_text": "敵人要倒下了！一口氣上吧！",
+    "zh_text": "真是位了不起的人呢，很榮幸能見到您。",
     "id": "B-1069"
   },
   {

@@ -109624,5 +109624,22 @@
         "read_index": 86
       }
     ]
+  },
+  {
+    "id": "D-4421",
+    "gmd_path": "ui\\00_message\\event\\st0133\\ev005.gmd",
+    "reason": "misaligned_swap_fix",
+    "jp_text": "辛い報せだが――伝えておこう――",
+    "source_text": "父親大人爲了將我們送到這裏而戰鬥，最終\n犧牲，真是一個壯烈的結局。",
+    "zh_text": "雖然是個令人難過的消息――不過我還是先\n告訴你吧――",
+    "refs": [
+      {
+        "arc_path": "\\event\\st0133\\st0133ev005.arc",
+        "arc_name": "st0133ev005.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 15
+      }
+    ]
   }
 ]
