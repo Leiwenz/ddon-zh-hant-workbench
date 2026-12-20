@@ -111420,5 +111420,29 @@
         "read_index": 18520
       }
     ]
+  },
+  {
+    "id": "D-4469",
+    "gmd_path": "ui\\00_message\\ui\\pawn_cultivation.gmd",
+    "reason": "ui_mistranslation_fix",
+    "jp_text": "ダウン時",
+    "source_text": "下線時間",
+    "zh_text": "倒地時",
+    "refs": [
+      {
+        "arc_path": "\\MyRoom.arc",
+        "arc_name": "MyRoom.arc",
+        "index": 11,
+        "key": "pawn_cultivation_element_2_2",
+        "read_index": 11
+      },
+      {
+        "arc_path": "\\ui\\uGUIArisenCard.arc",
+        "arc_name": "uGUIArisenCard.arc",
+        "index": 11,
+        "key": "pawn_cultivation_element_2_2",
+        "read_index": 11
+      }
+    ]
   }
 ]

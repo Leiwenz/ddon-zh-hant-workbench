@@ -1,6 +1,6 @@
 # DDON 繁体中文汉化工作台（Season 3.1 / Revival）
 
-本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 28,219 组 / 35,419 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
+本仓库为《Dragon's Dogma Online》（DDON）繁体中文汉化工程留档与构建工作台，涵盖三套中文字库（含简体码位别名映射）、S3.1 补全与清洗批次（Batch A–H，共 28,220 组 / 35,421 行）、构建/同步/校验/修复脚本、术语审核表，以及可直接安装使用的启动器 Mod 压缩包。
 
 - 社区上游翻译仓库：[Sapphiratelaemara/DDON-translation](https://github.com/Sapphiratelaemara/DDON-translation)（PR #235 / #238 / #240 / #241 / #244 / #245 / #246 / #248 已合并，持续同步中）
 - 历史旧源（已于 2025-05-28 停更）：Alex0920/DDON-Chinese
@@ -9,7 +9,7 @@
 
 ## 玩家快速下载与安装
 
-[下载当前仓库的 Revival 繁中完整包](https://github.com/Leiwenz/ddon-zh-hant-workbench/raw/refs/heads/main/dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip) 可获得最新 v1.0.16 全量修订内容（含 57 件武器与防具名实不符修复共 233 槽、全部 8 种随从性格入队招呼串位与剧情对白顺序修复、全库 1,442 个槽位缺失换行排版修复含 193 项能力说明 6 副本、98 处控制标签破损与 98 处怪物名/快捷聊天机翻修正，以及此前服务端本地化 273 键与 1,688 处同源污染清理、14 份 QDEL 交付任务校订、战斗提示 In Combat! 等 23 项拉丁字库 UI 恢复）。
+[下载当前仓库的 Revival 繁中完整包](https://github.com/Leiwenz/ddon-zh-hant-workbench/raw/refs/heads/main/dist/DDON_Traditional_Chinese_Revival_launcher_mod.zip) 可获得最新 v1.0.17 全量修订内容（含随从培养倒地时状态错译修复、57 件武器与防具名实不符修复共 233 槽、全部 8 种随从性格入队招呼串位与剧情对白顺序修复、全库 1,442 个槽位缺失换行排版修复含 193 项能力说明 6 副本、98 处控制标签破损与 98 处怪物名/快捷聊天机翻修正，以及此前服务端本地化 273 键与 1,688 处同源污染清理、14 份 QDEL 交付任务校订、战斗提示 In Combat! 等 23 项拉丁字库 UI 恢复）。
 
 不想自己运行构建脚本的玩家，请直接通过下方链接或前往 [GitHub Releases 最新版页面](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases/latest) 下载对应成品包（不需从仓库目录中挑选）；如需回溯各版本更新说明与历史包，可访问 [全部历史版本与更新记录](https://github.com/Leiwenz/ddon-zh-hant-workbench/releases)。
 
@@ -269,7 +269,7 @@ ddon-zh-hant-workbench/
 │   ├── extract_batch_g_mixed_cleanup.py                # 清洗中英混杂、罗马字与坏标签（Batch G）
 │   ├── job2_translation.py                             # Job 2 翻译共享校验逻辑
 │   ├── full_audit_pipeline.py                          # 全库静态扫描与分片质检脚本
-│   ├── test_translation_regressions.py                 # 26 项全自动回归测试
+│   ├── test_translation_regressions.py                 # 27 项全自动回归测试
 │   ├── verify_server_localization.py                   # 273 键服务端本地化与防回灌校验
 │   ├── verify_job2_translation.py                      # 对上游缓存与 A–G 叠加结果做 0 缺字及残留验收
 │   ├── scan_rom_fonts_and_texts.ps1                    # 只读扫描 ROM 字体与服务端边界审计
@@ -339,7 +339,7 @@ python tools\verify_server_localization.py
   ```
 - **打包 Nexus Mods / Releases 发布件**（输出 4 个纯 ASCII ZIP 及 SHA256SUMS.txt 至 dist/nexus/，发布页表单与 BBCode 模板见 [docs/nexus_release_page.md](docs/nexus_release_page.md)）：
   ```powershell
-  python tools\build_nexus_release.py --version 1.0.16
+  python tools\build_nexus_release.py --version 1.0.17
   ```
 
 ---

@@ -5374,6 +5374,7 @@
 的要更改嗎？",ui\00_message\ui\myroom.gmd,\MyRoom.arc,MyRoom.arc,9
 100,pawn_cultivation_element_3_13,バフを受けに行く,去接受增益,ui\00_message\ui\pawn_cultivation.gmd,\MyRoom.arc,MyRoom.arc,100
 108,pawn_call_bell_menu,語らいのベルメニュー,交談之鈴選單,ui\00_message\ui\pawn_cultivation.gmd,\MyRoom.arc,MyRoom.arc,108
+11,pawn_cultivation_element_2_2,ダウン時,倒地時,ui\00_message\ui\pawn_cultivation.gmd,\MyRoom.arc,MyRoom.arc,11
 17,pawn_cultivation_element_3_5,スタミナを回復する,恢復耐力,ui\00_message\ui\pawn_cultivation.gmd,\MyRoom.arc,MyRoom.arc,17
 41,pawn_growtalk_choice_006,スタミナの使用頻度,耐力的使用頻率,ui\00_message\ui\pawn_cultivation.gmd,\MyRoom.arc,MyRoom.arc,41
 68,pawn_growtalk_title_002,助言がありますか？,你有什麼建議嗎？,ui\00_message\ui\pawn_cultivation.gmd,\MyRoom.arc,MyRoom.arc,68
@@ -96395,6 +96396,7 @@ Sランサーのスキル、アビリティを全開放する
 87,ARISEN_CARD_TEXT_PLAYABLEJOB,遊びたいジョブ,想玩的職業,ui\00_message\ui\ArisenCard_win.gmd,\ui\uGUIArisenCard.arc,uGUIArisenCard.arc,87
 100,pawn_cultivation_element_3_13,バフを受けに行く,去接受增益,ui\00_message\ui\pawn_cultivation.gmd,\ui\uGUIArisenCard.arc,uGUIArisenCard.arc,100
 108,pawn_call_bell_menu,語らいのベルメニュー,交談之鈴選單,ui\00_message\ui\pawn_cultivation.gmd,\ui\uGUIArisenCard.arc,uGUIArisenCard.arc,108
+11,pawn_cultivation_element_2_2,ダウン時,倒地時,ui\00_message\ui\pawn_cultivation.gmd,\ui\uGUIArisenCard.arc,uGUIArisenCard.arc,11
 17,pawn_cultivation_element_3_5,スタミナを回復する,恢復耐力,ui\00_message\ui\pawn_cultivation.gmd,\ui\uGUIArisenCard.arc,uGUIArisenCard.arc,17
 41,pawn_growtalk_choice_006,スタミナの使用頻度,耐力的使用頻率,ui\00_message\ui\pawn_cultivation.gmd,\ui\uGUIArisenCard.arc,uGUIArisenCard.arc,41
 68,pawn_growtalk_title_002,助言がありますか？,你有什麼建議嗎？,ui\00_message\ui\pawn_cultivation.gmd,\ui\uGUIArisenCard.arc,uGUIArisenCard.arc,68

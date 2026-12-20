@@ -756,6 +756,19 @@ class TranslationTests(unittest.TestCase):
         for ridx, exp in expected.items():
             self.assertEqual(items.get(ridx), exp, ridx)
 
+    def test_pawn_cultivation_down_time_fix(self):
+        matches = {
+            (r["ArcPath"], str(r["ReadIndex"])): (r["MsgJp"], r["MsgEn"])
+            for r in self.rows
+            if r["GmdPath"].lower() == r"ui\00_message\ui\pawn_cultivation.gmd"
+            and r["Key"] == "pawn_cultivation_element_2_2"
+        }
+        expected = {
+            (r"\MyRoom.arc", "11"): ("ダウン時", "倒地時"),
+            (r"\ui\uGUIArisenCard.arc", "11"): ("ダウン時", "倒地時"),
+        }
+        self.assertEqual(matches, expected)
+
 
 if __name__ == "__main__":
     unittest.main()
