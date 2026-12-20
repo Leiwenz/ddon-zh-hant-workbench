@@ -480,7 +480,7 @@
     "reason": "english",
     "jp_text": "アルケミーシーザー",
     "source_text": "Alchemy Caesar",
-    "zh_text": "煉金凱撒劍",
+    "zh_text": "煉金凱撒臂甲",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -2100,7 +2100,7 @@
     "reason": "english",
     "jp_text": "クリムゾンスペル",
     "source_text": "Crimson Spell",
-    "zh_text": "緋紅魔導書",
+    "zh_text": "緋紅魔弓",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -2460,7 +2460,7 @@
     "reason": "english",
     "jp_text": "デザストル",
     "source_text": "Desattor",
-    "zh_text": "災禍之劍",
+    "zh_text": "災禍大杖",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -2775,7 +2775,7 @@
     "reason": "english",
     "jp_text": "ドラゴンズスペル",
     "source_text": "Dragons Spell",
-    "zh_text": "龍之魔導書",
+    "zh_text": "龍之魔弓",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -109639,6 +109639,1785 @@
         "index": 0,
         "key": "",
         "read_index": 15
+      }
+    ]
+  },
+  {
+    "id": "D-4422",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "アイアングリーブ",
+    "source_text": "鋼手套",
+    "zh_text": "鐵製護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17514
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17515
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17516
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17517
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17518
+      }
+    ]
+  },
+  {
+    "id": "D-4423",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "アズールグリーブ",
+    "source_text": "蔚藍手套",
+    "zh_text": "蔚藍護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18521
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18522
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18523
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18524
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18525
+      }
+    ]
+  },
+  {
+    "id": "D-4424",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "アルビオン",
+    "source_text": "白堊聖劍",
+    "zh_text": "白堊臂甲",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5408
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5409
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5410
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5411
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5412
+      }
+    ]
+  },
+  {
+    "id": "D-4425",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "エキストラクター",
+    "source_text": "萃取之器",
+    "zh_text": "萃取之杖",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5063
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5064
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5065
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5066
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5067
+      }
+    ]
+  },
+  {
+    "id": "D-4426",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "エンシャントグリーブ",
+    "source_text": "附魔手套",
+    "zh_text": "古代護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17894
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17895
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17896
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17897
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17898
+      }
+    ]
+  },
+  {
+    "id": "D-4427",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "オーフリングケイン【朱】",
+    "source_text": "雪之劍【朱】",
+    "zh_text": "奧爾弗林法杖【朱】",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 10008
+      }
+    ]
+  },
+  {
+    "id": "D-4428",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "オーフリングケイン【柳緑】",
+    "source_text": "離手劍【柳緑】",
+    "zh_text": "奧爾弗林法杖【柳綠】",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 9909
+      }
+    ]
+  },
+  {
+    "id": "D-4429",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "オーフリングケイン【精】",
+    "source_text": "離劍凱恩【精】",
+    "zh_text": "奧爾弗林法杖【精】",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 10020
+      }
+    ]
+  },
+  {
+    "id": "D-4430",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "オーフリングケイン【鉄】",
+    "source_text": "淨刃【鐵】",
+    "zh_text": "奧爾弗林法杖【鐵】",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 9654
+      }
+    ]
+  },
+  {
+    "id": "D-4431",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "カッパーグリーブ",
+    "source_text": "卡珀手套",
+    "zh_text": "紅銅護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17409
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17410
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17411
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17412
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17413
+      }
+    ]
+  },
+  {
+    "id": "D-4432",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "カーリオングリーブ",
+    "source_text": "卡里昂手鐲",
+    "zh_text": "卡里昂護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18329
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18330
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18331
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18332
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18333
+      }
+    ]
+  },
+  {
+    "id": "D-4433",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "グリーブオブサーテンティ",
+    "source_text": "賽車手手套",
+    "zh_text": "確信護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18354
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18355
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18356
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18357
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18358
+      }
+    ]
+  },
+  {
+    "id": "D-4434",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "コンフィアンスグリーブ",
+    "source_text": "信任手套",
+    "zh_text": "信任護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18718
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18719
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18720
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18721
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18722
+      }
+    ]
+  },
+  {
+    "id": "D-4435",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "ゴールドグリーブ",
+    "source_text": "金手套",
+    "zh_text": "黃金護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18069
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18070
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18071
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18072
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18073
+      }
+    ]
+  },
+  {
+    "id": "D-4436",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "サブライムグリーブ",
+    "source_text": "薩布雷姆手環",
+    "zh_text": "崇高護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17994
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17995
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17996
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17997
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17998
+      }
+    ]
+  },
+  {
+    "id": "D-4437",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "サーヴァントフェイト",
+    "source_text": "從者之器",
+    "zh_text": "從者命運匕首",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5538
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5539
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5540
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5541
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5542
+      }
+    ]
+  },
+  {
+    "id": "D-4438",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "シジャークグリーブ",
+    "source_text": "海豹皮手套",
+    "zh_text": "海豹皮護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18600
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18601
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18602
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18603
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18604
+      }
+    ]
+  },
+  {
+    "id": "D-4439",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "ストライカーグリーブ",
+    "source_text": "史崔克手環",
+    "zh_text": "史崔克護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17634
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17635
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17636
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17637
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17638
+      }
+    ]
+  },
+  {
+    "id": "D-4440",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "セイクリッドグリーブ",
+    "source_text": "聖潔手套",
+    "zh_text": "聖潔護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17754
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17755
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17756
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17757
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17758
+      }
+    ]
+  },
+  {
+    "id": "D-4441",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "ソルジャーグリーブ",
+    "source_text": "士兵手套",
+    "zh_text": "士兵護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17659
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17660
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17661
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17662
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17663
+      }
+    ]
+  },
+  {
+    "id": "D-4442",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "ディープクリムゾン",
+    "source_text": "深紅之器",
+    "zh_text": "深紅匕首",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5543
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5544
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5545
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5546
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5547
+      }
+    ]
+  },
+  {
+    "id": "D-4443",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "デストロイヤーグリーブ",
+    "source_text": "毀滅者護腕",
+    "zh_text": "毀滅者護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18074
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18075
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18076
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18077
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18078
+      }
+    ]
+  },
+  {
+    "id": "D-4444",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "トライアンフグリーブ",
+    "source_text": "特里安手套",
+    "zh_text": "凱旋護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17954
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17955
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17956
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17957
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17958
+      }
+    ]
+  },
+  {
+    "id": "D-4445",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "バトルグリーブ",
+    "source_text": "戰鬥手套",
+    "zh_text": "戰鬥護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17399
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17400
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17401
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17402
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17403
+      }
+    ]
+  },
+  {
+    "id": "D-4446",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "バランジェネジーグリーブ",
+    "source_text": "巴蘭傑尼斯腕帶",
+    "zh_text": "巴蘭傑尼斯護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17999
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18000
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18001
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18002
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18003
+      }
+    ]
+  },
+  {
+    "id": "D-4447",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "パラディングリーブ",
+    "source_text": "遊行臂",
+    "zh_text": "聖騎士護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18374
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18375
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18376
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18377
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18378
+      }
+    ]
+  },
+  {
+    "id": "D-4448",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "ブレイドオブバンガード",
+    "source_text": "劍刃護盾",
+    "zh_text": "先鋒大劍",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 8796
+      }
+    ]
+  },
+  {
+    "id": "D-4449",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "ベネフィットグリーブ",
+    "source_text": "禮品手套",
+    "zh_text": "恩惠護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18221
+      }
+    ]
+  },
+  {
+    "id": "D-4450",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "ベルウェザーグリーブ",
+    "source_text": "貝爾韋瑟手套",
+    "zh_text": "貝爾韋瑟護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17784
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17785
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17786
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17787
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17788
+      }
+    ]
+  },
+  {
+    "id": "D-4451",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "マジシャンズソート",
+    "source_text": "術士之劍",
+    "zh_text": "術士之杖",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 4143
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 4144
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 4145
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 4146
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 4147
+      }
+    ]
+  },
+  {
+    "id": "D-4452",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "ミシオングリーブ",
+    "source_text": "米申腕帶",
+    "zh_text": "使命護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18753
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18754
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18755
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18756
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18757
+      }
+    ]
+  },
+  {
+    "id": "D-4453",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "リベレーショングリーブ",
+    "source_text": "解放手鐲",
+    "zh_text": "解放護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17744
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17745
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17746
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17747
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17748
+      }
+    ]
+  },
+  {
+    "id": "D-4454",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "リーベルタスローブ",
+    "source_text": "自由斗篷",
+    "zh_text": "自由長袍",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 14350
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 14351
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 14352
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 14353
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 14354
+      }
+    ]
+  },
+  {
+    "id": "D-4455",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "ルズレスエンフォーサー",
+    "source_text": "酷吏之器",
+    "zh_text": "酷吏之杖",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5073
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5074
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5075
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5076
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 5077
+      }
+    ]
+  },
+  {
+    "id": "D-4456",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "レイダースグリーブ",
+    "source_text": "突撃手手套",
+    "zh_text": "突擊者護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17684
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17685
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17686
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17687
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17688
+      }
+    ]
+  },
+  {
+    "id": "D-4457",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "妖鬼のグリーブ",
+    "source_text": "妖鬼的手套",
+    "zh_text": "妖鬼護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17819
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17820
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17821
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17822
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 17823
+      }
+    ]
+  },
+  {
+    "id": "D-4458",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "孤高のアサルトグリーブ",
+    "source_text": "孤高的突撃手環",
+    "zh_text": "孤高的突擊護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18963
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18964
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18965
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18966
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18967
+      }
+    ]
+  },
+  {
+    "id": "D-4459",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "慧眼のグリーブ",
+    "source_text": "慧眼的手套",
+    "zh_text": "慧眼護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18496
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18497
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18498
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18499
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18500
+      }
+    ]
+  },
+  {
+    "id": "D-4460",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "暁のナイトグリーブ",
+    "source_text": "曉之夜的手套",
+    "zh_text": "曉之騎士護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18446
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18447
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18448
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18449
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18450
+      }
+    ]
+  },
+  {
+    "id": "D-4461",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "獄卒のアームドベルト",
+    "source_text": "獄卒的護腕",
+    "zh_text": "獄卒的武裝胸帶",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 13173
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 13174
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 13175
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 13176
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 13177
+      }
+    ]
+  },
+  {
+    "id": "D-4462",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "聖印のグラドナスグリーブ",
+    "source_text": "聖印格拉多納斯護腕",
+    "zh_text": "聖印格拉多納斯護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 19020
+      }
+    ]
+  },
+  {
+    "id": "D-4463",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "聖印のトラストグリーブ",
+    "source_text": "聖印的托拉斯手鐲",
+    "zh_text": "聖印的信任護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 19018
+      }
+    ]
+  },
+  {
+    "id": "D-4464",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "豪傑のデュアルハンズ",
+    "source_text": "豪傑大劍",
+    "zh_text": "豪傑之器",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 6953
+      }
+    ]
+  },
+  {
+    "id": "D-4465",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "遺宝のウイングボウ",
+    "source_text": "豪傑之弓",
+    "zh_text": "遺寶之弓",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 6947
+      }
+    ]
+  },
+  {
+    "id": "D-4466",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "遺宝のツインスペル",
+    "source_text": "豪傑魔弓",
+    "zh_text": "遺寶魔弓",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 6971
+      }
+    ]
+  },
+  {
+    "id": "D-4467",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "遺宝のレイスソード",
+    "source_text": "遺寶的蕾絲劍",
+    "zh_text": "遺寶的怨靈劍",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 6899
+      }
+    ]
+  },
+  {
+    "id": "D-4468",
+    "gmd_path": "ui\\00_message\\common\\item_name.gmd",
+    "reason": "equipment_type_mismatch_fix",
+    "jp_text": "黒緋のグリーブ",
+    "source_text": "黒緋色手套",
+    "zh_text": "黑緋色護脛",
+    "refs": [
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18516
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18517
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18518
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18519
+      },
+      {
+        "arc_path": "\\ui\\gui_cmn.arc",
+        "arc_name": "gui_cmn.arc",
+        "index": 0,
+        "key": "",
+        "read_index": 18520
       }
     ]
   }

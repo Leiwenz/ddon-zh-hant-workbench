@@ -1064,7 +1064,7 @@
     "gmd_path": "ui\\00_message\\common\\item_name.gmd",
     "jp_text": "アルキュミア・マグナ",
     "source_text": "大鋁(AlcumiaMagna)",
-    "zh_text": "大煉金臂甲",
+    "zh_text": "大煉金披風",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -3267,7 +3267,7 @@
     "gmd_path": "ui\\00_message\\common\\item_name.gmd",
     "jp_text": "スペルオブストライフ",
     "source_text": "咒語obstrife",
-    "zh_text": "爭鬥魔導書",
+    "zh_text": "爭鬥魔弓",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -4095,7 +4095,7 @@
     "gmd_path": "ui\\00_message\\common\\item_name.gmd",
     "jp_text": "パンディットグリーブ",
     "source_text": "Pandit手套",
-    "zh_text": "班迪特手套",
+    "zh_text": "班迪特護脛",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -5159,7 +5159,7 @@
     "gmd_path": "ui\\00_message\\common\\item_name.gmd",
     "jp_text": "モノクロームグリーブ",
     "source_text": "Monochrome手套",
-    "zh_text": "黒白手套",
+    "zh_text": "黑白護脛",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -7475,7 +7475,7 @@
     "gmd_path": "ui\\00_message\\common\\item_name.gmd",
     "jp_text": "真・ポリッシュドスペル",
     "source_text": "真正的Polished施法",
-    "zh_text": "真·精工魔導書",
+    "zh_text": "真·精工魔弓",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",
@@ -8247,7 +8247,7 @@
     "gmd_path": "ui\\00_message\\common\\item_name.gmd",
     "jp_text": "邪印のソウルランペイジ",
     "source_text": "邪印的SoulLanPage",
-    "zh_text": "邪印的狂魂臂甲",
+    "zh_text": "邪印的狂魂魔弓",
     "refs": [
       {
         "arc_path": "\\ui\\gui_cmn.arc",

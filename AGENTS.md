@@ -65,3 +65,9 @@
 - 修复 `batch_b_pwtlk_restore.json` 中全部 8 种随从性格（`pwtlk01.gmd#0`～`pwtlk08.gmd#0`，`B-0001 / B-0152 / B-0304 / B-0457 / B-0610 / B-0763 / B-0916 / B-1069`）的 `#0` 入队招呼串位问题（原 `pwtlk01#0` 错串为「我從受雇的隨從那裏學到了特技！」等战斗/特技台词），同时保持原 `#124` 等真正特技/战斗台词完好；另修复 `st0133/ev005.gmd#15`（新增 `D-4421`）与 `#16`（原位更新 `H-00325`）两句剧情对白颠倒。
 - `tools/test_translation_regressions.py` 新增 `test_pwtlk_greetings_and_ev005_alignment`（校验 8 条入队招呼、`ev005#15/#16` 及全部 1,222 条 `pwtlk` 与权威 `English/gmd.csv` 日文一致性，共 25 项测试通过），并将 `test_full_newline_overlay` 锁定到合并 PR #246 前的上游快照 `fd597e9d`。
 - 当前补丁涵盖 Batch A–H（28,172 组 / 35,232 行，1,182 条重名 Key 受保护）；GitHub 正式发布 `v2026.12.18-v1.0.15`（Revival ZIP 大小 `2,902,592` 字节、SHA-256 `C0DF0C8291ACA4F326CE20D9CBFC3B0968F9AE17B3F6580E1454FD50B4005527`），并同步推送 `Leiwenz/DDON-translation` 新分支 `zh-hant-fix-pwtlk-greetings`（`b5b83aec`，更新 10 行）。
+
+## 2026-12-20 武器与防具名实不符错译修复
+
+- 基于 `equipment.json` 底层装备槽位与职业交叉审计，一次性修复 **57 件装备（22 把武器 + 35 件防具，共 233 个槽位）**名实不符错译：含 `豪傑のデュアルハンズ`（豪傑大劍 → 豪傑之器）、`アルケミーシーザー`/`アルビオン`、`スペル系` 5 把魔弓（魔導書/臂甲 → 魔弓）、`デザストル` 等 4 把巫師大杖、`オーフリングケイン` 4 把法杖、追蹤者匕首、鬥士大劍、`遺寶` 前缀错植与怨靈劍、32 件腳部 `グリーブ`（手套/護腕/手環/手鐲 → 護脛）、`アルキュミア・マグナ`（大煉金臂甲 → 大煉金披風，同步更新 `glossary.md`）及 2 件胴体装备。
+- 原位更新 Batch D 4 组（`D-0010 / D-0046 / D-0054 / D-0061`）与 Batch G 6 组（`G-0055 / G-0117 / G-0146 / G-0174 / G-0247 / G-0269`），新增 `D-4422`～`D-4468` 共 47 组 / 187 槽；与 758 条回退及 1,688 条锁定集交集为 0。
+- `tools/test_translation_regressions.py` 新增 `test_equipment_type_mismatch_fixes`（共 26 项测试全过）；当前补丁涵盖 Batch A–H（**28,219 组 / 35,419 行**，1,182 条重名 Key 受保护），GitHub 正式发布 `v2026.12.20-v1.0.16`（Revival ZIP 大小 `2,904,043` 字节、SHA-256 `15239ED1BBFAD78A6BBF60106F9EC59D7154099720EB23028B2749C31D04270E`），并基于已合并 PR #248 的最新 `upstream/main`（`c6bc5c64`）推送 `Leiwenz/DDON-translation` 新分支 `zh-hant-fix-equipment-names`（`d3ab63b2`，精确更新 233 行）。

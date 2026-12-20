@@ -7,7 +7,7 @@
 - **機兵系列**的ギガン・マキナ（Gigant Machina）譯為「巨型機兵」，ボルト・マキナ（Bolt Machina）譯為「雷電機兵」，フロスト・マキナ（Frost Machina）譯為「寒霜機兵」。トリニティ統一加「·三位一體」。具名變體、成就、素材及地點說明保留同一基名。
 - **重要地點與副本**：`白龍神殿雷澤`(White Dragon Temple)、`雷斯塔尼亞`(Lestania)、`密蘇里森林`(Mysree Forest)、`波爾多`(Volden，含礦山/大礦道/小礦道)、`魔赤島`(Bloodbane Isle，全庫統一)、`古代祭祀場`(Ancient Ritual Ground, E批保持)、`英靈深眠之路`/`埃皮塔弗洛徳`(Epitaph Road)、`黒咒迷宮`(Bitterblack Maze)、`區域大師`(Area Master，全庫統一)、`世界任務`(World Quest)、`極限任務`(Extreme Mission)、`大型任務`(Grand Mission)、`氏族`(Clan，全庫統一)、`氏族迷宮`(Clan Dungeon，全庫統一)、`網上商店`(Online Shop)、`目標BOSS`(Spot Boss)
 - **Season 3.1 新增機制**：`外觀幻化`(Transmog)、`遺物武器`(Relic Weapons)、`遺物鋼`(Relic Steel)、`硬核模式`(Hardcore Mode)、`聖誕`(Christmas/Xmas)、`雪人`(Snowman)、`九頭蛇`(Hydra)
-- **裝飾/染色/武器後綴**：`【染】`((Dyed))、`（冰霜）`((Frost))、`（常青）`((Evergreen))、`奧爾弗林`(Olfring)、`大煉金臂甲`(Alcumia Magna)、`永恆之槍`(Everlance)、`黒白`(Monochrome)、`暗影匕首`(Dark Parazonium)
+- **裝飾/染色/武器後綴**：`【染】`((Dyed))、`（冰霜）`((Frost))、`（常青）`((Evergreen))、`奧爾弗林`(Olfring)、`大煉金披風`(Alchymia Magna)、`永恆之槍`(Everlance)、`黒白`(Monochrome)、`暗影匕首`(Dark Parazonium)
 
 ## 2. 格式與字庫硬性要求
 - **渠道任務對白**中表示百分比時使用全形「％」，例如「每點提升1％」。保留原有的格式佔位符。
